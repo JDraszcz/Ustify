@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useMemo, useState } from "react";
 import {
   View,
   Text,
@@ -9,9 +9,10 @@ import {
   StyleSheet,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
-import { TRACKS } from "../data/tracks";
+import { TRACKS, PLAYLISTS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
 import MenuButton from "../components/MenuButton";
+import Pressable from "../components/Pressable";
 import { COLORS } from "../theme";
 
 const CATEGORIES = [
@@ -23,74 +24,156 @@ const CATEGORIES = [
   { name: "Français", color: "#e05d9d", cover: "https://picsum.photos/seed/french/200/200" },
 ];
 
-export default function SearchScreen({ navigation }) {
+export default function SearchScreen() {
   const [query, setQuery] = useState("");
-  const results = TRACKS.filter(
-    (t) =>
-      t.title.toLowerCase().includes(query.toLowerCase()) ||
-      t.artist.toLowerCase().includes(query.toLowerCase())
-  );
+  const [recents, setRecents] = useState([]);
+  const q = query.trim().toLowerCase();
+
+  const results = useMemo(() => {
+    if (!q) return { tracks: [], playlists: [], artists: [] };
+    return {
+      tracks: TRACKS.filter(
+        (t) =>
+          t.title.toLowerCase().includes(q) || t.artist.toLowerCase().includes(q)
+      ),
+      playlists: PLAYLISTS.filter((p) => p.name.toLowerCase().includes(q)),
+      artists: [...new Set(TRACKS.map((t) => t.artist))].filter((a) =>
+        a.toLowerCase().includes(q)
+      ),
+    };
+  }, [q]);
+
+  const submit = () => {
+    if (q && !recents.includes(query.trim())) {
+      setRecents([query.trim(), ...recents].slice(0, 6));
+    }
+  };
+
+  const hasResults =
+    results.tracks.length + results.playlists.length + results.artists.length > 0;
 
   return (
     <View style={styles.outer}>
-      <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
-      <View style={styles.titleRow}>
-        <Text style={styles.title}>Rechercher</Text>
-        <MenuButton />
-      </View>
-      <View style={styles.searchBox}>
-        <Ionicons name="search" size={20} color="#b3b3b3" />
-        <TextInput
-          style={styles.input}
-          placeholder="Titre, artiste, album..."
-          placeholderTextColor="#b3b3b3"
-          value={query}
-          onChangeText={setQuery}
-        />
-        {query.length > 0 && (
-          <TouchableOpacity onPress={() => setQuery("")}>
-            <Ionicons name="close-circle" size={20} color="#b3b3b3" />
-          </TouchableOpacity>
-        )}
-      </View>
-
-      {query.length === 0 ? (
-        <View>
-          <Text style={styles.sectionTitle}>Parcourir tout</Text>
-          <View style={styles.categories}>
-            {CATEGORIES.map((c) => (
-              <TouchableOpacity
-                key={c.name}
-                style={[styles.category, { backgroundColor: c.color }]}
-              >
-                <Text style={styles.categoryName}>{c.name}</Text>
-                <Image source={{ uri: c.cover }} style={styles.categoryCover} />
-              </TouchableOpacity>
-            ))}
-          </View>
+      <ScrollView
+        style={styles.container}
+        contentContainerStyle={{ paddingBottom: 32 }}
+        keyboardShouldPersistTaps="handled"
+      >
+        <View style={styles.titleRow}>
+          <Text style={styles.title}>Rechercher</Text>
+          <MenuButton />
         </View>
-      ) : (
-        <View>
-          <Text style={styles.sectionTitle}>
-            {results.length} résultat{results.length > 1 ? "s" : ""}
-          </Text>
-          {results.map((t) => {
-            const i = TRACKS.findIndex((x) => x.id === t.id);
-            return <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />;
-          })}
-          {results.length === 0 && (
-            <Text style={styles.noResult}>Aucun résultat pour « {query} »</Text>
+
+        <View style={styles.searchBox}>
+          <Ionicons name="search" size={20} color={COLORS.subtext} />
+          <TextInput
+            style={styles.input}
+            placeholder="Que voulez-vous écouter ?"
+            placeholderTextColor={COLORS.subtext}
+            value={query}
+            onChangeText={setQuery}
+            onSubmitEditing={submit}
+            returnKeyType="search"
+            autoCorrect={false}
+          />
+          {query.length > 0 && (
+            <TouchableOpacity onPress={() => setQuery("")}>
+              <Ionicons name="close-circle" size={20} color={COLORS.subtext} />
+            </TouchableOpacity>
           )}
         </View>
-      )}
+
+        {q.length === 0 ? (
+          <View>
+            {recents.length > 0 && (
+              <View>
+                <Text style={styles.sectionTitle}>Recherches récentes</Text>
+                <View style={styles.recents}>
+                  {recents.map((r) => (
+                    <Pressable
+                      key={r}
+                      style={styles.recentChip}
+                      onPress={() => setQuery(r)}
+                    >
+                      <Ionicons name="time-outline" size={14} color={COLORS.subtext} />
+                      <Text style={styles.recentText}>{r}</Text>
+                    </Pressable>
+                  ))}
+                </View>
+              </View>
+            )}
+            <Text style={styles.sectionTitle}>Parcourir tout</Text>
+            <View style={styles.categories}>
+              {CATEGORIES.map((c) => (
+                <TouchableOpacity
+                  key={c.name}
+                  style={[styles.category, { backgroundColor: c.color }]}
+                >
+                  <Text style={styles.categoryName}>{c.name}</Text>
+                  <Image source={{ uri: c.cover }} style={styles.categoryCover} />
+                </TouchableOpacity>
+              ))}
+            </View>
+          </View>
+        ) : !hasResults ? (
+          <View>
+            <Text style={styles.noResult}>
+              Aucun résultat pour « {query.trim()} »
+            </Text>
+            <Text style={styles.noResultSub}>
+              Les titres non téléchargés sont lus via YouTube : essayez le nom
+              exact du morceau ou de l'artiste.
+            </Text>
+          </View>
+        ) : (
+          <View>
+            {results.tracks.length > 0 && (
+              <View>
+                <Text style={styles.sectionTitle}>Titres</Text>
+                {results.tracks.map((t) => {
+                  const i = TRACKS.findIndex((x) => x.id === t.id);
+                  return <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />;
+                })}
+              </View>
+            )}
+            {results.artists.length > 0 && (
+              <View>
+                <Text style={styles.sectionTitle}>Artistes</Text>
+                {results.artists.map((a) => {
+                  const t = TRACKS.find((x) => x.artist === a);
+                  return (
+                    <View key={a} style={styles.artistRow}>
+                      <Image source={{ uri: t.cover }} style={styles.artistAvatar} />
+                      <Text style={styles.artistName}>{a}</Text>
+                    </View>
+                  );
+                })}
+              </View>
+            )}
+            {results.playlists.length > 0 && (
+              <View>
+                <Text style={styles.sectionTitle}>Playlists</Text>
+                {results.playlists.map((p) => (
+                  <View key={p.id} style={styles.artistRow}>
+                    <Image source={{ uri: p.cover }} style={styles.playlistCover} />
+                    <View>
+                      <Text style={styles.artistName}>{p.name}</Text>
+                      <Text style={styles.playlistSub}>Playlist · {p.count} titres</Text>
+                    </View>
+                  </View>
+                ))}
+              </View>
+            )}
+          </View>
+        )}
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
-  container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
+  outer: { flex: 1, backgroundColor: COLORS.bg },
+  container: { width: "100%", flex: 1 },
   titleRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -99,12 +182,7 @@ const styles = StyleSheet.create({
     paddingTop: 60,
     paddingBottom: 16,
   },
-  title: {
-    color: COLORS.text,
-    fontSize: 28,
-    fontWeight: "800",
-    paddingLeft: 16,
-  },
+  title: { color: COLORS.text, fontSize: 28, fontWeight: "800", paddingLeft: 16 },
   searchBox: {
     flexDirection: "row",
     alignItems: "center",
@@ -115,15 +193,31 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     gap: 8,
   },
-  input: { flex: 1, color: "#fff", fontSize: 16 },
+  input: { flex: 1, color: COLORS.text, fontSize: 16 },
   sectionTitle: {
-    color: "#fff",
-    fontSize: 18,
-    fontWeight: "700",
+    color: COLORS.text,
+    fontSize: 20,
+    fontWeight: "800",
     paddingHorizontal: 16,
     marginTop: 24,
-    marginBottom: 12,
+    marginBottom: 8,
   },
+  recents: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 8,
+    paddingHorizontal: 16,
+  },
+  recentChip: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    backgroundColor: COLORS.card,
+    borderRadius: 500,
+    paddingVertical: 8,
+    paddingHorizontal: 12,
+  },
+  recentText: { color: COLORS.text, fontSize: 13, fontWeight: "600" },
   categories: {
     flexDirection: "row",
     flexWrap: "wrap",
@@ -151,5 +245,38 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.4,
     shadowRadius: 6,
   },
-  noResult: { color: "#b3b3b3", paddingHorizontal: 16 },
+  noResult: {
+    color: COLORS.text,
+    fontSize: 18,
+    fontWeight: "700",
+    paddingHorizontal: 16,
+    marginTop: 24,
+  },
+  noResultSub: {
+    color: COLORS.subtext,
+    fontSize: 14,
+    paddingHorizontal: 16,
+    marginTop: 8,
+  },
+  artistRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    paddingVertical: 8,
+    paddingHorizontal: 16,
+  },
+  artistAvatar: {
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: COLORS.card,
+  },
+  artistName: { color: COLORS.text, fontSize: 16, fontWeight: "600" },
+  playlistCover: {
+    width: 48,
+    height: 48,
+    borderRadius: 4,
+    backgroundColor: COLORS.card,
+  },
+  playlistSub: { color: COLORS.subtext, fontSize: 13, marginTop: 2 },
 });
