@@ -6,6 +6,7 @@ import React, {
   useRef,
   useState,
 } from "react";
+import { Platform } from "react-native";
 import { Audio } from "expo-av";
 import { TRACKS } from "../data/tracks";
 
@@ -29,6 +30,12 @@ export function PlayerProvider({ children }) {
   const isLocal = !!(track && track.downloaded && track.localUri);
 
   const youtubeCommand = useCallback((cmd, arg) => {
+    if (Platform.OS === "web") {
+      if (typeof window !== "undefined" && window.__ustifyYT) {
+        window.__ustifyYT.send(cmd, arg);
+      }
+      return;
+    }
     const js = `window.sendCommand && window.sendCommand(${JSON.stringify(
       cmd
     )}${arg !== undefined ? `, ${JSON.stringify(arg)}` : ""}); true;`;

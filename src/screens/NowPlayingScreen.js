@@ -9,9 +9,9 @@ import {
   StatusBar,
 } from "react-native";
 import { LinearGradient } from "expo-linear-gradient";
-import Slider from "@react-native-community/slider";
 import { Ionicons } from "@expo/vector-icons";
 import { usePlayer } from "../context/PlayerContext";
+import ProgressBar from "../components/ProgressBar";
 
 const { width } = Dimensions.get("window");
 
@@ -95,15 +95,10 @@ export default function NowPlayingScreen({ navigation }) {
       </View>
 
       <View style={styles.progressWrap}>
-        <Slider
-          style={styles.slider}
-          minimumValue={0}
-          maximumValue={duration || 1}
+        <ProgressBar
           value={position}
-          onSlidingComplete={(v) => seekTo(v)}
-          minimumTrackTintColor="#fff"
-          maximumTrackTintColor="rgba(255,255,255,0.3)"
-          thumbTintColor="#fff"
+          maximum={duration || 1}
+          onSeek={(v) => seekTo(v)}
         />
         <View style={styles.times}>
           <Text style={styles.time}>{format(position)}</Text>
@@ -213,7 +208,6 @@ const styles = StyleSheet.create({
   title: { color: "#fff", fontSize: 24, fontWeight: "700" },
   artist: { color: "#d9d9d9", fontSize: 18, marginTop: 4 },
   progressWrap: { paddingHorizontal: 24, marginTop: 24 },
-  slider: { width: "100%", height: 24 },
   times: {
     flexDirection: "row",
     justifyContent: "space-between",

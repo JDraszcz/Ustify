@@ -10,6 +10,13 @@
       "resizeMode": "contain"
     },
     "assetBundlePatterns": ["**/*"],
+    "web": {
+      "bundler": "metro",
+      "name": "Ustify",
+      "shortName": "Ustify",
+      "backgroundColor": "#121212",
+      "themeColor": "#1DB954"
+    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.musicapp.stream"

@@ -7,7 +7,35 @@ Application mobile (React Native / Expo) de streaming musical :
 - Si un titre **n'est pas téléchargé**, il est lu **directement dans l'application via YouTube** (lecteur IFrame API intégré en WebView, lecture audio automatique, progression et contrôles synchronisés).
 - Si le titre est **téléchargé**, il est lu localement via `expo-av`.
 
-## Lancer l'application
+## Déployer immédiatement sur votre téléphone
+
+### Option 1 — Version web (la plus rapide, aucun build)
+
+```bash
+npm install
+npx expo start --web
+```
+
+Ouvrez ensuite `http://localhost:8081` **dans le navigateur de votre téléphone**, connecté au même Wi-Fi que votre ordinateur (ou utilisez l'URL avec l'IP affichée par Expo, ex. `http://192.168.1.x:8081`). La lecture YouTube fonctionne directement dans le navigateur.
+
+Pour héberger la version web publiquement (Netlify, Vercel, GitHub Pages...) :
+
+```bash
+npm run export:web   # produit le dossier dist/
+```
+
+### Option 2 — APK Android installable (vraie application)
+
+```bash
+npm install
+npm install -g eas-cli
+eas login            # compte Expo (gratuit)
+eas build --platform android --profile preview
+```
+
+Téléchargez l'APK proposé à la fin du build et installez-le sur votre téléphone Android (autoriser « sources inconnues » si demandé).
+
+## Lancer en développement (Expo Go)
 
 ```bash
 npm install
