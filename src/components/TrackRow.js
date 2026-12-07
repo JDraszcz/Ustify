@@ -1,29 +1,31 @@
 import React from "react";
-import { View, Text, Image, TouchableOpacity, StyleSheet } from "react-native";
+import { View, Text, Image, StyleSheet } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { usePlayer } from "../context/PlayerContext";
+import Pressable from "./Pressable";
+import PlayingIndicator from "./PlayingIndicator";
+import { COLORS } from "../theme";
 
 export default function TrackRow({ track, queue, index }) {
   const { playTrackAt, track: current, isPlaying } = usePlayer();
   const isCurrent = current?.id === track.id;
 
   return (
-    <TouchableOpacity
+    <Pressable
       style={styles.row}
       onPress={() => playTrackAt(index, queue)}
-      activeOpacity={0.7}
     >
       <Image source={{ uri: track.cover }} style={styles.cover} />
       <View style={styles.info}>
         <Text
-          style={[styles.title, isCurrent && { color: "#1ed760" }]}
+          style={[styles.title, isCurrent && { color: COLORS.green }]}
           numberOfLines={1}
         >
           {track.title}
         </Text>
         <View style={styles.subRow}>
           {!track.downloaded && (
-            <Ionicons name="logo-youtube" size={12} color="#aaa" />
+            <Ionicons name="logo-youtube" size={12} color={COLORS.subtext} />
           )}
           <Text style={styles.artist} numberOfLines={1}>
             {track.artist}
@@ -31,11 +33,15 @@ export default function TrackRow({ track, queue, index }) {
         </View>
       </View>
       {isCurrent && isPlaying ? (
-        <Ionicons name="pause" size={22} color="#1ed760" />
+        <PlayingIndicator size={16} />
       ) : (
-        <Ionicons name="play" size={22} color="#fff" />
+        <Ionicons
+          name={isCurrent ? "pause" : "play"}
+          size={20}
+          color={isCurrent ? COLORS.green : "#fff"}
+        />
       )}
-    </TouchableOpacity>
+    </Pressable>
   );
 }
 
@@ -50,5 +56,5 @@ const styles = StyleSheet.create({
   info: { flex: 1, marginLeft: 12 },
   title: { color: "#fff", fontSize: 16, fontWeight: "600" },
   subRow: { flexDirection: "row", alignItems: "center", marginTop: 3 },
-  artist: { color: "#b3b3b3", fontSize: 13, marginLeft: 4 },
+  artist: { color: COLORS.subtext, fontSize: 13, marginLeft: 4 },
 });

@@ -1,8 +1,12 @@
 import React from "react";
 import { View, StyleSheet, useWindowDimensions } from "react-native";
 import { NavigationContainer } from "@react-navigation/native";
-import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
+import {
+  createBottomTabNavigator,
+  BottomTabBar,
+} from "@react-navigation/bottom-tabs";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import { LinearGradient } from "expo-linear-gradient";
 import { Ionicons } from "@expo/vector-icons";
 import { PlayerProvider } from "./src/context/PlayerContext";
 import YouTubePlayer from "./src/components/YouTubePlayer";
@@ -23,23 +27,27 @@ function TabNavigator({ hideTabBar }) {
     <Tab.Navigator
       screenOptions={({ route }) => ({
         headerShown: false,
-        tabBarStyle: hideTabBar
-          ? { display: "none" }
-          : {
-              backgroundColor: COLORS.sidebar,
-              borderTopColor: "#282828",
-              height: 64,
-              paddingBottom: 8,
-            },
+        tabBarStyle: hideTabBar ? { display: "none" } : { display: "none" },
+        tabBar: hideTabBar
+          ? undefined
+          : (props) => (
+              <LinearGradient
+                colors={["rgba(0,0,0,0)", "rgba(0,0,0,0.9)", "#000"]}
+                style={{ paddingTop: 16 }}
+              >
+                <BottomTabBar {...props} />
+              </LinearGradient>
+            ),
         tabBarActiveTintColor: COLORS.text,
         tabBarInactiveTintColor: COLORS.subtext,
+        tabBarLabelStyle: { fontSize: 11, fontWeight: "600", paddingBottom: 6 },
         tabBarIcon: ({ color, size }) => {
           const icons = {
             Accueil: "home",
             Recherche: "search",
             Bibliothèque: "library",
           };
-          return <Ionicons name={icons[route.name]} size={size} color={color} />;
+          return <Ionicons name={icons[route.name]} size={size + 2} color={color} />;
         },
       })}
     >

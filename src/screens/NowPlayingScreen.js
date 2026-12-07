@@ -1,9 +1,10 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import {
   View,
   Text,
   Image,
   TouchableOpacity,
+  Animated,
   StyleSheet,
   Dimensions,
   StatusBar,
@@ -12,6 +13,7 @@ import { LinearGradient } from "expo-linear-gradient";
 import { Ionicons } from "@expo/vector-icons";
 import { usePlayer } from "../context/PlayerContext";
 import ProgressBar from "../components/ProgressBar";
+import Pressable from "../components/Pressable";
 
 const { width } = Dimensions.get("window");
 
@@ -50,6 +52,16 @@ export default function NowPlayingScreen({ navigation }) {
 
   const isLiked = !!liked[track.id];
   const artSize = Math.min(width * 0.82, 440);
+  const artAnim = useRef(new Animated.Value(0)).current;
+
+  useEffect(() => {
+    Animated.spring(artAnim, {
+      toValue: 1,
+      useNativeDriver: true,
+      speed: 10,
+      bounciness: 5,
+    }).start();
+  }, [track?.id]);
 
   return (
     <View style={styles.container}>
@@ -74,9 +86,24 @@ export default function NowPlayingScreen({ navigation }) {
       </View>
 
       <View style={styles.artworkWrap}>
-        <Image
+        <Animated.Image
           source={{ uri: track.cover }}
-          style={[styles.artwork, { width: artSize, height: artSize }]}
+          style={[
+            styles.artwork,
+            {
+              width: artSize,
+              height: artSize,
+              opacity: artAnim,
+              transform: [
+                {
+                  scale: artAnim.interpolate({
+                    inputRange: [0, 1],
+                    outputRange: [0.85, 1],
+                  }),
+                },
+              ],
+            },
+          ]}
         />
       </View>
 
@@ -112,27 +139,27 @@ export default function NowPlayingScreen({ navigation }) {
       </View>
 
       <View style={styles.controls}>
-        <TouchableOpacity onPress={toggleShuffle}>
+        <Pressable onPress={toggleShuffle}>
           <Ionicons
             name="shuffle"
             size={26}
             color={shuffle ? "#1ed760" : "#b3b3b3"}
           />
-        </TouchableOpacity>
-        <TouchableOpacity onPress={previous}>
+        </Pressable>
+        <Pressable onPress={previous}>
           <Ionicons name="play-skip-back" size={36} color="#fff" />
-        </TouchableOpacity>
-        <TouchableOpacity style={styles.playBtn} onPress={togglePlay}>
+        </Pressable>
+        <Pressable style={styles.playBtn} onPress={togglePlay}>
           <Ionicons
             name={isPlaying ? "pause" : "play"}
             size={40}
             color="#000"
           />
-        </TouchableOpacity>
-        <TouchableOpacity onPress={next}>
+        </Pressable>
+        <Pressable onPress={next}>
           <Ionicons name="play-skip-forward" size={36} color="#fff" />
-        </TouchableOpacity>
-        <TouchableOpacity onPress={cycleRepeat}>
+        </Pressable>
+        <Pressable onPress={cycleRepeat}>
           <View>
             <Ionicons
               name="repeat"
@@ -143,7 +170,7 @@ export default function NowPlayingScreen({ navigation }) {
               <Text style={styles.repeatOne}>1</Text>
             )}
           </View>
-        </TouchableOpacity>
+        </Pressable>
       </View>
 
       <View style={styles.source}>

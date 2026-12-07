@@ -11,6 +11,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
 import { PLAYLISTS } from "../data/tracks";
 import { COLORS } from "../theme";
+import Logo from "./Logo";
 
 const NAV = [
   { name: "Accueil", icon: "home" },
@@ -30,7 +31,7 @@ export default function Sidebar() {
   return (
     <View style={styles.sidebar}>
       <View style={styles.logoRow}>
-        <Ionicons name="logo-spotify" size={32} color={COLORS.green} />
+        <Logo size={32} />
         <Text style={styles.logoText}>Ustify</Text>
       </View>
 

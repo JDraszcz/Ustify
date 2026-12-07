@@ -10,6 +10,7 @@ import {
 import { Ionicons } from "@expo/vector-icons";
 import { TRACKS, PLAYLISTS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
+import Pressable from "../components/Pressable";
 import { usePlayer } from "../context/PlayerContext";
 
 export default function HomeScreen({ navigation }) {
@@ -32,12 +33,12 @@ export default function HomeScreen({ navigation }) {
 
       <View style={styles.grid}>
         {PLAYLISTS.slice(0, 4).map((p) => (
-          <TouchableOpacity key={p.id} style={styles.tile}>
+          <Pressable key={p.id} style={styles.tile}>
             <Image source={{ uri: p.cover }} style={styles.tileCover} />
             <Text style={styles.tileName} numberOfLines={2}>
               {p.name}
             </Text>
-          </TouchableOpacity>
+          </Pressable>
         ))}
       </View>
 
