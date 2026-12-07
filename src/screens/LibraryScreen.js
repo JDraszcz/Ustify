@@ -1,0 +1,81 @@
+import React from "react";
+import {
+  View,
+  Text,
+  ScrollView,
+  TouchableOpacity,
+  Image,
+  StyleSheet,
+} from "react-native";
+import { Ionicons } from "@expo/vector-icons";
+import { TRACKS, PLAYLISTS } from "../data/tracks";
+import TrackRow from "../components/TrackRow";
+
+export default function LibraryScreen({ navigation }) {
+  const downloaded = TRACKS.filter((t) => t.downloaded);
+
+  return (
+    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
+      <Text style={styles.title}>Bibliothèque</Text>
+
+      <Text style={styles.sectionTitle}>Playlists</Text>
+      {PLAYLISTS.map((p) => (
+        <TouchableOpacity key={p.id} style={styles.playlistRow}>
+          <Image source={{ uri: p.cover }} style={styles.playlistCover} />
+          <View style={{ flex: 1 }}>
+            <Text style={styles.playlistName}>{p.name}</Text>
+            <Text style={styles.playlistSub}>Playlist · {p.count} titres</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color="#b3b3b3" />
+        </TouchableOpacity>
+      ))}
+
+      <Text style={styles.sectionTitle}>
+        Téléchargés ({downloaded.length})
+      </Text>
+      {downloaded.map((t) => {
+        const i = TRACKS.findIndex((x) => x.id === t.id);
+        return <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />;
+      })}
+
+      <Text style={styles.sectionTitle}>Tous les titres</Text>
+      {TRACKS.map((t, i) => (
+        <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />
+      ))}
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: "#121212" },
+  title: {
+    color: "#fff",
+    fontSize: 26,
+    fontWeight: "700",
+    paddingHorizontal: 16,
+    paddingTop: 56,
+    paddingBottom: 8,
+  },
+  sectionTitle: {
+    color: "#fff",
+    fontSize: 18,
+    fontWeight: "700",
+    paddingHorizontal: 16,
+    marginTop: 20,
+    marginBottom: 8,
+  },
+  playlistRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 8,
+    paddingHorizontal: 16,
+  },
+  playlistCover: {
+    width: 56,
+    height: 56,
+    borderRadius: 6,
+    backgroundColor: "#282828",
+  },
+  playlistName: { color: "#fff", fontSize: 16, fontWeight: "600", marginLeft: 12 },
+  playlistSub: { color: "#b3b3b3", fontSize: 13, marginLeft: 12, marginTop: 2 },
+});

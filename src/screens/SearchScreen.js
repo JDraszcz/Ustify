@@ -1,0 +1,126 @@
+import React, { useState } from "react";
+import {
+  View,
+  Text,
+  TextInput,
+  ScrollView,
+  TouchableOpacity,
+  StyleSheet,
+} from "react-native";
+import { Ionicons } from "@expo/vector-icons";
+import { TRACKS } from "../data/tracks";
+import TrackRow from "../components/TrackRow";
+
+const CATEGORIES = [
+  { name: "Pop", color: "#8d67ab" },
+  { name: "Hip-Hop", color: "#1DB954" },
+  { name: "Rock", color: "#e13300" },
+  { name: "Électro", color: "#148aee" },
+  { name: "Jazz", color: "#d4a017" },
+  { name: "Français", color: "#e05d9d" },
+];
+
+export default function SearchScreen({ navigation }) {
+  const [query, setQuery] = useState("");
+  const results = TRACKS.filter(
+    (t) =>
+      t.title.toLowerCase().includes(query.toLowerCase()) ||
+      t.artist.toLowerCase().includes(query.toLowerCase())
+  );
+
+  return (
+    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
+      <Text style={styles.title}>Rechercher</Text>
+      <View style={styles.searchBox}>
+        <Ionicons name="search" size={20} color="#000" />
+        <TextInput
+          style={styles.input}
+          placeholder="Titre, artiste, album..."
+          placeholderTextColor="#666"
+          value={query}
+          onChangeText={setQuery}
+        />
+        {query.length > 0 && (
+          <TouchableOpacity onPress={() => setQuery("")}>
+            <Ionicons name="close-circle" size={20} color="#666" />
+          </TouchableOpacity>
+        )}
+      </View>
+
+      {query.length === 0 ? (
+        <View>
+          <Text style={styles.sectionTitle}>Parcourir tout</Text>
+          <View style={styles.categories}>
+            {CATEGORIES.map((c) => (
+              <TouchableOpacity
+                key={c.name}
+                style={[styles.category, { backgroundColor: c.color }]}
+              >
+                <Text style={styles.categoryName}>{c.name}</Text>
+              </TouchableOpacity>
+            ))}
+          </View>
+        </View>
+      ) : (
+        <View>
+          <Text style={styles.sectionTitle}>
+            {results.length} résultat{results.length > 1 ? "s" : ""}
+          </Text>
+          {results.map((t) => {
+            const i = TRACKS.findIndex((x) => x.id === t.id);
+            return <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />;
+          })}
+          {results.length === 0 && (
+            <Text style={styles.noResult}>Aucun résultat pour « {query} »</Text>
+          )}
+        </View>
+      )}
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: "#121212" },
+  title: {
+    color: "#fff",
+    fontSize: 26,
+    fontWeight: "700",
+    paddingHorizontal: 16,
+    paddingTop: 56,
+    paddingBottom: 12,
+  },
+  searchBox: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#fff",
+    borderRadius: 8,
+    marginHorizontal: 16,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    gap: 8,
+  },
+  input: { flex: 1, color: "#000", fontSize: 16 },
+  sectionTitle: {
+    color: "#fff",
+    fontSize: 18,
+    fontWeight: "700",
+    paddingHorizontal: 16,
+    marginTop: 24,
+    marginBottom: 12,
+  },
+  categories: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    paddingHorizontal: 16,
+    gap: 10,
+  },
+  category: {
+    width: "47%",
+    height: 90,
+    borderRadius: 8,
+    padding: 12,
+    justifyContent: "flex-end",
+  },
+  categoryName: { color: "#fff", fontWeight: "700", fontSize: 16 },
+  noResult: { color: "#b3b3b3", paddingHorizontal: 16 },
+});
