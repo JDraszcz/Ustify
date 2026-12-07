@@ -185,6 +185,11 @@ export default function NowPlayingScreen({ navigation }) {
             : "Lecture en streaming via YouTube"}
         </Text>
       </View>
+
+      <View style={styles.bottomIcons}>
+        <Ionicons name="phone-portrait-outline" size={22} color="#b3b3b3" />
+        <Ionicons name="share-outline" size={22} color="#b3b3b3" />
+      </View>
       </View>
     </View>
   );
@@ -273,8 +278,14 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "center",
-    marginTop: 24,
+    marginTop: 20,
     gap: 6,
   },
   sourceText: { color: "#b3b3b3", fontSize: 12 },
+  bottomIcons: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    paddingHorizontal: 28,
+    marginTop: 18,
+  },
 });

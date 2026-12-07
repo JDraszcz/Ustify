@@ -32,15 +32,12 @@ export default function TrackRow({ track, queue, index }) {
           </Text>
         </View>
       </View>
-      {isCurrent && isPlaying ? (
-        <PlayingIndicator size={16} />
-      ) : (
-        <Ionicons
-          name={isCurrent ? "pause" : "play"}
-          size={20}
-          color={isCurrent ? COLORS.green : "#fff"}
-        />
-      )}
+      {isCurrent &&
+        (isPlaying ? (
+          <PlayingIndicator size={16} />
+        ) : (
+          <Ionicons name="pause" size={20} color={COLORS.green} />
+        ))}
     </Pressable>
   );
 }

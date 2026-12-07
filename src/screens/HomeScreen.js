@@ -9,9 +9,11 @@ import {
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { TRACKS, PLAYLISTS } from "../data/tracks";
+import { COLORS } from "../theme";
 import TrackRow from "../components/TrackRow";
 import Pressable from "../components/Pressable";
 import { usePlayer } from "../context/PlayerContext";
+import { LinearGradient } from "expo-linear-gradient";
 
 export default function HomeScreen({ navigation }) {
   const { playTracks } = usePlayer();
@@ -21,14 +23,13 @@ export default function HomeScreen({ navigation }) {
 
   return (
     <View style={styles.outer}>
+      <LinearGradient
+        colors={["#2e2e2e", COLORS.bg]}
+        style={styles.topGradient}
+      />
       <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
       <View style={styles.header}>
         <Text style={styles.greeting}>{greeting}</Text>
-        <View style={styles.headerIcons}>
-          <Ionicons name="notifications-outline" size={24} color="#fff" />
-          <Ionicons name="time-outline" size={24} color="#fff" />
-          <Ionicons name="settings-outline" size={24} color="#fff" />
-        </View>
       </View>
 
       <View style={styles.grid}>
@@ -65,32 +66,35 @@ export default function HomeScreen({ navigation }) {
 const styles = StyleSheet.create({
   outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
   container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
-  header: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-    paddingHorizontal: 16,
-    paddingTop: 56,
-    paddingBottom: 12,
+  topGradient: {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    right: 0,
+    height: 240,
   },
-  greeting: { color: "#fff", fontSize: 26, fontWeight: "700" },
-  headerIcons: { flexDirection: "row", gap: 18 },
+  header: {
+    paddingHorizontal: 16,
+    paddingTop: 60,
+    paddingBottom: 16,
+  },
+  greeting: { color: "#fff", fontSize: 28, fontWeight: "800" },
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
-    paddingHorizontal: 8,
+    paddingHorizontal: 16,
     gap: 8,
   },
   tile: {
-    width: "47%",
+    flex: 1,
     flexDirection: "row",
     alignItems: "center",
     backgroundColor: "rgba(255,255,255,0.1)",
     borderRadius: 6,
     overflow: "hidden",
-    marginBottom: 8,
+    minWidth: 140,
   },
-  tileCover: { width: 56, height: 56, backgroundColor: "#333" },
+  tileCover: { width: 64, height: 64, backgroundColor: "#333" },
   tileName: {
     color: "#fff",
     fontWeight: "700",

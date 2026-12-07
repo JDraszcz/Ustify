@@ -5,19 +5,21 @@ import {
   TextInput,
   ScrollView,
   TouchableOpacity,
+  Image,
   StyleSheet,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { TRACKS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
+import { COLORS } from "../theme";
 
 const CATEGORIES = [
-  { name: "Pop", color: "#8d67ab" },
-  { name: "Hip-Hop", color: "#1ed760" },
-  { name: "Rock", color: "#e13300" },
-  { name: "Électro", color: "#148aee" },
-  { name: "Jazz", color: "#d4a017" },
-  { name: "Français", color: "#e05d9d" },
+  { name: "Pop", color: "#8d67ab", cover: "https://picsum.photos/seed/pop/200/200" },
+  { name: "Hip-Hop", color: "#1ed760", cover: "https://picsum.photos/seed/hiphop/200/200" },
+  { name: "Rock", color: "#e13300", cover: "https://picsum.photos/seed/rock/200/200" },
+  { name: "Électro", color: "#148aee", cover: "https://picsum.photos/seed/electro/200/200" },
+  { name: "Jazz", color: "#d4a017", cover: "https://picsum.photos/seed/jazz/200/200" },
+  { name: "Français", color: "#e05d9d", cover: "https://picsum.photos/seed/french/200/200" },
 ];
 
 export default function SearchScreen({ navigation }) {
@@ -58,6 +60,7 @@ export default function SearchScreen({ navigation }) {
                 style={[styles.category, { backgroundColor: c.color }]}
               >
                 <Text style={styles.categoryName}>{c.name}</Text>
+                <Image source={{ uri: c.cover }} style={styles.categoryCover} />
               </TouchableOpacity>
             ))}
           </View>
@@ -85,12 +88,12 @@ const styles = StyleSheet.create({
   outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
   container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
   title: {
-    color: "#fff",
-    fontSize: 26,
-    fontWeight: "700",
+    color: COLORS.text,
+    fontSize: 28,
+    fontWeight: "800",
     paddingHorizontal: 16,
-    paddingTop: 56,
-    paddingBottom: 12,
+    paddingTop: 60,
+    paddingBottom: 16,
   },
   searchBox: {
     flexDirection: "row",
@@ -119,11 +122,24 @@ const styles = StyleSheet.create({
   },
   category: {
     width: "47%",
-    height: 90,
+    height: 100,
     borderRadius: 8,
     padding: 12,
     justifyContent: "flex-end",
+    overflow: "hidden",
   },
   categoryName: { color: "#fff", fontWeight: "700", fontSize: 16 },
+  categoryCover: {
+    position: "absolute",
+    right: -12,
+    bottom: -12,
+    width: 64,
+    height: 64,
+    borderRadius: 4,
+    transform: [{ rotate: "25deg" }],
+    shadowColor: "#000",
+    shadowOpacity: 0.4,
+    shadowRadius: 6,
+  },
   noResult: { color: "#b3b3b3", paddingHorizontal: 16 },
 });

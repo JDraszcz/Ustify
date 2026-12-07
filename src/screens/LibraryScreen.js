@@ -10,6 +10,8 @@ import {
 import { Ionicons } from "@expo/vector-icons";
 import { TRACKS, PLAYLISTS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
+import Logo from "../components/Logo";
+import { COLORS } from "../theme";
 
 export default function LibraryScreen({ navigation }) {
   const downloaded = TRACKS.filter((t) => t.downloaded);
@@ -17,7 +19,15 @@ export default function LibraryScreen({ navigation }) {
   return (
     <View style={styles.outer}>
       <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
-      <Text style={styles.title}>Bibliothèque</Text>
+      <View style={styles.header}>
+        <Logo size={32} />
+        <Text style={styles.title}>Bibliothèque</Text>
+      </View>
+
+      <View style={styles.subHeader}>
+        <Ionicons name="search" size={18} color={COLORS.subtext} />
+        <Text style={styles.sortText}>Récents</Text>
+      </View>
 
       <Text style={styles.sectionTitle}>Playlists</Text>
       {PLAYLISTS.map((p) => (
@@ -51,14 +61,27 @@ export default function LibraryScreen({ navigation }) {
 const styles = StyleSheet.create({
   outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
   container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
-  title: {
-    color: "#fff",
-    fontSize: 26,
-    fontWeight: "700",
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
     paddingHorizontal: 16,
-    paddingTop: 56,
+    paddingTop: 60,
+    paddingBottom: 12,
+  },
+  title: {
+    color: COLORS.text,
+    fontSize: 28,
+    fontWeight: "800",
+  },
+  subHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    paddingHorizontal: 16,
     paddingBottom: 8,
   },
+  sortText: { color: COLORS.subtext, fontSize: 14, fontWeight: "600" },
   sectionTitle: {
     color: "#fff",
     fontSize: 18,
