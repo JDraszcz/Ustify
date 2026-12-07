@@ -9,6 +9,7 @@ import React, {
 import { Platform } from "react-native";
 import { Audio } from "expo-av";
 import { TRACKS } from "../data/tracks";
+import { recordPlay } from "../services/search";
 
 const PlayerContext = createContext(null);
 
@@ -83,6 +84,7 @@ export function PlayerProvider({ children }) {
       const q = list || queue;
       const t = q[i];
       if (!t) return;
+      recordPlay(t);
       if (list && list !== queue) setQueue(list);
       setIndex(i);
       setPosition(0);

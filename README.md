@@ -59,6 +59,29 @@ src/screens/NowPlayingScreen.js Écran de lecture plein écran (pochette en fond
 src/data/tracks.js              Catalogue de démo (avec IDs YouTube)
 ```
 
+## Firebase : comptes, playlists, cache de recherche (optimisation)
+
+### 1. Créer le projet Firebase
+1. Allez sur [console.firebase.google.com](https://console.firebase.google.com), créez un projet.
+2. Activez **Authentication** (mode E-mail/Mot de passe) et **Firestore Database** (mode test puis règles ouvertes en dev).
+3. Récupérez la config SDK web et collez-la dans `firebaseConfig.js` (clés `apiKey`, `projectId`, etc.).
+
+### 2. Déployer la Cloud Function de recherche YouTube (obligatoire pour la recherche web)
+```bash
+cd functions
+npm install
+firebase login
+firebase deploy --only functions:youtubeSearch
+```
+Puis collez l'URL affichée dans `searchFunctionUrl` de `firebaseConfig.js`.
+Sans cette fonction, la recherche YouTube fonctionne uniquement dans l'app **native** (appel direct) ; le cache Firestore accélère ensuite les recherches répétées.
+
+### Collections Firestore (créées automatiquement)
+- `users/{uid}` : compte (email, displayName, createdAt)
+- `playlists/{id}` : playlists utilisateur (userId, name, cover, trackIds, createdAt)
+- `searchCache/{requête}` : résultats YouTube mis en cache (query, results[], updatedAt)
+- `userPlays/{uid}_{trackId}` : écoutes fréquentes (count, lastPlayedAt)
+
 ## Ajouter un titre YouTube
 
 Dans `src/data/tracks.js`, renseigner `downloaded: false` et `youtubeId` (l'ID de la vidéo YouTube, ex. `GxldQ9eX2wo`).

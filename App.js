@@ -19,6 +19,7 @@ import HomeScreen from "./src/screens/HomeScreen";
 import SearchScreen from "./src/screens/SearchScreen";
 import LibraryScreen from "./src/screens/LibraryScreen";
 import NowPlayingScreen from "./src/screens/NowPlayingScreen";
+import LoginScreen from "./src/screens/LoginScreen";
 import { COLORS } from "./src/theme";
 
 const Tab = createBottomTabNavigator();
@@ -98,6 +99,7 @@ export default function App() {
               component={NowPlayingScreen}
               options={{ presentation: "fullScreenModal" }}
             />
+            <Stack.Screen name="Login" component={LoginScreen} />
           </Stack.Navigator>
           <Drawer />
         </NavigationContainer>

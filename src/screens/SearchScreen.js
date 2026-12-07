@@ -15,26 +15,8 @@ import TrackRow from "../components/TrackRow";
 import MenuButton from "../components/MenuButton";
 import Pressable from "../components/Pressable";
 import { usePlayer } from "../context/PlayerContext";
+import { searchYouTube } from "../services/search";
 import { COLORS } from "../theme";
-
-const YT_KEY = "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8";
-
-function collectVideos(node, out, seen) {
-  if (!node || typeof node !== "object") return;
-  if (node.videoId && node.title && node.title.runs && !seen.has(node.videoId)) {
-    seen.add(node.videoId);
-    out.push({
-      id: node.videoId,
-      title: node.title.runs.map((r) => r.text).join(""),
-      channel:
-        (node.longBylineText && node.longBylineText.runs?.[0]?.text) ||
-        (node.ownerText && node.ownerText.runs?.[0]?.text) ||
-        "YouTube",
-      cover: `https://i.ytimg.com/vi/${node.videoId}/hqdefault.jpg`,
-    });
-  }
-  Object.values(node).forEach((v) => collectVideos(v, out, seen));
-}
 
 const CATEGORIES = [
   { name: "Pop", color: "#8d67ab", cover: "https://picsum.photos/seed/pop/200/200" },
@@ -61,38 +43,17 @@ export default function SearchScreen({ navigation }) {
       return;
     }
     setYtLoading(true);
+    setYtIframe(false);
     const t = setTimeout(async () => {
       try {
-        const res = await fetch(
-          `https://www.youtube.com/youtubei/v1/search?key=${YT_KEY}`,
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              context: {
-                client: {
-                  clientName: "WEB",
-                  clientVersion: "2.20241101.00.00",
-                  hl: "fr",
-                  gl: "FR",
-                },
-              },
-              query: query.trim(),
-            }),
-          }
-        );
-        const data = await res.json();
-        const out = [];
-        collectVideos(data, out, new Set());
-        setYtResults(out.slice(0, 12));
-        setYtIframe(false);
+        const results = await searchYouTube(query.trim());
+        setYtResults(results.slice(0, 12));
       } catch (e) {
         setYtResults([]);
-        setYtIframe(true);
       } finally {
         setYtLoading(false);
       }
-    }, 450);
+    }, 350);
     return () => clearTimeout(t);
   }, [q]);
 
@@ -262,17 +223,11 @@ export default function SearchScreen({ navigation }) {
                   <Ionicons name="logo-youtube" size={18} color={COLORS.subtext} />
                 </Pressable>
               ))}
-            {!ytLoading && ytIframe && Platform.OS === "web" && (
-              <View style={styles.iframeWrap}>
-                {require("react-native-web").unstable_createElement("iframe", {
-                  src: `https://www.youtube.com/results?search_query=${encodeURIComponent(
-                    query.trim()
-                  )}`,
-                  style: { width: "100%", height: 560, border: 0, borderRadius: 8 },
-                  allow: "autoplay; encrypted-media; fullscreen",
-                  title: "resultats-youtube",
-                })}
-              </View>
+            {!ytLoading && !ytResults.length && (
+              <Text style={styles.ytState}>
+                Résultats YouTube indisponibles : déployez la Cloud Function
+                Firebase (voir README) ou lancez l'app en natif.
+              </Text>
             )}
           </View>
         )}

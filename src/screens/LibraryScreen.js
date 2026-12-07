@@ -21,7 +21,9 @@ export default function LibraryScreen({ navigation }) {
     <View style={styles.outer}>
       <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
       <View style={styles.header}>
-        <Logo size={32} />
+        <TouchableOpacity onPress={() => navigation.navigate("Login")}>
+          <Logo size={32} />
+        </TouchableOpacity>
         <Text style={styles.title}>Bibliothèque</Text>
         <View style={{ flex: 1 }} />
         <MenuButton />
