@@ -9,7 +9,12 @@
       "backgroundColor": "#121212",
       "resizeMode": "contain"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "experiments": {
+      "baseUrl": "/Ustify/"
+    },
     "web": {
       "bundler": "metro",
       "name": "Ustify",
@@ -33,7 +38,8 @@
         {
           "microphonePermission": false
         }
-      ]
+      ],
+      "expo-asset"
     ]
   }
 }
