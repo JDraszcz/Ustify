@@ -88,14 +88,17 @@ export function PlayerProvider({ children }) {
       setPosition(0);
       setDuration(t.duration * 1000);
       if (t.downloaded && t.localUri) {
+        youtubeCommand("pause");
         playLocal(t);
       } else if (t.youtubeId) {
+        stopLocal();
+        setIsPlaying(false);
         youtubeCommand("load", t.youtubeId);
         youtubeCommand("play");
         setIsPlaying(true);
       }
     },
-    [queue, playLocal, youtubeCommand]
+    [queue, playLocal, stopLocal, youtubeCommand]
   );
 
   const togglePlay = useCallback(() => {

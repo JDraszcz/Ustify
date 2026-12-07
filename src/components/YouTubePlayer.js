@@ -29,6 +29,12 @@ tag.onload = function () {
       rel: 0
     },
     events: {
+      onReady: function (e) {
+        window.ReactNativeWebView.postMessage(JSON.stringify({ type: 'ready' }));
+        var q = window.__cmdQueue || [];
+        window.__cmdQueue = [];
+        q.forEach(function (c) { window.sendCommand(c[0], c[1]); });
+      },
       onStateChange: function (e) {
         var names = { '-1': 'unstarted', 0: 'ended', 1: 'playing', 2: 'paused', 3: 'buffering', 5: 'cued' };
         try {
@@ -43,8 +49,12 @@ tag.onload = function () {
     }
   });
 };
+window.__cmdQueue = [];
 window.sendCommand = function (cmd, arg) {
-  if (!window.player || !window.player.playVideo) return;
+  if (!window.player || !window.player.playVideo) {
+    window.__cmdQueue.push([cmd, arg]);
+    return;
+  }
   if (cmd === 'play') window.player.playVideo();
   else if (cmd === 'pause') window.player.pauseVideo();
   else if (cmd === 'seek') window.player.seekTo(arg, true);

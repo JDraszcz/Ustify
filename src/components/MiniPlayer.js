@@ -5,7 +5,6 @@ import {
   Image,
   TouchableOpacity,
   StyleSheet,
-  Dimensions,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useNavigation } from "@react-navigation/native";
@@ -61,7 +60,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingTop: 8,
     paddingBottom: 10,
-    width: Dimensions.get("window").width,
+    width: "100%",
+    maxWidth: 860,
+    alignSelf: "center",
   },
   cover: { width: 44, height: 44, borderRadius: 4, backgroundColor: "#282828" },
   info: { flex: 1, marginLeft: 10 },

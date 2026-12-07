@@ -18,7 +18,8 @@ const Stack = createNativeStackNavigator();
 function Tabs() {
   return (
     <View style={styles.tabsContainer}>
-      <Tab.Navigator
+      <View style={styles.centerWrap}>
+        <Tab.Navigator
         screenOptions={({ route }) => ({
           headerShown: false,
           tabBarStyle: styles.tabBar,
@@ -38,8 +39,9 @@ function Tabs() {
       >
         <Tab.Screen name="Accueil" component={HomeScreen} />
         <Tab.Screen name="Recherche" component={SearchScreen} />
-        <Tab.Screen name="Bibliothèque" component={LibraryScreen} />
-      </Tab.Navigator>
+          <Tab.Screen name="Bibliothèque" component={LibraryScreen} />
+        </Tab.Navigator>
+      </View>
       <MiniPlayer />
     </View>
   );
@@ -65,10 +67,14 @@ export default function App() {
 
 const styles = StyleSheet.create({
   tabsContainer: { flex: 1, backgroundColor: "#121212" },
+  centerWrap: { flex: 1, width: "100%", maxWidth: 860, alignSelf: "center" },
   tabBar: {
     backgroundColor: "#000",
     borderTopColor: "#282828",
     height: 64,
     paddingBottom: 8,
+    width: "100%",
+    maxWidth: 860,
+    alignSelf: "center",
   },
 });

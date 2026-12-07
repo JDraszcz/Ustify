@@ -16,19 +16,26 @@ export default function YouTubePlayer() {
   const iframeRef = useRef(null);
 
   useEffect(() => {
+    let ready = false;
+    const queue = [];
+
+    const doSend = (cmd, arg) => {
+      const win = iframeRef.current?.contentWindow;
+      if (!win) return;
+      const func =
+        cmd === "load"
+          ? "loadVideoById"
+          : cmd === "seek"
+          ? "seekTo"
+          : `${cmd}Video`;
+      const args = cmd === "load" ? [arg] : cmd === "seek" ? [arg, true] : [];
+      win.postMessage(JSON.stringify({ event: "command", func, args }), "*");
+    };
+
     window.__ustifyYT = {
       send: (cmd, arg) => {
-        const win = iframeRef.current?.contentWindow;
-        if (!win) return;
-        const func =
-          cmd === "load"
-            ? "loadVideoById"
-            : cmd === "seek"
-            ? "seekTo"
-            : `${cmd}Video`;
-        const args =
-          cmd === "load" ? [arg] : cmd === "seek" ? [arg, true] : [];
-        win.postMessage(JSON.stringify({ event: "command", func, args }), "*");
+        if (ready) doSend(cmd, arg);
+        else queue.push([cmd, arg]);
       },
     };
 
@@ -44,6 +51,16 @@ export default function YouTubePlayer() {
       try {
         const d = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
         if (!d || d.id === undefined || !d.event) return;
+        if (d.event === "listening") {
+          if (!ready) {
+            ready = true;
+            while (queue.length) {
+              const [cmd, arg] = queue.shift();
+              doSend(cmd, arg);
+            }
+          }
+          return;
+        }
         if (d.event === "infoDelivery" && d.info) {
           post(
             STATE_NAMES[String(d.info.playerState)] || "unstarted",
@@ -57,7 +74,19 @@ export default function YouTubePlayer() {
     };
 
     window.addEventListener("message", onMsg);
+    const ping = () => {
+      iframeRef.current?.contentWindow?.postMessage(
+        JSON.stringify({ event: "listening" }),
+        "*"
+      );
+    };
+    ping();
+    const iv = setInterval(() => {
+      if (!ready) ping();
+    }, 500);
+
     return () => {
+      clearInterval(iv);
       window.removeEventListener("message", onMsg);
       delete window.__ustifyYT;
     };

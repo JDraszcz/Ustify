@@ -49,6 +49,7 @@ export default function NowPlayingScreen({ navigation }) {
   }
 
   const isLiked = !!liked[track.id];
+  const artSize = Math.min(width * 0.82, 440);
 
   return (
     <View style={styles.container}>
@@ -73,9 +74,13 @@ export default function NowPlayingScreen({ navigation }) {
       </View>
 
       <View style={styles.artworkWrap}>
-        <Image source={{ uri: track.cover }} style={styles.artwork} />
+        <Image
+          source={{ uri: track.cover }}
+          style={[styles.artwork, { width: artSize, height: artSize }]}
+        />
       </View>
 
+      <View style={styles.lower}>
       <View style={styles.meta}>
         <View style={{ flex: 1 }}>
           <Text style={styles.title} numberOfLines={1}>
@@ -153,6 +158,7 @@ export default function NowPlayingScreen({ navigation }) {
             : "Lecture en streaming via YouTube"}
         </Text>
       </View>
+      </View>
     </View>
   );
 }
@@ -191,9 +197,8 @@ const styles = StyleSheet.create({
     marginTop: 24,
     marginBottom: 28,
   },
+  lower: { width: "100%", maxWidth: 560, alignSelf: "center" },
   artwork: {
-    width: width * 0.82,
-    height: width * 0.82,
     borderRadius: 8,
     shadowColor: "#000",
     shadowOpacity: 0.5,

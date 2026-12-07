@@ -29,7 +29,8 @@ export default function SearchScreen({ navigation }) {
   );
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
+    <View style={styles.outer}>
+      <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
       <Text style={styles.title}>Rechercher</Text>
       <View style={styles.searchBox}>
         <Ionicons name="search" size={20} color="#000" />
@@ -75,12 +76,14 @@ export default function SearchScreen({ navigation }) {
           )}
         </View>
       )}
-    </ScrollView>
+      </ScrollView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#121212" },
+  outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
+  container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
   title: {
     color: "#fff",
     fontSize: 26,

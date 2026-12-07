@@ -16,7 +16,8 @@ export default function HomeScreen({ navigation }) {
   const { playTracks } = usePlayer();
 
   return (
-    <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
+    <View style={styles.outer}>
+      <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
       <View style={styles.header}>
         <Text style={styles.greeting}>Bonsoir</Text>
         <View style={styles.headerIcons}>
@@ -52,12 +53,14 @@ export default function HomeScreen({ navigation }) {
         <Ionicons name="play-circle" size={28} color="#1DB954" />
         <Text style={styles.playAllText}>Tout lire</Text>
       </TouchableOpacity>
-    </ScrollView>
+      </ScrollView>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#121212" },
+  outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
+  container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
   header: {
     flexDirection: "row",
     justifyContent: "space-between",
