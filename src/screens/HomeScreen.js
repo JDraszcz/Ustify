@@ -12,6 +12,7 @@ import { TRACKS, PLAYLISTS, SHELVES } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
 import Pressable from "../components/Pressable";
 import Card from "../components/Card";
+import MenuButton from "../components/MenuButton";
 import { usePlayer } from "../context/PlayerContext";
 import { COLORS } from "../theme";
 
@@ -34,6 +35,7 @@ export default function HomeScreen({ navigation }) {
       >
         <View style={styles.header}>
           <Text style={styles.greeting}>{greeting}</Text>
+          <MenuButton />
         </View>
 
         <View style={styles.grid}>
@@ -107,7 +109,14 @@ const styles = StyleSheet.create({
     height: 240,
   },
   container: { width: "100%", flex: 1 },
-  header: { paddingHorizontal: 16, paddingTop: 60, paddingBottom: 16 },
+  header: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingHorizontal: 16,
+    paddingTop: 60,
+    paddingBottom: 16,
+  },
   greeting: { color: COLORS.text, fontSize: 28, fontWeight: "800" },
   grid: {
     flexDirection: "row",

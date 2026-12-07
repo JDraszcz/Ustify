@@ -9,7 +9,9 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { LinearGradient } from "expo-linear-gradient";
 import { Ionicons } from "@expo/vector-icons";
 import { PlayerProvider } from "./src/context/PlayerContext";
+import { MenuProvider } from "./src/context/MenuContext";
 import YouTubePlayer from "./src/components/YouTubePlayer";
+import Drawer from "./src/components/Drawer";
 import MiniPlayer from "./src/components/MiniPlayer";
 import PlayerBar from "./src/components/PlayerBar";
 import Sidebar from "./src/components/Sidebar";
@@ -87,17 +89,20 @@ function Tabs() {
 export default function App() {
   return (
     <PlayerProvider>
-      <NavigationContainer>
-        <Stack.Navigator screenOptions={{ headerShown: false }}>
-          <Stack.Screen name="Tabs" component={Tabs} />
-          <Stack.Screen
-            name="NowPlaying"
-            component={NowPlayingScreen}
-            options={{ presentation: "fullScreenModal" }}
-          />
-        </Stack.Navigator>
-      </NavigationContainer>
-      <YouTubePlayer />
+      <MenuProvider>
+        <NavigationContainer>
+          <Stack.Navigator screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="Tabs" component={Tabs} />
+            <Stack.Screen
+              name="NowPlaying"
+              component={NowPlayingScreen}
+              options={{ presentation: "fullScreenModal" }}
+            />
+          </Stack.Navigator>
+          <Drawer />
+        </NavigationContainer>
+        <YouTubePlayer />
+      </MenuProvider>
     </PlayerProvider>
   );
 }

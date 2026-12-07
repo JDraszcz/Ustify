@@ -19,15 +19,7 @@ const NAV = [
   { name: "Bibliothèque", icon: "library" },
 ];
 
-export default function Sidebar() {
-  const navigation = useNavigation();
-  const [active, setActive] = useState("Accueil");
-
-  const go = (name) => {
-    setActive(name);
-    navigation.navigate(name);
-  };
-
+export function SidebarContent({ onNavigate, active, setActive }) {
   return (
     <View style={styles.sidebar}>
       <View style={styles.logoRow}>
@@ -40,7 +32,10 @@ export default function Sidebar() {
           <TouchableOpacity
             key={item.name}
             style={styles.navItem}
-            onPress={() => go(item.name)}
+            onPress={() => {
+              setActive?.(item.name);
+              onNavigate?.(item.name);
+            }}
           >
             <Ionicons
               name={item.icon}
@@ -78,9 +73,22 @@ export default function Sidebar() {
   );
 }
 
+export default function Sidebar() {
+  const navigation = useNavigation();
+  const [active, setActive] = useState("Accueil");
+  return (
+    <SidebarContent
+      active={active}
+      setActive={setActive}
+      onNavigate={(name) => navigation.navigate(name)}
+    />
+  );
+}
+
 const styles = StyleSheet.create({
   sidebar: {
     width: 280,
+    flex: 1,
     backgroundColor: COLORS.sidebar,
     paddingTop: 24,
     paddingHorizontal: 12,

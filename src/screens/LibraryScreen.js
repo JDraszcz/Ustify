@@ -11,6 +11,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { TRACKS, PLAYLISTS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
 import Logo from "../components/Logo";
+import MenuButton from "../components/MenuButton";
 import { COLORS } from "../theme";
 
 export default function LibraryScreen({ navigation }) {
@@ -22,6 +23,8 @@ export default function LibraryScreen({ navigation }) {
       <View style={styles.header}>
         <Logo size={32} />
         <Text style={styles.title}>Bibliothèque</Text>
+        <View style={{ flex: 1 }} />
+        <MenuButton />
       </View>
 
       <View style={styles.subHeader}>

@@ -11,6 +11,7 @@ import {
 import { Ionicons } from "@expo/vector-icons";
 import { TRACKS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
+import MenuButton from "../components/MenuButton";
 import { COLORS } from "../theme";
 
 const CATEGORIES = [
@@ -33,7 +34,10 @@ export default function SearchScreen({ navigation }) {
   return (
     <View style={styles.outer}>
       <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
-      <Text style={styles.title}>Rechercher</Text>
+      <View style={styles.titleRow}>
+        <Text style={styles.title}>Rechercher</Text>
+        <MenuButton />
+      </View>
       <View style={styles.searchBox}>
         <Ionicons name="search" size={20} color="#b3b3b3" />
         <TextInput
@@ -87,13 +91,19 @@ export default function SearchScreen({ navigation }) {
 const styles = StyleSheet.create({
   outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
   container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
+  titleRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingRight: 16,
+    paddingTop: 60,
+    paddingBottom: 16,
+  },
   title: {
     color: COLORS.text,
     fontSize: 28,
     fontWeight: "800",
-    paddingHorizontal: 16,
-    paddingTop: 60,
-    paddingBottom: 16,
+    paddingLeft: 16,
   },
   searchBox: {
     flexDirection: "row",
