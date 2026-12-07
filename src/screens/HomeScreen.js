@@ -3,69 +3,102 @@ import {
   View,
   Text,
   ScrollView,
-  TouchableOpacity,
   Image,
   StyleSheet,
 } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
 import { Ionicons } from "@expo/vector-icons";
-import { TRACKS, PLAYLISTS } from "../data/tracks";
-import { COLORS } from "../theme";
+import { TRACKS, PLAYLISTS, SHELVES } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
 import Pressable from "../components/Pressable";
+import Card from "../components/Card";
 import { usePlayer } from "../context/PlayerContext";
-import { LinearGradient } from "expo-linear-gradient";
+import { COLORS } from "../theme";
 
 export default function HomeScreen({ navigation }) {
-  const { playTracks } = usePlayer();
+  const { playTracks, playTrackAt } = usePlayer();
   const hour = new Date().getHours();
   const greeting =
     hour < 12 ? "Bonjour" : hour < 18 ? "Bon après-midi" : "Bonsoir";
 
+  const shelfItems = (type) =>
+    type === "tracks" ? TRACKS : PLAYLISTS;
+
   return (
     <View style={styles.outer}>
-      <LinearGradient
-        colors={["#2e2e2e", COLORS.bg]}
-        style={styles.topGradient}
-      />
-      <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
-      <View style={styles.header}>
-        <Text style={styles.greeting}>{greeting}</Text>
-      </View>
-
-      <View style={styles.grid}>
-        {PLAYLISTS.slice(0, 4).map((p) => (
-          <Pressable key={p.id} style={styles.tile}>
-            <Image source={{ uri: p.cover }} style={styles.tileCover} />
-            <Text style={styles.tileName} numberOfLines={2}>
-              {p.name}
-            </Text>
-          </Pressable>
-        ))}
-      </View>
-
-      <Text style={styles.sectionTitle}>Écoutés récemment</Text>
-      {TRACKS.map((t, i) => (
-        <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />
-      ))}
-
-      <TouchableOpacity
-        style={styles.playAll}
-        onPress={() => {
-          playTracks(TRACKS, 0);
-          navigation.navigate("NowPlaying");
-        }}
+      <LinearGradient colors={["#2e2e2e", COLORS.bg]} style={styles.topGradient} />
+      <ScrollView
+        style={styles.container}
+        contentContainerStyle={{ paddingBottom: 32 }}
+        showsVerticalScrollIndicator={false}
       >
-        <Ionicons name="play-circle" size={28} color="#1ed760" />
-        <Text style={styles.playAllText}>Tout lire</Text>
-      </TouchableOpacity>
+        <View style={styles.header}>
+          <Text style={styles.greeting}>{greeting}</Text>
+        </View>
+
+        <View style={styles.grid}>
+          {PLAYLISTS.slice(0, 6).map((p) => (
+            <Pressable key={p.id} style={styles.tile}>
+              <Image source={{ uri: p.cover }} style={styles.tileCover} />
+              <Text style={styles.tileName} numberOfLines={2}>
+                {p.name}
+              </Text>
+            </Pressable>
+          ))}
+        </View>
+
+        {SHELVES.map((shelf) => (
+          <View key={shelf.id}>
+            <Text style={styles.sectionTitle}>{shelf.title}</Text>
+            <ScrollView
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              contentContainerStyle={{ paddingHorizontal: 16 }}
+            >
+              {shelfItems(shelf.type).map((item, i) => (
+                <Card
+                  key={item.id}
+                  cover={item.cover}
+                  title={item.title || item.name}
+                  subtitle={
+                    shelf.type === "tracks"
+                      ? item.artist
+                      : `Playlist · ${item.count} titres`
+                  }
+                  onPress={() => {
+                    if (shelf.type === "tracks") {
+                      playTrackAt(i, TRACKS);
+                      navigation.navigate("NowPlaying");
+                    }
+                  }}
+                />
+              ))}
+            </ScrollView>
+          </View>
+        ))}
+
+        <Text style={styles.sectionTitle}>Tous les titres</Text>
+        {TRACKS.map((t, i) => (
+          <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />
+        ))}
+
+        <Pressable
+          style={styles.playAll}
+          onPress={() => {
+            playTracks(TRACKS, 0);
+            navigation.navigate("NowPlaying");
+          }}
+        >
+          <Ionicons name="play-circle" size={30} color={COLORS.green} />
+          <Text style={styles.playAllText}>Tout lire</Text>
+        </Pressable>
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  outer: { flex: 1, backgroundColor: "#121212", alignItems: "center" },
-  container: { width: "100%", maxWidth: 860, backgroundColor: "#121212" },
+  outer: { flex: 1, backgroundColor: COLORS.bg },
   topGradient: {
     position: "absolute",
     top: 0,
@@ -73,17 +106,15 @@ const styles = StyleSheet.create({
     right: 0,
     height: 240,
   },
-  header: {
-    paddingHorizontal: 16,
-    paddingTop: 60,
-    paddingBottom: 16,
-  },
-  greeting: { color: "#fff", fontSize: 28, fontWeight: "800" },
+  container: { width: "100%", flex: 1 },
+  header: { paddingHorizontal: 16, paddingTop: 60, paddingBottom: 16 },
+  greeting: { color: COLORS.text, fontSize: 28, fontWeight: "800" },
   grid: {
     flexDirection: "row",
     flexWrap: "wrap",
     paddingHorizontal: 16,
     gap: 8,
+    marginBottom: 8,
   },
   tile: {
     flex: 1,
@@ -96,19 +127,19 @@ const styles = StyleSheet.create({
   },
   tileCover: { width: 64, height: 64, backgroundColor: "#333" },
   tileName: {
-    color: "#fff",
+    color: COLORS.text,
     fontWeight: "700",
     fontSize: 13,
-    marginLeft: 8,
+    marginLeft: 10,
     flex: 1,
   },
   sectionTitle: {
-    color: "#fff",
-    fontSize: 20,
-    fontWeight: "700",
+    color: COLORS.text,
+    fontSize: 22,
+    fontWeight: "800",
     paddingHorizontal: 16,
-    marginTop: 16,
-    marginBottom: 8,
+    marginTop: 24,
+    marginBottom: 12,
   },
   playAll: {
     flexDirection: "row",
@@ -116,10 +147,10 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     gap: 8,
     marginHorizontal: 16,
-    marginTop: 16,
-    backgroundColor: "#1ed76022",
-    borderRadius: 24,
+    marginTop: 24,
+    backgroundColor: "rgba(30,215,96,0.12)",
+    borderRadius: 500,
     paddingVertical: 12,
   },
-  playAllText: { color: "#1ed760", fontWeight: "700", fontSize: 15 },
+  playAllText: { color: COLORS.green, fontWeight: "700", fontSize: 15 },
 });
