@@ -163,7 +163,7 @@ __d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{
 __d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.useReleasingSharedObject=function(t,u){const c=(0,n.useRef)(null),s=(0,n.useRef)(!1),l=(0,n.useRef)(u);null==c.current&&(c.current=t());const f=(0,n.useMemo)(()=>{let n=c.current;const f=l.current?.length===u.length&&u.every((n,t)=>n===l.current[t]);return n&&f?s.current=!0:(c.current?.release(),n=t(),c.current=n,l.current=u),n},u);return(0,n.useEffect)(()=>(s.current=!1,()=>{!s.current&&c.current&&c.current.release()}),[]),f};var n=r(d[0])},127,[16]);
 __d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.reloadAppAsync=async function(o="Reloaded from JS call"){await(globalThis.expo?.reloadAppAsync(o))}},128,[]);
 __d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.useEvent=function(u,s,c=null){const[o,f]=(0,n.useState)(c);return t(u,s,n=>f(n)),o},e.useEventListener=t;var n=r(d[0]);function t(t,u,s){const c=(0,n.useRef)(s);c.current=s,(0,n.useEffect)(()=>{const n=t.addListener(u,(...n)=>c.current(...n));return()=>n.remove()},[t,u,c])}},129,[16]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(){return(0,T.jsx)(b.PlayerProvider,{children:(0,T.jsxs)(h.MenuProvider,{children:[(0,T.jsxs)(l.NavigationContainer,{children:[(0,T.jsxs)(N.Navigator,{screenOptions:{headerShown:!1},children:[(0,T.jsx)(N.Screen,{name:"Tabs",component:M}),(0,T.jsx)(N.Screen,{name:"NowPlaying",component:k.default,options:{presentation:"fullScreenModal"}})]}),(0,T.jsx)(p.default,{})]}),(0,T.jsx)(j.default,{})]})})};t(r(d[1]));var n=t(r(d[2])),o=t(r(d[3])),s=t(r(d[4])),l=r(d[5]),c=r(d[6]),u=r(d[7]),x=r(d[8]),f=r(d[9]),b=r(d[10]),h=r(d[11]),j=t(r(d[12])),p=t(r(d[13])),S=t(r(d[14])),v=t(r(d[15])),B=t(r(d[16])),C=t(r(d[17])),O=t(r(d[18])),y=t(r(d[19])),k=t(r(d[20])),R=r(d[21]),T=r(d[22]);const L=(0,c.createBottomTabNavigator)(),N=(0,u.createNativeStackNavigator)();function w({hideTabBar:t}){return(0,T.jsxs)(L.Navigator,{screenOptions:({route:n})=>({headerShown:!1,tabBarStyle:{display:"none"},tabBar:t?void 0:t=>(0,T.jsx)(x.LinearGradient,{colors:["rgba(0,0,0,0)","rgba(0,0,0,0.9)","#000"],style:{paddingTop:16},children:(0,T.jsx)(c.BottomTabBar,Object.assign({},t))}),tabBarActiveTintColor:R.COLORS.text,tabBarInactiveTintColor:R.COLORS.subtext,tabBarLabelStyle:{fontSize:11,fontWeight:"600",paddingBottom:6},tabBarIcon:({color:t,size:o})=>(0,T.jsx)(f.Ionicons,{name:{Accueil:"home",Recherche:"search","Biblioth\xe8que":"library"}[n.name],size:o+2,color:t})}),children:[(0,T.jsx)(L.Screen,{name:"Accueil",component:C.default}),(0,T.jsx)(L.Screen,{name:"Recherche",component:O.default}),(0,T.jsx)(L.Screen,{name:"Biblioth\xe8que",component:y.default})]})}function M(){const{width:t}=(0,s.default)();return t>=900?(0,T.jsxs)(n.default,{style:P.desktop,children:[(0,T.jsx)(B.default,{}),(0,T.jsxs)(n.default,{style:P.desktopMain,children:[(0,T.jsx)(n.default,{style:P.desktopContent,children:(0,T.jsx)(w,{hideTabBar:!0})}),(0,T.jsx)(v.default,{})]})]}):(0,T.jsxs)(n.default,{style:P.tabsContainer,children:[(0,T.jsx)(w,{}),(0,T.jsx)(S.default,{})]})}const P=o.default.create({tabsContainer:{flex:1,backgroundColor:R.COLORS.bg},desktop:{flex:1,flexDirection:"row",backgroundColor:R.COLORS.sidebar},desktopMain:{flex:1,padding:8,paddingBottom:0,gap:8},desktopContent:{flex:1,backgroundColor:R.COLORS.bg,borderRadius:8,overflow:"hidden"}})},130,[1,16,131,29,156,158,257,417,420,425,514,532,533,534,539,541,536,543,548,594,595,537,423]);
+__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(){return(0,T.jsx)(b.PlayerProvider,{children:(0,T.jsxs)(h.MenuProvider,{children:[(0,T.jsxs)(l.NavigationContainer,{children:[(0,T.jsxs)(w.Navigator,{screenOptions:{headerShown:!1},children:[(0,T.jsx)(w.Screen,{name:"Tabs",component:P}),(0,T.jsx)(w.Screen,{name:"NowPlaying",component:k.default,options:{presentation:"fullScreenModal"}}),(0,T.jsx)(w.Screen,{name:"Login",component:L.default})]}),(0,T.jsx)(p.default,{})]}),(0,T.jsx)(j.default,{})]})})};t(r(d[1]));var n=t(r(d[2])),o=t(r(d[3])),s=t(r(d[4])),l=r(d[5]),c=r(d[6]),u=r(d[7]),x=r(d[8]),f=r(d[9]),b=r(d[10]),h=r(d[11]),j=t(r(d[12])),p=t(r(d[13])),S=t(r(d[14])),v=t(r(d[15])),B=t(r(d[16])),C=t(r(d[17])),O=t(r(d[18])),y=t(r(d[19])),k=t(r(d[20])),L=t(r(d[21])),R=r(d[22]),T=r(d[23]);const N=(0,c.createBottomTabNavigator)(),w=(0,u.createNativeStackNavigator)();function M({hideTabBar:t}){return(0,T.jsxs)(N.Navigator,{screenOptions:({route:n})=>({headerShown:!1,tabBarStyle:{display:"none"},tabBar:t?void 0:t=>(0,T.jsx)(x.LinearGradient,{colors:["rgba(0,0,0,0)","rgba(0,0,0,0.9)","#000"],style:{paddingTop:16},children:(0,T.jsx)(c.BottomTabBar,Object.assign({},t))}),tabBarActiveTintColor:R.COLORS.text,tabBarInactiveTintColor:R.COLORS.subtext,tabBarLabelStyle:{fontSize:11,fontWeight:"600",paddingBottom:6},tabBarIcon:({color:t,size:o})=>(0,T.jsx)(f.Ionicons,{name:{Accueil:"home",Recherche:"search","Biblioth\xe8que":"library"}[n.name],size:o+2,color:t})}),children:[(0,T.jsx)(N.Screen,{name:"Accueil",component:C.default}),(0,T.jsx)(N.Screen,{name:"Recherche",component:O.default}),(0,T.jsx)(N.Screen,{name:"Biblioth\xe8que",component:y.default})]})}function P(){const{width:t}=(0,s.default)();return t>=900?(0,T.jsxs)(n.default,{style:_.desktop,children:[(0,T.jsx)(B.default,{}),(0,T.jsxs)(n.default,{style:_.desktopMain,children:[(0,T.jsx)(n.default,{style:_.desktopContent,children:(0,T.jsx)(M,{hideTabBar:!0})}),(0,T.jsx)(v.default,{})]})]}):(0,T.jsxs)(n.default,{style:_.tabsContainer,children:[(0,T.jsx)(M,{}),(0,T.jsx)(S.default,{})]})}const _=o.default.create({tabsContainer:{flex:1,backgroundColor:R.COLORS.bg},desktop:{flex:1,flexDirection:"row",backgroundColor:R.COLORS.sidebar},desktopMain:{flex:1,padding:8,paddingBottom:0,gap:8},desktopContent:{flex:1,backgroundColor:R.COLORS.bg,borderRadius:8,overflow:"hidden"}})},130,[1,16,131,29,156,158,257,417,420,425,514,551,552,553,558,560,555,562,567,569,570,572,556,423]);
 __d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var o,n=e(_r(d[1])),r=f(_r(d[2])),t=e(_r(d[3])),l=f(_r(d[4])),a=e(_r(d[5])),s=e(_r(d[6])),p=e(_r(d[7])),u=e(_r(d[8])),S=e(_r(d[9])),R=e(_r(d[10])),c=e(_r(d[11])),h=_r(d[12]);function f(e,n){if(!n&&e&&e.__esModule)return e;var r,t,l=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(o||"function"!=typeof WeakMap||(o=new WeakMap),o){if(o.has(e))return o.get(e);o.set(e,a)}for(t in e)"default"!==t&&{}.hasOwnProperty.call(e,t)&&((r=l&&Object.getOwnPropertyDescriptor(e,t))&&(r.get||r.set)?l(a,t,r):a[t]=e[t]);return a}var v=["hrefAttrs","onLayout","onMoveShouldSetResponder","onMoveShouldSetResponderCapture","onResponderEnd","onResponderGrant","onResponderMove","onResponderReject","onResponderRelease","onResponderStart","onResponderTerminate","onResponderTerminationRequest","onScrollShouldSetResponder","onScrollShouldSetResponderCapture","onSelectionChangeShouldSetResponder","onSelectionChangeShouldSetResponderCapture","onStartShouldSetResponder","onStartShouldSetResponderCapture"],C=Object.assign({},l.defaultProps,l.accessibilityProps,l.clickProps,l.focusProps,l.keyboardProps,l.mouseProps,l.touchProps,l.styleProps,{href:!0,lang:!0,onScroll:!0,onWheel:!0,pointerEvents:!0}),y=e=>(0,a.default)(e,C),b=r.forwardRef((e,o)=>{var l=e.hrefAttrs,a=e.onLayout,R=e.onMoveShouldSetResponder,f=e.onMoveShouldSetResponderCapture,C=e.onResponderEnd,b=e.onResponderGrant,w=e.onResponderMove,P=e.onResponderReject,_=e.onResponderRelease,x=e.onResponderStart,j=e.onResponderTerminate,k=e.onResponderTerminationRequest,O=e.onScrollShouldSetResponder,T=e.onScrollShouldSetResponderCapture,D=e.onSelectionChangeShouldSetResponder,E=e.onSelectionChangeShouldSetResponderCapture,L=e.onStartShouldSetResponder,W=e.onStartShouldSetResponderCapture,q=(0,n.default)(e,v),A=r.useContext(c.default),G=r.useRef(null),z=(0,h.useLocaleContext)().direction;(0,s.default)(G,a),(0,S.default)(G,{onMoveShouldSetResponder:R,onMoveShouldSetResponderCapture:f,onResponderEnd:C,onResponderGrant:b,onResponderMove:w,onResponderReject:P,onResponderRelease:_,onResponderStart:x,onResponderTerminate:j,onResponderTerminationRequest:k,onScrollShouldSetResponder:O,onScrollShouldSetResponderCapture:T,onSelectionChangeShouldSetResponder:D,onSelectionChangeShouldSetResponderCapture:E,onStartShouldSetResponder:L,onStartShouldSetResponderCapture:W});var I='div',$=null!=e.lang?(0,h.getLocaleDirection)(e.lang):null,B=e.dir||$,H=B||z,N=y(q);if(N.dir=B,N.style=[M.view$raw,A&&M.inline,e.style],null!=e.href&&(I='a',null!=l)){var V=l.download,F=l.rel,J=l.target;null!=V&&(N.download=V),null!=F&&(N.rel=F),'string'==typeof J&&(N.target='_'!==J.charAt(0)?'_'+J:J)}var K=(0,u.default)(N),Q=(0,p.default)(G,K,o);return N.ref=Q,(0,t.default)(I,N,{writingDirection:H})});b.displayName='View';var M=R.default.create({view$raw:{alignItems:'stretch',backgroundColor:'transparent',border:'0 solid black',boxSizing:'border-box',display:'flex',flexBasis:'auto',flexDirection:'column',flexShrink:0,listStyle:'none',margin:0,minHeight:0,minWidth:0,padding:0,position:'relative',textDecoration:'none',zIndex:0},inline:{display:'inline-flex'}});_e.default=b},131,[1,30,16,132,140,141,142,144,146,148,29,155,138]);
 __d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var l=t(r(d[1])),o=t(r(d[2])),n=t(r(d[3])),c=r(d[4]);e.default=(t,u,f)=>{var v;t&&t.constructor===String&&(v=l.default.propsToAccessibilityComponent(u));var s=v||t,p=(0,o.default)(s,u,f),_=n.default.createElement(s,p);return p.dir?n.default.createElement(c.LocaleProvider,{children:_,direction:p.dir,locale:p.lang}):_}},132,[1,133,137,16,138]);
 __d(function(g,r,i,a,m,e,d){var o=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var l=o(r(d[1])),t=o(r(d[2])),u=o(r(d[3])),f={isDisabled:l.default,propsToAccessibilityComponent:t.default,propsToAriaRole:u.default};e.default=f},133,[1,134,135,136]);
@@ -572,7 +572,7 @@ __d(function(e,o,t,a,i,s,r){i.exports={acrobat:61696,amazon:61697,android:61698,
 __d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(t,n,f){return(0,u.default)(t,n,f)};var u=t(r(d[1]))},511,[1,512]);
 __d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(t,o,c){const f={};t.glyphs.forEach(t=>{f[t.css]=t.code});const l=o||t.name||'fontello';return(0,n.default)(f,l,c||`${l}.ttf`)};var n=t(r(d[1]))},512,[1,449]);
 __d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(t,n,f){const c={};t.icons.forEach(t=>{t.properties.name.split(/\s*,\s*/g).forEach(o=>{c[o]=t.properties.code})});const s=n||t.preferences.fontPref.metadata.fontFamily;return(0,o.default)(c,s,f||`${s}.ttf`)};var o=t(r(d[1]))},513,[1,427]);
-__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.PlayerProvider=function({children:e}){const[t,o]=(0,a.useState)(l.TRACKS),[r,i]=(0,a.useState)(-1),[c,y]=(0,a.useState)(!1),[f,p]=(0,a.useState)(0),[b,k]=(0,a.useState)(0),[h,w]=(0,a.useState)(!1),[C,P]=(0,a.useState)("off"),[S,_]=(0,a.useState)({}),v=(0,a.useRef)(null),A=(0,a.useRef)(null),M=r>=0?t[r]:null,T=!!(M&&M.downloaded&&M.localUri),O=(0,a.useCallback)((e,t)=>{window.__ustifyYT&&window.__ustifyYT.send(e,t)},[]),j=(0,a.useCallback)(async()=>{if(v.current){try{await v.current.unloadAsync()}catch(e){}v.current=null}},[]),I=(0,a.useCallback)(async e=>{await j(),await n.Audio.setAudioModeAsync({playsInSilentModeIOS:!0,staysActiveInBackground:!0});const{sound:t}=await n.Audio.Sound.createAsync({uri:e.localUri},{shouldPlay:!0},t=>{t.isLoaded&&(p(t.positionMillis||0),k(t.durationMillis||1e3*e.duration),y(t.isPlaying),t.didJustFinish&&y(!1))});v.current=t,y(!0),k(1e3*e.duration)},[j]),x=(0,a.useCallback)((e,a)=>{const n=(a||t)[e];n&&(a&&a!==t&&o(a),i(e),p(0),k(1e3*n.duration),n.downloaded&&n.localUri?(O("pause"),I(n)):n.youtubeId&&(j(),y(!1),O("load",n.youtubeId),O("play"),y(!0)))},[t,I,j,O]),R=(0,a.useCallback)(()=>{M&&(T?c?(v.current?.pauseAsync(),y(!1)):(v.current?.playAsync(),y(!0)):(O(c?"pause":"play"),y(!c)))},[M,T,c,O]),Y=(0,a.useCallback)(e=>{p(e),T?v.current?.setPositionAsync(e):O("seek",e/1e3)},[T,O]),L=(0,a.useCallback)(()=>{if(!t.length)return;let e;if(h)do{e=Math.floor(Math.random()*t.length)}while(t.length>1&&e===r);else e=(r+1)%t.length;x(e)},[t,r,h,x]),U=(0,a.useCallback)(()=>{if(f>3e3)return void Y(0);const e=(r-1+t.length)%t.length;x(e)},[f,r,t.length,Y,x]),E=(0,a.useCallback)(()=>{"one"===C?(Y(0),T?v.current?.playAsync():O("play"),y(!0)):L()},[C,Y,T,O,L]),J=(0,a.useCallback)(e=>{try{const t=JSON.parse(e.nativeEvent.data);"state"===t.type&&("number"==typeof t.currentTime&&p(1e3*t.currentTime),"number"==typeof t.duration&&t.duration>0&&k(1e3*t.duration),"playing"===t.state&&y(!0),"paused"===t.state&&y(!1),"ended"===t.state&&E())}catch(e){}},[E]);(0,a.useEffect)(()=>()=>{j()},[j]);const W=(0,a.useCallback)(e=>{x(0,[e])},[x]),q={queue:t,index:r,track:M,playYouTubeItem:W,isPlaying:c,position:f,duration:b,shuffle:h,repeat:C,liked:S,isLocal:T,webViewRef:A,playTrackAt:x,playTracks:(e,t=0)=>x(t,e),togglePlay:R,seekTo:Y,next:L,previous:U,toggleShuffle:()=>w(e=>!e),cycleRepeat:()=>P(e=>"off"===e?"all":"all"===e?"one":"off"),toggleLike:e=>_(t=>Object.assign({},t,{[e]:!t[e]})),onYouTubeMessage:J};return(0,u.jsx)(s.Provider,{value:q,children:e})},_e.usePlayer=void 0;var t,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var n,l,u=Object.defineProperty,s={__proto__:null,default:e};if(Object(e)!==e)return s;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,s)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((n=u&&Object.getOwnPropertyDescriptor(e,l))&&(n.get||n.set)?u(s,l,n):s[l]=e[l]);return s})(_r(d[1])),n=(e(_r(d[2])),_r(d[3])),l=_r(d[4]),u=_r(d[5]);const s=(0,a.createContext)(null);_e.usePlayer=()=>(0,a.useContext)(s)},514,[1,16,85,515,531,423]);
+__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.PlayerProvider=function({children:e}){const[t,o]=(0,a.useState)(l.TRACKS),[i,c]=(0,a.useState)(-1),[y,f]=(0,a.useState)(!1),[p,b]=(0,a.useState)(0),[k,h]=(0,a.useState)(0),[w,P]=(0,a.useState)(!1),[C,S]=(0,a.useState)("off"),[_,v]=(0,a.useState)({}),A=(0,a.useRef)(null),M=(0,a.useRef)(null),T=i>=0?t[i]:null,O=!!(T&&T.downloaded&&T.localUri),j=(0,a.useCallback)((e,t)=>{window.__ustifyYT&&window.__ustifyYT.send(e,t)},[]),I=(0,a.useCallback)(async()=>{if(A.current){try{await A.current.unloadAsync()}catch(e){}A.current=null}},[]),x=(0,a.useCallback)(async e=>{await I(),await n.Audio.setAudioModeAsync({playsInSilentModeIOS:!0,staysActiveInBackground:!0});const{sound:t}=await n.Audio.Sound.createAsync({uri:e.localUri},{shouldPlay:!0},t=>{t.isLoaded&&(b(t.positionMillis||0),h(t.durationMillis||1e3*e.duration),f(t.isPlaying),t.didJustFinish&&f(!1))});A.current=t,f(!0),h(1e3*e.duration)},[I]),R=(0,a.useCallback)((e,a)=>{const n=(a||t)[e];n&&((0,u.recordPlay)(n),a&&a!==t&&o(a),c(e),b(0),h(1e3*n.duration),n.downloaded&&n.localUri?(j("pause"),x(n)):n.youtubeId&&(I(),f(!1),j("load",n.youtubeId),j("play"),f(!0)))},[t,x,I,j]),Y=(0,a.useCallback)(()=>{T&&(O?y?(A.current?.pauseAsync(),f(!1)):(A.current?.playAsync(),f(!0)):(j(y?"pause":"play"),f(!y)))},[T,O,y,j]),L=(0,a.useCallback)(e=>{b(e),O?A.current?.setPositionAsync(e):j("seek",e/1e3)},[O,j]),U=(0,a.useCallback)(()=>{if(!t.length)return;let e;if(w)do{e=Math.floor(Math.random()*t.length)}while(t.length>1&&e===i);else e=(i+1)%t.length;R(e)},[t,i,w,R]),E=(0,a.useCallback)(()=>{if(p>3e3)return void L(0);const e=(i-1+t.length)%t.length;R(e)},[p,i,t.length,L,R]),J=(0,a.useCallback)(()=>{"one"===C?(L(0),O?A.current?.playAsync():j("play"),f(!0)):U()},[C,L,O,j,U]),W=(0,a.useCallback)(e=>{try{const t=JSON.parse(e.nativeEvent.data);"state"===t.type&&("number"==typeof t.currentTime&&b(1e3*t.currentTime),"number"==typeof t.duration&&t.duration>0&&h(1e3*t.duration),"playing"===t.state&&f(!0),"paused"===t.state&&f(!1),"ended"===t.state&&J())}catch(e){}},[J]);(0,a.useEffect)(()=>()=>{I()},[I]);const q=(0,a.useCallback)(e=>{R(0,[e])},[R]),B={queue:t,index:i,track:T,playYouTubeItem:q,isPlaying:y,position:p,duration:k,shuffle:w,repeat:C,liked:_,isLocal:O,webViewRef:M,playTrackAt:R,playTracks:(e,t=0)=>R(t,e),togglePlay:Y,seekTo:L,next:U,previous:E,toggleShuffle:()=>P(e=>!e),cycleRepeat:()=>S(e=>"off"===e?"all":"all"===e?"one":"off"),toggleLike:e=>v(t=>Object.assign({},t,{[e]:!t[e]})),onYouTubeMessage:W};return(0,s.jsx)(r.Provider,{value:B,children:e})},_e.usePlayer=void 0;var t,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var n,l,u=Object.defineProperty,s={__proto__:null,default:e};if(Object(e)!==e)return s;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,s)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((n=u&&Object.getOwnPropertyDescriptor(e,l))&&(n.get||n.set)?u(s,l,n):s[l]=e[l]);return s})(_r(d[1])),n=(e(_r(d[2])),_r(d[3])),l=_r(d[4]),u=_r(d[5]),s=_r(d[6]);const r=(0,a.createContext)(null);_e.usePlayer=()=>(0,a.useContext)(r)},514,[1,16,85,515,531,532,423]);
 __d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0});var t={Audio:!0,Video:!0};_e.Audio=void 0,Object.defineProperty(_e,"Video",{enumerable:!0,get:function(){return n.default}});var r=(function(e,t){if(!t&&e&&e.__esModule)return e;var r,n,o=Object.defineProperty,u={__proto__:null,default:e};if(Object(e)!==e)return u;if(a||"function"!=typeof WeakMap||(a=new WeakMap),a){if(a.has(e))return a.get(e);a.set(e,u)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((r=o&&Object.getOwnPropertyDescriptor(e,n))&&(r.get||r.set)?o(u,n,r):u[n]=e[n]);return u})(_r(d[1]));_e.Audio=r;var n=e(_r(d[2])),o=_r(d[3]);Object.keys(o).forEach(function(e){"default"!==e&&"__esModule"!==e&&(Object.prototype.hasOwnProperty.call(t,e)||e in _e&&_e[e]===o[e]||Object.defineProperty(_e,e,{enumerable:!0,get:function(){return o[e]}}))});var u=_r(d[4]);Object.keys(u).forEach(function(e){"default"!==e&&"__esModule"!==e&&(Object.prototype.hasOwnProperty.call(t,e)||e in _e&&_e[e]===u[e]||Object.defineProperty(_e,e,{enumerable:!0,get:function(){return u[e]}}))});var a,c=_r(d[5]);Object.keys(c).forEach(function(e){"default"!==e&&"__esModule"!==e&&(Object.prototype.hasOwnProperty.call(t,e)||e in _e&&_e[e]===c[e]||Object.defineProperty(_e,e,{enumerable:!0,get:function(){return c[e]}}))})},515,[1,516,526,524,517,530]);
 __d(function(g,r,i,a,m,e,d){var n=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0});var o={setAudioModeAsync:!0,setIsEnabledAsync:!0,PitchCorrectionQuality:!0};Object.defineProperty(e,"PitchCorrectionQuality",{enumerable:!0,get:function(){return p.PitchCorrectionQuality}}),e.setAudioModeAsync=async function(n){const o=y(n,I());if(!t.InterruptionModeIOS[o.interruptionModeIOS])throw new Error("\"interruptionModeIOS\" was set to an invalid value.");if(!t.InterruptionModeAndroid[o.interruptionModeAndroid])throw new Error("\"interruptionModeAndroid\" was set to an invalid value.");if('boolean'!=typeof o.allowsRecordingIOS||'boolean'!=typeof o.playsInSilentModeIOS||'boolean'!=typeof o.staysActiveInBackground||'boolean'!=typeof o.shouldDuckAndroid||'boolean'!=typeof o.playThroughEarpieceAndroid)throw new Error('"allowsRecordingIOS", "playsInSilentModeIOS", "playThroughEarpieceAndroid", "staysActiveInBackground" and "shouldDuckAndroid" must be booleans.');return O=o,await u.default.setAudioMode(o)},Object.defineProperty(e,"setIsEnabledAsync",{enumerable:!0,get:function(){return s.setIsEnabledAsync}});var t=r(d[1]),u=n(r(d[2])),c=r(d[3]);Object.keys(c).forEach(function(n){"default"!==n&&"__esModule"!==n&&(Object.prototype.hasOwnProperty.call(o,n)||n in e&&e[n]===c[n]||Object.defineProperty(e,n,{enumerable:!0,get:function(){return c[n]}}))});var l=r(d[4]);Object.keys(l).forEach(function(n){"default"!==n&&"__esModule"!==n&&(Object.prototype.hasOwnProperty.call(o,n)||n in e&&e[n]===l[n]||Object.defineProperty(e,n,{enumerable:!0,get:function(){return l[n]}}))});var s=r(d[5]),p=r(d[6]);const y=(n,o)=>{for(const t in o)n.hasOwnProperty(t)||(n[t]=o[t]);return n},f={allowsRecordingIOS:!1,interruptionModeIOS:t.InterruptionModeIOS.MixWithOthers,playsInSilentModeIOS:!1,staysActiveInBackground:!1,interruptionModeAndroid:t.InterruptionModeAndroid.DuckOthers,shouldDuckAndroid:!0,playThroughEarpieceAndroid:!1};let O=null;function I(){return O||f}},516,[1,517,518,520,522,521,523]);
 __d(function(g,r,i,a,m,e,d){var t,o;Object.defineProperty(e,"__esModule",{value:!0}),e.InterruptionModeIOS=e.InterruptionModeAndroid=void 0,(function(t){t[t.MixWithOthers=0]="MixWithOthers",t[t.DoNotMix=1]="DoNotMix",t[t.DuckOthers=2]="DuckOthers"})(t||(e.InterruptionModeIOS=t={})),(function(t){t[t.DoNotMix=1]="DoNotMix",t[t.DuckOthers=2]="DuckOthers"})(o||(e.InterruptionModeAndroid=o={}))},517,[]);
@@ -590,68 +590,5110 @@ __d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.a
 __d(function(g,_r,i,_a,m,_e,d){var t=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var e,o=(function(t,o){if(!o&&t&&t.__esModule)return t;var n,s,a=Object.defineProperty,r={__proto__:null,default:t};if(Object(t)!==t)return r;if(e||"function"!=typeof WeakMap||(e=new WeakMap),e){if(e.has(t))return e.get(t);e.set(t,r)}for(s in t)"default"!==s&&{}.hasOwnProperty.call(t,s)&&((n=a&&Object.getOwnPropertyDescriptor(t,s))&&(n.get||n.set)?a(r,s,n):r[s]=t[s]);return r})(_r(d[1])),n=t(_r(d[2])),s=t(_r(d[3])),a=_r(d[4]),r=_r(d[5]),l=_r(d[6]);const p=o.forwardRef((t,e)=>(0,n.default)('video',Object.assign({},t,{ref:e})));class u extends o.Component{componentWillUnmount(){this._removeFullscreenListener?.()}onFullscreenChange=t=>{this.props.onFullscreenUpdate&&(t?this.props.onFullscreenUpdate({nativeEvent:{fullscreenUpdate:r.VideoFullscreenUpdate.PLAYER_DID_PRESENT}}):this.props.onFullscreenUpdate({nativeEvent:{fullscreenUpdate:r.VideoFullscreenUpdate.PLAYER_DID_DISMISS}}))};onStatusUpdate=async()=>{if(!this.props.onStatusUpdate)return;const t=await s.default.getStatusForVideo(this._video);this.props.onStatusUpdate({nativeEvent:t})};onLoadStart=()=>{this.props.onLoadStart&&(this.props.onLoadStart(),this.onStatusUpdate())};onLoadedData=t=>{this.props.onLoad&&(this.props.onLoad(t),this.onStatusUpdate())};onError=t=>{this.props.onError&&(this.props.onError(t),this.onStatusUpdate())};onProgress=()=>{this.onStatusUpdate()};onSeeking=()=>{this.onStatusUpdate()};onEnded=()=>{this.onStatusUpdate()};onLoadedMetadata=()=>{this.onStatusUpdate()};onCanPlay=t=>{this.props.onReadyForDisplay&&(this.props.onReadyForDisplay(t),this.onStatusUpdate())};onStalled=()=>{this.onStatusUpdate()};onRef=t=>{this._removeFullscreenListener?.(),t?(this._video=t,this._removeFullscreenListener=(0,a.addFullscreenListener)(this._video,this.onFullscreenChange),this.onStatusUpdate()):this._removeFullscreenListener=void 0};render(){const{source:t,status:e={},resizeMode:o,useNativeControls:n,style:s}=this.props,a={position:void 0,objectFit:o,overflow:'hidden'};return(0,l.jsx)(p,{ref:this.onRef,onLoadStart:this.onLoadStart,onLoadedData:this.onLoadedData,onError:this.onError,onTimeUpdate:this.onProgress,onSeeking:this.onSeeking,onEnded:this.onEnded,onLoadedMetadata:this.onLoadedMetadata,onCanPlay:this.onCanPlay,onStalled:this.onStalled,src:t?.uri||void 0,muted:e.isMuted,loop:e.isLooping,autoPlay:e.shouldPlay,controls:n,style:[s,a],playsInline:!0})}}_e.default=u},529,[1,16,132,518,528,530,423]);
 __d(function(g,r,i,a,m,e,d){var _,E;Object.defineProperty(e,"__esModule",{value:!0}),e.VideoFullscreenUpdate=e.ResizeMode=void 0,(function(_){_.CONTAIN="contain",_.COVER="cover",_.STRETCH="stretch"})(_||(e.ResizeMode=_={})),(function(_){_[_.PLAYER_WILL_PRESENT=0]="PLAYER_WILL_PRESENT",_[_.PLAYER_DID_PRESENT=1]="PLAYER_DID_PRESENT",_[_.PLAYER_WILL_DISMISS=2]="PLAYER_WILL_DISMISS",_[_.PLAYER_DID_DISMISS=3]="PLAYER_DID_DISMISS"})(E||(e.VideoFullscreenUpdate=E={}))},530,[]);
 __d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.TRACKS=e.SHELVES=e.PLAYLISTS=void 0;e.TRACKS=[{id:"t1",title:"Until I Found You",artist:"Stephen Sanchez",album:"Until I Found You - Single",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/d2/c5/64d2c511-67f4-ae09-5153-d39c3da413a3/21UMGIM75467.rgb.jpg/600x600bb.jpg",duration:234,downloaded:!1,youtubeId:"GxldQ9eX2wo"},{id:"t2",title:"Shape of You",artist:"Ed Sheeran",album:"\xf7 (Deluxe)",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg",duration:263,downloaded:!0,localUri:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"},{id:"t3",title:"Blinding Lights",artist:"The Weeknd",album:"After Hours",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2b/b9/fe/2bb9fef5-d7f3-8345-25a9-db0e79fde4e4/20UMGIM11048.rgb.jpg/600x600bb.jpg",duration:200,downloaded:!1,youtubeId:"4NRXx6U8ABQ"},{id:"t4",title:"Someone Like You",artist:"Adele",album:"21",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg",duration:285,downloaded:!0,localUri:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"},{id:"t5",title:"As It Was",artist:"Harry Styles",album:"Harry's House",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/600x600bb.jpg",duration:167,downloaded:!1,youtubeId:"H5v3kku4y6Q"},{id:"t6",title:"Levitating",artist:"Dua Lipa",album:"Future Nostalgia",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg",duration:203,downloaded:!1,youtubeId:"9b8p7q19f0s"},{id:"t7",title:"Dance Monkey",artist:"Tones and I",album:"The Kids Are Coming - EP",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/ed/42/87ed4279-d8d7-840f-90b5-2bffe34699ef/075679839237.jpg/600x600bb.jpg",duration:209,downloaded:!0,localUri:"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"},{id:"t8",title:"Perfect",artist:"Ed Sheeran",album:"\xf7 (Deluxe)",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg",duration:263,downloaded:!1,youtubeId:"2Vv-BfVoq4g"}],e.PLAYLISTS=[{id:"p1",name:"Favoris",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/53/43/485343e3-dd6a-0034-faec-f4b6403f8108/13UMGIM63890.rgb.jpg/600x600bb.jpg",count:24},{id:"p2",name:"Daily Mix 1",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg",count:50},{id:"p3",name:"Chill Vibes",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/c5/a8/e9c5a8a0-d698-137b-2e85-cf3a8d9548f8/190295303372.jpg/600x600bb.jpg",count:58},{id:"p4",name:"Rock Classics",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/600x600bb.jpg",count:112},{id:"p5",name:"Pop 2024",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg",count:41},{id:"p6",name:"Ann\xe9es 80",cover:"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg",count:87}],e.SHELVES=[{id:"s1",title:"\xc9cout\xe9s r\xe9cemment",type:"tracks"},{id:"s2",title:"Populaire en ce moment",type:"tracks"},{id:"s3",title:"Made for you",type:"playlists"}]},531,[]);
-__d(function(g,_r,i,_a,m,_e,d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.MenuProvider=function({children:e}){const[u,o]=(0,t.useState)(!1),c={open:u,openMenu:()=>o(!0),closeMenu:()=>o(!1)};return(0,n.jsx)(r.Provider,{value:c,children:e})},_e.useMenu=void 0;var e,t=(function(t,n){if(!n&&t&&t.__esModule)return t;var r,u,o=Object.defineProperty,c={__proto__:null,default:t};if(Object(t)!==t)return c;if(e||"function"!=typeof WeakMap||(e=new WeakMap),e){if(e.has(t))return e.get(t);e.set(t,c)}for(u in t)"default"!==u&&{}.hasOwnProperty.call(t,u)&&((r=o&&Object.getOwnPropertyDescriptor(t,u))&&(r.get||r.set)?o(c,u,r):c[u]=t[u]);return c})(_r(d[0])),n=_r(d[1]);const r=(0,t.createContext)(null);_e.useMenu=()=>(0,t.useContext)(r)},532,[16,423]);
-__d(function(g,_r,i,_a,m,_e,_d){var e=_r(_d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){const{onYouTubeMessage:e}=(0,r.usePlayer)(),t=(0,n.useRef)(null);(0,n.useEffect)(()=>{let n=!1;const o=[],r=(e,n)=>{const o=t.current?.contentWindow;if(!o)return;const r="load"===e?"loadVideoById":"seek"===e?"seekTo":`${e}Video`,s="load"===e?[n]:"seek"===e?[n,!0]:[];o.postMessage(JSON.stringify({event:"command",func:r,args:s}),"*")};window.__ustifyYT={send:(e,t)=>{n?r(e,t):o.push([e,t])}};const s=(t,n,o)=>{e({nativeEvent:{data:JSON.stringify({type:"state",state:t,currentTime:n,duration:o})}})},d=e=>{try{const t="string"==typeof e.data?JSON.parse(e.data):e.data;if(!t||void 0===t.id||!t.event)return;if("listening"===t.event){if(!n)for(n=!0;o.length;){const[e,t]=o.shift();r(e,t)}return}"infoDelivery"===t.event&&t.info?s(a[String(t.info.playerState)]||"unstarted",t.info.currentTime||0,t.info.duration||0):"onStateChange"===t.event&&s(a[String(t.data)]||"unstarted")}catch(e){}};window.addEventListener("message",d);const u=()=>{t.current?.contentWindow?.postMessage(JSON.stringify({event:"listening"}),"*")};u();const l=setInterval(()=>{n||u()},500);return()=>{clearInterval(l),window.removeEventListener("message",d),delete window.__ustifyYT}},[e]);const d=`https://www.youtube.com/embed/?enablejsapi=1&controls=0&disablekb=1&modestbranding=1&playsinline=1&rel=0&origin=${encodeURIComponent(window.location.origin)}`;return(0,s.jsx)(o.default,{pointerEvents:"none",style:{position:"absolute",bottom:0,left:0,opacity:.01},children:(0,s.jsx)("iframe",{ref:t,src:d,width:"2",height:"2",title:"youtube-player",allow:"autoplay; encrypted-media; fullscreen",style:{border:0}})})};var t,n=(function(e,n){if(!n&&e&&e.__esModule)return e;var o,r,s=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,a)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((o=s&&Object.getOwnPropertyDescriptor(e,r))&&(o.get||o.set)?s(a,r,o):a[r]=e[r]);return a})(_r(_d[1])),o=e(_r(_d[2])),r=_r(_d[3]),s=_r(_d[4]);const a={"-1":"unstarted",0:"ended",1:"playing",2:"paused",3:"buffering",5:"cued"}},533,[1,16,131,514,423]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){const{open:e,closeMenu:t}=(0,s.useMenu)(),c=(0,u.useNavigation)(),v=(0,a.useRef)(new l.default.Value(-300)).current,y=(0,a.useRef)(new l.default.Value(0)).current;return(0,a.useEffect)(()=>{l.default.parallel([l.default.spring(v,{toValue:e?0:-300,useNativeDriver:!0,speed:14,bounciness:4}),l.default.timing(y,{toValue:e?1:0,duration:200,useNativeDriver:!0})]).start()},[e]),(0,p.jsxs)(o.default,{style:[n.default.absoluteFill,b.root,{pointerEvents:e?"auto":"none"}],children:[(0,p.jsx)(l.default.View,{style:[b.overlay,{opacity:y}],children:(0,p.jsx)(r.default,{style:n.default.absoluteFill,activeOpacity:1,onPress:t})}),(0,p.jsx)(l.default.View,{style:[b.panel,{transform:[{translateX:v}]}],children:(0,p.jsx)(f.SidebarContent,{onNavigate:e=>{t(),c.navigate(e)}})})]})};var t,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var o,l,r=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,n)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((o=r&&Object.getOwnPropertyDescriptor(e,l))&&(o.get||o.set)?r(n,l,o):n[l]=e[l]);return n})(_r(d[1])),o=e(_r(d[2])),l=e(_r(d[3])),r=e(_r(d[4])),n=e(_r(d[5])),u=_r(d[6]),s=_r(d[7]),f=_r(d[8]),c=_r(d[9]),p=_r(d[10]);const b=n.default.create({root:{zIndex:50,elevation:50},overlay:Object.assign({},n.default.absoluteFillObject,{backgroundColor:"rgba(0,0,0,0.6)"}),panel:{position:"absolute",top:0,bottom:0,left:0,width:280,backgroundColor:c.COLORS.sidebar,shadowColor:"#000",shadowOpacity:.6,shadowRadius:24}})},534,[1,16,131,266,535,29,158,532,536,537,423]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,n=e(_r(d[1])),a=e(_r(d[2])),s=(function(e,n){if(!n&&e&&e.__esModule)return e;var a,s,r=Object.defineProperty,o={__proto__:null,default:e};if(Object(e)!==e)return o;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,o)}for(s in e)"default"!==s&&{}.hasOwnProperty.call(e,s)&&((a=r&&Object.getOwnPropertyDescriptor(e,s))&&(a.get||a.set)?r(o,s,a):o[s]=e[s]);return o})(_r(d[3])),r=s,o=e(_r(d[4])),l=e(_r(d[5])),u=e(_r(d[6])),c=e(_r(d[7]));var f=["activeOpacity","delayPressIn","delayPressOut","delayLongPress","disabled","focusable","onLongPress","onPress","onPressIn","onPressOut","rejectResponderTermination","style"];function y(e,t){var u=e.activeOpacity,y=e.delayPressIn,p=e.delayPressOut,b=e.delayLongPress,v=e.disabled,O=e.focusable,_=e.onLongPress,h=e.onPress,j=e.onPressIn,k=e.onPressOut,L=e.rejectResponderTermination,w=e.style,C=(0,a.default)(e,f),M=(0,s.useRef)(null),R=(0,o.default)(t,M),S=(0,s.useState)('0s'),D=S[0],E=S[1],I=(0,s.useState)(null),T=I[0],N=I[1],W=(0,s.useCallback)((e,t)=>{N(e),E(t?t/1e3+"s":'0s')},[N,E]),x=(0,s.useCallback)(e=>{W(null!=u?u:.2,e)},[u,W]),A=(0,s.useCallback)(e=>{W(null,e)},[W]),G=(0,s.useMemo)(()=>({cancelable:!L,disabled:v,delayLongPress:b,delayPressStart:y,delayPressEnd:p,onLongPress:_,onPress:h,onPressStart(e){var t=null!=e.dispatchConfig?'onResponderGrant'===e.dispatchConfig.registrationName:'keydown'===e.type;x(t?0:150),null!=j&&j(e)},onPressEnd(e){A(250),null!=k&&k(e)}}),[b,y,p,v,_,h,j,k,L,x,A]),q=(0,l.default)(M,G);return r.createElement(c.default,(0,n.default)({},C,q,{accessibilityDisabled:v,focusable:!v&&!1!==O,pointerEvents:v?'box-none':void 0,ref:R,style:[P.root,!v&&P.actionable,w,null!=T&&{opacity:T},{transitionDuration:D}]}))}var P=u.default.create({root:{transitionProperty:'opacity',transitionDuration:'0.15s',userSelect:'none'},actionable:{cursor:'pointer',touchAction:'manipulation'}}),p=r.memo(r.forwardRef(y));p.displayName='TouchableOpacity';_e.default=p},535,[1,21,30,16,144,368,29,131]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.SidebarContent=b,_e.default=function(){const e=(0,f.useNavigation)(),[t,n]=(0,a.useState)("Accueil");return(0,h.jsx)(b,{active:t,setActive:n,onNavigate:t=>e.navigate(t)})};var t,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var n,l,o=Object.defineProperty,r={__proto__:null,default:e};if(Object(e)!==e)return r;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,r)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((n=o&&Object.getOwnPropertyDescriptor(e,l))&&(n.get||n.set)?o(r,l,n):r[l]=e[l]);return r})(_r(d[1])),n=e(_r(d[2])),l=e(_r(d[3])),o=e(_r(d[4])),r=e(_r(d[5])),s=e(_r(d[6])),c=e(_r(d[7])),u=_r(d[8]),f=_r(d[9]),p=_r(d[10]),x=_r(d[11]),y=e(_r(d[12])),h=_r(d[13]);const O=[{name:"Accueil",icon:"home"},{name:"Recherche",icon:"search"},{name:"Biblioth\xe8que",icon:"library"}];function b({onNavigate:e,active:t,setActive:a}){return(0,h.jsxs)(n.default,{style:v.sidebar,children:[(0,h.jsxs)(n.default,{style:v.logoRow,children:[(0,h.jsx)(y.default,{size:32}),(0,h.jsx)(l.default,{style:v.logoText,children:"Ustify"})]}),(0,h.jsx)(n.default,{style:v.nav,children:O.map(n=>(0,h.jsxs)(o.default,{style:v.navItem,onPress:()=>{a?.(n.name),e?.(n.name)},children:[(0,h.jsx)(u.Ionicons,{name:n.icon,size:26,color:t===n.name?x.COLORS.text:x.COLORS.subtext}),(0,h.jsx)(l.default,{style:[v.navText,t===n.name&&{color:x.COLORS.text,fontWeight:"700"}],children:n.name})]},n.name))}),(0,h.jsx)(n.default,{style:v.divider}),(0,h.jsx)(l.default,{style:v.sectionTitle,children:"Vos playlists"}),(0,h.jsx)(s.default,{style:v.playlists,children:p.PLAYLISTS.map(e=>(0,h.jsxs)(o.default,{style:v.playlistRow,children:[(0,h.jsx)(r.default,{source:{uri:e.cover},style:v.playlistCover}),(0,h.jsxs)(n.default,{style:{flex:1},children:[(0,h.jsx)(l.default,{style:v.playlistName,numberOfLines:1,children:e.name}),(0,h.jsxs)(l.default,{style:v.playlistSub,children:["Playlist \xb7 ",e.count]})]})]},e.id))})]})}const v=c.default.create({sidebar:{width:280,flex:1,backgroundColor:x.COLORS.sidebar,paddingTop:24,paddingHorizontal:12,paddingBottom:12},logoRow:{flexDirection:"row",alignItems:"center",gap:10,paddingHorizontal:12,paddingBottom:20},logoText:{color:x.COLORS.text,fontSize:22,fontWeight:"800"},nav:{gap:4},navItem:{flexDirection:"row",alignItems:"center",gap:16,paddingVertical:10,paddingHorizontal:12,borderRadius:6},navText:{color:x.COLORS.subtext,fontSize:16,fontWeight:"600"},divider:{height:1,backgroundColor:"#282828",marginVertical:14,marginHorizontal:12},sectionTitle:{color:x.COLORS.subtext,fontSize:12,fontWeight:"700",textTransform:"uppercase",letterSpacing:1,paddingHorizontal:12,paddingBottom:8},playlists:{flex:1},playlistRow:{flexDirection:"row",alignItems:"center",gap:12,padding:8,borderRadius:6},playlistCover:{width:48,height:48,borderRadius:4,backgroundColor:x.COLORS.card},playlistName:{color:x.COLORS.text,fontSize:15,fontWeight:"600"},playlistSub:{color:x.COLORS.subtext,fontSize:13,marginTop:2}})},536,[1,16,131,160,535,319,277,29,425,158,531,537,538,423]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.COLORS=void 0;e.COLORS={bg:"#121212",sidebar:"#000000",card:"#181818",cardHover:"#282828",input:"#1f1f1f",green:"#1ed760",greenDark:"#1fdf64",text:"#ffffff",subtext:"#b3b3b3",tile:"rgba(255,255,255,0.1)"}},537,[]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({size:t=32}){return(0,s.jsx)(n.default,{style:[u.circle,{width:t,height:t,borderRadius:t/2}],children:(0,s.jsx)(l.Ionicons,{name:"play",size:.55*t,color:"#000",style:{marginLeft:.07*t}})})};t(r(d[1]));var n=t(r(d[2])),c=t(r(d[3])),l=r(d[4]),o=r(d[5]),s=r(d[6]);const u=c.default.create({circle:{backgroundColor:o.COLORS.green,alignItems:"center",justifyContent:"center"}})},538,[1,16,131,29,425,537,423]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){const e=(0,c.useNavigation)(),{track:t,isPlaying:f,togglePlay:x,next:j,position:O,duration:v}=(0,p.usePlayer)(),P=(0,r.useRef)(new l.default.Value(0)).current;if((0,r.useEffect)(()=>{l.default.spring(P,{toValue:t?1:0,useNativeDriver:!0,speed:12,bounciness:6}).start()},[!!t]),!t)return null;const _=v>0?O/v*100:0;return(0,b.jsx)(l.default.View,{style:[w.wrap,{transform:[{translateY:P.interpolate({inputRange:[0,1],outputRange:[80,0]})}],opacity:P}],children:(0,b.jsxs)(s.default,{style:w.container,activeOpacity:.95,onPress:()=>e.navigate("NowPlaying"),children:[(0,b.jsx)(a.default,{source:{uri:t.cover},style:w.cover}),(0,b.jsxs)(o.default,{style:w.info,children:[(0,b.jsx)(n.default,{style:w.title,numberOfLines:1,children:t.title}),(0,b.jsx)(n.default,{style:w.artist,numberOfLines:1,children:t.artist})]}),(0,b.jsx)(s.default,{onPress:x,style:w.btn,hitSlop:8,children:f?(0,b.jsx)(h.default,{size:16,color:y.COLORS.text}):(0,b.jsx)(u.Ionicons,{name:"play",size:22,color:"#fff"})}),(0,b.jsx)(s.default,{onPress:j,style:w.btn,hitSlop:8,children:(0,b.jsx)(u.Ionicons,{name:"play-skip-forward",size:20,color:"#fff"})}),(0,b.jsx)(o.default,{style:w.progress,children:(0,b.jsx)(o.default,{style:[w.progressFill,{width:`${_}%`}]})})]})})};var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var o,n,a=Object.defineProperty,s={__proto__:null,default:e};if(Object(e)!==e)return s;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,s)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((o=a&&Object.getOwnPropertyDescriptor(e,n))&&(o.get||o.set)?a(s,n,o):s[n]=e[n]);return s})(_r(d[1])),o=e(_r(d[2])),n=e(_r(d[3])),a=e(_r(d[4])),s=e(_r(d[5])),l=e(_r(d[6])),f=e(_r(d[7])),u=_r(d[8]),c=_r(d[9]),p=_r(d[10]),h=e(_r(d[11])),y=_r(d[12]),b=_r(d[13]);const w=f.default.create({wrap:{paddingHorizontal:8,paddingBottom:4,backgroundColor:"transparent"},container:{flexDirection:"row",alignItems:"center",backgroundColor:"#2a2a2a",borderRadius:8,padding:8,paddingBottom:12,shadowColor:"#000",shadowOpacity:.4,shadowRadius:8,shadowOffset:{width:0,height:4}},cover:{width:44,height:44,borderRadius:6,backgroundColor:"#333"},info:{flex:1,marginLeft:10},title:{color:"#fff",fontSize:14,fontWeight:"600"},artist:{color:y.COLORS.subtext,fontSize:12,marginTop:2},btn:{padding:6},progress:{position:"absolute",bottom:0,left:8,right:8,height:2,borderRadius:1,backgroundColor:"rgba(255,255,255,0.25)",overflow:"hidden"},progressFill:{height:2,backgroundColor:"#fff"}})},539,[1,16,131,160,319,535,266,29,425,158,514,540,537,423]);
-__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({size:e=16,color:t=o.COLORS.green}){const n=[(0,r.useRef)(new u.default.Value(.3)).current,(0,r.useRef)(new u.default.Value(.7)).current,(0,r.useRef)(new u.default.Value(.45)).current];return(0,r.useEffect)(()=>{const e=n.map((e,t)=>u.default.loop(u.default.sequence([u.default.timing(e,{toValue:1,duration:320+110*t,useNativeDriver:!0}),u.default.timing(e,{toValue:.25,duration:320,useNativeDriver:!0})])));return e.forEach(e=>e.start()),()=>e.forEach(e=>e.stop())},[]),(0,f.jsx)(a.default,{style:[l.row,{height:e}],children:n.map((r,a)=>(0,f.jsx)(u.default.View,{style:[l.bar,{width:Math.max(2,e/5),height:e,backgroundColor:t,transform:[{scaleY:r}]}]},a))})};var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var a,u,n=Object.defineProperty,o={__proto__:null,default:e};if(Object(e)!==e)return o;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,o)}for(u in e)"default"!==u&&{}.hasOwnProperty.call(e,u)&&((a=n&&Object.getOwnPropertyDescriptor(e,u))&&(a.get||a.set)?n(o,u,a):o[u]=e[u]);return o})(_r(d[1])),a=e(_r(d[2])),u=e(_r(d[3])),n=e(_r(d[4])),o=_r(d[5]),f=_r(d[6]);const l=n.default.create({row:{flexDirection:"row",alignItems:"center",gap:2},bar:{borderRadius:1}})},540,[1,16,131,266,29,537,423]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(){const t=(0,f.useNavigation)(),{track:c,isPlaying:b,position:S,duration:C,shuffle:R,repeat:L,liked:I,isLocal:w,togglePlay:z,seekTo:P,next:k,previous:v,toggleShuffle:W,cycleRepeat:D,toggleLike:T}=(0,x.usePlayer)();if(!c)return(0,j.jsx)(s.default,{style:y.bar});const _=!!I[c.id];return(0,j.jsxs)(s.default,{style:y.bar,children:[(0,j.jsxs)(n.default,{style:y.left,onPress:()=>t.navigate("NowPlaying"),children:[(0,j.jsx)(l.default,{source:{uri:c.cover},style:y.cover}),(0,j.jsxs)(s.default,{style:y.leftInfo,children:[(0,j.jsx)(o.default,{style:y.title,numberOfLines:1,children:c.title}),(0,j.jsx)(o.default,{style:y.artist,numberOfLines:1,children:c.artist})]}),(0,j.jsx)(n.default,{onPress:()=>T(c.id),children:(0,j.jsx)(u.Ionicons,{name:_?"heart":"heart-outline",size:20,color:_?O.COLORS.green:O.COLORS.subtext})})]}),(0,j.jsxs)(s.default,{style:y.center,children:[(0,j.jsxs)(s.default,{style:y.controls,children:[(0,j.jsx)(n.default,{onPress:W,children:(0,j.jsx)(u.Ionicons,{name:"shuffle",size:18,color:R?O.COLORS.green:O.COLORS.subtext})}),(0,j.jsx)(n.default,{onPress:v,children:(0,j.jsx)(u.Ionicons,{name:"play-skip-back",size:22,color:O.COLORS.text})}),(0,j.jsx)(n.default,{style:y.playBtn,onPress:z,children:(0,j.jsx)(u.Ionicons,{name:b?"pause":"play",size:20,color:"#000"})}),(0,j.jsx)(n.default,{onPress:k,children:(0,j.jsx)(u.Ionicons,{name:"play-skip-forward",size:22,color:O.COLORS.text})}),(0,j.jsx)(n.default,{onPress:D,children:(0,j.jsx)(u.Ionicons,{name:"repeat",size:18,color:"off"!==L?O.COLORS.green:O.COLORS.subtext})})]}),(0,j.jsxs)(s.default,{style:y.progressRow,children:[(0,j.jsx)(o.default,{style:y.time,children:p(S)}),(0,j.jsx)(s.default,{style:y.progressWrap,children:(0,j.jsx)(h.default,{value:S,maximum:C||1,onSeek:t=>P(t)})}),(0,j.jsx)(o.default,{style:y.time,children:p(C)})]})]}),(0,j.jsxs)(s.default,{style:y.right,children:[(0,j.jsx)(u.Ionicons,{name:w?"musical-notes":"logo-youtube",size:18,color:O.COLORS.subtext}),(0,j.jsx)(u.Ionicons,{name:"volume-high",size:20,color:O.COLORS.subtext})]})]})};t(r(d[1]));var s=t(r(d[2])),o=t(r(d[3])),l=t(r(d[4])),n=t(r(d[5])),c=t(r(d[6])),u=r(d[7]),f=r(d[8]),x=r(d[9]),h=t(r(d[10])),O=r(d[11]),j=r(d[12]);const p=t=>{const s=Math.floor((t||0)/1e3);return`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`};const y=c.default.create({bar:{height:90,backgroundColor:O.COLORS.sidebar,borderTopWidth:c.default.hairlineWidth,borderTopColor:"#282828",flexDirection:"row",alignItems:"center",paddingHorizontal:16,gap:16},left:{flexDirection:"row",alignItems:"center",width:"30%",gap:12},cover:{width:56,height:56,borderRadius:4,backgroundColor:O.COLORS.card},leftInfo:{flex:1},title:{color:O.COLORS.text,fontSize:14,fontWeight:"600"},artist:{color:O.COLORS.subtext,fontSize:12,marginTop:2},center:{flex:1,alignItems:"center"},controls:{flexDirection:"row",alignItems:"center",gap:20},playBtn:{width:36,height:36,borderRadius:18,backgroundColor:O.COLORS.text,alignItems:"center",justifyContent:"center"},progressRow:{flexDirection:"row",alignItems:"center",gap:8,width:"100%",maxWidth:560,marginTop:2},progressWrap:{flex:1},time:{color:O.COLORS.subtext,fontSize:11,width:36,textAlign:"center"},right:{width:"30%",flexDirection:"row",justifyContent:"flex-end",gap:16}})},541,[1,16,131,160,319,535,29,425,158,514,542,537,423]);
-__d(function(g,_r,i,_a,m,_e,d){var t=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({value:t,maximum:e,onSeek:o}){const[l,s]=(0,n.useState)(1),c=e>0?Math.min(1,Math.max(0,t/e)):0;return(0,u.jsxs)(r.default,{activeOpacity:1,onPress:t=>{const n=t.nativeEvent.locationX??t.nativeEvent.offsetX??0;l>0&&o&&o(n/l*e)},onLayout:t=>s(t.nativeEvent.layout.width),style:f.track,children:[(0,u.jsx)(a.default,{style:[f.fill,{width:100*c+"%"}]}),(0,u.jsx)(a.default,{style:[f.thumb,{left:100*c+"%"}]})]})};var e,n=(function(t,n){if(!n&&t&&t.__esModule)return t;var a,r,o=Object.defineProperty,u={__proto__:null,default:t};if(Object(t)!==t)return u;if(e||"function"!=typeof WeakMap||(e=new WeakMap),e){if(e.has(t))return e.get(t);e.set(t,u)}for(r in t)"default"!==r&&{}.hasOwnProperty.call(t,r)&&((a=o&&Object.getOwnPropertyDescriptor(t,r))&&(a.get||a.set)?o(u,r,a):u[r]=t[r]);return u})(_r(d[1])),a=t(_r(d[2])),r=t(_r(d[3])),o=t(_r(d[4])),u=_r(d[5]);const f=o.default.create({track:{height:24,width:"100%",justifyContent:"center"},fill:{height:4,backgroundColor:"#fff",borderRadius:2},thumb:{position:"absolute",width:12,height:12,borderRadius:6,backgroundColor:"#fff",marginLeft:-6,top:6}})},542,[1,16,131,535,29,423]);
-__d(function(g,r,_i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({navigation:t}){const{playTracks:s,playTrackAt:O}=(0,S.usePlayer)(),b=(new Date).getHours(),L=b<12?"Bonjour":b<18?"Bon apr\xe8s-midi":"Bonsoir";return(0,C.jsxs)(i.default,{style:T.outer,children:[(0,C.jsx)(c.LinearGradient,{colors:["#2e2e2e",j.COLORS.bg],style:T.topGradient}),(0,C.jsxs)(o.default,{style:T.container,contentContainerStyle:{paddingBottom:32},showsVerticalScrollIndicator:!1,children:[(0,C.jsxs)(i.default,{style:T.header,children:[(0,C.jsx)(l.default,{style:T.greeting,children:L}),(0,C.jsx)(h.default,{})]}),(0,C.jsx)(i.default,{style:T.grid,children:f.PLAYLISTS.slice(0,6).map(t=>(0,C.jsxs)(x.default,{style:T.tile,children:[(0,C.jsx)(n.default,{source:{uri:t.cover},style:T.tileCover}),(0,C.jsx)(l.default,{style:T.tileName,numberOfLines:2,children:t.name})]},t.id))}),f.SHELVES.map(n=>{return(0,C.jsxs)(i.default,{children:[(0,C.jsx)(l.default,{style:T.sectionTitle,children:n.title}),(0,C.jsx)(o.default,{horizontal:!0,showsHorizontalScrollIndicator:!1,contentContainerStyle:{paddingHorizontal:16},children:(s=n.type,"tracks"===s?f.TRACKS:f.PLAYLISTS).map((i,l)=>(0,C.jsx)(y.default,{cover:i.cover,title:i.title||i.name,subtitle:"tracks"===n.type?i.artist:`Playlist \xb7 ${i.count} titres`,onPress:()=>{"tracks"===n.type&&(O(l,f.TRACKS),t.navigate("NowPlaying"))}},i.id))})]},n.id);var s}),(0,C.jsx)(l.default,{style:T.sectionTitle,children:"Tous les titres"}),f.TRACKS.map((t,i)=>(0,C.jsx)(p.default,{track:t,queue:f.TRACKS,index:i},t.id)),(0,C.jsxs)(x.default,{style:T.playAll,onPress:()=>{s(f.TRACKS,0),t.navigate("NowPlaying")},children:[(0,C.jsx)(u.Ionicons,{name:"play-circle",size:30,color:j.COLORS.green}),(0,C.jsx)(l.default,{style:T.playAllText,children:"Tout lire"})]})]})]})};t(r(d[1]));var i=t(r(d[2])),l=t(r(d[3])),o=t(r(d[4])),n=t(r(d[5])),s=t(r(d[6])),c=r(d[7]),u=r(d[8]),f=r(d[9]),p=t(r(d[10])),x=t(r(d[11])),y=t(r(d[12])),h=t(r(d[13])),S=r(d[14]),j=r(d[15]),C=r(d[16]);const T=s.default.create({outer:{flex:1,backgroundColor:j.COLORS.bg},topGradient:{position:"absolute",top:0,left:0,right:0,height:240},container:{width:"100%",flex:1},header:{flexDirection:"row",alignItems:"center",justifyContent:"space-between",paddingHorizontal:16,paddingTop:60,paddingBottom:16},greeting:{color:j.COLORS.text,fontSize:28,fontWeight:"800"},grid:{flexDirection:"row",flexWrap:"wrap",paddingHorizontal:16,gap:8,marginBottom:8},tile:{flex:1,flexDirection:"row",alignItems:"center",backgroundColor:"rgba(255,255,255,0.1)",borderRadius:6,overflow:"hidden",minWidth:140},tileCover:{width:64,height:64,backgroundColor:"#333"},tileName:{color:j.COLORS.text,fontWeight:"700",fontSize:13,marginLeft:10,flex:1},sectionTitle:{color:j.COLORS.text,fontSize:22,fontWeight:"800",paddingHorizontal:16,marginTop:24,marginBottom:12},playAll:{flexDirection:"row",alignItems:"center",justifyContent:"center",gap:8,marginHorizontal:16,marginTop:24,backgroundColor:"rgba(30,215,96,0.12)",borderRadius:500,paddingVertical:12},playAllText:{color:j.COLORS.green,fontWeight:"700",fontSize:15}})},543,[1,16,131,160,277,319,29,420,425,531,544,545,546,547,514,537,423]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({track:t,queue:l,index:j}){const{playTrackAt:h,track:w,isPlaying:L}=(0,u.usePlayer)(),R=w?.id===t.id;return(0,O.jsxs)(f.default,{style:b.row,onPress:()=>h(j,l),children:[(0,O.jsx)(s.default,{source:{uri:t.cover},style:b.cover}),(0,O.jsxs)(o.default,{style:b.info,children:[(0,O.jsx)(n.default,{style:[b.title,R&&{color:y.COLORS.green}],numberOfLines:1,children:t.title}),(0,O.jsxs)(o.default,{style:b.subRow,children:[!t.downloaded&&(0,O.jsx)(c.Ionicons,{name:"logo-youtube",size:12,color:y.COLORS.subtext}),(0,O.jsx)(n.default,{style:b.artist,numberOfLines:1,children:t.artist})]})]}),R&&(L?(0,O.jsx)(x.default,{size:16}):(0,O.jsx)(c.Ionicons,{name:"pause",size:20,color:y.COLORS.green}))]})};t(r(d[1]));var o=t(r(d[2])),n=t(r(d[3])),s=t(r(d[4])),l=t(r(d[5])),c=r(d[6]),u=r(d[7]),f=t(r(d[8])),x=t(r(d[9])),y=r(d[10]),O=r(d[11]);const b=l.default.create({row:{flexDirection:"row",alignItems:"center",paddingVertical:8,paddingHorizontal:16},cover:{width:52,height:52,borderRadius:4,backgroundColor:"#282828"},info:{flex:1,marginLeft:12},title:{color:"#fff",fontSize:16,fontWeight:"600"},subRow:{flexDirection:"row",alignItems:"center",marginTop:3},artist:{color:y.COLORS.subtext,fontSize:13,marginLeft:4}})},544,[1,16,131,160,319,29,425,514,545,540,537,423]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(e){let{children:l,onPress:o,style:c}=e,f=(0,t.default)(e,u);const p=(0,r.useRef)(new n.default.Value(1)).current;return(0,a.jsx)(s.default,Object.assign({activeOpacity:1,onPress:o,onPressIn:()=>n.default.spring(p,{toValue:.95,useNativeDriver:!0,speed:40,bounciness:4}).start(),onPressOut:()=>n.default.spring(p,{toValue:1,useNativeDriver:!0,speed:40,bounciness:4}).start(),style:c},f,{children:(0,a.jsx)(n.default.View,{style:{transform:[{scale:p}]},children:l})}))};var t=e(_r(d[1])),r=(function(e,t){if(!t&&e&&e.__esModule)return e;var r,n,s=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(l||"function"!=typeof WeakMap||(l=new WeakMap),l){if(l.has(e))return l.get(e);l.set(e,a)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((r=s&&Object.getOwnPropertyDescriptor(e,n))&&(r.get||r.set)?s(a,n,r):a[n]=e[n]);return a})(_r(d[2])),n=e(_r(d[3])),s=e(_r(d[4])),a=_r(d[5]);const u=["children","onPress","style"];var l},545,[1,30,16,266,535,423]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({cover:t,title:n,subtitle:u,onPress:O,size:y=160}){return(0,f.jsxs)(h.default,{style:[b.card,{width:y}],onPress:O,children:[(0,f.jsxs)(o.default,{style:b.coverWrap,children:[(0,f.jsx)(l.default,{source:{uri:t},style:[b.cover,{width:y,height:y}]}),(0,f.jsx)(o.default,{style:b.playFab,children:(0,f.jsx)(c.Ionicons,{name:"play",size:20,color:"#000",style:{marginLeft:2}})})]}),(0,f.jsx)(s.default,{style:b.title,numberOfLines:1,children:n}),(0,f.jsx)(s.default,{style:b.subtitle,numberOfLines:2,children:u})]})};t(r(d[1]));var o=t(r(d[2])),s=t(r(d[3])),l=t(r(d[4])),n=t(r(d[5])),c=r(d[6]),h=t(r(d[7])),u=r(d[8]),f=r(d[9]);const b=n.default.create({card:{marginRight:16},coverWrap:{position:"relative"},cover:{borderRadius:8,backgroundColor:u.COLORS.card,shadowColor:"#000",shadowOpacity:.4,shadowRadius:8,shadowOffset:{width:0,height:4}},playFab:{position:"absolute",right:8,bottom:8,width:44,height:44,borderRadius:22,backgroundColor:u.COLORS.green,alignItems:"center",justifyContent:"center",shadowColor:"#000",shadowOpacity:.5,shadowRadius:8,shadowOffset:{width:0,height:4}},title:{color:u.COLORS.text,fontSize:15,fontWeight:"700",marginTop:8},subtitle:{color:u.COLORS.subtext,fontSize:13,marginTop:2}})},546,[1,16,131,160,319,29,425,545,537,423]);
-__d(function(g,r,i,a,m,e,d){var n=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(){const{openMenu:n}=(0,l.useMenu)(),{width:f}=(0,u.default)();return f>=900?null:(0,c.jsx)(t.default,{onPress:n,hitSlop:12,style:{padding:4},children:(0,c.jsx)(o.Ionicons,{name:"menu",size:28,color:s.COLORS.text})})};n(r(d[1]));var t=n(r(d[2])),u=n(r(d[3])),o=r(d[4]),l=r(d[5]),s=r(d[6]),c=r(d[7])},547,[1,16,535,156,425,532,537,423]);
-__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({navigation:e}){const[t,c]=(0,o.useState)(""),[w,T]=(0,o.useState)([]),[v,z]=(0,o.useState)([]),[L,I]=(0,o.useState)(!1),[k,P]=(0,o.useState)(!1),{playYouTubeItem:H}=(0,x.usePlayer)(),W=t.trim().toLowerCase();(0,o.useEffect)(()=>{if(!W)return z([]),void P(!1);I(!0);const e=setTimeout(async()=>{try{const e=await fetch(`https://www.youtube.com/youtubei/v1/search?key=${b}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({context:{client:{clientName:"WEB",clientVersion:"2.20241101.00.00",hl:"fr",gl:"FR"}},query:t.trim()})}),o=await e.json(),r=[];C(o,r,new Set),z(r.slice(0,12)),P(!1)}catch(e){z([]),P(!0)}finally{I(!1)}},450);return()=>clearTimeout(e)},[W]);const _=(0,o.useMemo)(()=>W?{tracks:h.TRACKS.filter(e=>e.title.toLowerCase().includes(W)||e.artist.toLowerCase().includes(W)),playlists:h.PLAYLISTS.filter(e=>e.name.toLowerCase().includes(W)),artists:[...new Set(h.TRACKS.map(e=>e.artist))].filter(e=>e.toLowerCase().includes(W))}:{tracks:[],playlists:[],artists:[]},[W]),A=_.tracks.length+_.playlists.length+_.artists.length>0;return(0,S.jsx)(r.default,{style:R.outer,children:(0,S.jsxs)(l.default,{style:R.container,contentContainerStyle:{paddingBottom:32},keyboardShouldPersistTaps:"handled",children:[(0,S.jsxs)(r.default,{style:R.titleRow,children:[(0,S.jsx)(i.default,{style:R.title,children:"Rechercher"}),(0,S.jsx)(p.default,{})]}),(0,S.jsxs)(r.default,{style:R.searchBox,children:[(0,S.jsx)(u.Ionicons,{name:"search",size:20,color:j.COLORS.subtext}),(0,S.jsx)(s.default,{style:R.input,placeholder:"Que voulez-vous \xe9couter ?",placeholderTextColor:j.COLORS.subtext,value:t,onChangeText:c,onSubmitEditing:()=>{W&&!w.includes(t.trim())&&T([t.trim(),...w].slice(0,6))},returnKeyType:"search",autoCorrect:!1}),t.length>0&&(0,S.jsx)(a.default,{onPress:()=>c(""),children:(0,S.jsx)(u.Ionicons,{name:"close-circle",size:20,color:j.COLORS.subtext})})]}),0===W.length?(0,S.jsxs)(r.default,{children:[w.length>0&&(0,S.jsxs)(r.default,{children:[(0,S.jsx)(i.default,{style:R.sectionTitle,children:"Recherches r\xe9centes"}),(0,S.jsx)(r.default,{style:R.recents,children:w.map(e=>(0,S.jsxs)(y.default,{style:R.recentChip,onPress:()=>c(e),children:[(0,S.jsx)(u.Ionicons,{name:"time-outline",size:14,color:j.COLORS.subtext}),(0,S.jsx)(i.default,{style:R.recentText,children:e})]},e))})]}),(0,S.jsx)(i.default,{style:R.sectionTitle,children:"Parcourir tout"}),(0,S.jsx)(r.default,{style:R.categories,children:O.map(e=>(0,S.jsxs)(a.default,{style:[R.category,{backgroundColor:e.color}],children:[(0,S.jsx)(i.default,{style:R.categoryName,children:e.name}),(0,S.jsx)(n.default,{source:{uri:e.cover},style:R.categoryCover})]},e.name))})]}):(0,S.jsxs)(r.default,{children:[!A&&(0,S.jsxs)(i.default,{style:R.noResult,children:["Aucun r\xe9sultat local pour \xab ",t.trim()," \xbb \u2014 voir les r\xe9sultats YouTube ci-dessous"]}),_.tracks.length>0&&(0,S.jsxs)(r.default,{children:[(0,S.jsx)(i.default,{style:R.sectionTitle,children:"Titres"}),_.tracks.map(e=>{const t=h.TRACKS.findIndex(t=>t.id===e.id);return(0,S.jsx)(f.default,{track:e,queue:h.TRACKS,index:t},e.id)})]}),_.artists.length>0&&(0,S.jsxs)(r.default,{children:[(0,S.jsx)(i.default,{style:R.sectionTitle,children:"Artistes"}),_.artists.map(e=>{const t=h.TRACKS.find(t=>t.artist===e);return(0,S.jsxs)(r.default,{style:R.artistRow,children:[(0,S.jsx)(n.default,{source:{uri:t.cover},style:R.artistAvatar}),(0,S.jsx)(i.default,{style:R.artistName,children:e})]},e)})]}),_.playlists.length>0&&(0,S.jsxs)(r.default,{children:[(0,S.jsx)(i.default,{style:R.sectionTitle,children:"Playlists"}),_.playlists.map(e=>(0,S.jsxs)(r.default,{style:R.artistRow,children:[(0,S.jsx)(n.default,{source:{uri:e.cover},style:R.playlistCover}),(0,S.jsxs)(r.default,{children:[(0,S.jsx)(i.default,{style:R.artistName,children:e.name}),(0,S.jsxs)(i.default,{style:R.playlistSub,children:["Playlist \xb7 ",e.count," titres"]})]})]},e.id))]}),(0,S.jsx)(i.default,{style:R.sectionTitle,children:"R\xe9sultats YouTube"}),L&&(0,S.jsx)(i.default,{style:R.ytState,children:"Recherche sur YouTube\u2026"}),!L&&v.map(t=>(0,S.jsxs)(y.default,{style:R.ytRow,onPress:()=>{H({id:`yt-${t.id}`,title:t.title,artist:t.channel,cover:t.cover,duration:0,downloaded:!1,youtubeId:t.id}),e.navigate("NowPlaying")},children:[(0,S.jsx)(n.default,{source:{uri:t.cover},style:R.ytThumb}),(0,S.jsxs)(r.default,{style:{flex:1},children:[(0,S.jsx)(i.default,{style:R.ytTitle,numberOfLines:2,children:t.title}),(0,S.jsx)(i.default,{style:R.ytChannel,numberOfLines:1,children:t.channel})]}),(0,S.jsx)(u.Ionicons,{name:"logo-youtube",size:18,color:j.COLORS.subtext})]},t.id)),!L&&k&&(0,S.jsx)(r.default,{style:R.iframeWrap,children:_r(d[18]).unstable_createElement("iframe",{src:`https://www.youtube.com/results?search_query=${encodeURIComponent(t.trim())}`,style:{width:"100%",height:560,border:0,borderRadius:8},allow:"autoplay; encrypted-media; fullscreen",title:"resultats-youtube"})})]})]})})};var t,o=(function(e,o){if(!o&&e&&e.__esModule)return e;var r,i,s=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(i in e)"default"!==i&&{}.hasOwnProperty.call(e,i)&&((r=s&&Object.getOwnPropertyDescriptor(e,i))&&(r.get||r.set)?s(l,i,r):l[i]=e[i]);return l})(_r(d[1])),r=e(_r(d[2])),i=e(_r(d[3])),s=e(_r(d[4])),l=e(_r(d[5])),a=e(_r(d[6])),n=e(_r(d[7])),c=(e(_r(d[8])),e(_r(d[9]))),u=_r(d[10]),h=_r(d[11]),f=e(_r(d[12])),p=e(_r(d[13])),y=e(_r(d[14])),x=_r(d[15]),j=_r(d[16]),S=_r(d[17]);const b="AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8";function C(e,t,o){e&&"object"==typeof e&&(e.videoId&&e.title&&e.title.runs&&!o.has(e.videoId)&&(o.add(e.videoId),t.push({id:e.videoId,title:e.title.runs.map(e=>e.text).join(""),channel:e.longBylineText&&e.longBylineText.runs?.[0]?.text||e.ownerText&&e.ownerText.runs?.[0]?.text||"YouTube",cover:`https://i.ytimg.com/vi/${e.videoId}/hqdefault.jpg`})),Object.values(e).forEach(e=>C(e,t,o)))}const O=[{name:"Pop",color:"#8d67ab",cover:"https://picsum.photos/seed/pop/200/200"},{name:"Hip-Hop",color:"#1ed760",cover:"https://picsum.photos/seed/hiphop/200/200"},{name:"Rock",color:"#e13300",cover:"https://picsum.photos/seed/rock/200/200"},{name:"\xc9lectro",color:"#148aee",cover:"https://picsum.photos/seed/electro/200/200"},{name:"Jazz",color:"#d4a017",cover:"https://picsum.photos/seed/jazz/200/200"},{name:"Fran\xe7ais",color:"#e05d9d",cover:"https://picsum.photos/seed/french/200/200"}];const R=c.default.create({outer:{flex:1,backgroundColor:j.COLORS.bg},container:{width:"100%",flex:1},titleRow:{flexDirection:"row",alignItems:"center",justifyContent:"space-between",paddingRight:16,paddingTop:60,paddingBottom:16},title:{color:j.COLORS.text,fontSize:28,fontWeight:"800",paddingLeft:16},searchBox:{flexDirection:"row",alignItems:"center",backgroundColor:"#1f1f1f",borderRadius:500,marginHorizontal:16,paddingHorizontal:14,paddingVertical:10,gap:8},input:{flex:1,color:j.COLORS.text,fontSize:16},sectionTitle:{color:j.COLORS.text,fontSize:20,fontWeight:"800",paddingHorizontal:16,marginTop:24,marginBottom:8},recents:{flexDirection:"row",flexWrap:"wrap",gap:8,paddingHorizontal:16},recentChip:{flexDirection:"row",alignItems:"center",gap:6,backgroundColor:j.COLORS.card,borderRadius:500,paddingVertical:8,paddingHorizontal:12},recentText:{color:j.COLORS.text,fontSize:13,fontWeight:"600"},categories:{flexDirection:"row",flexWrap:"wrap",paddingHorizontal:16,gap:10},category:{width:"47%",height:100,borderRadius:8,padding:12,justifyContent:"flex-end",overflow:"hidden"},categoryName:{color:"#fff",fontWeight:"700",fontSize:16},categoryCover:{position:"absolute",right:-12,bottom:-12,width:64,height:64,borderRadius:4,transform:[{rotate:"25deg"}],shadowColor:"#000",shadowOpacity:.4,shadowRadius:6},noResult:{color:j.COLORS.text,fontSize:18,fontWeight:"700",paddingHorizontal:16,marginTop:24},noResultSub:{color:j.COLORS.subtext,fontSize:14,paddingHorizontal:16,marginTop:8},artistRow:{flexDirection:"row",alignItems:"center",gap:12,paddingVertical:8,paddingHorizontal:16},artistAvatar:{width:48,height:48,borderRadius:24,backgroundColor:j.COLORS.card},artistName:{color:j.COLORS.text,fontSize:16,fontWeight:"600"},playlistCover:{width:48,height:48,borderRadius:4,backgroundColor:j.COLORS.card},playlistSub:{color:j.COLORS.subtext,fontSize:13,marginTop:2},ytState:{color:j.COLORS.subtext,fontSize:14,paddingHorizontal:16},ytRow:{flexDirection:"row",alignItems:"center",gap:12,paddingVertical:8,paddingHorizontal:16},ytThumb:{width:100,height:56,borderRadius:6,backgroundColor:j.COLORS.card},ytTitle:{color:j.COLORS.text,fontSize:15,fontWeight:"600"},ytChannel:{color:j.COLORS.subtext,fontSize:13,marginTop:2},iframeWrap:{paddingHorizontal:16,marginTop:4}})},548,[1,16,131,160,549,277,535,319,85,29,425,531,544,547,545,514,537,423,550]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,n=S(_r(d[1])),r=e(_r(d[2])),o=S(_r(d[3])),a=e(_r(d[4])),l=e(_r(d[5])),u=e(_r(d[6])),s=e(_r(d[7])),c=e(_r(d[8])),p=e(_r(d[9])),h=_r(d[10]),v=e(_r(d[11])),f=e(_r(d[12]));function S(e,n){if(!n&&e&&e.__esModule)return e;var r,o,a=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(o in e)"default"!==o&&{}.hasOwnProperty.call(e,o)&&((r=a&&Object.getOwnPropertyDescriptor(e,o))&&(r.get||r.set)?a(l,o,r):l[o]=e[o]);return l}var R=(e,t)=>{var n=e.selectionEnd,r=e.selectionStart,o=t.start,a=t.end;return o!==r||a!==n},C=(e,t)=>{if(R(e,t)){var n=t.start,r=t.end;try{e.setSelectionRange(n,r||n)}catch(e){}}},y=Object.assign({},o.defaultProps,o.accessibilityProps,o.clickProps,o.focusProps,o.keyboardProps,o.mouseProps,o.touchProps,o.styleProps,{autoCapitalize:!0,autoComplete:!0,autoCorrect:!0,autoFocus:!0,defaultValue:!0,disabled:!0,lang:!0,maxLength:!0,onChange:!0,onScroll:!0,placeholder:!0,pointerEvents:!0,readOnly:!0,rows:!0,spellCheck:!0,value:!0,type:!0}),b=e=>(0,a.default)(e,y);function x(e){return e.isComposing||229===e.keyCode}var k=null,w=n.forwardRef((e,t)=>{var o,a,v=e.autoCapitalize,S=void 0===v?'sentences':v,R=e.autoComplete,y=e.autoCompleteType,w=e.autoCorrect,E=void 0===w||w,O=e.blurOnSubmit,P=e.caretHidden,M=e.clearTextOnFocus,_=e.dir,F=e.editable,z=e.enterKeyHint,j=e.inputMode,D=e.keyboardType,H=e.multiline,K=void 0!==H&&H,L=e.numberOfLines,N=e.onBlur,W=e.onChange,q=e.onChangeText,A=e.onContentSizeChange,B=e.onFocus,G=e.onKeyPress,I=e.onLayout,$=e.onMoveShouldSetResponder,V=e.onMoveShouldSetResponderCapture,J=e.onResponderEnd,Q=e.onResponderGrant,U=e.onResponderMove,X=e.onResponderReject,Y=e.onResponderRelease,Z=e.onResponderStart,ee=e.onResponderTerminate,te=e.onResponderTerminationRequest,ne=e.onScrollShouldSetResponder,re=e.onScrollShouldSetResponderCapture,oe=e.onSelectionChange,ae=e.onSelectionChangeShouldSetResponder,le=e.onSelectionChangeShouldSetResponderCapture,ue=e.onStartShouldSetResponder,de=e.onStartShouldSetResponderCapture,ie=e.onSubmitEditing,se=e.placeholderTextColor,ce=e.readOnly,pe=void 0!==ce&&ce,he=e.returnKeyType,ve=e.rows,fe=e.secureTextEntry,Se=void 0!==fe&&fe,Re=e.selection,Ce=e.selectTextOnFocus,ge=e.showSoftInputOnFocus,ye=e.spellCheck;if(null!=j)a=j,o='email'===j?'email':'tel'===j?'tel':'search'===j?'search':'url'===j?'url':'text';else if(null!=D)switch(D){case'email-address':o='email';break;case'number-pad':case'numeric':a='numeric';break;case'decimal-pad':a='decimal';break;case'phone-pad':o='tel';break;case'search':case'web-search':o='search';break;case'url':o='url';break;default:o='text'}Se&&(o='password');var me=n.useRef({height:null,width:null}),be=n.useRef(null),xe=n.useRef(null),ke=n.useRef(!1);n.useEffect(()=>{be.current&&xe.current&&C(be.current,xe.current),ke.current=Se},[Se]);var we=n.useCallback(e=>{if(K&&A&&null!=e){var t=e.scrollHeight,n=e.scrollWidth;t===me.current.height&&n===me.current.width||(me.current.height=t,me.current.width=n,A({nativeEvent:{contentSize:{height:me.current.height,width:me.current.width}}}))}},[K,A]),Te=n.useMemo(()=>e=>{null!=e&&(e.clear=function(){null!=e&&(e.value='')},e.isFocused=function(){return null!=e&&f.default.currentlyFocusedField()===e},we(e))},[we]);(0,u.default)(()=>{var e=be.current;null!=e&&null!=Re&&C(e,Re),document.activeElement===e&&(f.default._currentlyFocusedNode=e)},[be,Re]);var Ee=K?'textarea':'input';(0,l.default)(be,I),(0,p.default)(be,{onMoveShouldSetResponder:$,onMoveShouldSetResponderCapture:V,onResponderEnd:J,onResponderGrant:Q,onResponderMove:U,onResponderReject:X,onResponderRelease:Y,onResponderStart:Z,onResponderTerminate:ee,onResponderTerminationRequest:te,onScrollShouldSetResponder:ne,onScrollShouldSetResponderCapture:re,onSelectionChangeShouldSetResponder:ae,onSelectionChangeShouldSetResponderCapture:le,onStartShouldSetResponder:ue,onStartShouldSetResponderCapture:de});var Oe=(0,h.useLocaleContext)().direction,Pe=b(e);Pe.autoCapitalize=S,Pe.autoComplete=R||y||'on',Pe.autoCorrect=E?'on':'off',Pe.dir=void 0!==_?_:'auto',Pe.enterKeyHint=z||he,Pe.inputMode=a,Pe.onBlur=function(e){f.default._currentlyFocusedNode=null,N&&(e.nativeEvent.text=e.target.value,N(e))},Pe.onChange=function(e){var t=e.target,n=t.value;e.nativeEvent.text=n,we(t),W&&W(e),q&&q(n)},Pe.onFocus=function(e){var t=e.target;B&&(e.nativeEvent.text=t.value,B(e)),null!=t&&(f.default._currentlyFocusedNode=t,M&&(t.value=''),Ce&&(null!=k&&clearTimeout(k),k=setTimeout(()=>{null!=t&&document.activeElement===t&&t.select()},0)))},Pe.onKeyDown=function(e){var t=e.target;e.stopPropagation();var n=null==O?!K:O,r=e.nativeEvent,o=x(r);G&&G(e),'Enter'!==e.key||e.shiftKey||o||e.isDefaultPrevented()||(!O&&K||!ie||(e.preventDefault(),r.text=e.target.value,ie(e)),n&&null!=t&&setTimeout(()=>t.blur(),0))},Pe.onSelect=function(e){try{var t=e.target,n={start:t.selectionStart,end:t.selectionEnd};oe&&(e.nativeEvent.selection=n,e.nativeEvent.text=e.target.value,oe(e)),ke.current===Se&&(xe.current=n)}catch(e){}},Pe.readOnly=!0===pe||!1===F,Pe.rows=K?null!=ve?ve:L:1,Pe.spellCheck=null!=ye?ye:E,Pe.style=[{'--placeholderTextColor':se},T.textinput$raw,T.placeholder,e.style,P&&T.caretHidden],Pe.type=K?void 0:o,Pe.virtualkeyboardpolicy=!1===ge?'manual':'auto';var Me=(0,c.default)(Pe),Fe=(0,s.default)(be,Me,Te,t);Pe.ref=Fe;var ze=null!=e.lang?(0,h.getLocaleDirection)(e.lang):null,je=e.dir||ze||Oe;return(0,r.default)(Ee,Pe,{writingDirection:je})});w.displayName='TextInput',w.State=f.default;var T=v.default.create({textinput$raw:{MozAppearance:'textfield',WebkitAppearance:'none',backgroundColor:'transparent',border:'0 solid black',borderRadius:0,boxSizing:'border-box',font:'14px System',margin:0,padding:0,resize:'none'},placeholder:{placeholderTextColor:'var(--placeholderTextColor)'},caretHidden:{caretColor:'transparent'}});_e.default=w},549,[1,16,132,140,141,142,143,144,146,148,138,29,279]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),Object.defineProperty(e,"AccessibilityInfo",{enumerable:!0,get:function(){return b.default}}),Object.defineProperty(e,"ActivityIndicator",{enumerable:!0,get:function(){return _.default}}),Object.defineProperty(e,"Alert",{enumerable:!0,get:function(){return p.default}}),Object.defineProperty(e,"Animated",{enumerable:!0,get:function(){return y.default}}),Object.defineProperty(e,"AppRegistry",{enumerable:!0,get:function(){return O.default}}),Object.defineProperty(e,"AppState",{enumerable:!0,get:function(){return j.default}}),Object.defineProperty(e,"Appearance",{enumerable:!0,get:function(){return P.default}}),Object.defineProperty(e,"BackHandler",{enumerable:!0,get:function(){return s.default}}),Object.defineProperty(e,"Button",{enumerable:!0,get:function(){return R.default}}),Object.defineProperty(e,"CheckBox",{enumerable:!0,get:function(){return D.default}}),Object.defineProperty(e,"Clipboard",{enumerable:!0,get:function(){return h.default}}),Object.defineProperty(e,"DeviceEventEmitter",{enumerable:!0,get:function(){return de.default}}),Object.defineProperty(e,"Dimensions",{enumerable:!0,get:function(){return v.default}}),Object.defineProperty(e,"Easing",{enumerable:!0,get:function(){return A.default}}),Object.defineProperty(e,"FlatList",{enumerable:!0,get:function(){return F.default}}),Object.defineProperty(e,"I18nManager",{enumerable:!0,get:function(){return S.default}}),Object.defineProperty(e,"Image",{enumerable:!0,get:function(){return H.default}}),Object.defineProperty(e,"ImageBackground",{enumerable:!0,get:function(){return K.default}}),Object.defineProperty(e,"InteractionManager",{enumerable:!0,get:function(){return I.default}}),Object.defineProperty(e,"Keyboard",{enumerable:!0,get:function(){return B.default}}),Object.defineProperty(e,"KeyboardAvoidingView",{enumerable:!0,get:function(){return W.default}}),Object.defineProperty(e,"LayoutAnimation",{enumerable:!0,get:function(){return k.default}}),Object.defineProperty(e,"Linking",{enumerable:!0,get:function(){return w.default}}),Object.defineProperty(e,"LogBox",{enumerable:!0,get:function(){return ce.default}}),Object.defineProperty(e,"Modal",{enumerable:!0,get:function(){return z.default}}),Object.defineProperty(e,"NativeEventEmitter",{enumerable:!0,get:function(){return x.default}}),Object.defineProperty(e,"NativeModules",{enumerable:!0,get:function(){return c.default}}),Object.defineProperty(e,"PanResponder",{enumerable:!0,get:function(){return C.default}}),Object.defineProperty(e,"Picker",{enumerable:!0,get:function(){return U.default}}),Object.defineProperty(e,"PixelRatio",{enumerable:!0,get:function(){return L.default}}),Object.defineProperty(e,"Platform",{enumerable:!0,get:function(){return T.default}}),Object.defineProperty(e,"Pressable",{enumerable:!0,get:function(){return Y.default}}),Object.defineProperty(e,"ProgressBar",{enumerable:!0,get:function(){return q.default}}),Object.defineProperty(e,"RefreshControl",{enumerable:!0,get:function(){return G.default}}),Object.defineProperty(e,"SafeAreaView",{enumerable:!0,get:function(){return J.default}}),Object.defineProperty(e,"ScrollView",{enumerable:!0,get:function(){return Q.default}}),Object.defineProperty(e,"SectionList",{enumerable:!0,get:function(){return X.default}}),Object.defineProperty(e,"Share",{enumerable:!0,get:function(){return E.default}}),Object.defineProperty(e,"StatusBar",{enumerable:!0,get:function(){return Z.default}}),Object.defineProperty(e,"StyleSheet",{enumerable:!0,get:function(){return M.default}}),Object.defineProperty(e,"Switch",{enumerable:!0,get:function(){return $.default}}),Object.defineProperty(e,"Text",{enumerable:!0,get:function(){return ee.default}}),Object.defineProperty(e,"TextInput",{enumerable:!0,get:function(){return te.default}}),Object.defineProperty(e,"Touchable",{enumerable:!0,get:function(){return ne.default}}),Object.defineProperty(e,"TouchableHighlight",{enumerable:!0,get:function(){return re.default}}),Object.defineProperty(e,"TouchableNativeFeedback",{enumerable:!0,get:function(){return ue.default}}),Object.defineProperty(e,"TouchableOpacity",{enumerable:!0,get:function(){return fe.default}}),Object.defineProperty(e,"TouchableWithoutFeedback",{enumerable:!0,get:function(){return ae.default}}),Object.defineProperty(e,"UIManager",{enumerable:!0,get:function(){return V.default}}),Object.defineProperty(e,"Vibration",{enumerable:!0,get:function(){return N.default}}),Object.defineProperty(e,"View",{enumerable:!0,get:function(){return ie.default}}),Object.defineProperty(e,"VirtualizedList",{enumerable:!0,get:function(){return oe.default}}),Object.defineProperty(e,"YellowBox",{enumerable:!0,get:function(){return le.default}}),Object.defineProperty(e,"findNodeHandle",{enumerable:!0,get:function(){return u.default}}),Object.defineProperty(e,"processColor",{enumerable:!0,get:function(){return f.default}}),Object.defineProperty(e,"render",{enumerable:!0,get:function(){return o.default}}),Object.defineProperty(e,"unmountComponentAtNode",{enumerable:!0,get:function(){return l.default}}),Object.defineProperty(e,"unstable_createElement",{enumerable:!0,get:function(){return n.default}}),Object.defineProperty(e,"useColorScheme",{enumerable:!0,get:function(){return be.default}}),Object.defineProperty(e,"useLocaleContext",{enumerable:!0,get:function(){return ge.default}}),Object.defineProperty(e,"useWindowDimensions",{enumerable:!0,get:function(){return me.default}});var n=t(r(d[1])),u=t(r(d[2])),f=t(r(d[3])),o=t(r(d[4])),l=t(r(d[5])),c=t(r(d[6])),b=t(r(d[7])),p=t(r(d[8])),y=t(r(d[9])),P=t(r(d[10])),O=t(r(d[11])),j=t(r(d[12])),s=t(r(d[13])),h=t(r(d[14])),v=t(r(d[15])),A=t(r(d[16])),S=t(r(d[17])),B=t(r(d[18])),I=t(r(d[19])),k=t(r(d[20])),w=t(r(d[21])),x=t(r(d[22])),C=t(r(d[23])),L=t(r(d[24])),T=t(r(d[25])),E=t(r(d[26])),M=t(r(d[27])),V=t(r(d[28])),N=t(r(d[29])),_=t(r(d[30])),R=t(r(d[31])),D=t(r(d[32])),F=t(r(d[33])),H=t(r(d[34])),K=t(r(d[35])),W=t(r(d[36])),z=t(r(d[37])),U=t(r(d[38])),Y=t(r(d[39])),q=t(r(d[40])),G=t(r(d[41])),J=t(r(d[42])),Q=t(r(d[43])),X=t(r(d[44])),Z=t(r(d[45])),$=t(r(d[46])),ee=t(r(d[47])),te=t(r(d[48])),ne=t(r(d[49])),re=t(r(d[50])),ue=t(r(d[51])),fe=t(r(d[52])),ae=t(r(d[53])),ie=t(r(d[54])),oe=t(r(d[55])),le=t(r(d[56])),ce=t(r(d[57])),de=t(r(d[58])),be=t(r(d[59])),ge=t(r(d[60])),me=t(r(d[61]))},550,[1,132,283,37,23,13,90,551,552,266,553,6,554,413,555,157,346,360,384,285,556,558,107,559,322,85,562,29,91,563,564,565,566,269,319,567,568,569,574,363,576,276,577,277,325,578,579,160,549,581,456,585,535,587,131,588,589,590,591,592,593,156]);
-__d(function(g,r,i,a,m,e,d){var n=r(d[0]);function t(){return new Promise((n,t)=>{n(!0)})}Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var o=n(r(d[1])).default&&'function'==typeof window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;var u={},c={isScreenReaderEnabled:t,isReduceMotionEnabled:function(){return new Promise((n,t)=>{n(!o||o.matches)})},fetch:t,addEventListener:function(n,t){if('reduceMotionChanged'===n){if(!o)return;var s=n=>{t(n.matches)};v=s,null!=o&&(null!=o.addEventListener?o.addEventListener('change',v):o.addListener(v)),u[t]=s}var v;return{remove:()=>c.removeEventListener(n,t)}},setAccessibilityFocus:function(n){},announceForAccessibility:function(n){},removeEventListener:function(n,t){if('reduceMotionChanged'===n){var c=u[t];if(!c||!o)return;s=c,null!=o&&(null!=o.removeEventListener?o.removeEventListener('change',s):o.removeListener(s))}var s}};e.default=c},551,[1,26]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;e.default=class{static alert(){}}},552,[]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var l=t(r(d[1])).default&&null!=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null,n=new WeakMap,o={getColorScheme:()=>l&&l.matches?'dark':'light',addChangeListener(t){var o=n.get(t);return o||(o=l=>{var n=l.matches;t({colorScheme:n?'dark':'light'})},n.set(t,o)),l&&l.addListener(o),{remove:function(){var o=n.get(t);l&&o&&l.removeListener(o),n.delete(t)}}}};e.default=o},553,[1,26]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var n=t(r(d[1])),u=t(r(d[2])),c=t(r(d[3])),s=c.default&&!document.hasOwnProperty('hidden')&&document.hasOwnProperty('webkitHidden'),l=['change','memoryWarning'],o=s?'webkitvisibilitychange':'visibilitychange',b=s?'webkitVisibilityState':'visibilityState',v='background',f='active',h=null;class y{static get currentState(){if(!y.isAvailable)return f;switch(document[b]){case'hidden':case'prerender':case'unloaded':return v;default:return f}}static addEventListener(t,c){if(y.isAvailable&&((0,n.default)(-1!==l.indexOf(t),'Trying to subscribe to unknown event: "%s"',t),'change'===t))return h||(h=new u.default,document.addEventListener(o,()=>{h&&h.emit('change',y.currentState)},!1)),h.addListener(t,c)}}e.default=y,y.isAvailable=c.default&&!!document[b]},554,[1,12,110,26]);
-__d(function(g,r,i,a,m,_e,d){var e;Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;_e.default=class{static isAvailable(){return void 0===e&&(e='function'==typeof document.queryCommandSupported&&document.queryCommandSupported('copy')),e}static getString(){return Promise.resolve('')}static setString(e){var t=!1,o=document.body;if(o){var n=document.createElement('span');n.textContent=e,n.style.opacity='0',n.style.position='absolute',n.style.whiteSpace='pre-wrap',n.style.userSelect='auto',o.appendChild(n);var c=window.getSelection();c.removeAllRanges();var l=document.createRange();l.selectNodeContents(n),c.addRange(l);try{document.execCommand('copy'),t=!0}catch(e){}c.removeAllRanges(),o.removeChild(n)}return t}}},555,[]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var u=t(r(d[1]));e.default=u.default},556,[1,557]);
-__d(function(g,r,i,a,m,e,d){'use strict';var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var n=t(r(d[1])),s=t(r(d[2]));function o(t,o){n.default.isTesting||s.default.configureNextLayoutAnimation(t,null!=o?o:function(){},function(){})}function p(t,n,s){return{duration:t,create:{type:n,property:s},update:{type:n},delete:{type:n,property:s}}}var u={easeInEaseOut:p(300,'easeInEaseOut','opacity'),linear:p(500,'linear','opacity'),spring:{duration:700,create:{type:'linear',property:'opacity'},update:{type:'spring',springDamping:.4},delete:{type:'linear',property:'opacity'}}},l={configureNext:o,create:p,Types:Object.freeze({spring:'spring',linear:'linear',easeInEaseOut:'easeInEaseOut',easeIn:'easeIn',easeOut:'easeOut',keyboard:'keyboard'}),Properties:Object.freeze({opacity:'opacity',scaleX:'scaleX',scaleY:'scaleY',scaleXY:'scaleXY'}),checkConfig(){console.error('LayoutAnimation.checkConfig(...) has been disabled.')},Presets:u,easeInEaseOut:o.bind(null,u.easeInEaseOut),linear:o.bind(null,u.linear),spring:o.bind(null,u.spring)};e.default=l},557,[1,85,91]);
-__d(function(g,r,i,a,m,_e,d){var e=r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t=e(r(d[1])),n=e(r(d[2])),l=n.default?window.location.href:'';var o=(e,t)=>{if(n.default){var l=new URL(e,window.location).toString();0===l.indexOf('tel:')?window.location=l:window.open(l,t,'noopener')}};_e.default=new class{constructor(){this._eventCallbacks={}}_dispatchEvent(e){for(var t=arguments.length,n=new Array(t>1?t-1:0),l=1;l<t;l++)n[l-1]=arguments[l];var o=this._eventCallbacks[e];null!=o&&Array.isArray(o)&&o.map(e=>{e(...n)})}addEventListener(e,t){var n=this;return n._eventCallbacks[e]||(n._eventCallbacks[e]=[t]),n._eventCallbacks[e].push(t),{remove(){var l=n._eventCallbacks[e].filter(e=>e.toString()!==t.toString());n._eventCallbacks[e]=l}}}removeEventListener(e,t){console.error("Linking.removeEventListener('"+e+"', ...): Method has been deprecated. Please instead use `remove()` on the subscription returned by `Linking.addEventListener`.");var n=this._eventCallbacks[e].filter(e=>e.toString()!==t.toString());this._eventCallbacks[e]=n}canOpenURL(){return Promise.resolve(!0)}getInitialURL(){return Promise.resolve(l)}openURL(e,t){1===arguments.length&&(t='_blank');try{return o(e,t),this._dispatchEvent('onOpen',e),Promise.resolve()}catch(e){return Promise.reject(e)}}_validateURL(e){(0,t.default)('string'==typeof e,'Invalid URL: should be a string. Was: '+e),(0,t.default)(e,'Invalid URL: cannot be empty')}}},558,[1,12,26]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var u=t(r(d[1]));e.default=u.default},559,[1,560]);
-__d(function(g,r,i,a,m,e,d){'use strict';var o=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var n=o(r(d[1])),t=o(r(d[2])),u=t.default.currentCentroidXOfTouchesChangedAfter,s=t.default.currentCentroidYOfTouchesChangedAfter,c=t.default.previousCentroidXOfTouchesChangedAfter,l=t.default.previousCentroidYOfTouchesChangedAfter,p=t.default.currentCentroidX,v=t.default.currentCentroidY,h={_initializeGestureState(o){o.moveX=0,o.moveY=0,o.x0=0,o.y0=0,o.dx=0,o.dy=0,o.vx=0,o.vy=0,o.numberActiveTouches=0,o._accountsForMovesUpTo=0},_updateGestureStateOnMove(o,n){o.numberActiveTouches=n.numberActiveTouches,o.moveX=u(n,o._accountsForMovesUpTo),o.moveY=s(n,o._accountsForMovesUpTo);var t=o._accountsForMovesUpTo,p=c(n,t),v=u(n,t),h=l(n,t),S=s(n,t),R=o.dx+(v-p),T=o.dy+(S-h),C=n.mostRecentTimeStamp-o._accountsForMovesUpTo;o.vx=(R-o.dx)/C,o.vy=(T-o.dy)/C,o.dx=R,o.dy=T,o._accountsForMovesUpTo=n.mostRecentTimeStamp},create(o){var t={handle:null,shouldCancelClick:!1,timeout:null},u={stateID:Math.random(),moveX:0,moveY:0,x0:0,y0:0,dx:0,dy:0,vx:0,vy:0,numberActiveTouches:0,_accountsForMovesUpTo:0};return{panHandlers:{onStartShouldSetResponder:n=>null!=o.onStartShouldSetPanResponder&&o.onStartShouldSetPanResponder(n,u),onMoveShouldSetResponder:n=>null!=o.onMoveShouldSetPanResponder&&o.onMoveShouldSetPanResponder(n,u),onStartShouldSetResponderCapture:n=>(1===n.nativeEvent.touches.length&&h._initializeGestureState(u),u.numberActiveTouches=n.touchHistory.numberActiveTouches,null!=o.onStartShouldSetPanResponderCapture&&o.onStartShouldSetPanResponderCapture(n,u)),onMoveShouldSetResponderCapture(n){var t=n.touchHistory;return u._accountsForMovesUpTo!==t.mostRecentTimeStamp&&(h._updateGestureStateOnMove(u,t),!!o.onMoveShouldSetPanResponderCapture&&o.onMoveShouldSetPanResponderCapture(n,u))},onResponderGrant:s=>(t.handle||(t.handle=n.default.createInteractionHandle()),t.timeout&&R(t),t.shouldCancelClick=!0,u.x0=p(s.touchHistory),u.y0=v(s.touchHistory),u.dx=0,u.dy=0,o.onPanResponderGrant&&o.onPanResponderGrant(s,u),null==o.onShouldBlockNativeResponder||o.onShouldBlockNativeResponder(s,u)),onResponderReject(n){S(t,o.onPanResponderReject,n,u)},onResponderRelease(n){S(t,o.onPanResponderRelease,n,u),T(t),h._initializeGestureState(u)},onResponderStart(n){var t=n.touchHistory;u.numberActiveTouches=t.numberActiveTouches,o.onPanResponderStart&&o.onPanResponderStart(n,u)},onResponderMove(n){var t=n.touchHistory;u._accountsForMovesUpTo!==t.mostRecentTimeStamp&&(h._updateGestureStateOnMove(u,t),o.onPanResponderMove&&o.onPanResponderMove(n,u))},onResponderEnd(n){var s=n.touchHistory;u.numberActiveTouches=s.numberActiveTouches,S(t,o.onPanResponderEnd,n,u)},onResponderTerminate(n){S(t,o.onPanResponderTerminate,n,u),T(t),h._initializeGestureState(u)},onResponderTerminationRequest:n=>null==o.onPanResponderTerminationRequest||o.onPanResponderTerminationRequest(n,u),onClickCapture:o=>{!0===t.shouldCancelClick&&(o.stopPropagation(),o.preventDefault())}},getInteractionHandle:()=>t.handle}}};function S(o,t,u,s){o.handle&&(n.default.clearInteractionHandle(o.handle),o.handle=null),t&&t(u,s)}function R(o){clearTimeout(o.timeout)}function T(o){o.timeout=setTimeout(()=>{o.shouldCancelClick=!1},250)}e.default=h},560,[1,285,561]);
-__d(function(g,r,_i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var n={centroidDimension:function(t,i,o,u){var c=t.touchBank,f=0,s=0,v=1===t.numberActiveTouches?t.touchBank[t.indexOfSingleActiveTouch]:null;if(null!==v)v.touchActive&&v.currentTimeStamp>i&&(f+=u&&o?v.currentPageX:u&&!o?v.currentPageY:!u&&o?v.previousPageX:v.previousPageY,s=1);else for(var h=0;h<c.length;h++){var l=c[h];if(null!=l&&l.touchActive&&l.currentTimeStamp>=i){f+=u&&o?l.currentPageX:u&&!o?l.currentPageY:!u&&o?l.previousPageX:l.previousPageY,s++}}return s>0?f/s:n.noCentroid},currentCentroidXOfTouchesChangedAfter:function(t,i){return n.centroidDimension(t,i,!0,!0)},currentCentroidYOfTouchesChangedAfter:function(t,i){return n.centroidDimension(t,i,!1,!0)},previousCentroidXOfTouchesChangedAfter:function(t,i){return n.centroidDimension(t,i,!0,!1)},previousCentroidYOfTouchesChangedAfter:function(t,i){return n.centroidDimension(t,i,!1,!1)},currentCentroidX:function(t){return n.centroidDimension(t,0,!0,!0)},currentCentroidY:function(t){return n.centroidDimension(t,0,!1,!0)},noCentroid:-1};e.default=n},561,[]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var s=t(r(d[1]));e.default=class{static share(t,o){return void 0===o&&(o={}),(0,s.default)('object'==typeof t&&null!==t,'Content to share must be a valid object'),(0,s.default)('string'==typeof t.url||'string'==typeof t.message,'At least one of URL and message is required'),(0,s.default)('object'==typeof o&&null!==o,'Options must be a valid object'),(0,s.default)(!t.title||'string'==typeof t.title,'Invalid title: title should be a string.'),void 0!==window.navigator.share?window.navigator.share({title:t.title,text:t.message,url:t.url}):Promise.reject(new Error('Share is not supported in this browser'))}static get sharedAction(){return'sharedAction'}static get dismissedAction(){return'dismissedAction'}}},562,[1,12]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var t=t=>{'vibrate'in window.navigator&&window.navigator.vibrate(t)},n={cancel(){t(0)},vibrate(n){void 0===n&&(n=400),t(n)}};e.default=n},563,[]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,a=e(_r(d[1])),n=e(_r(d[2])),r=(function(e,a){if(!a&&e&&e.__esModule)return e;var n,r,o=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((n=o&&Object.getOwnPropertyDescriptor(e,r))&&(n.get||n.set)?o(l,r,n):l[r]=e[r]);return l})(_r(d[3])),o=e(_r(d[4])),l=e(_r(d[5]));var s=["animating","color","hidesWhenStopped","size","style"],f=e=>r.createElement("circle",{cx:"16",cy:"16",fill:"none",r:"14",strokeWidth:"4",style:e}),u=r.forwardRef((e,t)=>{var o=e.animating,u=void 0===o||o,p=e.color,y=void 0===p?'#1976D2':p,v=e.hidesWhenStopped,_=void 0===v||v,w=e.size,b=void 0===w?'small':w,k=e.style,P=(0,n.default)(e,s),W=r.createElement("svg",{height:"100%",viewBox:"0 0 32 32",width:"100%"},f({stroke:y,opacity:.2}),f({stroke:y,strokeDasharray:80,strokeDashoffset:60}));return r.createElement(l.default,(0,a.default)({},P,{"aria-valuemax":1,"aria-valuemin":0,ref:t,role:"progressbar",style:[c.container,k]}),r.createElement(l.default,{children:W,style:['number'==typeof b?{height:b,width:b}:h[b],c.animation,!u&&c.animationPause,!u&&_&&c.hidesWhenStopped]}))});u.displayName='ActivityIndicator';var c=o.default.create({container:{alignItems:'center',justifyContent:'center'},hidesWhenStopped:{visibility:'hidden'},animation:{animationDuration:'0.75s',animationKeyframes:[{'0%':{transform:'rotate(0deg)'},'100%':{transform:'rotate(360deg)'}}],animationTimingFunction:'linear',animationIterationCount:'infinite'},animationPause:{animationPlayState:'paused'}}),h=o.default.create({small:{width:20,height:20},large:{width:36,height:36}});_e.default=u},564,[1,21,30,16,29,131]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var a,o,l=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,n)}for(o in e)"default"!==o&&{}.hasOwnProperty.call(e,o)&&((a=l&&Object.getOwnPropertyDescriptor(e,o))&&(a.get||a.set)?l(n,o,a):n[o]=e[o]);return n})(_r(d[1])),a=e(_r(d[2])),o=e(_r(d[3])),l=e(_r(d[4]));var n=r.forwardRef((e,t)=>{var a=e.accessibilityLabel,n=e.color,u=e.disabled,f=e.onPress,c=e.testID,b=e.title;return r.createElement(o.default,{accessibilityLabel:a,accessibilityRole:"button",disabled:u,focusable:!u,onPress:f,ref:t,style:[s.button,n&&{backgroundColor:n},u&&s.buttonDisabled],testID:c},r.createElement(l.default,{style:[s.text,u&&s.textDisabled]},b))});n.displayName='Button';var s=a.default.create({button:{backgroundColor:'#2196F3',borderRadius:2},text:{color:'#fff',fontWeight:'500',padding:8,textAlign:'center',textTransform:'uppercase'},buttonDisabled:{backgroundColor:'#dfdfdf'},textDisabled:{color:'#a1a1a1'}});_e.default=n},565,[1,16,29,535,160]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var r,o=e(_r(d[1])),a=e(_r(d[2])),t=e(_r(d[3])),l=(function(e,o){if(!o&&e&&e.__esModule)return e;var a,t,l=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(r||"function"!=typeof WeakMap||(r=new WeakMap),r){if(r.has(e))return r.get(e);r.set(e,n)}for(t in e)"default"!==t&&{}.hasOwnProperty.call(e,t)&&((a=l&&Object.getOwnPropertyDescriptor(e,t))&&(a.get||a.set)?l(n,t,a):n[t]=e[t]);return n})(_r(d[4])),n=e(_r(d[5])),c=e(_r(d[6])),u=e(_r(d[7]));var C=["aria-readonly","color","disabled","onChange","onValueChange","readOnly","style","value"],M=l.forwardRef((e,r)=>{var o=e['aria-readonly'],c=e.color,M=e.disabled,y=e.onChange,I=e.onValueChange,s=e.readOnly,f=e.style,v=e.value,h=(0,t.default)(e,C);var k=l.createElement(u.default,{style:[b.fakeControl,v&&b.fakeControlChecked,v&&c&&{backgroundColor:c,borderColor:c},M&&b.fakeControlDisabled,v&&M&&b.fakeControlCheckedAndDisabled]}),z=(0,n.default)('input',{checked:v,disabled:M,onChange:function(e){var r=e.nativeEvent.target.checked;e.nativeEvent.value=r,y&&y(e),I&&I(r)},readOnly:!0===s||!0===o||!0===h.accessibilityReadOnly,ref:r,style:[b.nativeControl,b.cursorInherit],type:'checkbox'});return l.createElement(u.default,(0,a.default)({},h,{"aria-disabled":M,"aria-readonly":o,style:[b.root,f,M&&b.cursorDefault]}),k,z)});M.displayName='CheckBox';var b=c.default.create({root:{cursor:'pointer',height:16,userSelect:'none',width:16},cursorDefault:{cursor:'default'},cursorInherit:{cursor:'inherit'},fakeControl:{alignItems:'center',backgroundColor:'#fff',borderColor:'#657786',borderRadius:2,borderStyle:'solid',borderWidth:2,height:'100%',justifyContent:'center',width:'100%'},fakeControlChecked:{backgroundColor:'#009688',backgroundImage:'url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjxzdmcKICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICB4bWxuczpjYz0iaHR0cDovL2NyZWF0aXZlY29tbW9ucy5vcmcvbnMjIgogICB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiCiAgIHhtbG5zOnN2Zz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgdmVyc2lvbj0iMS4xIgogICB2aWV3Qm94PSIwIDAgMSAxIgogICBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWluWU1pbiBtZWV0Ij4KICA8cGF0aAogICAgIGQ9Ik0gMC4wNDAzODA1OSwwLjYyNjc3NjcgMC4xNDY0NDY2MSwwLjUyMDcxMDY4IDAuNDI5Mjg5MzIsMC44MDM1NTMzOSAwLjMyMzIyMzMsMC45MDk2MTk0MSB6IE0gMC4yMTcxNTcyOSwwLjgwMzU1MzM5IDAuODUzNTUzMzksMC4xNjcxNTcyOSAwLjk1OTYxOTQxLDAuMjczMjIzMyAwLjMyMzIyMzMsMC45MDk2MTk0MSB6IgogICAgIGlkPSJyZWN0Mzc4MCIKICAgICBzdHlsZT0iZmlsbDojZmZmZmZmO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgo8L3N2Zz4K")',backgroundRepeat:'no-repeat',borderColor:'#009688'},fakeControlDisabled:{borderColor:'#CCD6DD'},fakeControlCheckedAndDisabled:{backgroundColor:'#AAB8C2',borderColor:'#AAB8C2'},nativeControl:(0,o.default)((0,o.default)({},c.default.absoluteFillObject),{},{height:'100%',margin:0,appearance:'none',padding:0,width:'100%'})});_e.default=M},566,[1,7,21,30,16,132,29,131]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,a=e(_r(d[1])),r=e(_r(d[2])),l=(function(e,a){if(!a&&e&&e.__esModule)return e;var r,l,f=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,n)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((r=f&&Object.getOwnPropertyDescriptor(e,l))&&(r.get||r.set)?f(n,l,r):n[l]=e[l]);return n})(_r(d[3])),f=l,n=e(_r(d[4])),u=e(_r(d[5])),o=e(_r(d[6]));var c=["children","style","imageStyle","imageRef"],s={},y=(0,l.forwardRef)((e,t)=>{var l=e.children,y=e.style,h=void 0===y?s:y,p=e.imageStyle,_=e.imageRef,v=(0,r.default)(e,c),w=u.default.flatten(h),O=w.height,b=w.width;return f.createElement(o.default,{ref:t,style:h},f.createElement(n.default,(0,a.default)({},v,{ref:_,style:[{width:b,height:O,zIndex:-1},u.default.absoluteFill,p]})),l)});y.displayName='ImageBackground';_e.default=y},567,[1,21,30,16,319,29,131]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,r=e(_r(d[1])),a=e(_r(d[2])),n=(function(e,r){if(!r&&e&&e.__esModule)return e;var a,n,o=Object.defineProperty,f={__proto__:null,default:e};if(Object(e)!==e)return f;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,f)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((a=o&&Object.getOwnPropertyDescriptor(e,n))&&(a.get||a.set)?o(f,n,a):f[n]=e[n]);return f})(_r(d[3])),o=e(_r(d[4]));var f=["behavior","contentContainerStyle","keyboardVerticalOffset"];class u extends n.Component{constructor(){super(...arguments),this.frame=null,this.onLayout=e=>{this.frame=e.nativeEvent.layout}}relativeKeyboardHeight(e){var t=this.frame;if(!t||!e)return 0;var r=e.screenY-(this.props.keyboardVerticalOffset||0);return Math.max(t.y+t.height-r,0)}onKeyboardChange(e){}render(){var e=this.props,t=(e.behavior,e.contentContainerStyle,e.keyboardVerticalOffset,(0,a.default)(e,f));return n.createElement(o.default,(0,r.default)({onLayout:this.onLayout},t))}}_e.default=u},568,[1,21,30,16,131]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,n=e(_r(d[1])),a=e(_r(d[2])),r=(function(e,n){if(!n&&e&&e.__esModule)return e;var a,r,o=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((a=o&&Object.getOwnPropertyDescriptor(e,r))&&(a.get||a.set)?o(l,r,a):l[r]=e[r]);return l})(_r(d[3])),o=e(_r(d[4])),l=e(_r(d[5])),s=e(_r(d[6])),u=e(_r(d[7]));var f=["animationType","children","onDismiss","onRequestClose","onShow","transparent","visible"],c=0,p=[],v={};function h(){if(0!==p.length){var e=p[p.length-1];p.forEach(t=>{t in v&&v[t](t===e)})}}function _(e){e in v&&(v[e](!1),delete v[e]);var t=p.indexOf(e);-1!==t&&(p.splice(t,1),h())}function b(e,t){_(e),p.push(e),v[e]=t,h()}var y=r.forwardRef((e,t)=>{var p=e.animationType,v=e.children,h=e.onDismiss,y=e.onRequestClose,w=e.onShow,O=e.transparent,E=e.visible,C=void 0===E||E,M=(0,a.default)(e,f),j=r.useMemo(()=>c++,[]),k=r.useState(!1),D=k[0],P=k[1],R=r.useCallback(()=>{_(j),h&&h()},[j,h]),S=r.useCallback(()=>{b(j,P),w&&w()},[j,w]);return r.useEffect(()=>()=>_(j),[j]),r.createElement(o.default,null,r.createElement(l.default,{animationType:p,onDismiss:R,onShow:S,visible:C},r.createElement(u.default,{active:D},r.createElement(s.default,(0,n.default)({},M,{active:D,onRequestClose:y,ref:t,transparent:O}),v))))});_e.default=y},569,[1,21,30,16,570,571,572,573]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var n,u,o=Object.defineProperty,c={__proto__:null,default:e};if(Object(e)!==e)return c;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,c)}for(u in e)"default"!==u&&{}.hasOwnProperty.call(e,u)&&((n=o&&Object.getOwnPropertyDescriptor(e,u))&&(n.get||n.set)?o(c,u,n):c[u]=e[u]);return c})(_r(d[1])),n=e(_r(d[2])),u=e(_r(d[3]));_e.default=function(e){var t=e.children,o=r.useRef(null);if(u.default&&!o.current){var c=document.createElement('div');c&&document.body&&(document.body.appendChild(c),o.current=c)}return r.useEffect(()=>{if(u.default)return()=>{document.body&&o.current&&(document.body.removeChild(o.current),o.current=null)}},[]),o.current&&u.default?n.default.createPortal(t,o.current):null}},570,[1,16,14,26]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,n=(function(e,n){if(!n&&e&&e.__esModule)return e;var a,r,o=Object.defineProperty,s={__proto__:null,default:e};if(Object(e)!==e)return s;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,s)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((a=o&&Object.getOwnPropertyDescriptor(e,r))&&(a.get||a.set)?o(s,r,a):s[r]=e[r]);return s})(_r(d[1])),a=e(_r(d[2])),r=e(_r(d[3]));function o(e,t){return'slide'===e?t?u:f:'fade'===e?t?c:l:t?s.container:s.hidden}var s=a.default.create({container:{position:'fixed',top:0,right:0,bottom:0,left:0,zIndex:9999},animatedIn:{animationDuration:"300ms",animationTimingFunction:'ease-in'},animatedOut:{pointerEvents:'none',animationDuration:"300ms",animationTimingFunction:'ease-out'},fadeIn:{opacity:1,animationKeyframes:{'0%':{opacity:0},'100%':{opacity:1}}},fadeOut:{opacity:0,animationKeyframes:{'0%':{opacity:1},'100%':{opacity:0}}},slideIn:{transform:'translateY(0%)',animationKeyframes:{'0%':{transform:'translateY(100%)'},'100%':{transform:'translateY(0%)'}}},slideOut:{transform:'translateY(100%)',animationKeyframes:{'0%':{transform:'translateY(0%)'},'100%':{transform:'translateY(100%)'}}},hidden:{opacity:0}}),u=[s.container,s.animatedIn,s.slideIn],f=[s.container,s.animatedOut,s.slideOut],c=[s.container,s.animatedIn,s.fadeIn],l=[s.container,s.animatedOut,s.fadeOut];_e.default=function(e){var t=e.animationType,a=e.children,u=e.onDismiss,f=e.onShow,c=e.visible,l=n.useState(!1),p=l[0],y=l[1],O=n.useRef(!1),v=n.useRef(!1),_=t&&'none'!==t,h=n.useCallback(e=>{e&&e.currentTarget!==e.target||(c?f&&f():y(!1))},[f,c]);return n.useEffect(()=>{v.current&&!p&&u&&u(),v.current=p},[p,u]),n.useEffect(()=>{c&&y(!0),c===O.current||_||h(),O.current=c},[_,c,h]),p||c?(0,r.default)('div',{style:p?o(t,c):s.hidden,onAnimationEnd:h,children:a}):null}},571,[1,16,29,132]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,r=e(_r(d[1])),a=e(_r(d[2])),n=(function(e,r){if(!r&&e&&e.__esModule)return e;var a,n,o=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((a=o&&Object.getOwnPropertyDescriptor(e,n))&&(a.get||a.set)?o(l,n,a):l[n]=e[n]);return l})(_r(d[3])),o=e(_r(d[4])),l=e(_r(d[5])),u=e(_r(d[6]));var f=["active","children","onRequestClose","transparent"],s=n.forwardRef((e,t)=>{var l=e.active,s=e.children,p=e.onRequestClose,v=e.transparent,y=(0,a.default)(e,f);n.useEffect(()=>{if(u.default){var e=e=>{l&&'Escape'===e.key&&(e.stopPropagation(),p&&p())};return document.addEventListener('keyup',e,!1),()=>document.removeEventListener('keyup',e,!1)}},[l,p]);var _=n.useMemo(()=>[c.modal,v?c.modalTransparent:c.modalOpaque],[v]);return n.createElement(o.default,(0,r.default)({},y,{"aria-modal":!0,ref:t,role:l?'dialog':null,style:_}),n.createElement(o.default,{style:c.container},s))}),c=l.default.create({modal:{position:'fixed',top:0,right:0,bottom:0,left:0},modalTransparent:{backgroundColor:'transparent'},modalOpaque:{backgroundColor:'white'},container:{top:0,flex:1}});_e.default=s},572,[1,21,30,16,131,29,26]);
-__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var n,u,c=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,a)}for(u in e)"default"!==u&&{}.hasOwnProperty.call(e,u)&&((n=c&&Object.getOwnPropertyDescriptor(e,u))&&(n.get||n.set)?c(a,u,n):a[u]=e[u]);return a})(_r(d[1])),n=e(_r(d[2])),u=e(_r(d[3])),c=e(_r(d[4])),a=e(_r(d[5])),o=e(_r(d[6]));var l=()=>(0,u.default)('div',{role:'none',tabIndex:0,style:v.focusBracket});function f(e){if(!o.default)return!1;try{e.focus()}catch(e){}return document.activeElement===e}function s(e){for(var t=0;t<e.childNodes.length;t++){var r=e.childNodes[t];if(f(r)||s(r))return!0}return!1}function i(e){for(var t=e.childNodes.length-1;t>=0;t--){var r=e.childNodes[t];if(f(r)||i(r))return!0}return!1}_e.default=e=>{var t=e.active,u=e.children,c=r.useRef(),f=r.useRef({trapFocusInProgress:!1,lastFocusedElement:null});return r.useEffect(()=>{if(o.default){var e=()=>{if(null!=c.current&&!f.current.trapFocusInProgress&&t){try{if(f.current.trapFocusInProgress=!0,document.activeElement instanceof Node&&!c.current.contains(document.activeElement)){var e=s(c.current);f.current.lastFocusedElement===document.activeElement&&(e=i(c.current)),!e&&null!=c.current&&document.activeElement&&a.default.focus(c.current)}}finally{f.current.trapFocusInProgress=!1}f.current.lastFocusedElement=document.activeElement}};return e(),document.addEventListener('focus',e,!0),()=>document.removeEventListener('focus',e,!0)}},[t]),r.useEffect(function(){if(o.default){var e=document.activeElement;return function(){e&&document.contains(e)&&a.default.focus(e)}}},[]),r.createElement(r.Fragment,null,r.createElement(l,null),r.createElement(n.default,{ref:c},u),r.createElement(l,null))};var v=c.default.create({focusBracket:{outlineStyle:'none'}})},573,[1,16,131,132,29,91,26]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,a=e(_r(d[1])),l=e(_r(d[2])),r=(function(e,a){if(!a&&e&&e.__esModule)return e;var l,r,n=Object.defineProperty,u={__proto__:null,default:e};if(Object(e)!==e)return u;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,u)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((l=n&&Object.getOwnPropertyDescriptor(e,r))&&(l.get||l.set)?n(u,r,l):u[r]=e[r]);return u})(_r(d[3])),n=e(_r(d[4])),u=e(_r(d[5])),f=e(_r(d[6])),o=e(_r(d[7])),s=e(_r(d[8]));var c=["children","enabled","onValueChange","selectedValue","style","testID","itemStyle","mode","prompt"],p=r.forwardRef((e,t)=>{var o=e.children,s=e.enabled,p=e.onValueChange,y=e.selectedValue,_=e.style,h=e.testID,b=(e.itemStyle,e.mode,e.prompt,(0,l.default)(e,c)),O=r.useRef(null);var I=(0,a.default)({children:o,disabled:!1===s||void 0,onChange:function(e){var t=e.target,a=t.selectedIndex,l=t.value;p&&p(l,a)},style:[v.initial,_],testID:h,value:y},b),j=(0,f.default)(I),w=(0,u.default)(O,j,t);return I.ref=w,(0,n.default)('select',I)});p.Item=o.default;var v=s.default.create({initial:{fontFamily:'System',fontSize:'inherit',margin:0}});_e.default=p},574,[1,7,30,16,132,144,146,575,29]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(t){var o=t.color,u=t.label,n=t.testID,c=t.value,v={color:o};return(0,l.default)('option',{children:u,style:v,testID:n,value:c})};var l=t(r(d[1]))},575,[1,132]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var r,t=e(_r(d[1])),a=e(_r(d[2])),n=(function(e,t){if(!t&&e&&e.__esModule)return e;var a,n,o=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(r||"function"!=typeof WeakMap||(r=new WeakMap),r){if(r.has(e))return r.get(e);r.set(e,l)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((a=o&&Object.getOwnPropertyDescriptor(e,n))&&(a.get||a.set)?o(l,n,a):l[n]=e[n]);return l})(_r(d[3])),o=e(_r(d[4])),l=e(_r(d[5]));var s=["color","indeterminate","progress","trackColor","style"],u=n.forwardRef((e,r)=>{var o=e.color,u=void 0===o?'#1976D2':o,c=e.indeterminate,p=void 0!==c&&c,v=e.progress,y=void 0===v?0:v,_=e.trackColor,h=void 0===_?'transparent':_,k=e.style,b=(0,a.default)(e,s),w=100*y,C=p?'25%':w+"%";return n.createElement(l.default,(0,t.default)({},b,{"aria-valuemax":100,"aria-valuemin":0,"aria-valuenow":p?null:w,ref:r,role:"progressbar",style:[f.track,k,{backgroundColor:h}]}),n.createElement(l.default,{style:[{backgroundColor:u,width:C},f.progress,p&&f.animation]}))});u.displayName='ProgressBar';var f=o.default.create({track:{forcedColorAdjust:'none',height:5,overflow:'hidden',userSelect:'none',zIndex:0},progress:{forcedColorAdjust:'none',height:'100%',zIndex:-1},animation:{animationDuration:'1s',animationKeyframes:[{'0%':{transform:'translateX(-100%)'},'100%':{transform:'translateX(400%)'}}],animationTimingFunction:'linear',animationIterationCount:'infinite'}});_e.default=u},576,[1,21,30,16,29,131]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,a=e(_r(d[1])),r=e(_r(d[2])),n=(function(e,a){if(!a&&e&&e.__esModule)return e;var r,n,o=Object.defineProperty,f={__proto__:null,default:e};if(Object(e)!==e)return f;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,f)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((r=o&&Object.getOwnPropertyDescriptor(e,n))&&(r.get||r.set)?o(f,n,r):f[n]=e[n]);return f})(_r(d[3])),o=e(_r(d[4])),f=e(_r(d[5])),s=e(_r(d[6]));var u=["style"],l=s.default&&window.CSS&&window.CSS.supports&&window.CSS.supports('top: constant(safe-area-inset-top)')?'constant':'env',p=n.forwardRef((e,t)=>{var o=e.style,s=(0,r.default)(e,u);return n.createElement(f.default,(0,a.default)({},s,{ref:t,style:[c.root,o]}))});p.displayName='SafeAreaView';var c=o.default.create({root:{paddingTop:l+"(safe-area-inset-top)",paddingRight:l+"(safe-area-inset-right)",paddingBottom:l+"(safe-area-inset-bottom)",paddingLeft:l+"(safe-area-inset-left)"}});_e.default=p},577,[1,21,30,16,29,131,26]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var t=()=>{};function n(){return null}n.setBackgroundColor=t,n.setBarStyle=t,n.setHidden=t,n.setNetworkActivityIndicatorVisible=t,n.setTranslucent=t;e.default=n},578,[]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,l=e(_r(d[1])),a=e(_r(d[2])),r=e(_r(d[3])),o=(function(e,l){if(!l&&e&&e.__esModule)return e;var a,r,o=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,n)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((a=o&&Object.getOwnPropertyDescriptor(e,r))&&(a.get||a.set)?o(n,r,a):n[r]=e[r]);return n})(_r(d[4])),n=e(_r(d[5])),u=e(_r(d[6])),c=e(_r(d[7])),f=e(_r(d[8]));var s=["aria-label","accessibilityLabel","activeThumbColor","activeTrackColor","disabled","onValueChange","style","thumbColor","trackColor","value"],b={},h='0px 1px 3px rgba(0,0,0,0.5)',p='#D5D5D5',v='#BDBDBD',y=o.forwardRef((e,t)=>{var l=e['aria-label'],y=e.accessibilityLabel,k=e.activeThumbColor,w=e.activeTrackColor,j=e.disabled,x=void 0!==j&&j,D=e.onValueChange,_=e.style,A=void 0===_?b:_,O=e.thumbColor,F=e.trackColor,S=e.value,E=void 0!==S&&S,B=(0,r.default)(e,s),M=o.useRef(null);function P(e){var t='focus'===e.nativeEvent.type?"0px 1px 3px rgba(0,0,0,0.5), 0 0 0 10px rgba(0,0,0,0.1)":h;null!=M.current&&(M.current.style.boxShadow=t)}var R=c.default.flatten(A),T=R.height,I=R.width,L=T||'20px',V=(0,u.default)(L,2),W=I>V?I:V,N=(0,u.default)(L,.5),Z=!0===E?null!=F&&'object'==typeof F?F.true:null!=w?w:"#A3D3CF":null!=F&&'object'==typeof F?F.false:null!=F?F:"#939393",q=E?null!=k?k:"#009688":null!=O?O:"#FAFAFA",z=L,G=z,H=[C.root,A,x&&C.cursorDefault,{height:L,width:W}],J=!0===E?'string'==typeof w&&null!=w||'object'==typeof F&&null!=F&&F.true?Z:p:'string'==typeof F&&null!=F||'object'==typeof F&&null!=F&&F.false?Z:p,K=!0===E?null==k?v:q:null==O?v:q,Q=[C.track,{backgroundColor:x?J:Z,borderRadius:N}],U=[C.thumb,E&&C.thumbActive,{backgroundColor:x?K:q,height:z,marginStart:E?(0,u.default)(G,-1):0,width:G}],X=(0,n.default)('input',{'aria-label':l||y,checked:E,disabled:x,onBlur:P,onChange:function(e){null!=D&&D(e.nativeEvent.target.checked)},onFocus:P,ref:t,style:[C.nativeControl,C.cursorInherit],type:'checkbox',role:'switch'});return o.createElement(f.default,(0,a.default)({},B,{style:H}),o.createElement(f.default,{style:Q}),o.createElement(f.default,{ref:M,style:U}),X)});y.displayName='Switch';var C=c.default.create({root:{cursor:'pointer',userSelect:'none'},cursorDefault:{cursor:'default'},cursorInherit:{cursor:'inherit'},track:(0,l.default)((0,l.default)({forcedColorAdjust:'none'},c.default.absoluteFillObject),{},{height:'70%',margin:'auto',transitionDuration:'0.1s',width:'100%'}),thumb:{forcedColorAdjust:'none',alignSelf:'flex-start',borderRadius:'100%',boxShadow:h,start:'0%',transform:'translateZ(0)',transitionDuration:'0.1s'},thumbActive:{insetInlineStart:'100%'},nativeControl:(0,l.default)((0,l.default)({},c.default.absoluteFillObject),{},{height:'100%',margin:0,appearance:'none',padding:0,width:'100%'})});_e.default=y},579,[1,7,21,30,16,132,580,29,131]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var t=/^[+-]?\d*(?:\.\d+)?(?:[Ee][+-]?\d+)?(%|\w*)/;e.default=(o,l)=>{var n;return'string'==typeof o?""+parseFloat(o)*l+o.match(t)[1]:(n=o,!isNaN(parseFloat(n))&&isFinite(n)?o*l:void 0)}},580,[]);
-__d(function(g,r,i,a,m,_e,d){'use strict';var t=r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var e=t(r(d[1])),o=t(r(d[2])),s=t(r(d[3])),E=t(r(d[4])),n=t(r(d[5])),l=t(r(d[6])),h=t(r(d[7])),u=t(r(d[8])),R=t(r(d[9])),c=r(d[10]),_=t=>{var e=t.touches,o=t.changedTouches,s=e&&e.length>0,E=o&&o.length>0;return!s&&E?o[0]:s?e[0]:t},S='NOT_RESPONDER',T='RESPONDER_INACTIVE_PRESS_IN',P='RESPONDER_INACTIVE_PRESS_OUT',D='RESPONDER_ACTIVE_PRESS_IN',N='RESPONDER_ACTIVE_PRESS_OUT',b='RESPONDER_ACTIVE_LONG_PRESS_IN',O='RESPONDER_ACTIVE_LONG_PRESS_OUT',A='ERROR',p={NOT_RESPONDER:!1,RESPONDER_INACTIVE_PRESS_IN:!1,RESPONDER_INACTIVE_PRESS_OUT:!1,RESPONDER_ACTIVE_PRESS_IN:!1,RESPONDER_ACTIVE_PRESS_OUT:!1,RESPONDER_ACTIVE_LONG_PRESS_IN:!1,RESPONDER_ACTIVE_LONG_PRESS_OUT:!1,ERROR:!1},f=(0,o.default)((0,o.default)({},p),{},{RESPONDER_ACTIVE_PRESS_OUT:!0,RESPONDER_ACTIVE_PRESS_IN:!0}),v=(0,o.default)((0,o.default)({},p),{},{RESPONDER_INACTIVE_PRESS_IN:!0,RESPONDER_ACTIVE_PRESS_IN:!0,RESPONDER_ACTIVE_LONG_PRESS_IN:!0}),L=(0,o.default)((0,o.default)({},p),{},{RESPONDER_ACTIVE_LONG_PRESS_IN:!0}),I='DELAY',y='RESPONDER_GRANT',C='RESPONDER_RELEASE',G='RESPONDER_TERMINATED',H='ENTER_PRESS_RECT',V='LEAVE_PRESS_RECT',M='LONG_PRESS_DETECTED',U={NOT_RESPONDER:{DELAY:A,RESPONDER_GRANT:T,RESPONDER_RELEASE:A,RESPONDER_TERMINATED:A,ENTER_PRESS_RECT:A,LEAVE_PRESS_RECT:A,LONG_PRESS_DETECTED:A},RESPONDER_INACTIVE_PRESS_IN:{DELAY:D,RESPONDER_GRANT:A,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:T,LEAVE_PRESS_RECT:P,LONG_PRESS_DETECTED:A},RESPONDER_INACTIVE_PRESS_OUT:{DELAY:N,RESPONDER_GRANT:A,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:T,LEAVE_PRESS_RECT:P,LONG_PRESS_DETECTED:A},RESPONDER_ACTIVE_PRESS_IN:{DELAY:A,RESPONDER_GRANT:A,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:D,LEAVE_PRESS_RECT:N,LONG_PRESS_DETECTED:b},RESPONDER_ACTIVE_PRESS_OUT:{DELAY:A,RESPONDER_GRANT:A,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:D,LEAVE_PRESS_RECT:N,LONG_PRESS_DETECTED:A},RESPONDER_ACTIVE_LONG_PRESS_IN:{DELAY:A,RESPONDER_GRANT:A,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:b,LEAVE_PRESS_RECT:O,LONG_PRESS_DETECTED:b},RESPONDER_ACTIVE_LONG_PRESS_OUT:{DELAY:A,RESPONDER_GRANT:A,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:b,LEAVE_PRESS_RECT:O,LONG_PRESS_DETECTED:A},error:{DELAY:S,RESPONDER_GRANT:T,RESPONDER_RELEASE:S,RESPONDER_TERMINATED:S,ENTER_PRESS_RECT:S,LEAVE_PRESS_RECT:S,LONG_PRESS_DETECTED:S}},Y={componentDidMount:function(){(0,c.warnOnce)('TouchableMixin','TouchableMixin is deprecated. Please use Pressable.');var t=this.getTouchableNode&&this.getTouchableNode();t&&t.addEventListener&&(this._touchableBlurListener=t=>{this._isTouchableKeyboardActive&&(this.state.touchable.touchState&&this.state.touchable.touchState!==S&&this.touchableHandleResponderTerminate({nativeEvent:t}),this._isTouchableKeyboardActive=!1)},t.addEventListener('blur',this._touchableBlurListener))},componentWillUnmount:function(){var t=this.getTouchableNode&&this.getTouchableNode();t&&t.addEventListener&&t.removeEventListener('blur',this._touchableBlurListener),this.touchableDelayTimeout&&clearTimeout(this.touchableDelayTimeout),this.longPressDelayTimeout&&clearTimeout(this.longPressDelayTimeout),this.pressOutDelayTimeout&&clearTimeout(this.pressOutDelayTimeout),this.pressInLocation=null,this.state.touchable.responderID=null},touchableGetInitialState:function(){return{touchable:{touchState:void 0,responderID:null}}},touchableHandleResponderTerminationRequest:function(){return!this.props.rejectResponderTermination},touchableHandleStartShouldSetResponder:function(){return!this.props.disabled},touchableLongPressCancelsPress:function(){return!0},touchableHandleResponderGrant:function(t){var e=t.currentTarget;t.persist(),this.pressOutDelayTimeout&&clearTimeout(this.pressOutDelayTimeout),this.pressOutDelayTimeout=null,this.state.touchable.touchState=S,this.state.touchable.responderID=e,this._receiveSignal(y,t);var o=void 0!==this.touchableGetHighlightDelayMS?Math.max(this.touchableGetHighlightDelayMS(),0):130;0!==(o=isNaN(o)?130:o)?this.touchableDelayTimeout=setTimeout(this._handleDelay.bind(this,t),o):this._handleDelay(t);var s=void 0!==this.touchableGetLongPressDelayMS?Math.max(this.touchableGetLongPressDelayMS(),10):370;s=isNaN(s)?370:s,this.longPressDelayTimeout=setTimeout(this._handleLongDelay.bind(this,t),s+o)},touchableHandleResponderRelease:function(t){this.pressInLocation=null,this._receiveSignal(C,t)},touchableHandleResponderTerminate:function(t){this.pressInLocation=null,this._receiveSignal(G,t)},touchableHandleResponderMove:function(t){if(this.state.touchable.positionOnActivate){var e=this.state.touchable.positionOnActivate,o=this.state.touchable.dimensionsOnActivate,s=this.touchableGetPressRectOffset?this.touchableGetPressRectOffset():{left:20,right:20,top:20,bottom:20},E=s.left,n=s.top,l=s.right,h=s.bottom,u=this.touchableGetHitSlop?this.touchableGetHitSlop():null;u&&(E+=u.left||0,n+=u.top||0,l+=u.right||0,h+=u.bottom||0);var R=_(t.nativeEvent),c=R&&R.pageX,S=R&&R.pageY;if(this.pressInLocation)this._getDistanceBetweenPoints(c,S,this.pressInLocation.pageX,this.pressInLocation.pageY)>10&&this._cancelLongPressDelayTimeout();if(c>e.left-E&&S>e.top-n&&c<e.left+o.width+l&&S<e.top+o.height+h){var P=this.state.touchable.touchState;this._receiveSignal(H,t),this.state.touchable.touchState===T&&P!==T&&this._cancelLongPressDelayTimeout()}else this._cancelLongPressDelayTimeout(),this._receiveSignal(V,t)}},touchableHandleFocus:function(t){this.props.onFocus&&this.props.onFocus(t)},touchableHandleBlur:function(t){this.props.onBlur&&this.props.onBlur(t)},_remeasureMetricsOnActivation:function(){var t=this.state.touchable.responderID;null!=t&&u.default.measure(t,this._handleQueryLayout)},_handleQueryLayout:function(t,e,o,s,n,h){(t||e||o||s||n||h)&&(this.state.touchable.positionOnActivate&&l.default.release(this.state.touchable.positionOnActivate),this.state.touchable.dimensionsOnActivate&&E.default.release(this.state.touchable.dimensionsOnActivate),this.state.touchable.positionOnActivate=l.default.getPooled(n,h),this.state.touchable.dimensionsOnActivate=E.default.getPooled(o,s))},_handleDelay:function(t){this.touchableDelayTimeout=null,this._receiveSignal(I,t)},_handleLongDelay:function(t){this.longPressDelayTimeout=null;var e=this.state.touchable.touchState;e!==D&&e!==b?console.error('Attempted to transition from state `'+e+'` to `'+b+"`, which is not supported. This is most likely due to `Touchable.longPressDelayTimeout` not being cancelled."):this._receiveSignal(M,t)},_receiveSignal:function(t,e){var o=this.state.touchable.responderID,s=this.state.touchable.touchState,E=U[s]&&U[s][t];if(o||t!==C){if(!E)throw new Error('Unrecognized signal `'+t+'` or state `'+s+'` for Touchable responder `'+o+'`');if(E===A)throw new Error('Touchable cannot transition from `'+s+'` to `'+t+'` for responder `'+o+'`');s!==E&&(this._performSideEffectsForTransition(s,E,t,e),this.state.touchable.touchState=E)}},_cancelLongPressDelayTimeout:function(){this.longPressDelayTimeout&&clearTimeout(this.longPressDelayTimeout),this.longPressDelayTimeout=null},_isHighlight:function(t){return t===D||t===b},_savePressInLocation:function(t){var e=_(t.nativeEvent),o=e&&e.pageX,s=e&&e.pageY,E=e&&e.locationX,n=e&&e.locationY;this.pressInLocation={pageX:o,pageY:s,locationX:E,locationY:n}},_getDistanceBetweenPoints:function(t,e,o,s){var E=t-o,n=e-s;return Math.sqrt(E*E+n*n)},_performSideEffectsForTransition:function(t,e,o,s){var E=this._isHighlight(t),n=this._isHighlight(e);(o===G||o===C)&&this._cancelLongPressDelayTimeout();var l=t===S&&e===T,h=!f[t]&&f[e];if((l||h)&&this._remeasureMetricsOnActivation(),v[t]&&o===M&&this.touchableHandleLongPress&&this.touchableHandleLongPress(s),n&&!E?this._startHighlight(s):!n&&E&&this._endHighlight(s),v[t]&&o===C){var u=!!this.props.onLongPress,R=L[t]&&(!u||!this.touchableLongPressCancelsPress());(!L[t]||R)&&this.touchableHandlePress&&(n||E||(this._startHighlight(s),this._endHighlight(s)),this.touchableHandlePress(s))}this.touchableDelayTimeout&&clearTimeout(this.touchableDelayTimeout),this.touchableDelayTimeout=null},_playTouchSound:function(){u.default.playTouchSound()},_startHighlight:function(t){this._savePressInLocation(t),this.touchableHandleActivePressIn&&this.touchableHandleActivePressIn(t)},_endHighlight:function(t){this.touchableHandleActivePressOut&&(this.touchableGetPressOutDelayMS&&this.touchableGetPressOutDelayMS()?this.pressOutDelayTimeout=setTimeout(()=>{this.touchableHandleActivePressOut(t)},this.touchableGetPressOutDelayMS()):this.touchableHandleActivePressOut(t))},touchableHandleKeyEvent:function(t){var e=t.type,o=t.key;'Enter'!==o&&' '!==o||('keydown'===e?this._isTouchableKeyboardActive||this.state.touchable.touchState&&this.state.touchable.touchState!==S||(this.touchableHandleResponderGrant(t),this._isTouchableKeyboardActive=!0):'keyup'===e&&this._isTouchableKeyboardActive&&this.state.touchable.touchState&&this.state.touchable.touchState!==S&&(this.touchableHandleResponderRelease(t),this._isTouchableKeyboardActive=!1),t.stopPropagation(),'Enter'===o&&'link'===s.default.propsToAriaRole(this.props)||t.preventDefault())},withoutDefaultFocusAndBlur:{}},B=(Y.touchableHandleFocus,Y.touchableHandleBlur,(0,e.default)(Y,["touchableHandleFocus","touchableHandleBlur"]));Y.withoutDefaultFocusAndBlur=B;var w={Mixin:Y,TOUCH_TARGET_DEBUG:!1,renderDebugView:t=>{var e=t.color,s=t.hitSlop;if(!w.TOUCH_TARGET_DEBUG)return null;var E={};for(var l in s=s||{top:0,bottom:0,left:0,right:0})E[l]=-s[l];var u=(0,n.default)(e);if('number'!=typeof u)return null;var c='#'+('00000000'+u.toString(16)).substr(-8);return h.default.createElement(R.default,{pointerEvents:"none",style:(0,o.default)({position:'absolute',borderColor:c.slice(0,-2)+'55',borderWidth:1,borderStyle:'dashed',backgroundColor:c.slice(0,-2)+'0F'},E)})}};_e.default=w},581,[1,30,7,133,582,38,584,16,91,131,77]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var o=t(r(d[1])),l=o.default.twoArgumentPooler;function n(t,o){this.width=t,this.height=o}n.prototype.destructor=function(){this.width=null,this.height=null},n.getPooledFromElement=function(t){return n.getPooled(t.offsetWidth,t.offsetHeight)},o.default.addPoolingTo(n,l);e.default=n},582,[1,583]);
-__d(function(g,r,i,a,m,e,d){var o=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;o(r(d[1]));var n=function(o,n){var t=this;if(t.instancePool.length){var l=t.instancePool.pop();return t.call(l,o,n),l}return new t(o,n)},t=function(o){var n=this;o.destructor(),n.instancePool.length<n.poolSize&&n.instancePool.push(o)},l=n,u={addPoolingTo:function(o,n){var u=o;return u.instancePool=[],u.getPooled=n||l,u.poolSize||(u.poolSize=10),u.release=t,u},twoArgumentPooler:n};e.default=u},583,[1,12]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var o=t(r(d[1])),l=o.default.twoArgumentPooler;function u(t,o){this.left=t,this.top=o}u.prototype.destructor=function(){this.left=null,this.top=null},o.default.addPoolingTo(u,l);e.default=u},584,[1,583]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var u=t(r(d[1]));e.default=u.default},585,[1,586]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var l=t(r(d[1])),u=t(r(d[2])),f=t(r(d[3])),n=t(r(d[4])),v=["style"];var o={};e.default=function(t){var c=t.style,s=(0,u.default)(t,v);return n.default.createElement(f.default,(0,l.default)({},s,{style:[o,c]}))}},586,[1,21,30,131,16]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var s,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var t,r,l=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(s||"function"!=typeof WeakMap||(s=new WeakMap),s){if(s.has(e))return s.get(e);s.set(e,n)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((t=l&&Object.getOwnPropertyDescriptor(e,r))&&(t.get||t.set)?l(n,r,t):n[r]=e[r]);return n})(_r(d[1])),t=a,r=e(_r(d[2])),l=e(_r(d[3])),n=e(_r(d[4])),o=_r(d[5]);var c={accessibilityDisabled:!0,accessibilityLabel:!0,accessibilityLiveRegion:!0,accessibilityRole:!0,accessibilityState:!0,accessibilityValue:!0,children:!0,disabled:!0,focusable:!0,nativeID:!0,onBlur:!0,onFocus:!0,onLayout:!0,testID:!0},u=e=>(0,r.default)(e,c);function b(e,s){(0,o.warnOnce)('TouchableWithoutFeedback','TouchableWithoutFeedback is deprecated. Please use Pressable.');var r=e.delayPressIn,c=e.delayPressOut,b=e.delayLongPress,f=e.disabled,y=e.focusable,P=e.onLongPress,p=e.onPress,h=e.onPressIn,v=e.onPressOut,O=e.rejectResponderTermination,_=(0,a.useRef)(null),L=(0,a.useMemo)(()=>({cancelable:!O,disabled:f,delayLongPress:b,delayPressStart:r,delayPressEnd:c,onLongPress:P,onPress:p,onPressStart:h,onPressEnd:v}),[f,r,c,b,P,p,h,v,O]),j=(0,n.default)(_,L),k=t.Children.only(e.children),w=[k.props.children],D=u(e);D.accessibilityDisabled=f,D.focusable=!f&&!1!==y,D.ref=(0,l.default)(s,_,k.ref);var M=Object.assign(D,j);return t.cloneElement(k,M,...w)}var f=t.memo(t.forwardRef(b));f.displayName='TouchableWithoutFeedback';_e.default=f},587,[1,16,141,144,368,77]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var u=t(r(d[1]));e.default=u.default},588,[1,272]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var n=t(r(d[1])),u=t(r(d[2]));function f(t){return n.default.createElement(u.default,t)}f.ignoreWarnings=()=>{};e.default=f},589,[1,16,586]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var l={ignoreLogs(){},ignoreAllLogs(){},uninstall(){},install(){}};e.default=l},590,[]);
-__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var u=t(r(d[1]));e.default=u.default},591,[1,109]);
-__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){var e=r.useState(n.default.getColorScheme()),t=e[0],o=e[1];return r.useEffect(()=>n.default.addChangeListener(function(e){o(e.colorScheme)}).remove),t};var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var n,o,u=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,a)}for(o in e)"default"!==o&&{}.hasOwnProperty.call(e,o)&&((n=u&&Object.getOwnPropertyDescriptor(e,o))&&(n.get||n.set)?u(a,o,n):a[o]=e[o]);return a})(_r(d[1])),n=e(_r(d[2]))},592,[1,16,553]);
-__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var t=r(d[0]);e.default=t.useLocaleContext},593,[138]);
-__d(function(g,r,_i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({navigation:t}){const c=u.TRACKS.filter(t=>t.downloaded);return(0,j.jsx)(l.default,{style:b.outer,children:(0,j.jsxs)(o.default,{style:b.container,contentContainerStyle:{paddingBottom:24},children:[(0,j.jsxs)(l.default,{style:b.header,children:[(0,j.jsx)(h.default,{size:32}),(0,j.jsx)(i.default,{style:b.title,children:"Biblioth\xe8que"}),(0,j.jsx)(l.default,{style:{flex:1}}),(0,j.jsx)(y.default,{})]}),(0,j.jsxs)(l.default,{style:b.subHeader,children:[(0,j.jsx)(f.Ionicons,{name:"search",size:18,color:p.COLORS.subtext}),(0,j.jsx)(i.default,{style:b.sortText,children:"R\xe9cents"})]}),(0,j.jsx)(i.default,{style:b.sectionTitle,children:"Playlists"}),u.PLAYLISTS.map(t=>(0,j.jsxs)(n.default,{style:b.playlistRow,children:[(0,j.jsx)(s.default,{source:{uri:t.cover},style:b.playlistCover}),(0,j.jsxs)(l.default,{style:{flex:1},children:[(0,j.jsx)(i.default,{style:b.playlistName,children:t.name}),(0,j.jsxs)(i.default,{style:b.playlistSub,children:["Playlist \xb7 ",t.count," titres"]})]}),(0,j.jsx)(f.Ionicons,{name:"chevron-forward",size:20,color:"#b3b3b3"})]},t.id)),(0,j.jsxs)(i.default,{style:b.sectionTitle,children:["T\xe9l\xe9charg\xe9s (",c.length,")"]}),c.map(t=>{const l=u.TRACKS.findIndex(l=>l.id===t.id);return(0,j.jsx)(x.default,{track:t,queue:u.TRACKS,index:l},t.id)}),(0,j.jsx)(i.default,{style:b.sectionTitle,children:"Tous les titres"}),u.TRACKS.map((t,l)=>(0,j.jsx)(x.default,{track:t,queue:u.TRACKS,index:l},t.id))]})})};t(r(d[1]));var l=t(r(d[2])),i=t(r(d[3])),o=t(r(d[4])),n=t(r(d[5])),s=t(r(d[6])),c=t(r(d[7])),f=r(d[8]),u=r(d[9]),x=t(r(d[10])),h=t(r(d[11])),y=t(r(d[12])),p=r(d[13]),j=r(d[14]);const b=c.default.create({outer:{flex:1,backgroundColor:"#121212",alignItems:"center"},container:{width:"100%",maxWidth:860,backgroundColor:"#121212"},header:{flexDirection:"row",alignItems:"center",gap:12,paddingHorizontal:16,paddingTop:60,paddingBottom:12},title:{color:p.COLORS.text,fontSize:28,fontWeight:"800"},subHeader:{flexDirection:"row",alignItems:"center",gap:8,paddingHorizontal:16,paddingBottom:8},sortText:{color:p.COLORS.subtext,fontSize:14,fontWeight:"600"},sectionTitle:{color:"#fff",fontSize:18,fontWeight:"700",paddingHorizontal:16,marginTop:20,marginBottom:8},playlistRow:{flexDirection:"row",alignItems:"center",paddingVertical:8,paddingHorizontal:16},playlistCover:{width:56,height:56,borderRadius:6,backgroundColor:"#282828"},playlistName:{color:"#fff",fontSize:16,fontWeight:"600",marginLeft:12},playlistSub:{color:"#b3b3b3",fontSize:13,marginLeft:12,marginTop:2}})},594,[1,16,131,160,277,535,319,29,425,531,544,538,547,537,423]);
-__d(function(g,_r,i,_a,_m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({navigation:e}){const{track:t,isPlaying:f,position:I,duration:k,shuffle:O,repeat:T,liked:v,isLocal:P,togglePlay:S,seekTo:C,next:W,previous:_,toggleShuffle:D,cycleRepeat:R,toggleLike:B}=(0,x.usePlayer)();if(!t)return(0,m.jsx)(n.default,{style:z.empty,children:(0,m.jsx)(r.default,{style:{color:"#b3b3b3"},children:"Aucune musique en cours"})});const L=!!v[t.id],M=Math.min(.82*b,440),E=(0,o.useRef)(new a.default.Value(0)).current;return(0,o.useEffect)(()=>{a.default.spring(E,{toValue:1,useNativeDriver:!0,speed:10,bounciness:5}).start()},[t?.id]),(0,m.jsxs)(n.default,{style:z.container,children:[(0,m.jsx)(u.default,{barStyle:"light-content"}),(0,m.jsx)(s.default,{source:{uri:t.cover},style:z.background}),(0,m.jsx)(h.LinearGradient,{colors:["rgba(0,0,0,0.15)","rgba(0,0,0,0.55)","#121212"],style:c.default.absoluteFill}),(0,m.jsxs)(n.default,{style:z.header,children:[(0,m.jsx)(l.default,{onPress:()=>e.goBack(),style:z.headerBtn,children:(0,m.jsx)(p.Ionicons,{name:"chevron-down",size:30,color:"#fff"})}),(0,m.jsx)(r.default,{style:z.headerTitle,children:"EN COURS DE LECTURE"}),(0,m.jsx)(l.default,{style:z.headerBtn,children:(0,m.jsx)(p.Ionicons,{name:"ellipsis-horizontal",size:24,color:"#fff"})})]}),(0,m.jsx)(n.default,{style:z.artworkWrap,children:(0,m.jsx)(a.default.Image,{source:{uri:t.cover},style:[z.artwork,{width:M,height:M,opacity:E,transform:[{scale:E.interpolate({inputRange:[0,1],outputRange:[.85,1]})}]}]})}),(0,m.jsxs)(n.default,{style:z.lower,children:[(0,m.jsxs)(n.default,{style:z.meta,children:[(0,m.jsxs)(n.default,{style:{flex:1},children:[(0,m.jsx)(r.default,{style:z.title,numberOfLines:1,children:t.title}),(0,m.jsx)(r.default,{style:z.artist,numberOfLines:1,children:t.artist})]}),(0,m.jsx)(l.default,{onPress:()=>B(t.id),children:(0,m.jsx)(p.Ionicons,{name:L?"heart":"heart-outline",size:28,color:L?"#1ed760":"#fff"})})]}),(0,m.jsxs)(n.default,{style:z.progressWrap,children:[(0,m.jsx)(j.default,{value:I,maximum:k||1,onSeek:e=>C(e)}),(0,m.jsxs)(n.default,{style:z.times,children:[(0,m.jsx)(r.default,{style:z.time,children:w(I)}),(0,m.jsx)(r.default,{style:z.time,children:w(k)})]})]}),(0,m.jsxs)(n.default,{style:z.controls,children:[(0,m.jsx)(y.default,{onPress:D,children:(0,m.jsx)(p.Ionicons,{name:"shuffle",size:26,color:O?"#1ed760":"#b3b3b3"})}),(0,m.jsx)(y.default,{onPress:_,children:(0,m.jsx)(p.Ionicons,{name:"play-skip-back",size:36,color:"#fff"})}),(0,m.jsx)(y.default,{style:z.playBtn,onPress:S,children:(0,m.jsx)(p.Ionicons,{name:f?"pause":"play",size:40,color:"#000"})}),(0,m.jsx)(y.default,{onPress:W,children:(0,m.jsx)(p.Ionicons,{name:"play-skip-forward",size:36,color:"#fff"})}),(0,m.jsx)(y.default,{onPress:R,children:(0,m.jsxs)(n.default,{children:[(0,m.jsx)(p.Ionicons,{name:"repeat",size:26,color:"off"!==T?"#1ed760":"#b3b3b3"}),"one"===T&&(0,m.jsx)(r.default,{style:z.repeatOne,children:"1"})]})})]}),(0,m.jsxs)(n.default,{style:z.source,children:[(0,m.jsx)(p.Ionicons,{name:P?"musical-notes":"logo-youtube",size:14,color:"#b3b3b3"}),(0,m.jsx)(r.default,{style:z.sourceText,children:P?"Lecture depuis le t\xe9l\xe9chargement local":"Lecture en streaming via YouTube"})]}),(0,m.jsxs)(n.default,{style:z.bottomIcons,children:[(0,m.jsx)(p.Ionicons,{name:"phone-portrait-outline",size:22,color:"#b3b3b3"}),(0,m.jsx)(p.Ionicons,{name:"share-outline",size:22,color:"#b3b3b3"})]})]})]})};var t,o=(function(e,o){if(!o&&e&&e.__esModule)return e;var n,r,s=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((n=s&&Object.getOwnPropertyDescriptor(e,r))&&(n.get||n.set)?s(l,r,n):l[r]=e[r]);return l})(_r(d[1])),n=e(_r(d[2])),r=e(_r(d[3])),s=e(_r(d[4])),l=e(_r(d[5])),a=e(_r(d[6])),c=e(_r(d[7])),f=e(_r(d[8])),u=e(_r(d[9])),h=_r(d[10]),p=_r(d[11]),x=_r(d[12]),j=e(_r(d[13])),y=e(_r(d[14])),m=_r(d[15]);const{width:b}=f.default.get("window"),w=e=>{const t=Math.floor((e||0)/1e3);return`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`};const z=c.default.create({container:{flex:1,backgroundColor:"#121212"},empty:{flex:1,backgroundColor:"#121212",alignItems:"center",justifyContent:"center"},background:Object.assign({},c.default.absoluteFillObject,{width:b,height:"100%",resizeMode:"cover"}),header:{flexDirection:"row",alignItems:"center",justifyContent:"space-between",paddingHorizontal:12,paddingTop:48,paddingBottom:8},headerBtn:{padding:6},headerTitle:{color:"#fff",fontSize:12,fontWeight:"700",letterSpacing:1},artworkWrap:{alignItems:"center",marginTop:24,marginBottom:28},lower:{width:"100%",maxWidth:560,alignSelf:"center"},artwork:{borderRadius:8,shadowColor:"#000",shadowOpacity:.5,shadowRadius:24,shadowOffset:{width:0,height:12}},meta:{flexDirection:"row",alignItems:"center",paddingHorizontal:24},title:{color:"#fff",fontSize:24,fontWeight:"700"},artist:{color:"#d9d9d9",fontSize:18,marginTop:4},progressWrap:{paddingHorizontal:24,marginTop:24},times:{flexDirection:"row",justifyContent:"space-between",marginTop:-4},time:{color:"#d9d9d9",fontSize:12},controls:{flexDirection:"row",alignItems:"center",justifyContent:"space-around",paddingHorizontal:24,marginTop:16},playBtn:{width:72,height:72,borderRadius:36,backgroundColor:"#fff",alignItems:"center",justifyContent:"center"},repeatOne:{position:"absolute",top:-4,right:-2,color:"#1ed760",fontSize:11,fontWeight:"700"},source:{flexDirection:"row",alignItems:"center",justifyContent:"center",marginTop:20,gap:6},sourceText:{color:"#b3b3b3",fontSize:12},bottomIcons:{flexDirection:"row",justifyContent:"space-between",paddingHorizontal:28,marginTop:18}})},595,[1,16,131,160,319,535,266,29,157,578,420,425,514,542,545,423]);
+__d(function(g,_r,i,a,m,_e,_d){var t=_r(_d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.createAccount=async function(t,e,s){const u=await(0,n.createUserWithEmailAndPassword)(c.auth,t,e);return await(0,r.setDoc)((0,r.doc)(c.db,"users",u.user.uid),{email:t,displayName:s||t.split("@")[0],createdAt:(0,r.serverTimestamp)()}),u.user},_e.createPlaylist=async function(t){if(!c.configured||!c.db||!c.auth?.currentUser)return null;return(await(0,r.addDoc)((0,r.collection)(c.db,"playlists"),{userId:c.auth.currentUser.uid,name:t,cover:"https://picsum.photos/seed/"+encodeURIComponent(t)+"/600/600",trackIds:[],createdAt:(0,r.serverTimestamp)()})).id},_e.getFrequentlyPlayed=async function(t=10){if(!c.configured||!c.db||!c.auth?.currentUser)return[];try{return(await(0,r.getDocs)((0,r.query)((0,r.collection)(c.db,"userPlays"),(0,r.where)("userId","==",c.auth.currentUser.uid),(0,r.orderBy)("count","desc"),(0,r.limit)(t)))).docs.map(t=>t.data())}catch(t){return[]}},_e.getUserPlaylists=async function(){if(!c.configured||!c.db||!c.auth?.currentUser)return[];return(await(0,r.getDocs)((0,r.query)((0,r.collection)(c.db,"playlists"),(0,r.where)("userId","==",c.auth.currentUser.uid)))).docs.map(t=>Object.assign({id:t.id},t.data()))},_e.logOut=async function(){await(0,n.signOut)(c.auth)},_e.recordPlay=async function(t){if(!(c.configured&&c.db&&c.auth?.currentUser&&t?.id))return;try{await(0,r.setDoc)((0,r.doc)(c.db,"userPlays",`${c.auth.currentUser.uid}_${t.id}`),{userId:c.auth.currentUser.uid,trackId:t.id,title:t.title,artist:t.artist,count:(0,r.increment)(1),lastPlayedAt:(0,r.serverTimestamp)()},{merge:!0})}catch(t){}},_e.searchYouTube=async function(t){const n=t.trim().toLowerCase();if(!n)return[];if(c.configured&&c.db)try{const t=await(0,r.getDoc)((0,r.doc)(c.db,"searchCache",n));if(t.exists()&&t.data().results)return t.data().results.map(t=>Object.assign({id:t.videoId},t))}catch(t){}let o=[];if(s.default.searchFunctionUrl)try{const e=await fetch(`${s.default.searchFunctionUrl}?q=${encodeURIComponent(t.trim())}`);e.ok&&(o=await e.json())}catch(t){}if(!o.length)try{o=await l(t.trim())}catch(t){}if(c.configured&&c.db&&o.length)try{await(0,r.setDoc)((0,r.doc)(c.db,"searchCache",n),{query:n,results:o.map(t=>{let{id:r}=t,n=(0,e.default)(t,u);return Object.assign({videoId:r},n)}),updatedAt:(0,r.serverTimestamp)()})}catch(t){}return o},_e.signIn=async function(t,e){return(await(0,n.signInWithEmailAndPassword)(c.auth,t,e)).user};var e=t(_r(_d[1])),r=_r(_d[2]),n=_r(_d[3]),c=_r(_d[4]),s=t(_r(_d[5]));const u=["id"],o="AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8";function d(t){const e=[],r=new Set,n=t=>{t&&"object"==typeof t&&(t.videoId&&t.title&&t.title.runs&&!r.has(t.videoId)&&(r.add(t.videoId),e.push({id:t.videoId,title:t.title.runs.map(t=>t.text).join(""),channel:t.longBylineText&&t.longBylineText.runs?.[0]?.text||t.ownerText&&t.ownerText.runs?.[0]?.text||"YouTube",cover:`https://i.ytimg.com/vi/${t.videoId}/hqdefault.jpg`})),Object.values(t).forEach(n))};return n(t),e.slice(0,15)}async function l(t){const e=await fetch(`https://www.youtube.com/youtubei/v1/search?key=${o}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({context:{client:{clientName:"WEB",clientVersion:"2.20241101.00.00",hl:"fr",gl:"FR"}},query:t})});return d(await e.json())}},532,[1,30,533,544,548,550]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0});var n=r(d[0]);Object.keys(n).forEach(function(t){"default"!==t&&"__esModule"!==t&&(t in e&&e[t]===n[t]||Object.defineProperty(e,t,{enumerable:!0,get:function(){return n[t]}}))})},533,[534]);
+__d(function(e,t,n,r,s,i,o){Object.defineProperty(i,"__esModule",{value:!0}),i._TestingHooks=i._FieldPath=i._EmptyAuthCredentialsProvider=i._EmptyAppCheckTokenProvider=i._DocumentKey=i._DatabaseId=i._ByteString=i._AutoId=i.WriteBatch=i.VectorValue=i.Transaction=i.Timestamp=i.SnapshotMetadata=i.QueryStartAtConstraint=i.QuerySnapshot=i.QueryOrderByConstraint=i.QueryLimitConstraint=i.QueryFieldFilterConstraint=i.QueryEndAtConstraint=i.QueryDocumentSnapshot=i.QueryConstraint=i.QueryCompositeFilterConstraint=i.Query=i.PersistentCacheIndexManager=i.LoadBundleTask=i.GeoPoint=i.FirestoreError=i.Firestore=i.FieldValue=i.FieldPath=i.DocumentSnapshot=i.DocumentReference=i.CollectionReference=i.CACHE_SIZE_UNLIMITED=i.Bytes=i.AggregateQuerySnapshot=i.AggregateField=i.AbstractUserDataWriter=void 0,i._cast=ie,i._debugAssert=function(e,t){e||T(57014,t)},i._internalAggregationQueryToProtoRunAggregationQueryRequest=function(e,t){var n;const r=cn(t,(e,t)=>new si(t,e.aggregateType,e._internalFieldPath)),s=null===(n=sd(ie(e.firestore,rd))._onlineComponents)||void 0===n?void 0:n.datastore.serializer;return void 0===s?null:Ji(s,Yr(e._query),r,!0).request}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,i._internalQueryToProtoQueryTarget=
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e){var t;const n=null===(t=sd(ie(e.firestore,rd))._onlineComponents)||void 0===t?void 0:t.datastore.serializer;return void 0===n?null:Yi(n,Xr(e._query)).Vt},i._isBase64Available=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(){return"undefined"!=typeof atob}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,i._logWarn=b,i._validateIsNotUsedTogether=ee,i.addDoc=function(e,t){const n=ie(e.firestore,rd),r=Xh(e),s=af(e.converter,t);return wf(n,[Td(_d(e.firestore),"addDoc",r._key,s,null!==e.converter,{}).toMutation(r._key,Us.exists(!1))]).then(()=>r)},i.aggregateFieldEqual=function(e,t){var n,r;return e instanceof cd&&t instanceof cd&&e.aggregateType===t.aggregateType&&(null===(n=e._internalFieldPath)||void 0===n?void 0:n.canonicalString())===(null===(r=t._internalFieldPath)||void 0===r?void 0:r.canonicalString())},i.aggregateQuerySnapshotEqual=function(e,t){return Yh(e.query,t.query)&&(0,l.deepEqual)(e.data(),t.data())}
+/**
+   * @license
+   * Copyright 2025 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,i.and=function(...e){return e.forEach(e=>sf("and",e)),Hd._create("and",e)},i.arrayRemove=function(...e){return new Dd("arrayRemove",e)},i.arrayUnion=function(...e){return new Cd("arrayUnion",e)},i.average=function(e){return new cd("avg",Md("average",e))},i.clearIndexedDbPersistence=function(e){if(e._initialized&&!e._terminated)throw new D(C.FAILED_PRECONDITION,"Persistence can only be cleared before a Firestore instance is initialized or after it is terminated.");const t=new N;return e._queue.enqueueAndForgetEvenWhileRestricted(async()=>{try{await(async function(e){if(!ke.C())return Promise.resolve();const t=e+lu;await ke.delete(t)})(mu(e._databaseId,e._persistenceKey)),t.resolve()}catch(e){t.reject(e)}}),t.promise},i.collection=function(e,t,...n){if(e=(0,l.getModularInstance)(e),Z("collection","path",t),e instanceof Gh){const r=H.fromString(t,...n);return ne(r),new Hh(e,null,r)}{if(!(e instanceof Wh||e instanceof Hh))throw new D(C.INVALID_ARGUMENT,"Expected first argument to collection() to be a CollectionReference, a DocumentReference or FirebaseFirestore");const r=e._path.child(H.fromString(t,...n));return ne(r),new Hh(e.firestore,null,r)}},i.collectionGroup=function(e,t){if(e=ie(e,Gh),Z("collectionGroup","collection id",t),t.indexOf("/")>=0)throw new D(C.INVALID_ARGUMENT,`Invalid collection ID '${t}' passed to function collectionGroup(). Collection IDs must not contain '/'.`);return new Qh(e,null,(function(e){return new jr(H.emptyPath(),e)})(t))},i.connectFirestoreEmulator=Kh,i.count=cf,i.deleteAllPersistentCacheIndexes=function(e){qh(sd(e._firestore)).then(e=>v("deleting all persistent cache indexes succeeded")).catch(e=>b("deleting all persistent cache indexes failed",e))},i.deleteDoc=function(e){return wf(ie(e.firestore,rd),[new Zs(e._key,Us.none())])},i.deleteField=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(){return new Ed("deleteField")},i.disableNetwork=function(e){return Ch(sd(e=ie(e,rd)))},i.disablePersistentCacheIndexAutoCreation=function(e){Of(e,!1)},i.doc=Xh,i.documentId=function(){return new dd(Q)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,i.documentSnapshotFromJSON=function(e,t,n){if(ue(t,df._jsonSchema)){if(t.bundle===lf)throw new D(C.INVALID_ARGUMENT,"The provided JSON object was created in a client environment, which is not supported.");const r=cc(e._databaseId),s=Ph(t.bundle,r),i=s.Ku(),o=new fl(s.getMetadata(),r);for(const e of i)o.Wa(e);const a=o.documents;if(1!==a.length)throw new D(C.INVALID_ARGUMENT,`Expected bundle data to contain 1 document, but it contains ${a.length} documents.`);const u=ji(r,a[0].document),c=new J(H.fromString(t.bundleName));return new df(e,new uf(e),c,u,new hf(!1,!1),n||null)}},i.enableIndexedDbPersistence=function(e,t){b("enableIndexedDbPersistence() will be deprecated in the future, you can use `FirestoreSettings.cache` instead.");const n=e._freezeSettings();return od(e,ah.provider,{build:e=>new ih(e,n.cacheSizeBytes,null==t?void 0:t.forceOwnership)}),Promise.resolve()},i.enableMultiTabIndexedDbPersistence=async function(e){b("enableMultiTabIndexedDbPersistence() will be deprecated in the future, you can use `FirestoreSettings.cache` instead.");const t=e._freezeSettings();od(e,ah.provider,{build:e=>new oh(e,t.cacheSizeBytes)})},i.enableNetwork=function(e){return xh(sd(e=ie(e,rd)))},i.enablePersistentCacheIndexAutoCreation=function(e){Of(e,!0)},i.endAt=function(...e){return Zd._create("endAt",e,!0)},i.endBefore=function(...e){return Zd._create("endBefore",e,!1)},i.ensureFirestoreConfigured=sd,i.executeWrite=wf,i.getAggregateFromServer=If,i.getCountFromServer=function(e){return If(e,{count:cf()})},i.getDoc=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e){e=ie(e,Wh);const t=ie(e.firestore,rd);return Nh(sd(t),e._key).then(n=>vf(t,e,n))},i.getDocFromCache=function(e){e=ie(e,Wh);const t=ie(e.firestore,rd),n=sd(t),r=new pf(t);return Dh(n,e._key).then(n=>new df(t,r,e._key,n,new hf(null!==n&&n.hasLocalMutations,!0),e.converter))},i.getDocFromServer=function(e){e=ie(e,Wh);const t=ie(e.firestore,rd);return Nh(sd(t),e._key,{source:"server"}).then(n=>vf(t,e,n))},i.getDocs=function(e){e=ie(e,Qh);const t=ie(e.firestore,rd),n=sd(t),r=new pf(t);return Gd(e._query),kh(n,e._query).then(n=>new mf(t,r,e,n))},i.getDocsFromCache=function(e){e=ie(e,Qh);const t=ie(e.firestore,rd),n=sd(t),r=new pf(t);return Ah(n,e._query).then(n=>new mf(t,r,e,n))},i.getDocsFromServer=function(e){e=ie(e,Qh);const t=ie(e.firestore,rd),n=sd(t),r=new pf(t);return kh(n,e._query,{source:"server"}).then(n=>new mf(t,r,e,n))},i.getFirestore=function(e,t){const n="object"==typeof e?e:(0,a.getApp)(),r="string"==typeof e?e:t||Fn,s=(0,a._getProvider)(n,"firestore").getImmediate({identifier:r});if(!s._initialized){const e=(0,l.getDefaultEmulatorHostnameAndPort)("firestore");e&&Kh(s,...e)}return s},i.getPersistentCacheIndexManager=function(e){var t;e=ie(e,rd);const n=Pf.get(e);if(n)return n;if("persistent"!==(null===(t=sd(e)._uninitializedComponentsProvider)||void 0===t?void 0:t._offline.kind))return null;const r=new Vf(e);return Pf.set(e,r),r},i.increment=function(e){return new Nd("increment",e)},i.initializeFirestore=function(e,t,n){n||(n=Fn);const r=(0,a._getProvider)(e,"firestore");if(r.isInitialized(n)){const e=r.getImmediate({identifier:n}),s=r.getOptions(n);if((0,l.deepEqual)(s,t))return e;throw new D(C.FAILED_PRECONDITION,"initializeFirestore() has already been called with different options. To avoid this error, call initializeFirestore() with the same options as when it was originally called, or call getFirestore() to return the already initialized instance.")}if(void 0!==t.cacheSizeBytes&&void 0!==t.localCache)throw new D(C.INVALID_ARGUMENT,"cache and cacheSizeBytes cannot be specified at the same time as cacheSizeBytes willbe deprecated. Instead, specify the cache size in the cache object");if(void 0!==t.cacheSizeBytes&&-1!==t.cacheSizeBytes&&t.cacheSizeBytes<xa)throw new D(C.INVALID_ARGUMENT,"cacheSizeBytes must be at least 1048576");return t.host&&(0,l.isCloudWorkstation)(t.host)&&(0,l.pingServer)(t.host),r.initialize({options:t,instanceIdentifier:n})},i.limit=function(e){return oe("limit",e),Yd._create("limit",e,"F")},i.limitToLast=function(e){return oe("limitToLast",e),Yd._create("limitToLast",e,"L")},i.loadBundle=ad,i.memoryEagerGarbageCollector=function(){return new Tf},i.memoryLocalCache=function(e){return new bf(e)},i.memoryLruGarbageCollector=function(e){return new Ef(null==e?void 0:e.cacheSizeBytes)},i.namedQuery=ud,i.onSnapshot=yf,i.onSnapshotResume=function(e,t,...n){const r=(0,l.getModularInstance)(e),s=(function(e){const t={bundle:"",bundleName:"",bundleSource:""},n=["bundle","bundleName","bundleSource"];for(const r of n){if(!(r in e)){t.error=`snapshotJson missing required field: ${r}`;break}const n=e[r];if("string"!=typeof n){t.error=`snapshotJson field '${r}' must be a string.`;break}if(0===n.length){t.error=`snapshotJson field '${r}' cannot be an empty string.`;break}"bundle"===r?t.bundle=n:"bundleName"===r?t.bundleName=n:"bundleSource"===r&&(t.bundleSource=n)}return t})(t);if(s.error)throw new D(C.INVALID_ARGUMENT,s.error);let i,o=0;if("object"!=typeof n[o]||td(n[o])||(i=n[o++]),"QuerySnapshot"===s.bundleSource){let e=null;if("object"==typeof n[o]&&td(n[o])){const t=n[o++];e={next:t.next,error:t.error,complete:t.complete}}else e={next:n[o++],error:n[o++],complete:n[o++]};return(function(e,t,n,r,s){let i,o=!1;return ad(e,t.bundle).then(()=>ud(e,t.bundleName)).then(e=>{e&&!o&&(s&&e.withConverter(s),i=yf(e,n||{},r))}).catch(e=>(r.error&&r.error(e),()=>{})),()=>{o||(o=!0,i&&i())}
+/**
+      * @license
+      * Copyright 2022 Google LLC
+      *
+      * Licensed under the Apache License, Version 2.0 (the "License");
+      * you may not use this file except in compliance with the License.
+      * You may obtain a copy of the License at
+      *
+      *   http://www.apache.org/licenses/LICENSE-2.0
+      *
+      * Unless required by applicable law or agreed to in writing, software
+      * distributed under the License is distributed on an "AS IS" BASIS,
+      * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+      * See the License for the specific language governing permissions and
+      * limitations under the License.
+      */})(r,s,i,e,n[o])}if("DocumentSnapshot"===s.bundleSource){let e=null;if("object"==typeof n[o]&&td(n[o])){const t=n[o++];e={next:t.next,error:t.error,complete:t.complete}}else e={next:n[o++],error:n[o++],complete:n[o++]};return(function(e,t,n,r,s){let i,o=!1;return ad(e,t.bundle).then(()=>{if(!o){const o=new Wh(e,s||null,J.fromPath(t.bundleName));i=yf(o,n||{},r)}}).catch(e=>(r.error&&r.error(e),()=>{})),()=>{o||(o=!0,i&&i())}})(r,s,i,e,n[o])}throw new D(C.INVALID_ARGUMENT,`unsupported bundle source: ${s.bundleSource}`)},i.onSnapshotsInSync=function(e,t){return Rh(sd(e=ie(e,rd)),td(t)?t:{next:t})},i.or=function(...e){return e.forEach(e=>sf("or",e)),Hd._create("or",e)},i.orderBy=function(e,t="asc"){const n=t,r=jd("orderBy",e);return Xd._create(r,n)},i.persistentLocalCache=function(e){return new _f(e)},i.persistentMultipleTabManager=function(){return new xf}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,i.persistentSingleTabManager=Cf,i.query=function(e,t,...n){let r=[];t instanceof Kd&&r.push(t),r=r.concat(n),(function(e){const t=e.filter(e=>e instanceof Hd).length,n=e.filter(e=>e instanceof Wd).length;if(t>1||t>0&&n>0)throw new D(C.INVALID_ARGUMENT,"InvalidQuery. When using composite filters, you cannot use more than one filter at the top level. Consider nesting the multiple filters within an `and(...)` statement. For example: change `query(query, where(...), or(...))` to `query(query, and(where(...), or(...)))`.")}
+/**
+    * @license
+    * Copyright 2020 Google LLC
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copy of the License at
+    *
+    *   http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    */)(r);for(const t of r)e=t._apply(e);return e},i.queryEqual=Yh,i.querySnapshotFromJSON=function(e,t,n){if(ue(t,mf._jsonSchema)){if(t.bundle===lf)throw new D(C.INVALID_ARGUMENT,"The provided JSON object was created in a client environment, which is not supported.");const r=cc(e._databaseId),s=Ph(t.bundle,r),i=s.Ku(),o=new fl(s.getMetadata(),r);for(const e of i)o.Wa(e);if(1!==o.queries.length)throw new D(C.INVALID_ARGUMENT,`Snapshot data expected 1 query but found ${o.queries.length} queries.`);const a=bo(o.queries[0].bundledQuery),u=o.documents;let c=new Yc;u.map(e=>{const t=ji(r,e.document);c=c.add(t)});const l=Zc.fromInitialDocuments(a,c,vs(),!1,!1),h=new Qh(e,n||null,a);return new mf(e,new uf(e),h,l)}},i.refEqual=function(e,t){return e=(0,l.getModularInstance)(e),t=(0,l.getModularInstance)(t),(e instanceof Wh||e instanceof Hh)&&(t instanceof Wh||t instanceof Hh)&&e.firestore===t.firestore&&e.path===t.path&&e.converter===t.converter},i.runTransaction=function(e,t,n){e=ie(e,rd);const r=Object.assign(Object.assign({},Df),n);return(function(e){if(e.maxAttempts<1)throw new D(C.INVALID_ARGUMENT,"Max attempts must be at least 1")})(r),(function(e,t,n){const r=new N;return e.asyncQueue.enqueueAndForget(async()=>{const s=await Eh(e);new fh(e.asyncQueue,s,n,t,r).zu()}),r.promise})(sd(e),n=>t(new Ff(e,n)),r)},i.serverTimestamp=function(){return new xd("serverTimestamp")},i.setDoc=function(e,t,n){e=ie(e,Wh);const r=ie(e.firestore,rd),s=af(e.converter,t,n);return wf(r,[Td(_d(r),"setDoc",e._key,s,null!==e.converter,n).toMutation(e._key,Us.none())])},i.setIndexConfiguration=
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e,t){const n=sd(e=ie(e,rd));if(!n._uninitializedComponentsProvider||"memory"===n._uninitializedComponentsProvider._offline.kind)return b("Cannot enable indexes when persistence is disabled"),Promise.resolve();const r=(function(e){const t="string"==typeof e?(function(e){try{return JSON.parse(e)}catch(e){throw new D(C.INVALID_ARGUMENT,"Failed to parse JSON: "+(null==e?void 0:e.message))}})(e):e,n=[];if(Array.isArray(t.indexes))for(const e of t.indexes){const t=Rf(e,"collectionGroup"),r=[];if(Array.isArray(e.fields))for(const t of e.fields){const e=qd("setIndexConfiguration",Rf(t,"fieldPath"));"CONTAINS"===t.arrayConfig?r.push(new we(e,2)):"ASCENDING"===t.order?r.push(new we(e,0)):"DESCENDING"===t.order&&r.push(new we(e,1))}n.push(new me(me.UNKNOWN_ID,t,r,Ie.empty()))}return n})(t);return Mh(n,r)},i.setLogLevel=function(e){y.setLogLevel(e)},i.snapshotEqual=function(e,t){return e instanceof df&&t instanceof df?e._firestore===t._firestore&&e._key.isEqual(t._key)&&(null===e._document?null===t._document:e._document.isEqual(t._document))&&e._converter===t._converter:e instanceof mf&&t instanceof mf&&e._firestore===t._firestore&&Yh(e.query,t.query)&&e.metadata.isEqual(t.metadata)&&e._snapshot.isEqual(t._snapshot)},i.startAfter=function(...e){return Jd._create("startAfter",e,!1)},i.startAt=function(...e){return Jd._create("startAt",e,!0)},i.sum=
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e){return new cd("sum",Md("sum",e))},i.terminate=function(e){return(0,a._removeServiceInstance)(e.app,"firestore",e._databaseId.database),e._delete()},i.updateDoc=function(e,t,n,...r){e=ie(e,Wh);const s=ie(e.firestore,rd),i=_d(s);let o;return o="string"==typeof(t=(0,l.getModularInstance)(t))||t instanceof dd?kd(i,"updateDoc",e._key,t,n,r):Ad(i,"updateDoc",e._key,t),wf(s,[o.toMutation(e._key,Us.exists(!0))])},i.vector=function(e){return new gd(e)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,i.waitForPendingWrites=function(e){return(function(e){const t=new N;return e.asyncQueue.enqueueAndForget(async()=>Vl(await Th(e),t)),t.promise})(sd(e=ie(e,rd)))},i.where=function(e,t,n){const r=t,s=jd("where",e);return Wd._create(s,r,n)},i.writeBatch=function(e){return sd(e=ie(e,rd)),new Nf(e,t=>wf(e,t))};var a=t(o[0]),u=t(o[1]),c=t(o[2]),l=t(o[3]),h=t(o[4]),d=t(o[5]);const f="@firebase/firestore",m="4.8.0";
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class g{constructor(e){this.uid=e}isAuthenticated(){return null!=this.uid}toKey(){return this.isAuthenticated()?"uid:"+this.uid:"anonymous-user"}isEqual(e){return e.uid===this.uid}}g.UNAUTHENTICATED=new g(null),g.GOOGLE_CREDENTIALS=new g("google-credentials-uid"),g.FIRST_PARTY=new g("first-party-uid"),g.MOCK_USER=new g("mock-user");
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+let p="11.10.0";
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const y=new c.Logger("@firebase/firestore");function w(){return y.logLevel}function v(e,...t){if(y.logLevel<=c.LogLevel.DEBUG){const n=t.map(_);y.debug(`Firestore (${p}): ${e}`,...n)}}function I(e,...t){if(y.logLevel<=c.LogLevel.ERROR){const n=t.map(_);y.error(`Firestore (${p}): ${e}`,...n)}}function b(e,...t){if(y.logLevel<=c.LogLevel.WARN){const n=t.map(_);y.warn(`Firestore (${p}): ${e}`,...n)}}function _(e){if("string"==typeof e)return e;try{
+/**
+      * @license
+      * Copyright 2020 Google LLC
+      *
+      * Licensed under the Apache License, Version 2.0 (the "License");
+      * you may not use this file except in compliance with the License.
+      * You may obtain a copy of the License at
+      *
+      *   http://www.apache.org/licenses/LICENSE-2.0
+      *
+      * Unless required by applicable law or agreed to in writing, software
+      * distributed under the License is distributed on an "AS IS" BASIS,
+      * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+      * See the License for the specific language governing permissions and
+      * limitations under the License.
+      */
+return(function(e){return JSON.stringify(e)})(e)}catch(t){return e}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function T(e,t,n){let r="Unexpected state";"string"==typeof t?r=t:n=t,E(e,r,n)}function E(e,t,n){let r=`FIRESTORE (${p}) INTERNAL ASSERTION FAILED: ${t} (ID: ${e.toString(16)})`;if(void 0!==n)try{r+=" CONTEXT: "+JSON.stringify(n)}catch(e){r+=" CONTEXT: "+n}throw I(r),new Error(r)}function S(e,t,n,r){let s="Unexpected state";"string"==typeof n?s=n:r=n,e||E(t,s,r)}function x(e,t){return e}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const C={OK:"ok",CANCELLED:"cancelled",UNKNOWN:"unknown",INVALID_ARGUMENT:"invalid-argument",DEADLINE_EXCEEDED:"deadline-exceeded",NOT_FOUND:"not-found",ALREADY_EXISTS:"already-exists",PERMISSION_DENIED:"permission-denied",UNAUTHENTICATED:"unauthenticated",RESOURCE_EXHAUSTED:"resource-exhausted",FAILED_PRECONDITION:"failed-precondition",ABORTED:"aborted",OUT_OF_RANGE:"out-of-range",UNIMPLEMENTED:"unimplemented",INTERNAL:"internal",UNAVAILABLE:"unavailable",DATA_LOSS:"data-loss"};class D extends l.FirebaseError{constructor(e,t){super(e,t),this.code=e,this.message=t,this.toString=()=>`${this.name}: [code=${this.code}]: ${this.message}`}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.FirestoreError=D;class N{constructor(){this.promise=new Promise((e,t)=>{this.resolve=e,this.reject=t})}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class A{constructor(e,t){this.user=t,this.type="OAuth",this.headers=new Map,this.headers.set("Authorization",`Bearer ${e}`)}}class k{getToken(){return Promise.resolve(null)}invalidateToken(){}start(e,t){e.enqueueRetryable(()=>t(g.UNAUTHENTICATED))}shutdown(){}}i._EmptyAuthCredentialsProvider=k;class F{constructor(e){this.token=e,this.changeListener=null}getToken(){return Promise.resolve(this.token)}invalidateToken(){}start(e,t){this.changeListener=t,e.enqueueRetryable(()=>t(this.token.user))}shutdown(){this.changeListener=null}}class R{constructor(e){this.t=e,this.currentUser=g.UNAUTHENTICATED,this.i=0,this.forceRefresh=!1,this.auth=null}start(e,t){S(void 0===this.o,42304);let n=this.i;const r=e=>this.i!==n?(n=this.i,t(e)):Promise.resolve();let s=new N;this.o=()=>{this.i++,this.currentUser=this.u(),s.resolve(),s=new N,e.enqueueRetryable(()=>r(this.currentUser))};const i=()=>{const t=s;e.enqueueRetryable(async()=>{await t.promise,await r(this.currentUser)})},o=e=>{v("FirebaseAuthCredentialsProvider","Auth detected"),this.auth=e,this.o&&(this.auth.addAuthTokenListener(this.o),i())};this.t.onInit(e=>o(e)),setTimeout(()=>{if(!this.auth){const e=this.t.getImmediate({optional:!0});e?o(e):(v("FirebaseAuthCredentialsProvider","Auth not yet detected"),s.resolve(),s=new N)}},0),i()}getToken(){const e=this.i,t=this.forceRefresh;return this.forceRefresh=!1,this.auth?this.auth.getToken(t).then(t=>this.i!==e?(v("FirebaseAuthCredentialsProvider","getToken aborted due to token change."),this.getToken()):t?(S("string"==typeof t.accessToken,31837,{l:t}),new A(t.accessToken,this.currentUser)):null):Promise.resolve(null)}invalidateToken(){this.forceRefresh=!0}shutdown(){this.auth&&this.o&&this.auth.removeAuthTokenListener(this.o),this.o=void 0}u(){const e=this.auth&&this.auth.getUid();return S(null===e||"string"==typeof e,2055,{h:e}),new g(e)}}class V{constructor(e,t,n){this.P=e,this.T=t,this.I=n,this.type="FirstParty",this.user=g.FIRST_PARTY,this.A=new Map}R(){return this.I?this.I():null}get headers(){this.A.set("X-Goog-AuthUser",this.P);const e=this.R();return e&&this.A.set("Authorization",e),this.T&&this.A.set("X-Goog-Iam-Authorization-Token",this.T),this.A}}class O{constructor(e,t,n){this.P=e,this.T=t,this.I=n}getToken(){return Promise.resolve(new V(this.P,this.T,this.I))}start(e,t){e.enqueueRetryable(()=>t(g.FIRST_PARTY))}shutdown(){}invalidateToken(){}}class P{constructor(e){this.value=e,this.type="AppCheck",this.headers=new Map,e&&e.length>0&&this.headers.set("x-firebase-appcheck",this.value)}}class M{constructor(e,t){this.V=t,this.forceRefresh=!1,this.appCheck=null,this.m=null,this.p=null,(0,a._isFirebaseServerApp)(e)&&e.settings.appCheckToken&&(this.p=e.settings.appCheckToken)}start(e,t){S(void 0===this.o,3512);const n=e=>{null!=e.error&&v("FirebaseAppCheckTokenProvider",`Error getting App Check token; using placeholder token instead. Error: ${e.error.message}`);const n=e.token!==this.m;return this.m=e.token,v("FirebaseAppCheckTokenProvider",`Received ${n?"new":"existing"} token.`),n?t(e.token):Promise.resolve()};this.o=t=>{e.enqueueRetryable(()=>n(t))};const r=e=>{v("FirebaseAppCheckTokenProvider","AppCheck detected"),this.appCheck=e,this.o&&this.appCheck.addTokenListener(this.o)};this.V.onInit(e=>r(e)),setTimeout(()=>{if(!this.appCheck){const e=this.V.getImmediate({optional:!0});e?r(e):v("FirebaseAppCheckTokenProvider","AppCheck not yet detected")}},0)}getToken(){if(this.p)return Promise.resolve(new P(this.p));const e=this.forceRefresh;return this.forceRefresh=!1,this.appCheck?this.appCheck.getToken(e).then(e=>e?(S("string"==typeof e.token,44558,{tokenResult:e}),this.m=e.token,new P(e.token)):null):Promise.resolve(null)}invalidateToken(){this.forceRefresh=!0}shutdown(){this.appCheck&&this.o&&this.appCheck.removeTokenListener(this.o),this.o=void 0}}function L(e){const t="undefined"!=typeof self&&(self.crypto||self.msCrypto),n=new Uint8Array(e);if(t&&"function"==typeof t.getRandomValues)t.getRandomValues(n);else for(let t=0;t<e;t++)n[t]=Math.floor(256*Math.random());return n}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function q(){return new TextEncoder}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+i._EmptyAppCheckTokenProvider=class{getToken(){return Promise.resolve(new P(""))}invalidateToken(){}start(e,t){}shutdown(){}};class U{static newId(){const e=62*Math.floor(4.129032258064516);let t="";for(;t.length<20;){const n=L(40);for(let r=0;r<n.length;++r)t.length<20&&n[r]<e&&(t+="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789".charAt(n[r]%62))}return t}}function B(e,t){return e<t?-1:e>t?1:0}function z(e,t){let n=0;for(;n<e.length&&n<t.length;){const r=e.codePointAt(n),s=t.codePointAt(n);if(r!==s){if(r<128&&s<128)return B(r,s);{const i=q(),o=j(i.encode($(e,n)),i.encode($(t,n)));return 0!==o?o:B(r,s)}}n+=r>65535?2:1}return B(e.length,t.length)}function $(e,t){return e.codePointAt(t)>65535?e.substring(t,t+2):e.substring(t,t+1)}function j(e,t){for(let n=0;n<e.length&&n<t.length;++n)if(e[n]!==t[n])return B(e[n],t[n]);return B(e.length,t.length)}function G(e,t,n){return e.length===t.length&&e.every((e,r)=>n(e,t[r]))}function K(e){return e+"\0"}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i._AutoId=U;const Q="__name__";class W{constructor(e,t,n){void 0===t?t=0:t>e.length&&T(637,{offset:t,range:e.length}),void 0===n?n=e.length-t:n>e.length-t&&T(1746,{length:n,range:e.length-t}),this.segments=e,this.offset=t,this.len=n}get length(){return this.len}isEqual(e){return 0===W.comparator(this,e)}child(e){const t=this.segments.slice(this.offset,this.limit());return e instanceof W?e.forEach(e=>{t.push(e)}):t.push(e),this.construct(t)}limit(){return this.offset+this.length}popFirst(e){return e=void 0===e?1:e,this.construct(this.segments,this.offset+e,this.length-e)}popLast(){return this.construct(this.segments,this.offset,this.length-1)}firstSegment(){return this.segments[this.offset]}lastSegment(){return this.get(this.length-1)}get(e){return this.segments[this.offset+e]}isEmpty(){return 0===this.length}isPrefixOf(e){if(e.length<this.length)return!1;for(let t=0;t<this.length;t++)if(this.get(t)!==e.get(t))return!1;return!0}isImmediateParentOf(e){if(this.length+1!==e.length)return!1;for(let t=0;t<this.length;t++)if(this.get(t)!==e.get(t))return!1;return!0}forEach(e){for(let t=this.offset,n=this.limit();t<n;t++)e(this.segments[t])}toArray(){return this.segments.slice(this.offset,this.limit())}static comparator(e,t){const n=Math.min(e.length,t.length);for(let r=0;r<n;r++){const n=W.compareSegments(e.get(r),t.get(r));if(0!==n)return n}return B(e.length,t.length)}static compareSegments(e,t){const n=W.isNumericId(e),r=W.isNumericId(t);return n&&!r?-1:!n&&r?1:n&&r?W.extractNumericId(e).compare(W.extractNumericId(t)):z(e,t)}static isNumericId(e){return e.startsWith("__id")&&e.endsWith("__")}static extractNumericId(e){return h.Integer.fromString(e.substring(4,e.length-2))}}class H extends W{construct(e,t,n){return new H(e,t,n)}canonicalString(){return this.toArray().join("/")}toString(){return this.canonicalString()}toUriEncodedString(){return this.toArray().map(encodeURIComponent).join("/")}static fromString(...e){const t=[];for(const n of e){if(n.indexOf("//")>=0)throw new D(C.INVALID_ARGUMENT,`Invalid segment (${n}). Paths must not contain // in them.`);t.push(...n.split("/").filter(e=>e.length>0))}return new H(t)}static emptyPath(){return new H([])}}const X=/^[_a-zA-Z][_a-zA-Z0-9]*$/;class Y extends W{construct(e,t,n){return new Y(e,t,n)}static isValidIdentifier(e){return X.test(e)}canonicalString(){return this.toArray().map(e=>(e=e.replace(/\\/g,"\\\\").replace(/`/g,"\\`"),Y.isValidIdentifier(e)||(e="`"+e+"`"),e)).join(".")}toString(){return this.canonicalString()}isKeyField(){return 1===this.length&&this.get(0)===Q}static keyField(){return new Y([Q])}static fromServerFormat(e){const t=[];let n="",r=0;const s=()=>{if(0===n.length)throw new D(C.INVALID_ARGUMENT,`Invalid field path (${e}). Paths must not be empty, begin with '.', end with '.', or contain '..'`);t.push(n),n=""};let i=!1;for(;r<e.length;){const t=e[r];if("\\"===t){if(r+1===e.length)throw new D(C.INVALID_ARGUMENT,"Path has trailing escape character: "+e);const t=e[r+1];if("\\"!==t&&"."!==t&&"`"!==t)throw new D(C.INVALID_ARGUMENT,"Path has invalid escape sequence: "+e);n+=t,r+=2}else"`"===t?(i=!i,r++):"."!==t||i?(n+=t,r++):(s(),r++)}if(s(),i)throw new D(C.INVALID_ARGUMENT,"Unterminated ` in path: "+e);return new Y(t)}static emptyPath(){return new Y([])}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i._FieldPath=Y;class J{constructor(e){this.path=e}static fromPath(e){return new J(H.fromString(e))}static fromName(e){return new J(H.fromString(e).popFirst(5))}static empty(){return new J(H.emptyPath())}get collectionGroup(){return this.path.popLast().lastSegment()}hasCollectionId(e){return this.path.length>=2&&this.path.get(this.path.length-2)===e}getCollectionGroup(){return this.path.get(this.path.length-2)}getCollectionPath(){return this.path.popLast()}isEqual(e){return null!==e&&0===H.comparator(this.path,e.path)}toString(){return this.path.toString()}static comparator(e,t){return H.comparator(e.path,t.path)}static isDocumentKey(e){return e.length%2==0}static fromSegments(e){return new J(new H(e.slice()))}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Z(e,t,n){if(!n)throw new D(C.INVALID_ARGUMENT,`Function ${e}() cannot be called with an empty ${t}.`)}function ee(e,t,n,r){if(!0===t&&!0===r)throw new D(C.INVALID_ARGUMENT,`${e} and ${n} cannot be used together.`)}function te(e){if(!J.isDocumentKey(e))throw new D(C.INVALID_ARGUMENT,`Invalid document reference. Document references must have an even number of segments, but ${e} has ${e.length}.`)}function ne(e){if(J.isDocumentKey(e))throw new D(C.INVALID_ARGUMENT,`Invalid collection reference. Collection references must have an odd number of segments, but ${e} has ${e.length}.`)}function re(e){return"object"==typeof e&&null!==e&&(Object.getPrototypeOf(e)===Object.prototype||null===Object.getPrototypeOf(e))}function se(e){if(void 0===e)return"undefined";if(null===e)return"null";if("string"==typeof e)return e.length>20&&(e=`${e.substring(0,20)}...`),JSON.stringify(e);if("number"==typeof e||"boolean"==typeof e)return""+e;if("object"==typeof e){if(e instanceof Array)return"an array";{const t=(function(e){return e.constructor?e.constructor.name:null})(e);return t?`a custom ${t} object`:"an object"}}return"function"==typeof e?"a function":T(12329,{type:typeof e})}function ie(e,t){if("_delegate"in e&&(e=e._delegate),!(e instanceof t)){if(t.name===e.constructor.name)throw new D(C.INVALID_ARGUMENT,"Type does not match the expected instance. Did you pass a reference from a different Firestore SDK?");{const n=se(e);throw new D(C.INVALID_ARGUMENT,`Expected type '${t.name}', but it was: ${n}`)}}return e}function oe(e,t){if(t<=0)throw new D(C.INVALID_ARGUMENT,`Function ${e}() requires a positive number, but it was: ${t}.`)}
+/**
+   * @license
+   * Copyright 2025 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function ae(e,t){const n={typeString:e};return t&&(n.value=t),n}function ue(e,t){if(!re(e))throw new D(C.INVALID_ARGUMENT,"JSON must be an object");let n;for(const r in t)if(t[r]){const s=t[r].typeString,i="value"in t[r]?{value:t[r].value}:void 0;if(!(r in e)){n=`JSON missing required field: '${r}'`;break}const o=e[r];if(s&&typeof o!==s){n=`JSON field '${r}' must be a ${s}.`;break}if(void 0!==i&&o!==i.value){n=`Expected '${r}' field to equal '${i.value}'`;break}}if(n)throw new D(C.INVALID_ARGUMENT,n);return!0}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i._DocumentKey=J;const ce=-62135596800,le=1e6;class he{static now(){return he.fromMillis(Date.now())}static fromDate(e){return he.fromMillis(e.getTime())}static fromMillis(e){const t=Math.floor(e/1e3),n=Math.floor((e-1e3*t)*le);return new he(t,n)}constructor(e,t){if(this.seconds=e,this.nanoseconds=t,t<0)throw new D(C.INVALID_ARGUMENT,"Timestamp nanoseconds out of range: "+t);if(t>=1e9)throw new D(C.INVALID_ARGUMENT,"Timestamp nanoseconds out of range: "+t);if(e<ce)throw new D(C.INVALID_ARGUMENT,"Timestamp seconds out of range: "+e);if(e>=253402300800)throw new D(C.INVALID_ARGUMENT,"Timestamp seconds out of range: "+e)}toDate(){return new Date(this.toMillis())}toMillis(){return 1e3*this.seconds+this.nanoseconds/le}_compareTo(e){return this.seconds===e.seconds?B(this.nanoseconds,e.nanoseconds):B(this.seconds,e.seconds)}isEqual(e){return e.seconds===this.seconds&&e.nanoseconds===this.nanoseconds}toString(){return"Timestamp(seconds="+this.seconds+", nanoseconds="+this.nanoseconds+")"}toJSON(){return{type:he._jsonSchemaVersion,seconds:this.seconds,nanoseconds:this.nanoseconds}}static fromJSON(e){if(ue(e,he._jsonSchema))return new he(e.seconds,e.nanoseconds)}valueOf(){const e=this.seconds-ce;return String(e).padStart(12,"0")+"."+String(this.nanoseconds).padStart(9,"0")}}i.Timestamp=he,he._jsonSchemaVersion="firestore/timestamp/1.0",he._jsonSchema={type:ae("string",he._jsonSchemaVersion),seconds:ae("number"),nanoseconds:ae("number")};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class de{static fromTimestamp(e){return new de(e)}static min(){return new de(new he(0,0))}static max(){return new de(new he(253402300799,999999999))}constructor(e){this.timestamp=e}compareTo(e){return this.timestamp._compareTo(e.timestamp)}isEqual(e){return this.timestamp.isEqual(e.timestamp)}toMicroseconds(){return 1e6*this.timestamp.seconds+this.timestamp.nanoseconds/1e3}toString(){return"SnapshotVersion("+this.timestamp.toString()+")"}toTimestamp(){return this.timestamp}}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const fe=-1;class me{constructor(e,t,n,r){this.indexId=e,this.collectionGroup=t,this.fields=n,this.indexState=r}}function ge(e){return e.fields.find(e=>2===e.kind)}function pe(e){return e.fields.filter(e=>2!==e.kind)}function ye(e,t){let n=B(e.collectionGroup,t.collectionGroup);if(0!==n)return n;for(let r=0;r<Math.min(e.fields.length,t.fields.length);++r)if(n=ve(e.fields[r],t.fields[r]),0!==n)return n;return B(e.fields.length,t.fields.length)}me.UNKNOWN_ID=-1;class we{constructor(e,t){this.fieldPath=e,this.kind=t}}function ve(e,t){const n=Y.comparator(e.fieldPath,t.fieldPath);return 0!==n?n:B(e.kind,t.kind)}class Ie{constructor(e,t){this.sequenceNumber=e,this.offset=t}static empty(){return new Ie(0,Te.min())}}function be(e,t){const n=e.toTimestamp().seconds,r=e.toTimestamp().nanoseconds+1,s=de.fromTimestamp(1e9===r?new he(n+1,0):new he(n,r));return new Te(s,J.empty(),t)}function _e(e){return new Te(e.readTime,e.key,fe)}class Te{constructor(e,t,n){this.readTime=e,this.documentKey=t,this.largestBatchId=n}static min(){return new Te(de.min(),J.empty(),fe)}static max(){return new Te(de.max(),J.empty(),fe)}}function Ee(e,t){let n=e.readTime.compareTo(t.readTime);return 0!==n?n:(n=J.comparator(e.documentKey,t.documentKey),0!==n?n:B(e.largestBatchId,t.largestBatchId)
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */)}const Se="The current tab is not in the required state to perform this operation. It might be necessary to refresh the browser tab.";class xe{constructor(){this.onCommittedListeners=[]}addOnCommittedListener(e){this.onCommittedListeners.push(e)}raiseOnCommittedEvent(){this.onCommittedListeners.forEach(e=>e())}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function Ce(e){if(e.code!==C.FAILED_PRECONDITION||e.message!==Se)throw e;v("LocalStore","Unexpectedly lost primary lease")}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class De{constructor(e){this.nextCallback=null,this.catchCallback=null,this.result=void 0,this.error=void 0,this.isDone=!1,this.callbackAttached=!1,e(e=>{this.isDone=!0,this.result=e,this.nextCallback&&this.nextCallback(e)},e=>{this.isDone=!0,this.error=e,this.catchCallback&&this.catchCallback(e)})}catch(e){return this.next(void 0,e)}next(e,t){return this.callbackAttached&&T(59440),this.callbackAttached=!0,this.isDone?this.error?this.wrapFailure(t,this.error):this.wrapSuccess(e,this.result):new De((n,r)=>{this.nextCallback=t=>{this.wrapSuccess(e,t).next(n,r)},this.catchCallback=e=>{this.wrapFailure(t,e).next(n,r)}})}toPromise(){return new Promise((e,t)=>{this.next(e,t)})}wrapUserFunction(e){try{const t=e();return t instanceof De?t:De.resolve(t)}catch(e){return De.reject(e)}}wrapSuccess(e,t){return e?this.wrapUserFunction(()=>e(t)):De.resolve(t)}wrapFailure(e,t){return e?this.wrapUserFunction(()=>e(t)):De.reject(t)}static resolve(e){return new De((t,n)=>{t(e)})}static reject(e){return new De((t,n)=>{n(e)})}static waitFor(e){return new De((t,n)=>{let r=0,s=0,i=!1;e.forEach(e=>{++r,e.next(()=>{++s,i&&s===r&&t()},e=>n(e))}),i=!0,s===r&&t()})}static or(e){let t=De.resolve(!1);for(const n of e)t=t.next(e=>e?De.resolve(e):n());return t}static forEach(e,t){const n=[];return e.forEach((e,r)=>{n.push(t.call(this,e,r))}),this.waitFor(n)}static mapArray(e,t){return new De((n,r)=>{const s=e.length,i=new Array(s);let o=0;for(let a=0;a<s;a++){const u=a;t(e[u]).next(e=>{i[u]=e,++o,o===s&&n(i)},e=>r(e))}})}static doWhile(e,t){return new De((n,r)=>{const s=()=>{!0===e()?t().next(()=>{s()},r):n()};s()})}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Ne="SimpleDb";class Ae{static open(e,t,n,r){try{return new Ae(t,e.transaction(r,n))}catch(e){throw new Ve(t,e)}}constructor(e,t){this.action=e,this.transaction=t,this.aborted=!1,this.S=new N,this.transaction.oncomplete=()=>{this.S.resolve()},this.transaction.onabort=()=>{t.error?this.S.reject(new Ve(e,t.error)):this.S.resolve()},this.transaction.onerror=t=>{const n=qe(t.target.error);this.S.reject(new Ve(e,n))}}get D(){return this.S.promise}abort(e){e&&this.S.reject(e),this.aborted||(v(Ne,"Aborting transaction:",e?e.message:"Client-initiated abort"),this.aborted=!0,this.transaction.abort())}v(){const e=this.transaction;this.aborted||"function"!=typeof e.commit||e.commit()}store(e){const t=this.transaction.objectStore(e);return new Pe(t)}}class ke{static delete(e){return v(Ne,"Removing database:",e),Me((0,l.getGlobal)().indexedDB.deleteDatabase(e)).toPromise()}static C(){if(!(0,l.isIndexedDBAvailable)())return!1;if(ke.F())return!0;const e=(0,l.getUA)(),t=ke.M(e),n=0<t&&t<10,r=Fe(e),s=0<r&&r<4.5;return!(e.indexOf("MSIE ")>0||e.indexOf("Trident/")>0||e.indexOf("Edge/")>0||n||s)}static F(){var e;return"undefined"!=typeof process&&"YES"===(null===(e=process.__PRIVATE_env)||void 0===e?void 0:e.O)}static N(e,t){return e.store(t)}static M(e){const t=e.match(/i(?:phone|pad|pod) os ([\d_]+)/i),n=t?t[1].split("_").slice(0,2).join("."):"-1";return Number(n)}constructor(e,t,n){this.name=e,this.version=t,this.B=n,this.L=null,12.2===ke.M((0,l.getUA)())&&I("Firestore persistence suffers from a bug in iOS 12.2 Safari that may cause your app to stop working. See https://stackoverflow.com/q/56496296/110915 for details and a potential workaround.")}async k(e){return this.db||(v(Ne,"Opening database:",this.name),this.db=await new Promise((t,n)=>{const r=indexedDB.open(this.name,this.version);r.onsuccess=e=>{const n=e.target.result;t(n)},r.onblocked=()=>{n(new Ve(e,"Cannot upgrade IndexedDB schema while another tab is open. Close all tabs that access Firestore and reload this page to proceed."))},r.onerror=t=>{const r=t.target.error;"VersionError"===r.name?n(new D(C.FAILED_PRECONDITION,"A newer version of the Firestore SDK was previously used and so the persisted data is not compatible with the version of the SDK you are now using. The SDK will operate with persistence disabled. If you need persistence, please re-upgrade to a newer version of the SDK or else clear the persisted IndexedDB data for your app to start fresh.")):"InvalidStateError"===r.name?n(new D(C.FAILED_PRECONDITION,"Unable to open an IndexedDB connection. This could be due to running in a private browsing session on a browser whose private browsing sessions do not support IndexedDB: "+r)):n(new Ve(e,r))},r.onupgradeneeded=e=>{v(Ne,'Database "'+this.name+'" requires upgrade from version:',e.oldVersion);const t=e.target.result;if(null!==this.L&&this.L!==e.oldVersion)throw new Error(`refusing to open IndexedDB database due to potential corruption of the IndexedDB database data; this corruption could be caused by clicking the "clear site data" button in a web browser; try reloading the web page to re-initialize the IndexedDB database: lastClosedDbVersion=${this.L}, event.oldVersion=${e.oldVersion}, event.newVersion=${e.newVersion}, db.version=${t.version}`);this.B.q(t,r.transaction,e.oldVersion,this.version).next(()=>{v(Ne,"Database upgrade to version "+this.version+" complete")})}}),this.db.addEventListener("close",e=>{const t=e.target;this.L=t.version},{passive:!0})),this.db.addEventListener("versionchange",e=>{var t;null===e.newVersion&&(b('Received "versionchange" event with newVersion===null; notifying the registered DatabaseDeletedListener, if any'),null===(t=this.databaseDeletedListener)||void 0===t||t.call(this))},{passive:!0}),this.db}setDatabaseDeletedListener(e){if(this.databaseDeletedListener)throw new Error("setDatabaseDeletedListener() may only be called once, and it has already been called");this.databaseDeletedListener=e}async runTransaction(e,t,n,r){const s="readonly"===t;let i=0;for(;;){++i;try{this.db=await this.k(e);const t=Ae.open(this.db,e,s?"readonly":"readwrite",n),i=r(t).next(e=>(t.v(),e)).catch(e=>(t.abort(e),De.reject(e))).toPromise();return i.catch(()=>{}),await t.D,i}catch(e){const t=e,n="FirebaseError"!==t.name&&i<3;if(v(Ne,"Transaction failed with error:",t.message,"Retrying:",n),this.close(),!n)return Promise.reject(t)}}}close(){this.db&&this.db.close(),this.db=void 0}}function Fe(e){const t=e.match(/Android ([\d.]+)/i),n=t?t[1].split(".").slice(0,2).join("."):"-1";return Number(n)}class Re{constructor(e){this.$=e,this.U=!1,this.K=null}get isDone(){return this.U}get W(){return this.K}set cursor(e){this.$=e}done(){this.U=!0}G(e){this.K=e}delete(){return Me(this.$.delete())}}class Ve extends D{constructor(e,t){super(C.UNAVAILABLE,`IndexedDB transaction '${e}' failed: ${t}`),this.name="IndexedDbTransactionError"}}function Oe(e){return"IndexedDbTransactionError"===e.name}class Pe{constructor(e){this.store=e}put(e,t){let n;return void 0!==t?(v(Ne,"PUT",this.store.name,e,t),n=this.store.put(t,e)):(v(Ne,"PUT",this.store.name,"<auto-key>",e),n=this.store.put(e)),Me(n)}add(e){return v(Ne,"ADD",this.store.name,e,e),Me(this.store.add(e))}get(e){return Me(this.store.get(e)).next(t=>(void 0===t&&(t=null),v(Ne,"GET",this.store.name,e,t),t))}delete(e){return v(Ne,"DELETE",this.store.name,e),Me(this.store.delete(e))}count(){return v(Ne,"COUNT",this.store.name),Me(this.store.count())}j(e,t){const n=this.options(e,t),r=n.index?this.store.index(n.index):this.store;if("function"==typeof r.getAll){const e=r.getAll(n.range);return new De((t,n)=>{e.onerror=e=>{n(e.target.error)},e.onsuccess=e=>{t(e.target.result)}})}{const e=this.cursor(n),t=[];return this.J(e,(e,n)=>{t.push(n)}).next(()=>t)}}H(e,t){const n=this.store.getAll(e,null===t?void 0:t);return new De((e,t)=>{n.onerror=e=>{t(e.target.error)},n.onsuccess=t=>{e(t.target.result)}})}Y(e,t){v(Ne,"DELETE ALL",this.store.name);const n=this.options(e,t);n.Z=!1;const r=this.cursor(n);return this.J(r,(e,t,n)=>n.delete())}X(e,t){let n;t?n=e:(n={},t=e);const r=this.cursor(n);return this.J(r,t)}ee(e){const t=this.cursor({});return new De((n,r)=>{t.onerror=e=>{const t=qe(e.target.error);r(t)},t.onsuccess=t=>{const r=t.target.result;r?e(r.primaryKey,r.value).next(e=>{e?r.continue():n()}):n()}})}J(e,t){const n=[];return new De((r,s)=>{e.onerror=e=>{s(e.target.error)},e.onsuccess=e=>{const s=e.target.result;if(!s)return void r();const i=new Re(s),o=t(s.primaryKey,s.value,i);if(o instanceof De){const e=o.catch(e=>(i.done(),De.reject(e)));n.push(e)}i.isDone?r():null===i.W?s.continue():s.continue(i.W)}}).next(()=>De.waitFor(n))}options(e,t){let n;return void 0!==e&&("string"==typeof e?n=e:t=e),{index:n,range:t}}cursor(e){let t="next";if(e.reverse&&(t="prev"),e.index){const n=this.store.index(e.index);return e.Z?n.openKeyCursor(e.range,t):n.openCursor(e.range,t)}return this.store.openCursor(e.range,t)}}function Me(e){return new De((t,n)=>{e.onsuccess=e=>{const n=e.target.result;t(n)},e.onerror=e=>{const t=qe(e.target.error);n(t)}})}let Le=!1;function qe(e){const t=ke.M((0,l.getUA)());if(t>=12.2&&t<13){const t="An internal error was encountered in the Indexed Database server";if(e.message.indexOf(t)>=0){const e=new D("internal",`IOS_INDEXEDDB_BUG1: IndexedDb has thrown '${t}'. This is likely due to an unavoidable bug in iOS. See https://stackoverflow.com/q/56496296/110915 for details and a potential workaround.`);return Le||(Le=!0,setTimeout(()=>{throw e},0)),e}}return e}const Ue="IndexBackfiller";class Be{constructor(e,t){this.asyncQueue=e,this.te=t,this.task=null}start(){this.ne(15e3)}stop(){this.task&&(this.task.cancel(),this.task=null)}get started(){return null!==this.task}ne(e){v(Ue,`Scheduled in ${e}ms`),this.task=this.asyncQueue.enqueueAfterDelay("index_backfill",e,async()=>{this.task=null;try{const e=await this.te.re();v(Ue,`Documents written: ${e}`)}catch(e){Oe(e)?v(Ue,"Ignoring IndexedDB error during index backfill: ",e):await Ce(e)}await this.ne(6e4)})}}class ze{constructor(e,t){this.localStore=e,this.persistence=t}async re(e=50){return this.persistence.runTransaction("Backfill Indexes","readwrite-primary",t=>this.ie(t,e))}ie(e,t){const n=new Set;let r=t,s=!0;return De.doWhile(()=>!0===s&&r>0,()=>this.localStore.indexManager.getNextCollectionGroupToUpdate(e).next(t=>{if(null!==t&&!n.has(t))return v(Ue,`Processing collection: ${t}`),this.se(e,t,r).next(e=>{r-=e,n.add(t)});s=!1})).next(()=>t-r)}se(e,t,n){return this.localStore.indexManager.getMinOffsetFromCollectionGroup(e,t).next(r=>this.localStore.localDocuments.getNextDocuments(e,t,r,n).next(n=>{const s=n.changes;return this.localStore.indexManager.updateIndexEntries(e,s).next(()=>this.oe(r,n)).next(n=>(v(Ue,`Updating offset: ${n}`),this.localStore.indexManager.updateCollectionGroup(e,t,n))).next(()=>s.size)}))}oe(e,t){let n=e;return t.changes.forEach((e,t)=>{const r=_e(t);Ee(r,n)>0&&(n=r)}),new Te(n.readTime,n.documentKey,Math.max(t.batchId,e.largestBatchId))}}
+/**
+   * @license
+   * Copyright 2018 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class $e{constructor(e,t){this.previousValue=e,t&&(t.sequenceNumberHandler=e=>this._e(e),this.ae=e=>t.writeSequenceNumber(e))}_e(e){return this.previousValue=Math.max(e,this.previousValue),this.previousValue}next(){const e=++this.previousValue;return this.ae&&this.ae(e),e}}$e.ue=-1;
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const je=-1;function Ge(e){return null==e}function Ke(e){return 0===e&&1/e==-1/0}function Qe(e){return"number"==typeof e&&Number.isInteger(e)&&!Ke(e)&&e<=Number.MAX_SAFE_INTEGER&&e>=Number.MIN_SAFE_INTEGER}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const We="\x01";function He(e){let t="";for(let n=0;n<e.length;n++)t.length>0&&(t=Ye(t)),t=Xe(e.get(n),t);return Ye(t)}function Xe(e,t){let n=t;const r=e.length;for(let t=0;t<r;t++){const r=e.charAt(t);switch(r){case"\0":n+="\x01\x10";break;case We:n+="\x01\x11";break;default:n+=r}}return n}function Ye(e){return e+We+"\x01"}function Je(e){const t=e.length;if(S(t>=2,64408,{path:e}),2===t)return S(e.charAt(0)===We&&"\x01"===e.charAt(1),56145,{path:e}),H.emptyPath();const n=t-2,r=[];let s="";for(let i=0;i<t;){const t=e.indexOf(We,i);switch((t<0||t>n)&&T(50515,{path:e}),e.charAt(t+1)){case"\x01":const n=e.substring(i,t);let o;0===s.length?o=n:(s+=n,o=s,s=""),r.push(o);break;case"\x10":s+=e.substring(i,t),s+="\0";break;case"\x11":s+=e.substring(i,t+1);break;default:T(61167,{path:e})}i=t+2}return new H(r)}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Ze="remoteDocuments",et="owner",tt="owner",nt="mutationQueues",rt="mutations",st="batchId",it="userMutationsIndex",ot=["userId","batchId"];
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function at(e,t){return[e,He(t)]}function ut(e,t,n){return[e,He(t),n]}const ct={},lt="documentMutations",ht="remoteDocumentsV14",dt=["prefixPath","collectionGroup","readTime","documentId"],ft="documentKeyIndex",mt=["prefixPath","collectionGroup","documentId"],gt="collectionGroupIndex",pt=["collectionGroup","readTime","prefixPath","documentId"],yt="remoteDocumentGlobal",wt="remoteDocumentGlobalKey",vt="targets",It="queryTargetsIndex",bt=["canonicalId","targetId"],_t="targetDocuments",Tt=["targetId","path"],Et="documentTargetsIndex",St=["path","targetId"],xt="targetGlobalKey",Ct="targetGlobal",Dt="collectionParents",Nt=["collectionId","parent"],At="clientMetadata",kt="bundles",Ft="namedQueries",Rt="indexConfiguration",Vt="collectionGroupIndex",Ot="indexState",Pt=["indexId","uid"],Mt="sequenceNumberIndex",Lt=["uid","sequenceNumber"],qt="indexEntries",Ut=["indexId","uid","arrayValue","directionalValue","orderedDocumentKey","documentKey"],Bt="documentKeyIndex",zt=["indexId","uid","orderedDocumentKey"],$t="documentOverlays",jt=["userId","collectionPath","documentId"],Gt="collectionPathOverlayIndex",Kt=["userId","collectionPath","largestBatchId"],Qt="collectionGroupOverlayIndex",Wt=["userId","collectionGroup","largestBatchId"],Ht="globals",Xt=[nt,rt,lt,Ze,vt,et,Ct,_t,At,yt,Dt,kt,Ft],Yt=[...Xt,$t],Jt=[nt,rt,lt,ht,vt,et,Ct,_t,At,yt,Dt,kt,Ft,$t],Zt=Jt,en=[...Zt,Rt,Ot,qt],tn=en,nn=[...en,Ht],rn=nn;
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class sn extends xe{constructor(e,t){super(),this.ce=e,this.currentSequenceNumber=t}}function on(e,t){const n=x(e);return ke.N(n.ce,t)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function an(e){let t=0;for(const n in e)Object.prototype.hasOwnProperty.call(e,n)&&t++;return t}function un(e,t){for(const n in e)Object.prototype.hasOwnProperty.call(e,n)&&t(n,e[n])}function cn(e,t){const n=[];for(const r in e)Object.prototype.hasOwnProperty.call(e,r)&&n.push(t(e[r],r,e));return n}function ln(e){for(const t in e)if(Object.prototype.hasOwnProperty.call(e,t))return!1;return!0}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class hn{constructor(e,t){this.comparator=e,this.root=t||fn.EMPTY}insert(e,t){return new hn(this.comparator,this.root.insert(e,t,this.comparator).copy(null,null,fn.BLACK,null,null))}remove(e){return new hn(this.comparator,this.root.remove(e,this.comparator).copy(null,null,fn.BLACK,null,null))}get(e){let t=this.root;for(;!t.isEmpty();){const n=this.comparator(e,t.key);if(0===n)return t.value;n<0?t=t.left:n>0&&(t=t.right)}return null}indexOf(e){let t=0,n=this.root;for(;!n.isEmpty();){const r=this.comparator(e,n.key);if(0===r)return t+n.left.size;r<0?n=n.left:(t+=n.left.size+1,n=n.right)}return-1}isEmpty(){return this.root.isEmpty()}get size(){return this.root.size}minKey(){return this.root.minKey()}maxKey(){return this.root.maxKey()}inorderTraversal(e){return this.root.inorderTraversal(e)}forEach(e){this.inorderTraversal((t,n)=>(e(t,n),!1))}toString(){const e=[];return this.inorderTraversal((t,n)=>(e.push(`${t}:${n}`),!1)),`{${e.join(", ")}}`}reverseTraversal(e){return this.root.reverseTraversal(e)}getIterator(){return new dn(this.root,null,this.comparator,!1)}getIteratorFrom(e){return new dn(this.root,e,this.comparator,!1)}getReverseIterator(){return new dn(this.root,null,this.comparator,!0)}getReverseIteratorFrom(e){return new dn(this.root,e,this.comparator,!0)}}class dn{constructor(e,t,n,r){this.isReverse=r,this.nodeStack=[];let s=1;for(;!e.isEmpty();)if(s=t?n(e.key,t):1,t&&r&&(s*=-1),s<0)e=this.isReverse?e.left:e.right;else{if(0===s){this.nodeStack.push(e);break}this.nodeStack.push(e),e=this.isReverse?e.right:e.left}}getNext(){let e=this.nodeStack.pop();const t={key:e.key,value:e.value};if(this.isReverse)for(e=e.left;!e.isEmpty();)this.nodeStack.push(e),e=e.right;else for(e=e.right;!e.isEmpty();)this.nodeStack.push(e),e=e.left;return t}hasNext(){return this.nodeStack.length>0}peek(){if(0===this.nodeStack.length)return null;const e=this.nodeStack[this.nodeStack.length-1];return{key:e.key,value:e.value}}}class fn{constructor(e,t,n,r,s){this.key=e,this.value=t,this.color=null!=n?n:fn.RED,this.left=null!=r?r:fn.EMPTY,this.right=null!=s?s:fn.EMPTY,this.size=this.left.size+1+this.right.size}copy(e,t,n,r,s){return new fn(null!=e?e:this.key,null!=t?t:this.value,null!=n?n:this.color,null!=r?r:this.left,null!=s?s:this.right)}isEmpty(){return!1}inorderTraversal(e){return this.left.inorderTraversal(e)||e(this.key,this.value)||this.right.inorderTraversal(e)}reverseTraversal(e){return this.right.reverseTraversal(e)||e(this.key,this.value)||this.left.reverseTraversal(e)}min(){return this.left.isEmpty()?this:this.left.min()}minKey(){return this.min().key}maxKey(){return this.right.isEmpty()?this.key:this.right.maxKey()}insert(e,t,n){let r=this;const s=n(e,r.key);return r=s<0?r.copy(null,null,null,r.left.insert(e,t,n),null):0===s?r.copy(null,t,null,null,null):r.copy(null,null,null,null,r.right.insert(e,t,n)),r.fixUp()}removeMin(){if(this.left.isEmpty())return fn.EMPTY;let e=this;return e.left.isRed()||e.left.left.isRed()||(e=e.moveRedLeft()),e=e.copy(null,null,null,e.left.removeMin(),null),e.fixUp()}remove(e,t){let n,r=this;if(t(e,r.key)<0)r.left.isEmpty()||r.left.isRed()||r.left.left.isRed()||(r=r.moveRedLeft()),r=r.copy(null,null,null,r.left.remove(e,t),null);else{if(r.left.isRed()&&(r=r.rotateRight()),r.right.isEmpty()||r.right.isRed()||r.right.left.isRed()||(r=r.moveRedRight()),0===t(e,r.key)){if(r.right.isEmpty())return fn.EMPTY;n=r.right.min(),r=r.copy(n.key,n.value,null,null,r.right.removeMin())}r=r.copy(null,null,null,null,r.right.remove(e,t))}return r.fixUp()}isRed(){return this.color}fixUp(){let e=this;return e.right.isRed()&&!e.left.isRed()&&(e=e.rotateLeft()),e.left.isRed()&&e.left.left.isRed()&&(e=e.rotateRight()),e.left.isRed()&&e.right.isRed()&&(e=e.colorFlip()),e}moveRedLeft(){let e=this.colorFlip();return e.right.left.isRed()&&(e=e.copy(null,null,null,null,e.right.rotateRight()),e=e.rotateLeft(),e=e.colorFlip()),e}moveRedRight(){let e=this.colorFlip();return e.left.left.isRed()&&(e=e.rotateRight(),e=e.colorFlip()),e}rotateLeft(){const e=this.copy(null,null,fn.RED,null,this.right.left);return this.right.copy(null,null,this.color,e,null)}rotateRight(){const e=this.copy(null,null,fn.RED,this.left.right,null);return this.left.copy(null,null,this.color,null,e)}colorFlip(){const e=this.left.copy(null,null,!this.left.color,null,null),t=this.right.copy(null,null,!this.right.color,null,null);return this.copy(null,null,!this.color,e,t)}checkMaxDepth(){const e=this.check();return Math.pow(2,e)<=this.size+1}check(){if(this.isRed()&&this.left.isRed())throw T(43730,{key:this.key,value:this.value});if(this.right.isRed())throw T(14113,{key:this.key,value:this.value});const e=this.left.check();if(e!==this.right.check())throw T(27949);return e+(this.isRed()?0:1)}}fn.EMPTY=null,fn.RED=!0,fn.BLACK=!1,fn.EMPTY=new class{constructor(){this.size=0}get key(){throw T(57766)}get value(){throw T(16141)}get color(){throw T(16727)}get left(){throw T(29726)}get right(){throw T(36894)}copy(e,t,n,r,s){return this}insert(e,t,n){return new fn(e,t)}remove(e,t){return this}isEmpty(){return!0}inorderTraversal(e){return!1}reverseTraversal(e){return!1}minKey(){return null}maxKey(){return null}isRed(){return!1}checkMaxDepth(){return!0}check(){return 0}};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class mn{constructor(e){this.comparator=e,this.data=new hn(this.comparator)}has(e){return null!==this.data.get(e)}first(){return this.data.minKey()}last(){return this.data.maxKey()}get size(){return this.data.size}indexOf(e){return this.data.indexOf(e)}forEach(e){this.data.inorderTraversal((t,n)=>(e(t),!1))}forEachInRange(e,t){const n=this.data.getIteratorFrom(e[0]);for(;n.hasNext();){const r=n.getNext();if(this.comparator(r.key,e[1])>=0)return;t(r.key)}}forEachWhile(e,t){let n;for(n=void 0!==t?this.data.getIteratorFrom(t):this.data.getIterator();n.hasNext();)if(!e(n.getNext().key))return}firstAfterOrEqual(e){const t=this.data.getIteratorFrom(e);return t.hasNext()?t.getNext().key:null}getIterator(){return new gn(this.data.getIterator())}getIteratorFrom(e){return new gn(this.data.getIteratorFrom(e))}add(e){return this.copy(this.data.remove(e).insert(e,!0))}delete(e){return this.has(e)?this.copy(this.data.remove(e)):this}isEmpty(){return this.data.isEmpty()}unionWith(e){let t=this;return t.size<e.size&&(t=e,e=this),e.forEach(e=>{t=t.add(e)}),t}isEqual(e){if(!(e instanceof mn))return!1;if(this.size!==e.size)return!1;const t=this.data.getIterator(),n=e.data.getIterator();for(;t.hasNext();){const e=t.getNext().key,r=n.getNext().key;if(0!==this.comparator(e,r))return!1}return!0}toArray(){const e=[];return this.forEach(t=>{e.push(t)}),e}toString(){const e=[];return this.forEach(t=>e.push(t)),"SortedSet("+e.toString()+")"}copy(e){const t=new mn(this.comparator);return t.data=e,t}}class gn{constructor(e){this.iter=e}getNext(){return this.iter.getNext().key}hasNext(){return this.iter.hasNext()}}function pn(e){return e.hasNext()?e.getNext():void 0}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class yn{constructor(e){this.fields=e,e.sort(Y.comparator)}static empty(){return new yn([])}unionWith(e){let t=new mn(Y.comparator);for(const e of this.fields)t=t.add(e);for(const n of e)t=t.add(n);return new yn(t.toArray())}covers(e){for(const t of this.fields)if(t.isPrefixOf(e))return!0;return!1}isEqual(e){return G(this.fields,e.fields,(e,t)=>e.isEqual(t))}}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class wn extends Error{constructor(){super(...arguments),this.name="Base64DecodeError"}}class vn{constructor(e){this.binaryString=e}static fromBase64String(e){const t=(function(e){try{return atob(e)}catch(e){throw"undefined"!=typeof DOMException&&e instanceof DOMException?new wn("Invalid base64 string: "+e):e}})(e);return new vn(t)}static fromUint8Array(e){const t=(function(e){let t="";for(let n=0;n<e.length;++n)t+=String.fromCharCode(e[n]);return t})(e);return new vn(t)}[Symbol.iterator](){let e=0;return{next:()=>e<this.binaryString.length?{value:this.binaryString.charCodeAt(e++),done:!1}:{value:void 0,done:!0}}}toBase64(){return e=this.binaryString,btoa(e);var e}toUint8Array(){return(function(e){const t=new Uint8Array(e.length);for(let n=0;n<e.length;n++)t[n]=e.charCodeAt(n);return t}
+/**
+      * @license
+      * Copyright 2020 Google LLC
+      *
+      * Licensed under the Apache License, Version 2.0 (the "License");
+      * you may not use this file except in compliance with the License.
+      * You may obtain a copy of the License at
+      *
+      *   http://www.apache.org/licenses/LICENSE-2.0
+      *
+      * Unless required by applicable law or agreed to in writing, software
+      * distributed under the License is distributed on an "AS IS" BASIS,
+      * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+      * See the License for the specific language governing permissions and
+      * limitations under the License.
+      */)(this.binaryString)}approximateByteSize(){return 2*this.binaryString.length}compareTo(e){return B(this.binaryString,e.binaryString)}isEqual(e){return this.binaryString===e.binaryString}}i._ByteString=vn,vn.EMPTY_BYTE_STRING=new vn("");const In=new RegExp(/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.(\d+))?Z$/);function bn(e){if(S(!!e,39018),"string"==typeof e){let t=0;const n=In.exec(e);if(S(!!n,46558,{timestamp:e}),n[1]){let e=n[1];e=(e+"000000000").substr(0,9),t=Number(e)}const r=new Date(e);return{seconds:Math.floor(r.getTime()/1e3),nanos:t}}return{seconds:_n(e.seconds),nanos:_n(e.nanos)}}function _n(e){return"number"==typeof e?e:"string"==typeof e?Number(e):0}function Tn(e){return"string"==typeof e?vn.fromBase64String(e):vn.fromUint8Array(e)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const En="server_timestamp",Sn="__type__",xn="__previous_value__",Cn="__local_write_time__";function Dn(e){var t,n;return(null===(n=((null===(t=null==e?void 0:e.mapValue)||void 0===t?void 0:t.fields)||{})[Sn])||void 0===n?void 0:n.stringValue)===En}function Nn(e){const t=e.mapValue.fields[xn];return Dn(t)?Nn(t):t}function An(e){const t=bn(e.mapValue.fields[Cn].timestampValue);return new he(t.seconds,t.nanos)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class kn{constructor(e,t,n,r,s,i,o,a,u,c){this.databaseId=e,this.appId=t,this.persistenceKey=n,this.host=r,this.ssl=s,this.forceLongPolling=i,this.autoDetectLongPolling=o,this.longPollingOptions=a,this.useFetchStreams=u,this.isUsingEmulator=c}}const Fn="(default)";class Rn{constructor(e,t){this.projectId=e,this.database=t||Fn}static empty(){return new Rn("","")}get isDefaultDatabase(){return this.database===Fn}isEqual(e){return e instanceof Rn&&e.projectId===this.projectId&&e.database===this.database}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i._DatabaseId=Rn;const Vn="__type__",On="__max__",Pn={mapValue:{fields:{__type__:{stringValue:On}}}},Mn="__vector__",Ln="value",qn={nullValue:"NULL_VALUE"};function Un(e){return"nullValue"in e?0:"booleanValue"in e?1:"integerValue"in e||"doubleValue"in e?2:"timestampValue"in e?3:"stringValue"in e?5:"bytesValue"in e?6:"referenceValue"in e?7:"geoPointValue"in e?8:"arrayValue"in e?9:"mapValue"in e?Dn(e)?4:rr(e)?9007199254740991:tr(e)?10:11:T(28295,{value:e})}function Bn(e,t){if(e===t)return!0;const n=Un(e);if(n!==Un(t))return!1;switch(n){case 0:case 9007199254740991:return!0;case 1:return e.booleanValue===t.booleanValue;case 4:return An(e).isEqual(An(t));case 3:return(function(e,t){if("string"==typeof e.timestampValue&&"string"==typeof t.timestampValue&&e.timestampValue.length===t.timestampValue.length)return e.timestampValue===t.timestampValue;const n=bn(e.timestampValue),r=bn(t.timestampValue);return n.seconds===r.seconds&&n.nanos===r.nanos})(e,t);case 5:return e.stringValue===t.stringValue;case 6:return(function(e,t){return Tn(e.bytesValue).isEqual(Tn(t.bytesValue))})(e,t);case 7:return e.referenceValue===t.referenceValue;case 8:return(function(e,t){return _n(e.geoPointValue.latitude)===_n(t.geoPointValue.latitude)&&_n(e.geoPointValue.longitude)===_n(t.geoPointValue.longitude)})(e,t);case 2:return(function(e,t){if("integerValue"in e&&"integerValue"in t)return _n(e.integerValue)===_n(t.integerValue);if("doubleValue"in e&&"doubleValue"in t){const n=_n(e.doubleValue),r=_n(t.doubleValue);return n===r?Ke(n)===Ke(r):isNaN(n)&&isNaN(r)}return!1})(e,t);case 9:return G(e.arrayValue.values||[],t.arrayValue.values||[],Bn);case 10:case 11:return(function(e,t){const n=e.mapValue.fields||{},r=t.mapValue.fields||{};if(an(n)!==an(r))return!1;for(const e in n)if(n.hasOwnProperty(e)&&(void 0===r[e]||!Bn(n[e],r[e])))return!1;return!0})(e,t);default:return T(52216,{left:e})}}function zn(e,t){return void 0!==(e.values||[]).find(e=>Bn(e,t))}function $n(e,t){if(e===t)return 0;const n=Un(e),r=Un(t);if(n!==r)return B(n,r);switch(n){case 0:case 9007199254740991:return 0;case 1:return B(e.booleanValue,t.booleanValue);case 2:return(function(e,t){const n=_n(e.integerValue||e.doubleValue),r=_n(t.integerValue||t.doubleValue);return n<r?-1:n>r?1:n===r?0:isNaN(n)?isNaN(r)?0:-1:1})(e,t);case 3:return jn(e.timestampValue,t.timestampValue);case 4:return jn(An(e),An(t));case 5:return z(e.stringValue,t.stringValue);case 6:return(function(e,t){const n=Tn(e),r=Tn(t);return n.compareTo(r)})(e.bytesValue,t.bytesValue);case 7:return(function(e,t){const n=e.split("/"),r=t.split("/");for(let e=0;e<n.length&&e<r.length;e++){const t=B(n[e],r[e]);if(0!==t)return t}return B(n.length,r.length)})(e.referenceValue,t.referenceValue);case 8:return(function(e,t){const n=B(_n(e.latitude),_n(t.latitude));return 0!==n?n:B(_n(e.longitude),_n(t.longitude))})(e.geoPointValue,t.geoPointValue);case 9:return Gn(e.arrayValue,t.arrayValue);case 10:return(function(e,t){var n,r,s,i;const o=e.fields||{},a=t.fields||{},u=null===(n=o[Ln])||void 0===n?void 0:n.arrayValue,c=null===(r=a[Ln])||void 0===r?void 0:r.arrayValue,l=B((null===(s=null==u?void 0:u.values)||void 0===s?void 0:s.length)||0,(null===(i=null==c?void 0:c.values)||void 0===i?void 0:i.length)||0);return 0!==l?l:Gn(u,c)})(e.mapValue,t.mapValue);case 11:return(function(e,t){if(e===Pn.mapValue&&t===Pn.mapValue)return 0;if(e===Pn.mapValue)return 1;if(t===Pn.mapValue)return-1;const n=e.fields||{},r=Object.keys(n),s=t.fields||{},i=Object.keys(s);r.sort(),i.sort();for(let e=0;e<r.length&&e<i.length;++e){const t=z(r[e],i[e]);if(0!==t)return t;const o=$n(n[r[e]],s[i[e]]);if(0!==o)return o}return B(r.length,i.length)})(e.mapValue,t.mapValue);default:throw T(23264,{le:n})}}function jn(e,t){if("string"==typeof e&&"string"==typeof t&&e.length===t.length)return B(e,t);const n=bn(e),r=bn(t),s=B(n.seconds,r.seconds);return 0!==s?s:B(n.nanos,r.nanos)}function Gn(e,t){const n=e.values||[],r=t.values||[];for(let e=0;e<n.length&&e<r.length;++e){const t=$n(n[e],r[e]);if(t)return t}return B(n.length,r.length)}function Kn(e){return Qn(e)}function Qn(e){return"nullValue"in e?"null":"booleanValue"in e?""+e.booleanValue:"integerValue"in e?""+e.integerValue:"doubleValue"in e?""+e.doubleValue:"timestampValue"in e?(function(e){const t=bn(e);return`time(${t.seconds},${t.nanos})`})(e.timestampValue):"stringValue"in e?e.stringValue:"bytesValue"in e?(function(e){return Tn(e).toBase64()})(e.bytesValue):"referenceValue"in e?(function(e){return J.fromName(e).toString()})(e.referenceValue):"geoPointValue"in e?(function(e){return`geo(${e.latitude},${e.longitude})`})(e.geoPointValue):"arrayValue"in e?(function(e){let t="[",n=!0;for(const r of e.values||[])n?n=!1:t+=",",t+=Qn(r);return t+"]"})(e.arrayValue):"mapValue"in e?(function(e){const t=Object.keys(e.fields||{}).sort();let n="{",r=!0;for(const s of t)r?r=!1:n+=",",n+=`${s}:${Qn(e.fields[s])}`;return n+"}"})(e.mapValue):T(61005,{value:e})}function Wn(e){switch(Un(e)){case 0:case 1:return 4;case 2:return 8;case 3:case 8:return 16;case 4:const t=Nn(e);return t?16+Wn(t):16;case 5:return 2*e.stringValue.length;case 6:return Tn(e.bytesValue).approximateByteSize();case 7:return e.referenceValue.length;case 9:return(function(e){return(e.values||[]).reduce((e,t)=>e+Wn(t),0)})(e.arrayValue);case 10:case 11:return(function(e){let t=0;return un(e.fields,(e,n)=>{t+=e.length+Wn(n)}),t})(e.mapValue);default:throw T(13486,{value:e})}}function Hn(e,t){return{referenceValue:`projects/${e.projectId}/databases/${e.database}/documents/${t.path.canonicalString()}`}}function Xn(e){return!!e&&"integerValue"in e}function Yn(e){return!!e&&"arrayValue"in e}function Jn(e){return!!e&&"nullValue"in e}function Zn(e){return!!e&&"doubleValue"in e&&isNaN(Number(e.doubleValue))}function er(e){return!!e&&"mapValue"in e}function tr(e){var t,n;return(null===(n=((null===(t=null==e?void 0:e.mapValue)||void 0===t?void 0:t.fields)||{})[Vn])||void 0===n?void 0:n.stringValue)===Mn}function nr(e){if(e.geoPointValue)return{geoPointValue:Object.assign({},e.geoPointValue)};if(e.timestampValue&&"object"==typeof e.timestampValue)return{timestampValue:Object.assign({},e.timestampValue)};if(e.mapValue){const t={mapValue:{fields:{}}};return un(e.mapValue.fields,(e,n)=>t.mapValue.fields[e]=nr(n)),t}if(e.arrayValue){const t={arrayValue:{values:[]}};for(let n=0;n<(e.arrayValue.values||[]).length;++n)t.arrayValue.values[n]=nr(e.arrayValue.values[n]);return t}return Object.assign({},e)}function rr(e){return(((e.mapValue||{}).fields||{}).__type__||{}).stringValue===On}const sr={mapValue:{fields:{[Vn]:{stringValue:Mn},[Ln]:{arrayValue:{}}}}};function ir(e){return"nullValue"in e?qn:"booleanValue"in e?{booleanValue:!1}:"integerValue"in e||"doubleValue"in e?{doubleValue:NaN}:"timestampValue"in e?{timestampValue:{seconds:Number.MIN_SAFE_INTEGER}}:"stringValue"in e?{stringValue:""}:"bytesValue"in e?{bytesValue:""}:"referenceValue"in e?Hn(Rn.empty(),J.empty()):"geoPointValue"in e?{geoPointValue:{latitude:-90,longitude:-180}}:"arrayValue"in e?{arrayValue:{}}:"mapValue"in e?tr(e)?sr:{mapValue:{}}:T(35942,{value:e})}function or(e){return"nullValue"in e?{booleanValue:!1}:"booleanValue"in e?{doubleValue:NaN}:"integerValue"in e||"doubleValue"in e?{timestampValue:{seconds:Number.MIN_SAFE_INTEGER}}:"timestampValue"in e?{stringValue:""}:"stringValue"in e?{bytesValue:""}:"bytesValue"in e?Hn(Rn.empty(),J.empty()):"referenceValue"in e?{geoPointValue:{latitude:-90,longitude:-180}}:"geoPointValue"in e?{arrayValue:{}}:"arrayValue"in e?sr:"mapValue"in e?tr(e)?{mapValue:{}}:Pn:T(61959,{value:e})}function ar(e,t){const n=$n(e.value,t.value);return 0!==n?n:e.inclusive&&!t.inclusive?-1:!e.inclusive&&t.inclusive?1:0}function ur(e,t){const n=$n(e.value,t.value);return 0!==n?n:e.inclusive&&!t.inclusive?1:!e.inclusive&&t.inclusive?-1:0}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class cr{constructor(e){this.value=e}static empty(){return new cr({mapValue:{}})}field(e){if(e.isEmpty())return this.value;{let t=this.value;for(let n=0;n<e.length-1;++n)if(t=(t.mapValue.fields||{})[e.get(n)],!er(t))return null;return t=(t.mapValue.fields||{})[e.lastSegment()],t||null}}set(e,t){this.getFieldsMap(e.popLast())[e.lastSegment()]=nr(t)}setAll(e){let t=Y.emptyPath(),n={},r=[];e.forEach((e,s)=>{if(!t.isImmediateParentOf(s)){const e=this.getFieldsMap(t);this.applyChanges(e,n,r),n={},r=[],t=s.popLast()}e?n[s.lastSegment()]=nr(e):r.push(s.lastSegment())});const s=this.getFieldsMap(t);this.applyChanges(s,n,r)}delete(e){const t=this.field(e.popLast());er(t)&&t.mapValue.fields&&delete t.mapValue.fields[e.lastSegment()]}isEqual(e){return Bn(this.value,e.value)}getFieldsMap(e){let t=this.value;t.mapValue.fields||(t.mapValue={fields:{}});for(let n=0;n<e.length;++n){let r=t.mapValue.fields[e.get(n)];er(r)&&r.mapValue.fields||(r={mapValue:{fields:{}}},t.mapValue.fields[e.get(n)]=r),t=r}return t.mapValue.fields}applyChanges(e,t,n){un(t,(t,n)=>e[t]=n);for(const t of n)delete e[t]}clone(){return new cr(nr(this.value))}}function lr(e){const t=[];return un(e.fields,(e,n)=>{const r=new Y([e]);if(er(n)){const e=lr(n.mapValue).fields;if(0===e.length)t.push(r);else for(const n of e)t.push(r.child(n))}else t.push(r)}),new yn(t)
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}class hr{constructor(e,t,n,r,s,i,o){this.key=e,this.documentType=t,this.version=n,this.readTime=r,this.createTime=s,this.data=i,this.documentState=o}static newInvalidDocument(e){return new hr(e,0,de.min(),de.min(),de.min(),cr.empty(),0)}static newFoundDocument(e,t,n,r){return new hr(e,1,t,de.min(),n,r,0)}static newNoDocument(e,t){return new hr(e,2,t,de.min(),de.min(),cr.empty(),0)}static newUnknownDocument(e,t){return new hr(e,3,t,de.min(),de.min(),cr.empty(),2)}convertToFoundDocument(e,t){return!this.createTime.isEqual(de.min())||2!==this.documentType&&0!==this.documentType||(this.createTime=e),this.version=e,this.documentType=1,this.data=t,this.documentState=0,this}convertToNoDocument(e){return this.version=e,this.documentType=2,this.data=cr.empty(),this.documentState=0,this}convertToUnknownDocument(e){return this.version=e,this.documentType=3,this.data=cr.empty(),this.documentState=2,this}setHasCommittedMutations(){return this.documentState=2,this}setHasLocalMutations(){return this.documentState=1,this.version=de.min(),this}setReadTime(e){return this.readTime=e,this}get hasLocalMutations(){return 1===this.documentState}get hasCommittedMutations(){return 2===this.documentState}get hasPendingWrites(){return this.hasLocalMutations||this.hasCommittedMutations}isValidDocument(){return 0!==this.documentType}isFoundDocument(){return 1===this.documentType}isNoDocument(){return 2===this.documentType}isUnknownDocument(){return 3===this.documentType}isEqual(e){return e instanceof hr&&this.key.isEqual(e.key)&&this.version.isEqual(e.version)&&this.documentType===e.documentType&&this.documentState===e.documentState&&this.data.isEqual(e.data)}mutableCopy(){return new hr(this.key,this.documentType,this.version,this.readTime,this.createTime,this.data.clone(),this.documentState)}toString(){return`Document(${this.key}, ${this.version}, ${JSON.stringify(this.data.value)}, {createTime: ${this.createTime}}), {documentType: ${this.documentType}}), {documentState: ${this.documentState}})`}}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class dr{constructor(e,t){this.position=e,this.inclusive=t}}function fr(e,t,n){let r=0;for(let s=0;s<e.position.length;s++){const i=t[s],o=e.position[s];if(r=i.field.isKeyField()?J.comparator(J.fromName(o.referenceValue),n.key):$n(o,n.data.field(i.field)),"desc"===i.dir&&(r*=-1),0!==r)break}return r}function mr(e,t){if(null===e)return null===t;if(null===t)return!1;if(e.inclusive!==t.inclusive||e.position.length!==t.position.length)return!1;for(let n=0;n<e.position.length;n++)if(!Bn(e.position[n],t.position[n]))return!1;return!0}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class gr{constructor(e,t="asc"){this.field=e,this.dir=t}}function pr(e,t){return e.dir===t.dir&&e.field.isEqual(t.field)}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class yr{}class wr extends yr{constructor(e,t,n){super(),this.field=e,this.op=t,this.value=n}static create(e,t,n){return e.isKeyField()?"in"===t||"not-in"===t?this.createKeyFieldInFilter(e,t,n):new Dr(e,t,n):"array-contains"===t?new Fr(e,n):"in"===t?new Rr(e,n):"not-in"===t?new Vr(e,n):"array-contains-any"===t?new Or(e,n):new wr(e,t,n)}static createKeyFieldInFilter(e,t,n){return"in"===t?new Nr(e,n):new Ar(e,n)}matches(e){const t=e.data.field(this.field);return"!="===this.op?null!==t&&void 0===t.nullValue&&this.matchesComparison($n(t,this.value)):null!==t&&Un(this.value)===Un(t)&&this.matchesComparison($n(t,this.value))}matchesComparison(e){switch(this.op){case"<":return e<0;case"<=":return e<=0;case"==":return 0===e;case"!=":return 0!==e;case">":return e>0;case">=":return e>=0;default:return T(47266,{operator:this.op})}}isInequality(){return["<","<=",">",">=","!=","not-in"].indexOf(this.op)>=0}getFlattenedFilters(){return[this]}getFilters(){return[this]}}class vr extends yr{constructor(e,t){super(),this.filters=e,this.op=t,this.he=null}static create(e,t){return new vr(e,t)}matches(e){return Ir(this)?void 0===this.filters.find(t=>!t.matches(e)):void 0!==this.filters.find(t=>t.matches(e))}getFlattenedFilters(){return null!==this.he||(this.he=this.filters.reduce((e,t)=>e.concat(t.getFlattenedFilters()),[])),this.he}getFilters(){return Object.assign([],this.filters)}}function Ir(e){return"and"===e.op}function br(e){return"or"===e.op}function _r(e){return Tr(e)&&Ir(e)}function Tr(e){for(const t of e.filters)if(t instanceof vr)return!1;return!0}function Er(e){if(e instanceof wr)return e.field.canonicalString()+e.op.toString()+Kn(e.value);if(_r(e))return e.filters.map(e=>Er(e)).join(",");{const t=e.filters.map(e=>Er(e)).join(",");return`${e.op}(${t})`}}function Sr(e,t){return e instanceof wr?(function(e,t){return t instanceof wr&&e.op===t.op&&e.field.isEqual(t.field)&&Bn(e.value,t.value)})(e,t):e instanceof vr?(function(e,t){return t instanceof vr&&e.op===t.op&&e.filters.length===t.filters.length&&e.filters.reduce((e,n,r)=>e&&Sr(n,t.filters[r]),!0)})(e,t):void T(19439)}function xr(e,t){const n=e.filters.concat(t);return vr.create(n,e.op)}function Cr(e){return e instanceof wr?(function(e){return`${e.field.canonicalString()} ${e.op} ${Kn(e.value)}`})(e):e instanceof vr?(function(e){return e.op.toString()+" {"+e.getFilters().map(Cr).join(" ,")+"}"})(e):"Filter"}class Dr extends wr{constructor(e,t,n){super(e,t,n),this.key=J.fromName(n.referenceValue)}matches(e){const t=J.comparator(e.key,this.key);return this.matchesComparison(t)}}class Nr extends wr{constructor(e,t){super(e,"in",t),this.keys=kr("in",t)}matches(e){return this.keys.some(t=>t.isEqual(e.key))}}class Ar extends wr{constructor(e,t){super(e,"not-in",t),this.keys=kr("not-in",t)}matches(e){return!this.keys.some(t=>t.isEqual(e.key))}}function kr(e,t){var n;return((null===(n=t.arrayValue)||void 0===n?void 0:n.values)||[]).map(e=>J.fromName(e.referenceValue))}class Fr extends wr{constructor(e,t){super(e,"array-contains",t)}matches(e){const t=e.data.field(this.field);return Yn(t)&&zn(t.arrayValue,this.value)}}class Rr extends wr{constructor(e,t){super(e,"in",t)}matches(e){const t=e.data.field(this.field);return null!==t&&zn(this.value.arrayValue,t)}}class Vr extends wr{constructor(e,t){super(e,"not-in",t)}matches(e){if(zn(this.value.arrayValue,{nullValue:"NULL_VALUE"}))return!1;const t=e.data.field(this.field);return null!==t&&void 0===t.nullValue&&!zn(this.value.arrayValue,t)}}class Or extends wr{constructor(e,t){super(e,"array-contains-any",t)}matches(e){const t=e.data.field(this.field);return!(!Yn(t)||!t.arrayValue.values)&&t.arrayValue.values.some(e=>zn(this.value.arrayValue,e))}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Pr{constructor(e,t=null,n=[],r=[],s=null,i=null,o=null){this.path=e,this.collectionGroup=t,this.orderBy=n,this.filters=r,this.limit=s,this.startAt=i,this.endAt=o,this.Pe=null}}function Mr(e,t=null,n=[],r=[],s=null,i=null,o=null){return new Pr(e,t,n,r,s,i,o)}function Lr(e){const t=x(e);if(null===t.Pe){let e=t.path.canonicalString();null!==t.collectionGroup&&(e+="|cg:"+t.collectionGroup),e+="|f:",e+=t.filters.map(e=>Er(e)).join(","),e+="|ob:",e+=t.orderBy.map(e=>(function(e){return e.field.canonicalString()+e.dir})(e)).join(","),Ge(t.limit)||(e+="|l:",e+=t.limit),t.startAt&&(e+="|lb:",e+=t.startAt.inclusive?"b:":"a:",e+=t.startAt.position.map(e=>Kn(e)).join(",")),t.endAt&&(e+="|ub:",e+=t.endAt.inclusive?"a:":"b:",e+=t.endAt.position.map(e=>Kn(e)).join(",")),t.Pe=e}return t.Pe}function qr(e,t){if(e.limit!==t.limit)return!1;if(e.orderBy.length!==t.orderBy.length)return!1;for(let n=0;n<e.orderBy.length;n++)if(!pr(e.orderBy[n],t.orderBy[n]))return!1;if(e.filters.length!==t.filters.length)return!1;for(let n=0;n<e.filters.length;n++)if(!Sr(e.filters[n],t.filters[n]))return!1;return e.collectionGroup===t.collectionGroup&&!!e.path.isEqual(t.path)&&!!mr(e.startAt,t.startAt)&&mr(e.endAt,t.endAt)}function Ur(e){return J.isDocumentKey(e.path)&&null===e.collectionGroup&&0===e.filters.length}function Br(e,t){return e.filters.filter(e=>e instanceof wr&&e.field.isEqual(t))}function zr(e,t,n){let r=qn,s=!0;for(const n of Br(e,t)){let e=qn,t=!0;switch(n.op){case"<":case"<=":e=ir(n.value);break;case"==":case"in":case">=":e=n.value;break;case">":e=n.value,t=!1;break;case"!=":case"not-in":e=qn}ar({value:r,inclusive:s},{value:e,inclusive:t})<0&&(r=e,s=t)}if(null!==n)for(let i=0;i<e.orderBy.length;++i)if(e.orderBy[i].field.isEqual(t)){const e=n.position[i];ar({value:r,inclusive:s},{value:e,inclusive:n.inclusive})<0&&(r=e,s=n.inclusive);break}return{value:r,inclusive:s}}function $r(e,t,n){let r=Pn,s=!0;for(const n of Br(e,t)){let e=Pn,t=!0;switch(n.op){case">=":case">":e=or(n.value),t=!1;break;case"==":case"in":case"<=":e=n.value;break;case"<":e=n.value,t=!1;break;case"!=":case"not-in":e=Pn}ur({value:r,inclusive:s},{value:e,inclusive:t})>0&&(r=e,s=t)}if(null!==n)for(let i=0;i<e.orderBy.length;++i)if(e.orderBy[i].field.isEqual(t)){const e=n.position[i];ur({value:r,inclusive:s},{value:e,inclusive:n.inclusive})>0&&(r=e,s=n.inclusive);break}return{value:r,inclusive:s}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class jr{constructor(e,t=null,n=[],r=[],s=null,i="F",o=null,a=null){this.path=e,this.collectionGroup=t,this.explicitOrderBy=n,this.filters=r,this.limit=s,this.limitType=i,this.startAt=o,this.endAt=a,this.Te=null,this.Ie=null,this.de=null,this.startAt,this.endAt}}function Gr(e,t,n,r,s,i,o,a){return new jr(e,t,n,r,s,i,o,a)}function Kr(e){return new jr(e)}function Qr(e){return 0===e.filters.length&&null===e.limit&&null==e.startAt&&null==e.endAt&&(0===e.explicitOrderBy.length||1===e.explicitOrderBy.length&&e.explicitOrderBy[0].field.isKeyField())}function Wr(e){return null!==e.collectionGroup}function Hr(e){const t=x(e);if(null===t.Te){t.Te=[];const e=new Set;for(const n of t.explicitOrderBy)t.Te.push(n),e.add(n.field.canonicalString());const n=t.explicitOrderBy.length>0?t.explicitOrderBy[t.explicitOrderBy.length-1].dir:"asc",r=(function(e){let t=new mn(Y.comparator);return e.filters.forEach(e=>{e.getFlattenedFilters().forEach(e=>{e.isInequality()&&(t=t.add(e.field))})}),t})(t);r.forEach(r=>{e.has(r.canonicalString())||r.isKeyField()||t.Te.push(new gr(r,n))}),e.has(Y.keyField().canonicalString())||t.Te.push(new gr(Y.keyField(),n))}return t.Te}function Xr(e){const t=x(e);return t.Ie||(t.Ie=Jr(t,Hr(e))),t.Ie}function Yr(e){const t=x(e);return t.de||(t.de=Jr(t,e.explicitOrderBy)),t.de}function Jr(e,t){if("F"===e.limitType)return Mr(e.path,e.collectionGroup,t,e.filters,e.limit,e.startAt,e.endAt);{t=t.map(e=>{const t="desc"===e.dir?"asc":"desc";return new gr(e.field,t)});const n=e.endAt?new dr(e.endAt.position,e.endAt.inclusive):null,r=e.startAt?new dr(e.startAt.position,e.startAt.inclusive):null;return Mr(e.path,e.collectionGroup,t,e.filters,e.limit,n,r)}}function Zr(e,t){const n=e.filters.concat([t]);return new jr(e.path,e.collectionGroup,e.explicitOrderBy.slice(),n,e.limit,e.limitType,e.startAt,e.endAt)}function es(e,t,n){return new jr(e.path,e.collectionGroup,e.explicitOrderBy.slice(),e.filters.slice(),t,n,e.startAt,e.endAt)}function ts(e,t){return qr(Xr(e),Xr(t))&&e.limitType===t.limitType}function ns(e){return`${Lr(Xr(e))}|lt:${e.limitType}`}function rs(e){return`Query(target=${(function(e){let t=e.path.canonicalString();return null!==e.collectionGroup&&(t+=" collectionGroup="+e.collectionGroup),e.filters.length>0&&(t+=`, filters: [${e.filters.map(e=>Cr(e)).join(", ")}]`),Ge(e.limit)||(t+=", limit: "+e.limit),e.orderBy.length>0&&(t+=`, orderBy: [${e.orderBy.map(e=>(function(e){return`${e.field.canonicalString()} (${e.dir})`})(e)).join(", ")}]`),e.startAt&&(t+=", startAt: ",t+=e.startAt.inclusive?"b:":"a:",t+=e.startAt.position.map(e=>Kn(e)).join(",")),e.endAt&&(t+=", endAt: ",t+=e.endAt.inclusive?"a:":"b:",t+=e.endAt.position.map(e=>Kn(e)).join(",")),`Target(${t})`})(Xr(e))}; limitType=${e.limitType})`}function ss(e,t){return t.isFoundDocument()&&(function(e,t){const n=t.key.path;return null!==e.collectionGroup?t.key.hasCollectionId(e.collectionGroup)&&e.path.isPrefixOf(n):J.isDocumentKey(e.path)?e.path.isEqual(n):e.path.isImmediateParentOf(n)})(e,t)&&(function(e,t){for(const n of Hr(e))if(!n.field.isKeyField()&&null===t.data.field(n.field))return!1;return!0})(e,t)&&(function(e,t){for(const n of e.filters)if(!n.matches(t))return!1;return!0})(e,t)&&(function(e,t){return!(e.startAt&&!(function(e,t,n){const r=fr(e,t,n);return e.inclusive?r<=0:r<0})(e.startAt,Hr(e),t))&&!(e.endAt&&!(function(e,t,n){const r=fr(e,t,n);return e.inclusive?r>=0:r>0})(e.endAt,Hr(e),t))})(e,t)}function is(e){return e.collectionGroup||(e.path.length%2==1?e.path.lastSegment():e.path.get(e.path.length-2))}function os(e){return(t,n)=>{let r=!1;for(const s of Hr(e)){const e=as(s,t,n);if(0!==e)return e;r=r||s.field.isKeyField()}return 0}}function as(e,t,n){const r=e.field.isKeyField()?J.comparator(t.key,n.key):(function(e,t,n){const r=t.data.field(e),s=n.data.field(e);return null!==r&&null!==s?$n(r,s):T(42886)})(e.field,t,n);switch(e.dir){case"asc":return r;case"desc":return-1*r;default:return T(19790,{direction:e.dir})}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class us{constructor(e,t){this.mapKeyFn=e,this.equalsFn=t,this.inner={},this.innerSize=0}get(e){const t=this.mapKeyFn(e),n=this.inner[t];if(void 0!==n)for(const[t,r]of n)if(this.equalsFn(t,e))return r}has(e){return void 0!==this.get(e)}set(e,t){const n=this.mapKeyFn(e),r=this.inner[n];if(void 0!==r){for(let n=0;n<r.length;n++)if(this.equalsFn(r[n][0],e))return void(r[n]=[e,t]);r.push([e,t]),this.innerSize++}else this.inner[n]=[[e,t]]}delete(e){const t=this.mapKeyFn(e),n=this.inner[t];if(void 0===n)return!1;for(let r=0;r<n.length;r++)if(this.equalsFn(n[r][0],e))return 1===n.length?delete this.inner[t]:n.splice(r,1),this.innerSize--,!0;return!1}forEach(e){un(this.inner,(t,n)=>{for(const[t,r]of n)e(t,r)})}isEmpty(){return ln(this.inner)}size(){return this.innerSize}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const cs=new hn(J.comparator);function ls(){return cs}const hs=new hn(J.comparator);function ds(...e){let t=hs;for(const n of e)t=t.insert(n.key,n);return t}function fs(e){let t=hs;return e.forEach((e,n)=>t=t.insert(e,n.overlayedDocument)),t}function ms(){return ps()}function gs(){return ps()}function ps(){return new us(e=>e.toString(),(e,t)=>e.isEqual(t))}const ys=new hn(J.comparator),ws=new mn(J.comparator);function vs(...e){let t=ws;for(const n of e)t=t.add(n);return t}const Is=new mn(B);function bs(){return Is}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function _s(e,t){if(e.useProto3Json){if(isNaN(t))return{doubleValue:"NaN"};if(t===1/0)return{doubleValue:"Infinity"};if(t===-1/0)return{doubleValue:"-Infinity"}}return{doubleValue:Ke(t)?"-0":t}}function Ts(e){return{integerValue:""+e}}function Es(e,t){return Qe(t)?Ts(t):_s(e,t)}
+/**
+   * @license
+   * Copyright 2018 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ss{constructor(){this._=void 0}}function xs(e,t,n){return e instanceof Ns?(function(e,t){const n={fields:{[Sn]:{stringValue:En},[Cn]:{timestampValue:{seconds:e.seconds,nanos:e.nanoseconds}}}};return t&&Dn(t)&&(t=Nn(t)),t&&(n.fields[xn]=t),{mapValue:n}})(n,t):e instanceof As?ks(e,t):e instanceof Fs?Rs(e,t):(function(e,t){const n=Ds(e,t),r=Os(n)+Os(e.Ee);return Xn(n)&&Xn(e.Ee)?Ts(r):_s(e.serializer,r)})(e,t)}function Cs(e,t,n){return e instanceof As?ks(e,t):e instanceof Fs?Rs(e,t):n}function Ds(e,t){return e instanceof Vs?(function(e){return Xn(e)||(function(e){return!!e&&"doubleValue"in e})(e)})(t)?t:{integerValue:0}:null}class Ns extends Ss{}class As extends Ss{constructor(e){super(),this.elements=e}}function ks(e,t){const n=Ps(t);for(const t of e.elements)n.some(e=>Bn(e,t))||n.push(t);return{arrayValue:{values:n}}}class Fs extends Ss{constructor(e){super(),this.elements=e}}function Rs(e,t){let n=Ps(t);for(const t of e.elements)n=n.filter(e=>!Bn(e,t));return{arrayValue:{values:n}}}class Vs extends Ss{constructor(e,t){super(),this.serializer=e,this.Ee=t}}function Os(e){return _n(e.integerValue||e.doubleValue)}function Ps(e){return Yn(e)&&e.arrayValue.values?e.arrayValue.values.slice():[]}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ms{constructor(e,t){this.field=e,this.transform=t}}function Ls(e,t){return e.field.isEqual(t.field)&&(function(e,t){return e instanceof As&&t instanceof As||e instanceof Fs&&t instanceof Fs?G(e.elements,t.elements,Bn):e instanceof Vs&&t instanceof Vs?Bn(e.Ee,t.Ee):e instanceof Ns&&t instanceof Ns})(e.transform,t.transform)}class qs{constructor(e,t){this.version=e,this.transformResults=t}}class Us{constructor(e,t){this.updateTime=e,this.exists=t}static none(){return new Us}static exists(e){return new Us(void 0,e)}static updateTime(e){return new Us(e)}get isNone(){return void 0===this.updateTime&&void 0===this.exists}isEqual(e){return this.exists===e.exists&&(this.updateTime?!!e.updateTime&&this.updateTime.isEqual(e.updateTime):!e.updateTime)}}function Bs(e,t){return void 0!==e.updateTime?t.isFoundDocument()&&t.version.isEqual(e.updateTime):void 0===e.exists||e.exists===t.isFoundDocument()}class zs{}function $s(e,t){if(!e.hasLocalMutations||t&&0===t.fields.length)return null;if(null===t)return e.isNoDocument()?new Zs(e.key,Us.none()):new Ws(e.key,e.data,Us.none());{const n=e.data,r=cr.empty();let s=new mn(Y.comparator);for(let e of t.fields)if(!s.has(e)){let t=n.field(e);null===t&&e.length>1&&(e=e.popLast(),t=n.field(e)),null===t?r.delete(e):r.set(e,t),s=s.add(e)}return new Hs(e.key,r,new yn(s.toArray()),Us.none())}}function js(e,t,n){e instanceof Ws?(function(e,t,n){const r=e.value.clone(),s=Ys(e.fieldTransforms,t,n.transformResults);r.setAll(s),t.convertToFoundDocument(n.version,r).setHasCommittedMutations()})(e,t,n):e instanceof Hs?(function(e,t,n){if(!Bs(e.precondition,t))return void t.convertToUnknownDocument(n.version);const r=Ys(e.fieldTransforms,t,n.transformResults),s=t.data;s.setAll(Xs(e)),s.setAll(r),t.convertToFoundDocument(n.version,s).setHasCommittedMutations()})(e,t,n):(function(e,t,n){t.convertToNoDocument(n.version).setHasCommittedMutations()})(0,t,n)}function Gs(e,t,n,r){return e instanceof Ws?(function(e,t,n,r){if(!Bs(e.precondition,t))return n;const s=e.value.clone(),i=Js(e.fieldTransforms,r,t);return s.setAll(i),t.convertToFoundDocument(t.version,s).setHasLocalMutations(),null})(e,t,n,r):e instanceof Hs?(function(e,t,n,r){if(!Bs(e.precondition,t))return n;const s=Js(e.fieldTransforms,r,t),i=t.data;return i.setAll(Xs(e)),i.setAll(s),t.convertToFoundDocument(t.version,i).setHasLocalMutations(),null===n?null:n.unionWith(e.fieldMask.fields).unionWith(e.fieldTransforms.map(e=>e.field))})(e,t,n,r):(function(e,t,n){return Bs(e.precondition,t)?(t.convertToNoDocument(t.version).setHasLocalMutations(),null):n})(e,t,n)}function Ks(e,t){let n=null;for(const r of e.fieldTransforms){const e=t.data.field(r.field),s=Ds(r.transform,e||null);null!=s&&(null===n&&(n=cr.empty()),n.set(r.field,s))}return n||null}function Qs(e,t){return e.type===t.type&&!!e.key.isEqual(t.key)&&!!e.precondition.isEqual(t.precondition)&&!!(function(e,t){return void 0===e&&void 0===t||!(!e||!t)&&G(e,t,(e,t)=>Ls(e,t))})(e.fieldTransforms,t.fieldTransforms)&&(0===e.type?e.value.isEqual(t.value):1!==e.type||e.data.isEqual(t.data)&&e.fieldMask.isEqual(t.fieldMask))}class Ws extends zs{constructor(e,t,n,r=[]){super(),this.key=e,this.value=t,this.precondition=n,this.fieldTransforms=r,this.type=0}getFieldMask(){return null}}class Hs extends zs{constructor(e,t,n,r,s=[]){super(),this.key=e,this.data=t,this.fieldMask=n,this.precondition=r,this.fieldTransforms=s,this.type=1}getFieldMask(){return this.fieldMask}}function Xs(e){const t=new Map;return e.fieldMask.fields.forEach(n=>{if(!n.isEmpty()){const r=e.data.field(n);t.set(n,r)}}),t}function Ys(e,t,n){const r=new Map;S(e.length===n.length,32656,{Ae:n.length,Re:e.length});for(let s=0;s<n.length;s++){const i=e[s],o=i.transform,a=t.data.field(i.field);r.set(i.field,Cs(o,a,n[s]))}return r}function Js(e,t,n){const r=new Map;for(const s of e){const e=s.transform,i=n.data.field(s.field);r.set(s.field,xs(e,i,t))}return r}class Zs extends zs{constructor(e,t){super(),this.key=e,this.precondition=t,this.type=2,this.fieldTransforms=[]}getFieldMask(){return null}}class ei extends zs{constructor(e,t){super(),this.key=e,this.precondition=t,this.type=3,this.fieldTransforms=[]}getFieldMask(){return null}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ti{constructor(e,t,n,r){this.batchId=e,this.localWriteTime=t,this.baseMutations=n,this.mutations=r}applyToRemoteDocument(e,t){const n=t.mutationResults;for(let t=0;t<this.mutations.length;t++){const r=this.mutations[t];r.key.isEqual(e.key)&&js(r,e,n[t])}}applyToLocalView(e,t){for(const n of this.baseMutations)n.key.isEqual(e.key)&&(t=Gs(n,e,t,this.localWriteTime));for(const n of this.mutations)n.key.isEqual(e.key)&&(t=Gs(n,e,t,this.localWriteTime));return t}applyToLocalDocumentSet(e,t){const n=gs();return this.mutations.forEach(r=>{const s=e.get(r.key),i=s.overlayedDocument;let o=this.applyToLocalView(i,s.mutatedFields);o=t.has(r.key)?null:o;const a=$s(i,o);null!==a&&n.set(r.key,a),i.isValidDocument()||i.convertToNoDocument(de.min())}),n}keys(){return this.mutations.reduce((e,t)=>e.add(t.key),vs())}isEqual(e){return this.batchId===e.batchId&&G(this.mutations,e.mutations,(e,t)=>Qs(e,t))&&G(this.baseMutations,e.baseMutations,(e,t)=>Qs(e,t))}}class ni{constructor(e,t,n,r){this.batch=e,this.commitVersion=t,this.mutationResults=n,this.docVersions=r}static from(e,t,n){S(e.mutations.length===n.length,58842,{Ve:e.mutations.length,me:n.length});let r=ys;const s=e.mutations;for(let e=0;e<s.length;e++)r=r.insert(s[e].key,n[e].version);return new ni(e,t,n,r)}}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ri{constructor(e,t){this.largestBatchId=e,this.mutation=t}getKey(){return this.mutation.key}isEqual(e){return null!==e&&this.mutation===e.mutation}toString(){return`Overlay{\n      largestBatchId: ${this.largestBatchId},\n      mutation: ${this.mutation.toString()}\n    }`}}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class si{constructor(e,t,n){this.alias=e,this.aggregateType=t,this.fieldPath=n}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ii{constructor(e,t){this.count=e,this.unchangedNames=t}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */var oi,ai;function ui(e){switch(e){case C.OK:return T(64938);case C.CANCELLED:case C.UNKNOWN:case C.DEADLINE_EXCEEDED:case C.RESOURCE_EXHAUSTED:case C.INTERNAL:case C.UNAVAILABLE:case C.UNAUTHENTICATED:return!1;case C.INVALID_ARGUMENT:case C.NOT_FOUND:case C.ALREADY_EXISTS:case C.PERMISSION_DENIED:case C.FAILED_PRECONDITION:case C.ABORTED:case C.OUT_OF_RANGE:case C.UNIMPLEMENTED:case C.DATA_LOSS:return!0;default:return T(15467,{code:e})}}function ci(e){if(void 0===e)return I("GRPC error has no .code"),C.UNKNOWN;switch(e){case oi.OK:return C.OK;case oi.CANCELLED:return C.CANCELLED;case oi.UNKNOWN:return C.UNKNOWN;case oi.DEADLINE_EXCEEDED:return C.DEADLINE_EXCEEDED;case oi.RESOURCE_EXHAUSTED:return C.RESOURCE_EXHAUSTED;case oi.INTERNAL:return C.INTERNAL;case oi.UNAVAILABLE:return C.UNAVAILABLE;case oi.UNAUTHENTICATED:return C.UNAUTHENTICATED;case oi.INVALID_ARGUMENT:return C.INVALID_ARGUMENT;case oi.NOT_FOUND:return C.NOT_FOUND;case oi.ALREADY_EXISTS:return C.ALREADY_EXISTS;case oi.PERMISSION_DENIED:return C.PERMISSION_DENIED;case oi.FAILED_PRECONDITION:return C.FAILED_PRECONDITION;case oi.ABORTED:return C.ABORTED;case oi.OUT_OF_RANGE:return C.OUT_OF_RANGE;case oi.UNIMPLEMENTED:return C.UNIMPLEMENTED;case oi.DATA_LOSS:return C.DATA_LOSS;default:return T(39323,{code:e})}}(ai=oi||(oi={}))[ai.OK=0]="OK",ai[ai.CANCELLED=1]="CANCELLED",ai[ai.UNKNOWN=2]="UNKNOWN",ai[ai.INVALID_ARGUMENT=3]="INVALID_ARGUMENT",ai[ai.DEADLINE_EXCEEDED=4]="DEADLINE_EXCEEDED",ai[ai.NOT_FOUND=5]="NOT_FOUND",ai[ai.ALREADY_EXISTS=6]="ALREADY_EXISTS",ai[ai.PERMISSION_DENIED=7]="PERMISSION_DENIED",ai[ai.UNAUTHENTICATED=16]="UNAUTHENTICATED",ai[ai.RESOURCE_EXHAUSTED=8]="RESOURCE_EXHAUSTED",ai[ai.FAILED_PRECONDITION=9]="FAILED_PRECONDITION",ai[ai.ABORTED=10]="ABORTED",ai[ai.OUT_OF_RANGE=11]="OUT_OF_RANGE",ai[ai.UNIMPLEMENTED=12]="UNIMPLEMENTED",ai[ai.INTERNAL=13]="INTERNAL",ai[ai.UNAVAILABLE=14]="UNAVAILABLE",ai[ai.DATA_LOSS=15]="DATA_LOSS";
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+let li=null;
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const hi=new h.Integer([4294967295,4294967295],0);function di(e){const t=q().encode(e),n=new h.Md5;return n.update(t),new Uint8Array(n.digest())}function fi(e){const t=new DataView(e.buffer),n=t.getUint32(0,!0),r=t.getUint32(4,!0),s=t.getUint32(8,!0),i=t.getUint32(12,!0);return[new h.Integer([n,r],0),new h.Integer([s,i],0)]}class mi{constructor(e,t,n){if(this.bitmap=e,this.padding=t,this.hashCount=n,t<0||t>=8)throw new gi(`Invalid padding: ${t}`);if(n<0)throw new gi(`Invalid hash count: ${n}`);if(e.length>0&&0===this.hashCount)throw new gi(`Invalid hash count: ${n}`);if(0===e.length&&0!==t)throw new gi(`Invalid padding when bitmap length is 0: ${t}`);this.fe=8*e.length-t,this.ge=h.Integer.fromNumber(this.fe)}pe(e,t,n){let r=e.add(t.multiply(h.Integer.fromNumber(n)));return 1===r.compare(hi)&&(r=new h.Integer([r.getBits(0),r.getBits(1)],0)),r.modulo(this.ge).toNumber()}ye(e){return!!(this.bitmap[Math.floor(e/8)]&1<<e%8)}mightContain(e){if(0===this.fe)return!1;const t=di(e),[n,r]=fi(t);for(let e=0;e<this.hashCount;e++){const t=this.pe(n,r,e);if(!this.ye(t))return!1}return!0}static create(e,t,n){const r=e%8==0?0:8-e%8,s=new Uint8Array(Math.ceil(e/8)),i=new mi(s,r,t);return n.forEach(e=>i.insert(e)),i}insert(e){if(0===this.fe)return;const t=di(e),[n,r]=fi(t);for(let e=0;e<this.hashCount;e++){const t=this.pe(n,r,e);this.we(t)}}we(e){const t=Math.floor(e/8),n=e%8;this.bitmap[t]|=1<<n}}class gi extends Error{constructor(){super(...arguments),this.name="BloomFilterError"}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class pi{constructor(e,t,n,r,s){this.snapshotVersion=e,this.targetChanges=t,this.targetMismatches=n,this.documentUpdates=r,this.resolvedLimboDocuments=s}static createSynthesizedRemoteEventForCurrentChange(e,t,n){const r=new Map;return r.set(e,yi.createSynthesizedTargetChangeForCurrentChange(e,t,n)),new pi(de.min(),r,new hn(B),ls(),vs())}}class yi{constructor(e,t,n,r,s){this.resumeToken=e,this.current=t,this.addedDocuments=n,this.modifiedDocuments=r,this.removedDocuments=s}static createSynthesizedTargetChangeForCurrentChange(e,t,n){return new yi(n,t,vs(),vs(),vs())}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class wi{constructor(e,t,n,r){this.Se=e,this.removedTargetIds=t,this.key=n,this.be=r}}class vi{constructor(e,t){this.targetId=e,this.De=t}}class Ii{constructor(e,t,n=vn.EMPTY_BYTE_STRING,r=null){this.state=e,this.targetIds=t,this.resumeToken=n,this.cause=r}}class bi{constructor(){this.ve=0,this.Ce=Ei(),this.Fe=vn.EMPTY_BYTE_STRING,this.Me=!1,this.xe=!0}get current(){return this.Me}get resumeToken(){return this.Fe}get Oe(){return 0!==this.ve}get Ne(){return this.xe}Be(e){e.approximateByteSize()>0&&(this.xe=!0,this.Fe=e)}Le(){let e=vs(),t=vs(),n=vs();return this.Ce.forEach((r,s)=>{switch(s){case 0:e=e.add(r);break;case 2:t=t.add(r);break;case 1:n=n.add(r);break;default:T(38017,{changeType:s})}}),new yi(this.Fe,this.Me,e,t,n)}ke(){this.xe=!1,this.Ce=Ei()}qe(e,t){this.xe=!0,this.Ce=this.Ce.insert(e,t)}Qe(e){this.xe=!0,this.Ce=this.Ce.remove(e)}$e(){this.ve+=1}Ue(){this.ve-=1,S(this.ve>=0,3241,{ve:this.ve})}Ke(){this.xe=!0,this.Me=!0}}class _i{constructor(e){this.We=e,this.Ge=new Map,this.ze=ls(),this.je=Ti(),this.Je=Ti(),this.He=new hn(B)}Ye(e){for(const t of e.Se)e.be&&e.be.isFoundDocument()?this.Ze(t,e.be):this.Xe(t,e.key,e.be);for(const t of e.removedTargetIds)this.Xe(t,e.key,e.be)}et(e){this.forEachTarget(e,t=>{const n=this.tt(t);switch(e.state){case 0:this.nt(t)&&n.Be(e.resumeToken);break;case 1:n.Ue(),n.Oe||n.ke(),n.Be(e.resumeToken);break;case 2:n.Ue(),n.Oe||this.removeTarget(t);break;case 3:this.nt(t)&&(n.Ke(),n.Be(e.resumeToken));break;case 4:this.nt(t)&&(this.rt(t),n.Be(e.resumeToken));break;default:T(56790,{state:e.state})}})}forEachTarget(e,t){e.targetIds.length>0?e.targetIds.forEach(t):this.Ge.forEach((e,n)=>{this.nt(n)&&t(n)})}it(e){const t=e.targetId,n=e.De.count,r=this.st(t);if(r){const s=r.target;if(Ur(s))if(0===n){const e=new J(s.path);this.Xe(t,e,hr.newNoDocument(e,de.min()))}else S(1===n,20013,{expectedCount:n});else{const r=this.ot(t);if(r!==n){const n=this._t(e),s=n?this.ut(n,e,r):1;if(0!==s){this.rt(t);const e=2===s?"TargetPurposeExistenceFilterMismatchBloom":"TargetPurposeExistenceFilterMismatch";this.He=this.He.insert(t,e)}null==li||li.ct((function(e,t,n,r,s){var i,o,a,u,c,l;const h={localCacheCount:e,existenceFilterCount:t.count,databaseId:n.database,projectId:n.projectId},d=t.unchangedNames;return d&&(h.bloomFilter={applied:0===s,hashCount:null!==(i=null==d?void 0:d.hashCount)&&void 0!==i?i:0,bitmapLength:null!==(u=null===(a=null===(o=null==d?void 0:d.bits)||void 0===o?void 0:o.bitmap)||void 0===a?void 0:a.length)&&void 0!==u?u:0,padding:null!==(l=null===(c=null==d?void 0:d.bits)||void 0===c?void 0:c.padding)&&void 0!==l?l:0,mightContain:e=>{var t;return null!==(t=null==r?void 0:r.mightContain(e))&&void 0!==t&&t}}),h}
+/**
+            * @license
+            * Copyright 2017 Google LLC
+            *
+            * Licensed under the Apache License, Version 2.0 (the "License");
+            * you may not use this file except in compliance with the License.
+            * You may obtain a copy of the License at
+            *
+            *   http://www.apache.org/licenses/LICENSE-2.0
+            *
+            * Unless required by applicable law or agreed to in writing, software
+            * distributed under the License is distributed on an "AS IS" BASIS,
+            * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+            * See the License for the specific language governing permissions and
+            * limitations under the License.
+            */)(r,e.De,this.We.lt(),n,s))}}}}_t(e){const t=e.De.unchangedNames;if(!t||!t.bits)return null;const{bits:{bitmap:n="",padding:r=0},hashCount:s=0}=t;let i,o;try{i=Tn(n).toUint8Array()}catch(e){if(e instanceof wn)return b("Decoding the base64 bloom filter in existence filter failed ("+e.message+"); ignoring the bloom filter and falling back to full re-query."),null;throw e}try{o=new mi(i,r,s)}catch(e){return b(e instanceof gi?"BloomFilter error: ":"Applying bloom filter failed: ",e),null}return 0===o.fe?null:o}ut(e,t,n){return t.De.count===n-this.ht(e,t.targetId)?0:2}ht(e,t){const n=this.We.getRemoteKeysForTarget(t);let r=0;return n.forEach(n=>{const s=this.We.lt(),i=`projects/${s.projectId}/databases/${s.database}/documents/${n.path.canonicalString()}`;e.mightContain(i)||(this.Xe(t,n,null),r++)}),r}Pt(e){const t=new Map;this.Ge.forEach((n,r)=>{const s=this.st(r);if(s){if(n.current&&Ur(s.target)){const t=new J(s.target.path);this.Tt(t).has(r)||this.It(r,t)||this.Xe(r,t,hr.newNoDocument(t,e))}n.Ne&&(t.set(r,n.Le()),n.ke())}});let n=vs();this.Je.forEach((e,t)=>{let r=!0;t.forEachWhile(e=>{const t=this.st(e);return!t||"TargetPurposeLimboResolution"===t.purpose||(r=!1,!1)}),r&&(n=n.add(e))}),this.ze.forEach((t,n)=>n.setReadTime(e));const r=new pi(e,t,this.He,this.ze,n);return this.ze=ls(),this.je=Ti(),this.Je=Ti(),this.He=new hn(B),r}Ze(e,t){if(!this.nt(e))return;const n=this.It(e,t.key)?2:0;this.tt(e).qe(t.key,n),this.ze=this.ze.insert(t.key,t),this.je=this.je.insert(t.key,this.Tt(t.key).add(e)),this.Je=this.Je.insert(t.key,this.dt(t.key).add(e))}Xe(e,t,n){if(!this.nt(e))return;const r=this.tt(e);this.It(e,t)?r.qe(t,1):r.Qe(t),this.Je=this.Je.insert(t,this.dt(t).delete(e)),this.Je=this.Je.insert(t,this.dt(t).add(e)),n&&(this.ze=this.ze.insert(t,n))}removeTarget(e){this.Ge.delete(e)}ot(e){const t=this.tt(e).Le();return this.We.getRemoteKeysForTarget(e).size+t.addedDocuments.size-t.removedDocuments.size}$e(e){this.tt(e).$e()}tt(e){let t=this.Ge.get(e);return t||(t=new bi,this.Ge.set(e,t)),t}dt(e){let t=this.Je.get(e);return t||(t=new mn(B),this.Je=this.Je.insert(e,t)),t}Tt(e){let t=this.je.get(e);return t||(t=new mn(B),this.je=this.je.insert(e,t)),t}nt(e){const t=null!==this.st(e);return t||v("WatchChangeAggregator","Detected inactive target",e),t}st(e){const t=this.Ge.get(e);return t&&t.Oe?null:this.We.Et(e)}rt(e){this.Ge.set(e,new bi),this.We.getRemoteKeysForTarget(e).forEach(t=>{this.Xe(e,t,null)})}It(e,t){return this.We.getRemoteKeysForTarget(e).has(t)}}function Ti(){return new hn(J.comparator)}function Ei(){return new hn(J.comparator)}const Si={asc:"ASCENDING",desc:"DESCENDING"},xi={"<":"LESS_THAN","<=":"LESS_THAN_OR_EQUAL",">":"GREATER_THAN",">=":"GREATER_THAN_OR_EQUAL","==":"EQUAL","!=":"NOT_EQUAL","array-contains":"ARRAY_CONTAINS",in:"IN","not-in":"NOT_IN","array-contains-any":"ARRAY_CONTAINS_ANY"},Ci={and:"AND",or:"OR"};class Di{constructor(e,t){this.databaseId=e,this.useProto3Json=t}}function Ni(e,t){return e.useProto3Json||Ge(t)?t:{value:t}}function Ai(e,t){return e.useProto3Json?`${new Date(1e3*t.seconds).toISOString().replace(/\.\d*/,"").replace("Z","")}.${("000000000"+t.nanoseconds).slice(-9)}Z`:{seconds:""+t.seconds,nanos:t.nanoseconds}}function ki(e,t){return e.useProto3Json?t.toBase64():t.toUint8Array()}function Fi(e,t){return Ai(e,t.toTimestamp())}function Ri(e){return S(!!e,49232),de.fromTimestamp((function(e){const t=bn(e);return new he(t.seconds,t.nanos)})(e))}function Vi(e,t){return Oi(e,t).canonicalString()}function Oi(e,t){const n=(function(e){return new H(["projects",e.projectId,"databases",e.database])})(e).child("documents");return void 0===t?n:n.child(t)}function Pi(e){const t=H.fromString(e);return S(co(t),10190,{key:t.toString()}),t}function Mi(e,t){return Vi(e.databaseId,t.path)}function Li(e,t){const n=Pi(t);if(n.get(1)!==e.databaseId.projectId)throw new D(C.INVALID_ARGUMENT,"Tried to deserialize key from different project: "+n.get(1)+" vs "+e.databaseId.projectId);if(n.get(3)!==e.databaseId.database)throw new D(C.INVALID_ARGUMENT,"Tried to deserialize key from different database: "+n.get(3)+" vs "+e.databaseId.database);return new J(zi(n))}function qi(e,t){return Vi(e.databaseId,t)}function Ui(e){const t=Pi(e);return 4===t.length?H.emptyPath():zi(t)}function Bi(e){return new H(["projects",e.databaseId.projectId,"databases",e.databaseId.database]).canonicalString()}function zi(e){return S(e.length>4&&"documents"===e.get(4),29091,{key:e.toString()}),e.popFirst(5)}function $i(e,t,n){return{name:Mi(e,t),fields:n.value.mapValue.fields}}function ji(e,t,n){const r=Li(e,t.name),s=Ri(t.updateTime),i=t.createTime?Ri(t.createTime):de.min(),o=new cr({mapValue:{fields:t.fields}}),a=hr.newFoundDocument(r,s,i,o);return n&&a.setHasCommittedMutations(),n?a.setHasCommittedMutations():a}function Gi(e,t){return"found"in t?(function(e,t){S(!!t.found,43571),t.found.name,t.found.updateTime;const n=Li(e,t.found.name),r=Ri(t.found.updateTime),s=t.found.createTime?Ri(t.found.createTime):de.min(),i=new cr({mapValue:{fields:t.found.fields}});return hr.newFoundDocument(n,r,s,i)})(e,t):"missing"in t?(function(e,t){S(!!t.missing,3894),S(!!t.readTime,22933);const n=Li(e,t.missing),r=Ri(t.readTime);return hr.newNoDocument(n,r)})(e,t):T(7234,{result:t})}function Ki(e,t){let n;if("targetChange"in t){t.targetChange;const r=(function(e){return"NO_CHANGE"===e?0:"ADD"===e?1:"REMOVE"===e?2:"CURRENT"===e?3:"RESET"===e?4:T(39313,{state:e})})(t.targetChange.targetChangeType||"NO_CHANGE"),s=t.targetChange.targetIds||[],i=(function(e,t){return e.useProto3Json?(S(void 0===t||"string"==typeof t,58123),vn.fromBase64String(t||"")):(S(void 0===t||t instanceof Buffer||t instanceof Uint8Array,16193),vn.fromUint8Array(t||new Uint8Array))})(e,t.targetChange.resumeToken),o=t.targetChange.cause,a=o&&(function(e){const t=void 0===e.code?C.UNKNOWN:ci(e.code);return new D(t,e.message||"")})(o);n=new Ii(r,s,i,a||null)}else if("documentChange"in t){t.documentChange;const r=t.documentChange;r.document,r.document.name,r.document.updateTime;const s=Li(e,r.document.name),i=Ri(r.document.updateTime),o=r.document.createTime?Ri(r.document.createTime):de.min(),a=new cr({mapValue:{fields:r.document.fields}}),u=hr.newFoundDocument(s,i,o,a),c=r.targetIds||[],l=r.removedTargetIds||[];n=new wi(c,l,u.key,u)}else if("documentDelete"in t){t.documentDelete;const r=t.documentDelete;r.document;const s=Li(e,r.document),i=r.readTime?Ri(r.readTime):de.min(),o=hr.newNoDocument(s,i),a=r.removedTargetIds||[];n=new wi([],a,o.key,o)}else if("documentRemove"in t){t.documentRemove;const r=t.documentRemove;r.document;const s=Li(e,r.document),i=r.removedTargetIds||[];n=new wi([],i,s,null)}else{if(!("filter"in t))return T(11601,{At:t});{t.filter;const e=t.filter;e.targetId;const{count:r=0,unchangedNames:s}=e,i=new ii(r,s),o=e.targetId;n=new vi(o,i)}}return n}function Qi(e,t){let n;if(t instanceof Ws)n={update:$i(e,t.key,t.value)};else if(t instanceof Zs)n={delete:Mi(e,t.key)};else if(t instanceof Hs)n={update:$i(e,t.key,t.data),updateMask:uo(t.fieldMask)};else{if(!(t instanceof ei))return T(16599,{Rt:t.type});n={verify:Mi(e,t.key)}}return t.fieldTransforms.length>0&&(n.updateTransforms=t.fieldTransforms.map(e=>(function(e,t){const n=t.transform;if(n instanceof Ns)return{fieldPath:t.field.canonicalString(),setToServerValue:"REQUEST_TIME"};if(n instanceof As)return{fieldPath:t.field.canonicalString(),appendMissingElements:{values:n.elements}};if(n instanceof Fs)return{fieldPath:t.field.canonicalString(),removeAllFromArray:{values:n.elements}};if(n instanceof Vs)return{fieldPath:t.field.canonicalString(),increment:n.Ee};throw T(20930,{transform:t.transform})})(0,e))),t.precondition.isNone||(n.currentDocument=(function(e,t){return void 0!==t.updateTime?{updateTime:Fi(e,t.updateTime)}:void 0!==t.exists?{exists:t.exists}:T(27497)})(e,t.precondition)),n}function Wi(e,t){const n=t.currentDocument?(function(e){return void 0!==e.updateTime?Us.updateTime(Ri(e.updateTime)):void 0!==e.exists?Us.exists(e.exists):Us.none()})(t.currentDocument):Us.none(),r=t.updateTransforms?t.updateTransforms.map(t=>(function(e,t){let n=null;if("setToServerValue"in t)S("REQUEST_TIME"===t.setToServerValue,16630,{proto:t}),n=new Ns;else if("appendMissingElements"in t){const e=t.appendMissingElements.values||[];n=new As(e)}else if("removeAllFromArray"in t){const e=t.removeAllFromArray.values||[];n=new Fs(e)}else"increment"in t?n=new Vs(e,t.increment):T(16584,{proto:t});const r=Y.fromServerFormat(t.fieldPath);return new Ms(r,n)})(e,t)):[];if(t.update){t.update.name;const s=Li(e,t.update.name),i=new cr({mapValue:{fields:t.update.fields}});if(t.updateMask){const e=(function(e){const t=e.fieldPaths||[];return new yn(t.map(e=>Y.fromServerFormat(e)))})(t.updateMask);return new Hs(s,i,e,n,r)}return new Ws(s,i,n,r)}if(t.delete){const r=Li(e,t.delete);return new Zs(r,n)}if(t.verify){const r=Li(e,t.verify);return new ei(r,n)}return T(1463,{proto:t})}function Hi(e,t){return e&&e.length>0?(S(void 0!==t,14353),e.map(e=>(function(e,t){let n=e.updateTime?Ri(e.updateTime):Ri(t);return n.isEqual(de.min())&&(n=Ri(t)),new qs(n,e.transformResults||[])})(e,t))):[]}function Xi(e,t){return{documents:[qi(e,t.path)]}}function Yi(e,t){const n={structuredQuery:{}},r=t.path;let s;null!==t.collectionGroup?(s=r,n.structuredQuery.from=[{collectionId:t.collectionGroup,allDescendants:!0}]):(s=r.popLast(),n.structuredQuery.from=[{collectionId:r.lastSegment()}]),n.parent=qi(e,s);const i=(function(e){if(0!==e.length)return ao(vr.create(e,"and"))})(t.filters);i&&(n.structuredQuery.where=i);const o=(function(e){if(0!==e.length)return e.map(e=>(function(e){return{field:io(e.field),direction:no(e.dir)}})(e))})(t.orderBy);o&&(n.structuredQuery.orderBy=o);const a=Ni(e,t.limit);return null!==a&&(n.structuredQuery.limit=a),t.startAt&&(n.structuredQuery.startAt=(function(e){return{before:e.inclusive,values:e.position}})(t.startAt)),t.endAt&&(n.structuredQuery.endAt=(function(e){return{before:!e.inclusive,values:e.position}})(t.endAt)),{Vt:n,parent:s}}function Ji(e,t,n,r){const{Vt:s,parent:i}=Yi(e,t),o={},a=[];let u=0;return n.forEach(e=>{const t=r?e.alias:"aggregate_"+u++;o[t]=e.alias,"count"===e.aggregateType?a.push({alias:t,count:{}}):"avg"===e.aggregateType?a.push({alias:t,avg:{field:io(e.fieldPath)}}):"sum"===e.aggregateType&&a.push({alias:t,sum:{field:io(e.fieldPath)}})}),{request:{structuredAggregationQuery:{aggregations:a,structuredQuery:s.structuredQuery},parent:s.parent},ft:o,parent:i}}function Zi(e){let t=Ui(e.parent);const n=e.structuredQuery,r=n.from?n.from.length:0;let s=null;if(r>0){S(1===r,65062);const e=n.from[0];e.allDescendants?s=e.collectionId:t=t.child(e.collectionId)}let i=[];n.where&&(i=(function(e){const t=to(e);return t instanceof vr&&_r(t)?t.getFilters():[t]})(n.where));let o=[];n.orderBy&&(o=(function(e){return e.map(e=>(function(e){return new gr(oo(e.field),(function(e){switch(e){case"ASCENDING":return"asc";case"DESCENDING":return"desc";default:return}})(e.direction))})(e))})(n.orderBy));let a=null;n.limit&&(a=(function(e){let t;return t="object"==typeof e?e.value:e,Ge(t)?null:t})(n.limit));let u=null;n.startAt&&(u=(function(e){const t=!!e.before,n=e.values||[];return new dr(n,t)})(n.startAt));let c=null;return n.endAt&&(c=(function(e){const t=!e.before,n=e.values||[];return new dr(n,t)})(n.endAt)),Gr(t,s,o,i,a,"F",u,c)}function eo(e,t){const n=(function(e){switch(e){case"TargetPurposeListen":return null;case"TargetPurposeExistenceFilterMismatch":return"existence-filter-mismatch";case"TargetPurposeExistenceFilterMismatchBloom":return"existence-filter-mismatch-bloom";case"TargetPurposeLimboResolution":return"limbo-document";default:return T(28987,{purpose:e})}})(t.purpose);return null==n?null:{"goog-listen-tags":n}}function to(e){return void 0!==e.unaryFilter?(function(e){switch(e.unaryFilter.op){case"IS_NAN":const t=oo(e.unaryFilter.field);return wr.create(t,"==",{doubleValue:NaN});case"IS_NULL":const n=oo(e.unaryFilter.field);return wr.create(n,"==",{nullValue:"NULL_VALUE"});case"IS_NOT_NAN":const r=oo(e.unaryFilter.field);return wr.create(r,"!=",{doubleValue:NaN});case"IS_NOT_NULL":const s=oo(e.unaryFilter.field);return wr.create(s,"!=",{nullValue:"NULL_VALUE"});case"OPERATOR_UNSPECIFIED":return T(61313);default:return T(60726)}})(e):void 0!==e.fieldFilter?(function(e){return wr.create(oo(e.fieldFilter.field),(function(e){switch(e){case"EQUAL":return"==";case"NOT_EQUAL":return"!=";case"GREATER_THAN":return">";case"GREATER_THAN_OR_EQUAL":return">=";case"LESS_THAN":return"<";case"LESS_THAN_OR_EQUAL":return"<=";case"ARRAY_CONTAINS":return"array-contains";case"IN":return"in";case"NOT_IN":return"not-in";case"ARRAY_CONTAINS_ANY":return"array-contains-any";case"OPERATOR_UNSPECIFIED":return T(58110);default:return T(50506)}})(e.fieldFilter.op),e.fieldFilter.value)})(e):void 0!==e.compositeFilter?(function(e){return vr.create(e.compositeFilter.filters.map(e=>to(e)),(function(e){switch(e){case"AND":return"and";case"OR":return"or";default:return T(1026)}})(e.compositeFilter.op))})(e):T(30097,{filter:e})}function no(e){return Si[e]}function ro(e){return xi[e]}function so(e){return Ci[e]}function io(e){return{fieldPath:e.canonicalString()}}function oo(e){return Y.fromServerFormat(e.fieldPath)}function ao(e){return e instanceof wr?(function(e){if("=="===e.op){if(Zn(e.value))return{unaryFilter:{field:io(e.field),op:"IS_NAN"}};if(Jn(e.value))return{unaryFilter:{field:io(e.field),op:"IS_NULL"}}}else if("!="===e.op){if(Zn(e.value))return{unaryFilter:{field:io(e.field),op:"IS_NOT_NAN"}};if(Jn(e.value))return{unaryFilter:{field:io(e.field),op:"IS_NOT_NULL"}}}return{fieldFilter:{field:io(e.field),op:ro(e.op),value:e.value}}})(e):e instanceof vr?(function(e){const t=e.getFilters().map(e=>ao(e));return 1===t.length?t[0]:{compositeFilter:{op:so(e.op),filters:t}}})(e):T(54877,{filter:e})}function uo(e){const t=[];return e.fields.forEach(e=>t.push(e.canonicalString())),{fieldPaths:t}}function co(e){return e.length>=4&&"projects"===e.get(0)&&"databases"===e.get(2)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class lo{constructor(e,t,n,r,s=de.min(),i=de.min(),o=vn.EMPTY_BYTE_STRING,a=null){this.target=e,this.targetId=t,this.purpose=n,this.sequenceNumber=r,this.snapshotVersion=s,this.lastLimboFreeSnapshotVersion=i,this.resumeToken=o,this.expectedCount=a}withSequenceNumber(e){return new lo(this.target,this.targetId,this.purpose,e,this.snapshotVersion,this.lastLimboFreeSnapshotVersion,this.resumeToken,this.expectedCount)}withResumeToken(e,t){return new lo(this.target,this.targetId,this.purpose,this.sequenceNumber,t,this.lastLimboFreeSnapshotVersion,e,null)}withExpectedCount(e){return new lo(this.target,this.targetId,this.purpose,this.sequenceNumber,this.snapshotVersion,this.lastLimboFreeSnapshotVersion,this.resumeToken,e)}withLastLimboFreeSnapshotVersion(e){return new lo(this.target,this.targetId,this.purpose,this.sequenceNumber,this.snapshotVersion,e,this.resumeToken,this.expectedCount)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ho{constructor(e){this.gt=e}}function fo(e,t){let n;if(t.document)n=ji(e.gt,t.document,!!t.hasCommittedMutations);else if(t.noDocument){const e=J.fromSegments(t.noDocument.path),r=yo(t.noDocument.readTime);n=hr.newNoDocument(e,r),t.hasCommittedMutations&&n.setHasCommittedMutations()}else{if(!t.unknownDocument)return T(56709);{const e=J.fromSegments(t.unknownDocument.path),r=yo(t.unknownDocument.version);n=hr.newUnknownDocument(e,r)}}return t.readTime&&n.setReadTime((function(e){const t=new he(e[0],e[1]);return de.fromTimestamp(t)})(t.readTime)),n}function mo(e,t){const n=t.key,r={prefixPath:n.getCollectionPath().popLast().toArray(),collectionGroup:n.collectionGroup,documentId:n.path.lastSegment(),readTime:go(t.readTime),hasCommittedMutations:t.hasCommittedMutations};if(t.isFoundDocument())r.document=(function(e,t){return{name:Mi(e,t.key),fields:t.data.value.mapValue.fields,updateTime:Ai(e,t.version.toTimestamp()),createTime:Ai(e,t.createTime.toTimestamp())}})(e.gt,t);else if(t.isNoDocument())r.noDocument={path:n.path.toArray(),readTime:po(t.version)};else{if(!t.isUnknownDocument())return T(57904,{document:t});r.unknownDocument={path:n.path.toArray(),version:po(t.version)}}return r}function go(e){const t=e.toTimestamp();return[t.seconds,t.nanoseconds]}function po(e){const t=e.toTimestamp();return{seconds:t.seconds,nanoseconds:t.nanoseconds}}function yo(e){const t=new he(e.seconds,e.nanoseconds);return de.fromTimestamp(t)}function wo(e,t){const n=(t.baseMutations||[]).map(t=>Wi(e.gt,t));for(let e=0;e<t.mutations.length-1;++e){const n=t.mutations[e];if(e+1<t.mutations.length&&void 0!==t.mutations[e+1].transform){const r=t.mutations[e+1];n.updateTransforms=r.transform.fieldTransforms,t.mutations.splice(e+1,1),++e}}const r=t.mutations.map(t=>Wi(e.gt,t)),s=he.fromMillis(t.localWriteTimeMs);return new ti(t.batchId,s,n,r)}function vo(e){const t=yo(e.readTime),n=void 0!==e.lastLimboFreeSnapshotVersion?yo(e.lastLimboFreeSnapshotVersion):de.min();let r;return r=(function(e){return void 0!==e.documents})(e.query)?(function(e){const t=e.documents.length;return S(1===t,1966,{count:t}),Xr(Kr(Ui(e.documents[0])))})(e.query):(function(e){return Xr(Zi(e))})(e.query),new lo(r,e.targetId,"TargetPurposeListen",e.lastListenSequenceNumber,t,n,vn.fromBase64String(e.resumeToken))}function Io(e,t){const n=po(t.snapshotVersion),r=po(t.lastLimboFreeSnapshotVersion);let s;s=Ur(t.target)?Xi(e.gt,t.target):Yi(e.gt,t.target).Vt;const i=t.resumeToken.toBase64();return{targetId:t.targetId,canonicalId:Lr(t.target),readTime:n,resumeToken:i,lastListenSequenceNumber:t.sequenceNumber,lastLimboFreeSnapshotVersion:r,query:s}}function bo(e){const t=Zi({parent:e.parent,structuredQuery:e.structuredQuery});return"LAST"===e.limitType?es(t,t.limit,"L"):t}function _o(e,t){return new ri(t.largestBatchId,Wi(e.gt,t.overlayMutation))}function To(e,t){const n=t.path.lastSegment();return[e,He(t.path.popLast()),n]}function Eo(e,t,n,r){return{indexId:e,uid:t,sequenceNumber:n,readTime:po(r.readTime),documentKey:He(r.documentKey.path),largestBatchId:r.largestBatchId}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class So{getBundleMetadata(e,t){return xo(e).get(t).next(e=>{if(e)return(function(e){return{id:e.bundleId,createTime:yo(e.createTime),version:e.version}})(e)})}saveBundleMetadata(e,t){return xo(e).put((function(e){return{bundleId:e.id,createTime:po(Ri(e.createTime)),version:e.version}})(t))}getNamedQuery(e,t){return Co(e).get(t).next(e=>{if(e)return(function(e){return{name:e.name,query:bo(e.bundledQuery),readTime:yo(e.readTime)}})(e)})}saveNamedQuery(e,t){return Co(e).put((function(e){return{name:e.name,readTime:po(Ri(e.readTime)),bundledQuery:e.bundledQuery}})(t))}}function xo(e){return on(e,kt)}function Co(e){return on(e,Ft)}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Do{constructor(e,t){this.serializer=e,this.userId=t}static yt(e,t){const n=t.uid||"";return new Do(e,n)}getOverlay(e,t){return No(e).get(To(this.userId,t)).next(e=>e?_o(this.serializer,e):null)}getOverlays(e,t){const n=ms();return De.forEach(t,t=>this.getOverlay(e,t).next(e=>{null!==e&&n.set(t,e)})).next(()=>n)}saveOverlays(e,t,n){const r=[];return n.forEach((n,s)=>{const i=new ri(t,s);r.push(this.wt(e,i))}),De.waitFor(r)}removeOverlaysForBatchId(e,t,n){const r=new Set;t.forEach(e=>r.add(He(e.getCollectionPath())));const s=[];return r.forEach(t=>{const r=IDBKeyRange.bound([this.userId,t,n],[this.userId,t,n+1],!1,!0);s.push(No(e).Y(Gt,r))}),De.waitFor(s)}getOverlaysForCollection(e,t,n){const r=ms(),s=He(t),i=IDBKeyRange.bound([this.userId,s,n],[this.userId,s,Number.POSITIVE_INFINITY],!0);return No(e).j(Gt,i).next(e=>{for(const t of e){const e=_o(this.serializer,t);r.set(e.getKey(),e)}return r})}getOverlaysForCollectionGroup(e,t,n,r){const s=ms();let i;const o=IDBKeyRange.bound([this.userId,t,n],[this.userId,t,Number.POSITIVE_INFINITY],!0);return No(e).X({index:Qt,range:o},(e,t,n)=>{const o=_o(this.serializer,t);s.size()<r||o.largestBatchId===i?(s.set(o.getKey(),o),i=o.largestBatchId):n.done()}).next(()=>s)}wt(e,t){return No(e).put((function(e,t,n){const[r,s,i]=To(t,n.mutation.key);return{userId:t,collectionPath:s,documentId:i,collectionGroup:n.mutation.key.getCollectionGroup(),largestBatchId:n.largestBatchId,overlayMutation:Qi(e.gt,n.mutation)}})(this.serializer,this.userId,t))}}function No(e){return on(e,$t)}
+/**
+   * @license
+   * Copyright 2024 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ao{St(e){return on(e,Ht)}getSessionToken(e){return this.St(e).get("sessionToken").next(e=>{const t=null==e?void 0:e.value;return t?vn.fromUint8Array(t):vn.EMPTY_BYTE_STRING})}setSessionToken(e,t){return this.St(e).put({name:"sessionToken",value:t.toUint8Array()})}}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ko{constructor(){}bt(e,t){this.Dt(e,t),t.vt()}Dt(e,t){if("nullValue"in e)this.Ct(t,5);else if("booleanValue"in e)this.Ct(t,10),t.Ft(e.booleanValue?1:0);else if("integerValue"in e)this.Ct(t,15),t.Ft(_n(e.integerValue));else if("doubleValue"in e){const n=_n(e.doubleValue);isNaN(n)?this.Ct(t,13):(this.Ct(t,15),Ke(n)?t.Ft(0):t.Ft(n))}else if("timestampValue"in e){let n=e.timestampValue;this.Ct(t,20),"string"==typeof n&&(n=bn(n)),t.Mt(`${n.seconds||""}`),t.Ft(n.nanos||0)}else if("stringValue"in e)this.xt(e.stringValue,t),this.Ot(t);else if("bytesValue"in e)this.Ct(t,30),t.Nt(Tn(e.bytesValue)),this.Ot(t);else if("referenceValue"in e)this.Bt(e.referenceValue,t);else if("geoPointValue"in e){const n=e.geoPointValue;this.Ct(t,45),t.Ft(n.latitude||0),t.Ft(n.longitude||0)}else"mapValue"in e?rr(e)?this.Ct(t,Number.MAX_SAFE_INTEGER):tr(e)?this.Lt(e.mapValue,t):(this.kt(e.mapValue,t),this.Ot(t)):"arrayValue"in e?(this.qt(e.arrayValue,t),this.Ot(t)):T(19022,{Qt:e})}xt(e,t){this.Ct(t,25),this.$t(e,t)}$t(e,t){t.Mt(e)}kt(e,t){const n=e.fields||{};this.Ct(t,55);for(const e of Object.keys(n))this.xt(e,t),this.Dt(n[e],t)}Lt(e,t){var n,r;const s=e.fields||{};this.Ct(t,53);const i=Ln,o=(null===(r=null===(n=s[i].arrayValue)||void 0===n?void 0:n.values)||void 0===r?void 0:r.length)||0;this.Ct(t,15),t.Ft(_n(o)),this.xt(i,t),this.Dt(s[i],t)}qt(e,t){const n=e.values||[];this.Ct(t,50);for(const e of n)this.Dt(e,t)}Bt(e,t){this.Ct(t,37),J.fromName(e).path.forEach(e=>{this.Ct(t,60),this.$t(e,t)})}Ct(e,t){e.Ft(t)}Ot(e){e.Ft(2)}}ko.Ut=new ko;
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law | agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES | CONDITIONS OF ANY KIND, either express | implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const Fo=255;function Ro(e){if(0===e)return 8;let t=0;return e>>4||(t+=4,e<<=4),e>>6||(t+=2,e<<=2),e>>7||(t+=1),t}function Vo(e){const t=64-(function(e){let t=0;for(let n=0;n<8;++n){const r=Ro(255&e[n]);if(t+=r,8!==r)break}return t})(e);return Math.ceil(t/8)}class Oo{constructor(){this.buffer=new Uint8Array(1024),this.position=0}Kt(e){const t=e[Symbol.iterator]();let n=t.next();for(;!n.done;)this.Wt(n.value),n=t.next();this.Gt()}zt(e){const t=e[Symbol.iterator]();let n=t.next();for(;!n.done;)this.jt(n.value),n=t.next();this.Jt()}Ht(e){for(const t of e){const e=t.charCodeAt(0);if(e<128)this.Wt(e);else if(e<2048)this.Wt(960|e>>>6),this.Wt(128|63&e);else if(t<"\ud800"||"\udbff"<t)this.Wt(480|e>>>12),this.Wt(128|63&e>>>6),this.Wt(128|63&e);else{const e=t.codePointAt(0);this.Wt(240|e>>>18),this.Wt(128|63&e>>>12),this.Wt(128|63&e>>>6),this.Wt(128|63&e)}}this.Gt()}Yt(e){for(const t of e){const e=t.charCodeAt(0);if(e<128)this.jt(e);else if(e<2048)this.jt(960|e>>>6),this.jt(128|63&e);else if(t<"\ud800"||"\udbff"<t)this.jt(480|e>>>12),this.jt(128|63&e>>>6),this.jt(128|63&e);else{const e=t.codePointAt(0);this.jt(240|e>>>18),this.jt(128|63&e>>>12),this.jt(128|63&e>>>6),this.jt(128|63&e)}}this.Jt()}Zt(e){const t=this.Xt(e),n=Vo(t);this.en(1+n),this.buffer[this.position++]=255&n;for(let e=t.length-n;e<t.length;++e)this.buffer[this.position++]=255&t[e]}tn(e){const t=this.Xt(e),n=Vo(t);this.en(1+n),this.buffer[this.position++]=~(255&n);for(let e=t.length-n;e<t.length;++e)this.buffer[this.position++]=~(255&t[e])}nn(){this.rn(Fo),this.rn(255)}sn(){this._n(Fo),this._n(255)}reset(){this.position=0}seed(e){this.en(e.length),this.buffer.set(e,this.position),this.position+=e.length}an(){return this.buffer.slice(0,this.position)}Xt(e){const t=(function(e){const t=new DataView(new ArrayBuffer(8));return t.setFloat64(0,e,!1),new Uint8Array(t.buffer)})(e),n=!!(128&t[0]);t[0]^=n?255:128;for(let e=1;e<t.length;++e)t[e]^=n?255:0;return t}Wt(e){const t=255&e;0===t?(this.rn(0),this.rn(255)):t===Fo?(this.rn(Fo),this.rn(0)):this.rn(t)}jt(e){const t=255&e;0===t?(this._n(0),this._n(255)):t===Fo?(this._n(Fo),this._n(0)):this._n(e)}Gt(){this.rn(0),this.rn(1)}Jt(){this._n(0),this._n(1)}rn(e){this.en(1),this.buffer[this.position++]=e}_n(e){this.en(1),this.buffer[this.position++]=~e}en(e){const t=e+this.position;if(t<=this.buffer.length)return;let n=2*this.buffer.length;n<t&&(n=t);const r=new Uint8Array(n);r.set(this.buffer),this.buffer=r}}class Po{constructor(e){this.un=e}Nt(e){this.un.Kt(e)}Mt(e){this.un.Ht(e)}Ft(e){this.un.Zt(e)}vt(){this.un.nn()}}class Mo{constructor(e){this.un=e}Nt(e){this.un.zt(e)}Mt(e){this.un.Yt(e)}Ft(e){this.un.tn(e)}vt(){this.un.sn()}}class Lo{constructor(){this.un=new Oo,this.cn=new Po(this.un),this.ln=new Mo(this.un)}seed(e){this.un.seed(e)}hn(e){return 0===e?this.cn:this.ln}an(){return this.un.an()}reset(){this.un.reset()}}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class qo{constructor(e,t,n,r){this.Pn=e,this.Tn=t,this.In=n,this.dn=r}En(){const e=this.dn.length,t=0===e||255===this.dn[e-1]?e+1:e,n=new Uint8Array(t);return n.set(this.dn,0),t!==e?n.set([0],this.dn.length):++n[n.length-1],new qo(this.Pn,this.Tn,this.In,n)}An(e,t,n){return{indexId:this.Pn,uid:e,arrayValue:zo(this.In),directionalValue:zo(this.dn),orderedDocumentKey:zo(t),documentKey:n.path.toArray()}}Rn(e,t,n){const r=this.An(e,t,n);return[r.indexId,r.uid,r.arrayValue,r.directionalValue,r.orderedDocumentKey,r.documentKey]}}function Uo(e,t){let n=e.Pn-t.Pn;return 0!==n?n:(n=Bo(e.In,t.In),0!==n?n:(n=Bo(e.dn,t.dn),0!==n?n:J.comparator(e.Tn,t.Tn)))}function Bo(e,t){for(let n=0;n<e.length&&n<t.length;++n){const r=e[n]-t[n];if(0!==r)return r}return e.length-t.length}function zo(e){return(0,l.isSafariOrWebkit)()?(function(e){let t="";for(let n=0;n<e.length;n++)t+=String.fromCharCode(e[n]);return t})(e):e}function $o(e){return"string"!=typeof e?e:(function(e){const t=new Uint8Array(e.length);for(let n=0;n<e.length;n++)t[n]=e.charCodeAt(n);return t}
+/**
+    * @license
+    * Copyright 2022 Google LLC
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copy of the License at
+    *
+    *   http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    */)(e)}class jo{constructor(e){this.Vn=new mn((e,t)=>Y.comparator(e.field,t.field)),this.collectionId=null!=e.collectionGroup?e.collectionGroup:e.path.lastSegment(),this.mn=e.orderBy,this.fn=[];for(const t of e.filters){const e=t;e.isInequality()?this.Vn=this.Vn.add(e):this.fn.push(e)}}get gn(){return this.Vn.size>1}pn(e){if(S(e.collectionGroup===this.collectionId,49279),this.gn)return!1;const t=ge(e);if(void 0!==t&&!this.yn(t))return!1;const n=pe(e);let r=new Set,s=0,i=0;for(;s<n.length&&this.yn(n[s]);++s)r=r.add(n[s].fieldPath.canonicalString());if(s===n.length)return!0;if(this.Vn.size>0){const e=this.Vn.getIterator().getNext();if(!r.has(e.field.canonicalString())){const t=n[s];if(!this.wn(e,t)||!this.Sn(this.mn[i++],t))return!1}++s}for(;s<n.length;++s){const e=n[s];if(i>=this.mn.length||!this.Sn(this.mn[i++],e))return!1}return!0}bn(){if(this.gn)return null;let e=new mn(Y.comparator);const t=[];for(const n of this.fn)if(!n.field.isKeyField())if("array-contains"===n.op||"array-contains-any"===n.op)t.push(new we(n.field,2));else{if(e.has(n.field))continue;e=e.add(n.field),t.push(new we(n.field,0))}for(const n of this.mn)n.field.isKeyField()||e.has(n.field)||(e=e.add(n.field),t.push(new we(n.field,"asc"===n.dir?0:1)));return new me(me.UNKNOWN_ID,this.collectionId,t,Ie.empty())}yn(e){for(const t of this.fn)if(this.wn(t,e))return!0;return!1}wn(e,t){if(void 0===e||!e.field.isEqual(t.fieldPath))return!1;const n="array-contains"===e.op||"array-contains-any"===e.op;return 2===t.kind===n}Sn(e,t){return!!e.field.isEqual(t.fieldPath)&&(0===t.kind&&"asc"===e.dir||1===t.kind&&"desc"===e.dir)}}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Go(e){var t,n;if(S(e instanceof wr||e instanceof vr,20012),e instanceof wr){if(e instanceof Rr){const r=(null===(n=null===(t=e.value.arrayValue)||void 0===t?void 0:t.values)||void 0===n?void 0:n.map(t=>wr.create(e.field,"==",t)))||[];return vr.create(r,"or")}return e}const r=e.filters.map(e=>Go(e));return vr.create(r,e.op)}function Ko(e){if(0===e.getFilters().length)return[];const t=Xo(Go(e));return S(Ho(t),7391),Qo(t)||Wo(t)?[t]:t.getFilters()}function Qo(e){return e instanceof wr}function Wo(e){return e instanceof vr&&_r(e)}function Ho(e){return Qo(e)||Wo(e)||(function(e){if(e instanceof vr&&br(e)){for(const t of e.getFilters())if(!Qo(t)&&!Wo(t))return!1;return!0}return!1})(e)}function Xo(e){if(S(e instanceof wr||e instanceof vr,34018),e instanceof wr)return e;if(1===e.filters.length)return Xo(e.filters[0]);const t=e.filters.map(e=>Xo(e));let n=vr.create(t,e.op);return n=Zo(n),Ho(n)?n:(S(n instanceof vr,64498),S(Ir(n),40251),S(n.filters.length>1,57927),n.filters.reduce((e,t)=>Yo(e,t)))}function Yo(e,t){let n;return S(e instanceof wr||e instanceof vr,38388),S(t instanceof wr||t instanceof vr,25473),n=e instanceof wr?t instanceof wr?(function(e,t){return vr.create([e,t],"and")})(e,t):Jo(e,t):t instanceof wr?Jo(t,e):(function(e,t){if(S(e.filters.length>0&&t.filters.length>0,48005),Ir(e)&&Ir(t))return xr(e,t.getFilters());const n=br(e)?e:t,r=br(e)?t:e,s=n.filters.map(e=>Yo(e,r));return vr.create(s,"or")})(e,t),Zo(n)}function Jo(e,t){if(Ir(t))return xr(t,e.getFilters());{const n=t.filters.map(t=>Yo(e,t));return vr.create(n,"or")}}function Zo(e){if(S(e instanceof wr||e instanceof vr,11850),e instanceof wr)return e;const t=e.getFilters();if(1===t.length)return Zo(t[0]);if(Tr(e))return e;const n=t.map(e=>Zo(e)),r=[];return n.forEach(t=>{t instanceof wr?r.push(t):t instanceof vr&&(t.op===e.op?r.push(...t.filters):r.push(t))}),1===r.length?r[0]:vr.create(r,e.op)
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}class ea{constructor(){this.Dn=new ta}addToCollectionParentIndex(e,t){return this.Dn.add(t),De.resolve()}getCollectionParents(e,t){return De.resolve(this.Dn.getEntries(t))}addFieldIndex(e,t){return De.resolve()}deleteFieldIndex(e,t){return De.resolve()}deleteAllFieldIndexes(e){return De.resolve()}createTargetIndexes(e,t){return De.resolve()}getDocumentsMatchingTarget(e,t){return De.resolve(null)}getIndexType(e,t){return De.resolve(0)}getFieldIndexes(e,t){return De.resolve([])}getNextCollectionGroupToUpdate(e){return De.resolve(null)}getMinOffset(e,t){return De.resolve(Te.min())}getMinOffsetFromCollectionGroup(e,t){return De.resolve(Te.min())}updateCollectionGroup(e,t,n){return De.resolve()}updateIndexEntries(e,t){return De.resolve()}}class ta{constructor(){this.index={}}add(e){const t=e.lastSegment(),n=e.popLast(),r=this.index[t]||new mn(H.comparator),s=!r.has(n);return this.index[t]=r.add(n),s}has(e){const t=e.lastSegment(),n=e.popLast(),r=this.index[t];return r&&r.has(n)}getEntries(e){return(this.index[e]||new mn(H.comparator)).toArray()}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const na="IndexedDbIndexManager",ra=new Uint8Array(0);class sa{constructor(e,t){this.databaseId=t,this.vn=new ta,this.Cn=new us(e=>Lr(e),(e,t)=>qr(e,t)),this.uid=e.uid||""}addToCollectionParentIndex(e,t){if(!this.vn.has(t)){const n=t.lastSegment(),r=t.popLast();e.addOnCommittedListener(()=>{this.vn.add(t)});const s={collectionId:n,parent:He(r)};return ia(e).put(s)}return De.resolve()}getCollectionParents(e,t){const n=[],r=IDBKeyRange.bound([t,""],[K(t),""],!1,!0);return ia(e).j(r).next(e=>{for(const r of e){if(r.collectionId!==t)break;n.push(Je(r.parent))}return n})}addFieldIndex(e,t){const n=aa(e),r=(function(e){return{indexId:e.indexId,collectionGroup:e.collectionGroup,fields:e.fields.map(e=>[e.fieldPath.canonicalString(),e.kind])}})(t);delete r.indexId;const s=n.add(r);if(t.indexState){const n=ua(e);return s.next(e=>{n.put(Eo(e,this.uid,t.indexState.sequenceNumber,t.indexState.offset))})}return s.next()}deleteFieldIndex(e,t){const n=aa(e),r=ua(e),s=oa(e);return n.delete(t.indexId).next(()=>r.delete(IDBKeyRange.bound([t.indexId],[t.indexId+1],!1,!0))).next(()=>s.delete(IDBKeyRange.bound([t.indexId],[t.indexId+1],!1,!0)))}deleteAllFieldIndexes(e){const t=aa(e),n=oa(e),r=ua(e);return t.Y().next(()=>n.Y()).next(()=>r.Y())}createTargetIndexes(e,t){return De.forEach(this.Fn(t),t=>this.getIndexType(e,t).next(n=>{if(0===n||1===n){const n=new jo(t).bn();if(null!=n)return this.addFieldIndex(e,n)}}))}getDocumentsMatchingTarget(e,t){const n=oa(e);let r=!0;const s=new Map;return De.forEach(this.Fn(t),t=>this.Mn(e,t).next(e=>{r&&(r=!!e),s.set(t,e)})).next(()=>{if(r){let e=vs();const r=[];return De.forEach(s,(s,i)=>{v(na,`Using index ${(function(e){return`id=${e.indexId}|cg=${e.collectionGroup}|f=${e.fields.map(e=>`${e.fieldPath}:${e.kind}`).join(",")}`})(s)} to execute ${Lr(t)}`);const o=(function(e,t){const n=ge(t);if(void 0===n)return null;for(const t of Br(e,n.fieldPath))switch(t.op){case"array-contains-any":return t.value.arrayValue.values||[];case"array-contains":return[t.value]}return null})(i,s),a=(function(e,t){const n=new Map;for(const r of pe(t))for(const t of Br(e,r.fieldPath))switch(t.op){case"==":case"in":n.set(r.fieldPath.canonicalString(),t.value);break;case"not-in":case"!=":return n.set(r.fieldPath.canonicalString(),t.value),Array.from(n.values())}return null})(i,s),u=(function(e,t){const n=[];let r=!0;for(const s of pe(t)){const t=0===s.kind?zr(e,s.fieldPath,e.startAt):$r(e,s.fieldPath,e.startAt);n.push(t.value),r&&(r=t.inclusive)}return new dr(n,r)})(i,s),c=(function(e,t){const n=[];let r=!0;for(const s of pe(t)){const t=0===s.kind?$r(e,s.fieldPath,e.endAt):zr(e,s.fieldPath,e.endAt);n.push(t.value),r&&(r=t.inclusive)}return new dr(n,r)})(i,s),l=this.xn(s,i,u),h=this.xn(s,i,c),d=this.On(s,i,a),f=this.Nn(s.indexId,o,l,u.inclusive,h,c.inclusive,d);return De.forEach(f,s=>n.H(s,t.limit).next(t=>{t.forEach(t=>{const n=J.fromSegments(t.documentKey);e.has(n)||(e=e.add(n),r.push(n))})}))}).next(()=>r)}return De.resolve(null)})}Fn(e){let t=this.Cn.get(e);return t||(t=0===e.filters.length?[e]:Ko(vr.create(e.filters,"and")).map(t=>Mr(e.path,e.collectionGroup,e.orderBy,t.getFilters(),e.limit,e.startAt,e.endAt)),this.Cn.set(e,t),t)}Nn(e,t,n,r,s,i,o){const a=(null!=t?t.length:1)*Math.max(n.length,s.length),u=a/(null!=t?t.length:1),c=[];for(let l=0;l<a;++l){const a=t?this.Bn(t[l/u]):ra,h=this.Ln(e,a,n[l%u],r),d=this.kn(e,a,s[l%u],i),f=o.map(t=>this.Ln(e,a,t,!0));c.push(...this.createRange(h,d,f))}return c}Ln(e,t,n,r){const s=new qo(e,J.empty(),t,n);return r?s:s.En()}kn(e,t,n,r){const s=new qo(e,J.empty(),t,n);return r?s.En():s}Mn(e,t){const n=new jo(t),r=null!=t.collectionGroup?t.collectionGroup:t.path.lastSegment();return this.getFieldIndexes(e,r).next(e=>{let t=null;for(const r of e)n.pn(r)&&(!t||r.fields.length>t.fields.length)&&(t=r);return t})}getIndexType(e,t){let n=2;const r=this.Fn(t);return De.forEach(r,t=>this.Mn(e,t).next(e=>{e?0!==n&&e.fields.length<(function(e){let t=new mn(Y.comparator),n=!1;for(const r of e.filters)for(const e of r.getFlattenedFilters())e.field.isKeyField()||("array-contains"===e.op||"array-contains-any"===e.op?n=!0:t=t.add(e.field));for(const n of e.orderBy)n.field.isKeyField()||(t=t.add(n.field));return t.size+(n?1:0)})(t)&&(n=1):n=0})).next(()=>(function(e){return null!==e.limit})(t)&&r.length>1&&2===n?1:n)}qn(e,t){const n=new Lo;for(const r of pe(e)){const e=t.data.field(r.fieldPath);if(null==e)return null;const s=n.hn(r.kind);ko.Ut.bt(e,s)}return n.an()}Bn(e){const t=new Lo;return ko.Ut.bt(e,t.hn(0)),t.an()}Qn(e,t){const n=new Lo;return ko.Ut.bt(Hn(this.databaseId,t),n.hn((function(e){const t=pe(e);return 0===t.length?0:t[t.length-1].kind})(e))),n.an()}On(e,t,n){if(null===n)return[];let r=[];r.push(new Lo);let s=0;for(const i of pe(e)){const e=n[s++];for(const n of r)if(this.$n(t,i.fieldPath)&&Yn(e))r=this.Un(r,i,e);else{const t=n.hn(i.kind);ko.Ut.bt(e,t)}}return this.Kn(r)}xn(e,t,n){return this.On(e,t,n.position)}Kn(e){const t=[];for(let n=0;n<e.length;++n)t[n]=e[n].an();return t}Un(e,t,n){const r=[...e],s=[];for(const e of n.arrayValue.values||[])for(const n of r){const r=new Lo;r.seed(n.an()),ko.Ut.bt(e,r.hn(t.kind)),s.push(r)}return s}$n(e,t){return!!e.filters.find(e=>e instanceof wr&&e.field.isEqual(t)&&("in"===e.op||"not-in"===e.op))}getFieldIndexes(e,t){const n=aa(e),r=ua(e);return(t?n.j(Vt,IDBKeyRange.bound(t,t)):n.j()).next(e=>{const t=[];return De.forEach(e,e=>r.get([e.indexId,this.uid]).next(n=>{t.push((function(e,t){const n=t?new Ie(t.sequenceNumber,new Te(yo(t.readTime),new J(Je(t.documentKey)),t.largestBatchId)):Ie.empty(),r=e.fields.map(([e,t])=>new we(Y.fromServerFormat(e),t));return new me(e.indexId,e.collectionGroup,r,n)})(e,n))})).next(()=>t)})}getNextCollectionGroupToUpdate(e){return this.getFieldIndexes(e).next(e=>0===e.length?null:(e.sort((e,t)=>{const n=e.indexState.sequenceNumber-t.indexState.sequenceNumber;return 0!==n?n:B(e.collectionGroup,t.collectionGroup)}),e[0].collectionGroup))}updateCollectionGroup(e,t,n){const r=aa(e),s=ua(e);return this.Wn(e).next(e=>r.j(Vt,IDBKeyRange.bound(t,t)).next(t=>De.forEach(t,t=>s.put(Eo(t.indexId,this.uid,e,n)))))}updateIndexEntries(e,t){const n=new Map;return De.forEach(t,(t,r)=>{const s=n.get(t.collectionGroup);return(s?De.resolve(s):this.getFieldIndexes(e,t.collectionGroup)).next(s=>(n.set(t.collectionGroup,s),De.forEach(s,n=>this.Gn(e,t,n).next(t=>{const s=this.zn(r,n);return t.isEqual(s)?De.resolve():this.jn(e,r,n,t,s)}))))})}Jn(e,t,n,r){return oa(e).put(r.An(this.uid,this.Qn(n,t.key),t.key))}Hn(e,t,n,r){return oa(e).delete(r.Rn(this.uid,this.Qn(n,t.key),t.key))}Gn(e,t,n){const r=oa(e);let s=new mn(Uo);return r.X({index:Bt,range:IDBKeyRange.only([n.indexId,this.uid,zo(this.Qn(n,t))])},(e,r)=>{s=s.add(new qo(n.indexId,t,$o(r.arrayValue),$o(r.directionalValue)))}).next(()=>s)}zn(e,t){let n=new mn(Uo);const r=this.qn(t,e);if(null==r)return n;const s=ge(t);if(null!=s){const i=e.data.field(s.fieldPath);if(Yn(i))for(const s of i.arrayValue.values||[])n=n.add(new qo(t.indexId,e.key,this.Bn(s),r))}else n=n.add(new qo(t.indexId,e.key,ra,r));return n}jn(e,t,n,r,s){v(na,"Updating index entries for document '%s'",t.key);const i=[];return(function(e,t,n,r,s){const i=e.getIterator(),o=t.getIterator();let a=pn(i),u=pn(o);for(;a||u;){let e=!1,t=!1;if(a&&u){const r=n(a,u);r<0?t=!0:r>0&&(e=!0)}else null!=a?t=!0:e=!0;e?(r(u),u=pn(o)):t?(s(a),a=pn(i)):(a=pn(i),u=pn(o))}})(r,s,Uo,r=>{i.push(this.Jn(e,t,n,r))},r=>{i.push(this.Hn(e,t,n,r))}),De.waitFor(i)}Wn(e){let t=1;return ua(e).X({index:Mt,reverse:!0,range:IDBKeyRange.upperBound([this.uid,Number.MAX_SAFE_INTEGER])},(e,n,r)=>{r.done(),t=n.sequenceNumber+1}).next(()=>t)}createRange(e,t,n){n=n.sort((e,t)=>Uo(e,t)).filter((e,t,n)=>!t||0!==Uo(e,n[t-1]));const r=[];r.push(e);for(const s of n){const n=Uo(s,e),i=Uo(s,t);if(0===n)r[0]=e.En();else if(n>0&&i<0)r.push(s),r.push(s.En());else if(i>0)break}r.push(t);const s=[];for(let e=0;e<r.length;e+=2){if(this.Yn(r[e],r[e+1]))return[];const t=r[e].Rn(this.uid,ra,J.empty()),n=r[e+1].Rn(this.uid,ra,J.empty());s.push(IDBKeyRange.bound(t,n))}return s}Yn(e,t){return Uo(e,t)>0}getMinOffsetFromCollectionGroup(e,t){return this.getFieldIndexes(e,t).next(ca)}getMinOffset(e,t){return De.mapArray(this.Fn(t),t=>this.Mn(e,t).next(e=>e||T(44426))).next(ca)}}function ia(e){return on(e,Dt)}function oa(e){return on(e,qt)}function aa(e){return on(e,Rt)}function ua(e){return on(e,Ot)}function ca(e){S(0!==e.length,28825);let t=e[0].indexState.offset,n=t.largestBatchId;for(let r=1;r<e.length;r++){const s=e[r].indexState.offset;Ee(s,t)<0&&(t=s),n<s.largestBatchId&&(n=s.largestBatchId)}return new Te(t.readTime,t.documentKey,n)}
+/**
+   * @license
+   * Copyright 2018 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const la={didRun:!1,sequenceNumbersCollected:0,targetsRemoved:0,documentsRemoved:0},ha=41943040;class da{static withCacheSize(e){return new da(e,da.DEFAULT_COLLECTION_PERCENTILE,da.DEFAULT_MAX_SEQUENCE_NUMBERS_TO_COLLECT)}constructor(e,t,n){this.cacheSizeCollectionThreshold=e,this.percentileToCollect=t,this.maximumSequenceNumbersToCollect=n}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function fa(e,t,n){const r=e.store(rt),s=e.store(lt),i=[],o=IDBKeyRange.only(n.batchId);let a=0;const u=r.X({range:o},(e,t,n)=>(a++,n.delete()));i.push(u.next(()=>{S(1===a,47070,{batchId:n.batchId})}));const c=[];for(const e of n.mutations){const r=ut(t,e.key.path,n.batchId);i.push(s.delete(r)),c.push(e.key)}return De.waitFor(i).next(()=>c)}function ma(e){if(!e)return 0;let t;if(e.document)t=e.document;else if(e.unknownDocument)t=e.unknownDocument;else{if(!e.noDocument)throw T(14731);t=e.noDocument}return JSON.stringify(t).length}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */da.DEFAULT_COLLECTION_PERCENTILE=10,da.DEFAULT_MAX_SEQUENCE_NUMBERS_TO_COLLECT=1e3,da.DEFAULT=new da(ha,da.DEFAULT_COLLECTION_PERCENTILE,da.DEFAULT_MAX_SEQUENCE_NUMBERS_TO_COLLECT),da.DISABLED=new da(-1,0,0);class ga{constructor(e,t,n,r){this.userId=e,this.serializer=t,this.indexManager=n,this.referenceDelegate=r,this.Zn={}}static yt(e,t,n,r){S(""!==e.uid,64387);const s=e.isAuthenticated()?e.uid:"";return new ga(s,t,n,r)}checkEmpty(e){let t=!0;const n=IDBKeyRange.bound([this.userId,Number.NEGATIVE_INFINITY],[this.userId,Number.POSITIVE_INFINITY]);return ya(e).X({index:it,range:n},(e,n,r)=>{t=!1,r.done()}).next(()=>t)}addMutationBatch(e,t,n,r){const s=wa(e),i=ya(e);return i.add({}).next(o=>{S("number"==typeof o,49019);const a=new ti(o,t,n,r),u=(function(e,t,n){const r=n.baseMutations.map(t=>Qi(e.gt,t)),s=n.mutations.map(t=>Qi(e.gt,t));return{userId:t,batchId:n.batchId,localWriteTimeMs:n.localWriteTime.toMillis(),baseMutations:r,mutations:s}})(this.serializer,this.userId,a),c=[];let l=new mn((e,t)=>B(e.canonicalString(),t.canonicalString()));for(const e of r){const t=ut(this.userId,e.key.path,o);l=l.add(e.key.path.popLast()),c.push(i.put(u)),c.push(s.put(t,ct))}return l.forEach(t=>{c.push(this.indexManager.addToCollectionParentIndex(e,t))}),e.addOnCommittedListener(()=>{this.Zn[o]=a.keys()}),De.waitFor(c).next(()=>a)})}lookupMutationBatch(e,t){return ya(e).get(t).next(e=>e?(S(e.userId===this.userId,48,"Unexpected user for mutation batch",{userId:e.userId,batchId:t}),wo(this.serializer,e)):null)}Xn(e,t){return this.Zn[t]?De.resolve(this.Zn[t]):this.lookupMutationBatch(e,t).next(e=>{if(e){const n=e.keys();return this.Zn[t]=n,n}return null})}getNextMutationBatchAfterBatchId(e,t){const n=t+1,r=IDBKeyRange.lowerBound([this.userId,n]);let s=null;return ya(e).X({index:it,range:r},(e,t,r)=>{t.userId===this.userId&&(S(t.batchId>=n,47524,{er:n}),s=wo(this.serializer,t)),r.done()}).next(()=>s)}getHighestUnacknowledgedBatchId(e){const t=IDBKeyRange.upperBound([this.userId,Number.POSITIVE_INFINITY]);let n=je;return ya(e).X({index:it,range:t,reverse:!0},(e,t,r)=>{n=t.batchId,r.done()}).next(()=>n)}getAllMutationBatches(e){const t=IDBKeyRange.bound([this.userId,je],[this.userId,Number.POSITIVE_INFINITY]);return ya(e).j(it,t).next(e=>e.map(e=>wo(this.serializer,e)))}getAllMutationBatchesAffectingDocumentKey(e,t){const n=at(this.userId,t.path),r=IDBKeyRange.lowerBound(n),s=[];return wa(e).X({range:r},(n,r,i)=>{const[o,a,u]=n,c=Je(a);if(o===this.userId&&t.path.isEqual(c))return ya(e).get(u).next(e=>{if(!e)throw T(61480,{tr:n,batchId:u});S(e.userId===this.userId,10503,"Unexpected user for mutation batch",{userId:e.userId,batchId:u}),s.push(wo(this.serializer,e))});i.done()}).next(()=>s)}getAllMutationBatchesAffectingDocumentKeys(e,t){let n=new mn(B);const r=[];return t.forEach(t=>{const s=at(this.userId,t.path),i=IDBKeyRange.lowerBound(s),o=wa(e).X({range:i},(e,r,s)=>{const[i,o,a]=e,u=Je(o);i===this.userId&&t.path.isEqual(u)?n=n.add(a):s.done()});r.push(o)}),De.waitFor(r).next(()=>this.nr(e,n))}getAllMutationBatchesAffectingQuery(e,t){const n=t.path,r=n.length+1,s=at(this.userId,n),i=IDBKeyRange.lowerBound(s);let o=new mn(B);return wa(e).X({range:i},(e,t,s)=>{const[i,a,u]=e,c=Je(a);i===this.userId&&n.isPrefixOf(c)?c.length===r&&(o=o.add(u)):s.done()}).next(()=>this.nr(e,o))}nr(e,t){const n=[],r=[];return t.forEach(t=>{r.push(ya(e).get(t).next(e=>{if(null===e)throw T(35274,{batchId:t});S(e.userId===this.userId,9748,"Unexpected user for mutation batch",{userId:e.userId,batchId:t}),n.push(wo(this.serializer,e))}))}),De.waitFor(r).next(()=>n)}removeMutationBatch(e,t){return fa(e.ce,this.userId,t).next(n=>(e.addOnCommittedListener(()=>{this.rr(t.batchId)}),De.forEach(n,t=>this.referenceDelegate.markPotentiallyOrphaned(e,t))))}rr(e){delete this.Zn[e]}performConsistencyCheck(e){return this.checkEmpty(e).next(t=>{if(!t)return De.resolve();const n=IDBKeyRange.lowerBound((function(e){return[e]})(this.userId)),r=[];return wa(e).X({range:n},(e,t,n)=>{if(e[0]===this.userId){const t=Je(e[1]);r.push(t)}else n.done()}).next(()=>{S(0===r.length,56720,{ir:r.map(e=>e.canonicalString())})})})}containsKey(e,t){return pa(e,this.userId,t)}sr(e){return va(e).get(this.userId).next(e=>e||{userId:this.userId,lastAcknowledgedBatchId:je,lastStreamToken:""})}}function pa(e,t,n){const r=at(t,n.path),s=r[1],i=IDBKeyRange.lowerBound(r);let o=!1;return wa(e).X({range:i,Z:!0},(e,n,r)=>{const[i,a,u]=e;i===t&&a===s&&(o=!0),r.done()}).next(()=>o)}function ya(e){return on(e,rt)}function wa(e){return on(e,lt)}function va(e){return on(e,nt)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ia{constructor(e){this._r=e}next(){return this._r+=2,this._r}static ar(){return new Ia(0)}static ur(){return new Ia(-1)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ba{constructor(e,t){this.referenceDelegate=e,this.serializer=t}allocateTargetId(e){return this.cr(e).next(t=>{const n=new Ia(t.highestTargetId);return t.highestTargetId=n.next(),this.lr(e,t).next(()=>t.highestTargetId)})}getLastRemoteSnapshotVersion(e){return this.cr(e).next(e=>de.fromTimestamp(new he(e.lastRemoteSnapshotVersion.seconds,e.lastRemoteSnapshotVersion.nanoseconds)))}getHighestSequenceNumber(e){return this.cr(e).next(e=>e.highestListenSequenceNumber)}setTargetsMetadata(e,t,n){return this.cr(e).next(r=>(r.highestListenSequenceNumber=t,n&&(r.lastRemoteSnapshotVersion=n.toTimestamp()),t>r.highestListenSequenceNumber&&(r.highestListenSequenceNumber=t),this.lr(e,r)))}addTargetData(e,t){return this.hr(e,t).next(()=>this.cr(e).next(n=>(n.targetCount+=1,this.Pr(t,n),this.lr(e,n))))}updateTargetData(e,t){return this.hr(e,t)}removeTargetData(e,t){return this.removeMatchingKeysForTargetId(e,t.targetId).next(()=>_a(e).delete(t.targetId)).next(()=>this.cr(e)).next(t=>(S(t.targetCount>0,8065),t.targetCount-=1,this.lr(e,t)))}removeTargets(e,t,n){let r=0;const s=[];return _a(e).X((i,o)=>{const a=vo(o);a.sequenceNumber<=t&&null===n.get(a.targetId)&&(r++,s.push(this.removeTargetData(e,a)))}).next(()=>De.waitFor(s)).next(()=>r)}forEachTarget(e,t){return _a(e).X((e,n)=>{const r=vo(n);t(r)})}cr(e){return Ta(e).get(xt).next(e=>(S(null!==e,2888),e))}lr(e,t){return Ta(e).put(xt,t)}hr(e,t){return _a(e).put(Io(this.serializer,t))}Pr(e,t){let n=!1;return e.targetId>t.highestTargetId&&(t.highestTargetId=e.targetId,n=!0),e.sequenceNumber>t.highestListenSequenceNumber&&(t.highestListenSequenceNumber=e.sequenceNumber,n=!0),n}getTargetCount(e){return this.cr(e).next(e=>e.targetCount)}getTargetData(e,t){const n=Lr(t),r=IDBKeyRange.bound([n,Number.NEGATIVE_INFINITY],[n,Number.POSITIVE_INFINITY]);let s=null;return _a(e).X({range:r,index:It},(e,n,r)=>{const i=vo(n);qr(t,i.target)&&(s=i,r.done())}).next(()=>s)}addMatchingKeys(e,t,n){const r=[],s=Ea(e);return t.forEach(t=>{const i=He(t.path);r.push(s.put({targetId:n,path:i})),r.push(this.referenceDelegate.addReference(e,n,t))}),De.waitFor(r)}removeMatchingKeys(e,t,n){const r=Ea(e);return De.forEach(t,t=>{const s=He(t.path);return De.waitFor([r.delete([n,s]),this.referenceDelegate.removeReference(e,n,t)])})}removeMatchingKeysForTargetId(e,t){const n=Ea(e),r=IDBKeyRange.bound([t],[t+1],!1,!0);return n.delete(r)}getMatchingKeysForTargetId(e,t){const n=IDBKeyRange.bound([t],[t+1],!1,!0),r=Ea(e);let s=vs();return r.X({range:n,Z:!0},(e,t,n)=>{const r=Je(e[1]),i=new J(r);s=s.add(i)}).next(()=>s)}containsKey(e,t){const n=He(t.path),r=IDBKeyRange.bound([n],[K(n)],!1,!0);let s=0;return Ea(e).X({index:Et,Z:!0,range:r},([e,t],n,r)=>{0!==e&&(s++,r.done())}).next(()=>s>0)}Et(e,t){return _a(e).get(t).next(e=>e?vo(e):null)}}function _a(e){return on(e,vt)}function Ta(e){return on(e,Ct)}function Ea(e){return on(e,_t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Sa="LruGarbageCollector",xa=1048576;function Ca([e,t],[n,r]){const s=B(e,n);return 0===s?B(t,r):s}class Da{constructor(e){this.Tr=e,this.buffer=new mn(Ca),this.Ir=0}dr(){return++this.Ir}Er(e){const t=[e,this.dr()];if(this.buffer.size<this.Tr)this.buffer=this.buffer.add(t);else{const e=this.buffer.last();Ca(t,e)<0&&(this.buffer=this.buffer.delete(e).add(t))}}get maxValue(){return this.buffer.last()[0]}}class Na{constructor(e,t,n){this.garbageCollector=e,this.asyncQueue=t,this.localStore=n,this.Ar=null}start(){-1!==this.garbageCollector.params.cacheSizeCollectionThreshold&&this.Rr(6e4)}stop(){this.Ar&&(this.Ar.cancel(),this.Ar=null)}get started(){return null!==this.Ar}Rr(e){v(Sa,`Garbage collection scheduled in ${e}ms`),this.Ar=this.asyncQueue.enqueueAfterDelay("lru_garbage_collection",e,async()=>{this.Ar=null;try{await this.localStore.collectGarbage(this.garbageCollector)}catch(e){Oe(e)?v(Sa,"Ignoring IndexedDB error during garbage collection: ",e):await Ce(e)}await this.Rr(3e5)})}}class Aa{constructor(e,t){this.Vr=e,this.params=t}calculateTargetCount(e,t){return this.Vr.mr(e).next(e=>Math.floor(t/100*e))}nthSequenceNumber(e,t){if(0===t)return De.resolve($e.ue);const n=new Da(t);return this.Vr.forEachTarget(e,e=>n.Er(e.sequenceNumber)).next(()=>this.Vr.gr(e,e=>n.Er(e))).next(()=>n.maxValue)}removeTargets(e,t,n){return this.Vr.removeTargets(e,t,n)}removeOrphanedDocuments(e,t){return this.Vr.removeOrphanedDocuments(e,t)}collect(e,t){return-1===this.params.cacheSizeCollectionThreshold?(v("LruGarbageCollector","Garbage collection skipped; disabled"),De.resolve(la)):this.getCacheSize(e).next(n=>n<this.params.cacheSizeCollectionThreshold?(v("LruGarbageCollector",`Garbage collection skipped; Cache size ${n} is lower than threshold ${this.params.cacheSizeCollectionThreshold}`),la):this.pr(e,t))}getCacheSize(e){return this.Vr.getCacheSize(e)}pr(e,t){let n,r,s,i,o,a,u;const l=Date.now();return this.calculateTargetCount(e,this.params.percentileToCollect).next(t=>(t>this.params.maximumSequenceNumbersToCollect?(v("LruGarbageCollector",`Capping sequence numbers to collect down to the maximum of ${this.params.maximumSequenceNumbersToCollect} from ${t}`),r=this.params.maximumSequenceNumbersToCollect):r=t,i=Date.now(),this.nthSequenceNumber(e,r))).next(r=>(n=r,o=Date.now(),this.removeTargets(e,n,t))).next(t=>(s=t,a=Date.now(),this.removeOrphanedDocuments(e,n))).next(e=>(u=Date.now(),w()<=c.LogLevel.DEBUG&&v("LruGarbageCollector",`LRU Garbage Collection\n\tCounted targets in ${i-l}ms\n\tDetermined least recently used ${r} in `+(o-i)+"ms\n"+`\tRemoved ${s} targets in `+(a-o)+"ms\n"+`\tRemoved ${e} documents in `+(u-a)+"ms\n"+`Total Duration: ${u-l}ms`),De.resolve({didRun:!0,sequenceNumbersCollected:r,targetsRemoved:s,documentsRemoved:e})))}}function ka(e,t){return new Aa(e,t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Fa{constructor(e,t){this.db=e,this.garbageCollector=ka(this,t)}mr(e){const t=this.yr(e);return this.db.getTargetCache().getTargetCount(e).next(e=>t.next(t=>e+t))}yr(e){let t=0;return this.gr(e,e=>{t++}).next(()=>t)}forEachTarget(e,t){return this.db.getTargetCache().forEachTarget(e,t)}gr(e,t){return this.wr(e,(e,n)=>t(n))}addReference(e,t,n){return Ra(e,n)}removeReference(e,t,n){return Ra(e,n)}removeTargets(e,t,n){return this.db.getTargetCache().removeTargets(e,t,n)}markPotentiallyOrphaned(e,t){return Ra(e,t)}Sr(e,t){return(function(e,t){let n=!1;return va(e).ee(r=>pa(e,r,t).next(e=>(e&&(n=!0),De.resolve(!e)))).next(()=>n)})(e,t)}removeOrphanedDocuments(e,t){const n=this.db.getRemoteDocumentCache().newChangeBuffer(),r=[];let s=0;return this.wr(e,(i,o)=>{if(o<=t){const t=this.Sr(e,i).next(t=>{if(!t)return s++,n.getEntry(e,i).next(()=>(n.removeEntry(i,de.min()),Ea(e).delete((function(e){return[0,He(e.path)]})(i))))});r.push(t)}}).next(()=>De.waitFor(r)).next(()=>n.apply(e)).next(()=>s)}removeTarget(e,t){const n=t.withSequenceNumber(e.currentSequenceNumber);return this.db.getTargetCache().updateTargetData(e,n)}updateLimboDocument(e,t){return Ra(e,t)}wr(e,t){const n=Ea(e);let r,s=$e.ue;return n.X({index:Et},([e,n],{path:i,sequenceNumber:o})=>{0===e?(s!==$e.ue&&t(new J(Je(r)),s),s=o,r=i):s=$e.ue}).next(()=>{s!==$e.ue&&t(new J(Je(r)),s)})}getCacheSize(e){return this.db.getRemoteDocumentCache().getSize(e)}}function Ra(e,t){return Ea(e).put((function(e,t){return{targetId:0,path:He(e.path),sequenceNumber:t}})(t,e.currentSequenceNumber))}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Va{constructor(){this.changes=new us(e=>e.toString(),(e,t)=>e.isEqual(t)),this.changesApplied=!1}addEntry(e){this.assertNotApplied(),this.changes.set(e.key,e)}removeEntry(e,t){this.assertNotApplied(),this.changes.set(e,hr.newInvalidDocument(e).setReadTime(t))}getEntry(e,t){this.assertNotApplied();const n=this.changes.get(t);return void 0!==n?De.resolve(n):this.getFromCache(e,t)}getEntries(e,t){return this.getAllFromCache(e,t)}apply(e){return this.assertNotApplied(),this.changesApplied=!0,this.applyChanges(e)}assertNotApplied(){}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Oa{constructor(e){this.serializer=e}setIndexManager(e){this.indexManager=e}addEntry(e,t,n){return qa(e).put(n)}removeEntry(e,t,n){return qa(e).delete((function(e,t){const n=e.path.toArray();return[n.slice(0,n.length-2),n[n.length-2],go(t),n[n.length-1]]})(t,n))}updateMetadata(e,t){return this.getMetadata(e).next(n=>(n.byteSize+=t,this.br(e,n)))}getEntry(e,t){let n=hr.newInvalidDocument(t);return qa(e).X({index:ft,range:IDBKeyRange.only(Ua(t))},(e,r)=>{n=this.Dr(t,r)}).next(()=>n)}vr(e,t){let n={size:0,document:hr.newInvalidDocument(t)};return qa(e).X({index:ft,range:IDBKeyRange.only(Ua(t))},(e,r)=>{n={document:this.Dr(t,r),size:ma(r)}}).next(()=>n)}getEntries(e,t){let n=ls();return this.Cr(e,t,(e,t)=>{const r=this.Dr(e,t);n=n.insert(e,r)}).next(()=>n)}Fr(e,t){let n=ls(),r=new hn(J.comparator);return this.Cr(e,t,(e,t)=>{const s=this.Dr(e,t);n=n.insert(e,s),r=r.insert(e,ma(t))}).next(()=>({documents:n,Mr:r}))}Cr(e,t,n){if(t.isEmpty())return De.resolve();let r=new mn(za);t.forEach(e=>r=r.add(e));const s=IDBKeyRange.bound(Ua(r.first()),Ua(r.last())),i=r.getIterator();let o=i.getNext();return qa(e).X({index:ft,range:s},(e,t,r)=>{const s=J.fromSegments([...t.prefixPath,t.collectionGroup,t.documentId]);for(;o&&za(o,s)<0;)n(o,null),o=i.getNext();o&&o.isEqual(s)&&(n(o,t),o=i.hasNext()?i.getNext():null),o?r.G(Ua(o)):r.done()}).next(()=>{for(;o;)n(o,null),o=i.hasNext()?i.getNext():null})}getDocumentsMatchingQuery(e,t,n,r,s){const i=t.path,o=[i.popLast().toArray(),i.lastSegment(),go(n.readTime),n.documentKey.path.isEmpty()?"":n.documentKey.path.lastSegment()],a=[i.popLast().toArray(),i.lastSegment(),[Number.MAX_SAFE_INTEGER,Number.MAX_SAFE_INTEGER],""];return qa(e).j(IDBKeyRange.bound(o,a,!0)).next(e=>{null==s||s.incrementDocumentReadCount(e.length);let n=ls();for(const s of e){const e=this.Dr(J.fromSegments(s.prefixPath.concat(s.collectionGroup,s.documentId)),s);e.isFoundDocument()&&(ss(t,e)||r.has(e.key))&&(n=n.insert(e.key,e))}return n})}getAllFromCollectionGroup(e,t,n,r){let s=ls();const i=Ba(t,n),o=Ba(t,Te.max());return qa(e).X({index:gt,range:IDBKeyRange.bound(i,o,!0)},(e,t,n)=>{const i=this.Dr(J.fromSegments(t.prefixPath.concat(t.collectionGroup,t.documentId)),t);s=s.insert(i.key,i),s.size===r&&n.done()}).next(()=>s)}newChangeBuffer(e){return new Ma(this,!!e&&e.trackRemovals)}getSize(e){return this.getMetadata(e).next(e=>e.byteSize)}getMetadata(e){return La(e).get(wt).next(e=>(S(!!e,20021),e))}br(e,t){return La(e).put(wt,t)}Dr(e,t){if(t){const e=fo(this.serializer,t);if(!e.isNoDocument()||!e.version.isEqual(de.min()))return e}return hr.newInvalidDocument(e)}}function Pa(e){return new Oa(e)}class Ma extends Va{constructor(e,t){super(),this.Or=e,this.trackRemovals=t,this.Nr=new us(e=>e.toString(),(e,t)=>e.isEqual(t))}applyChanges(e){const t=[];let n=0,r=new mn((e,t)=>B(e.canonicalString(),t.canonicalString()));return this.changes.forEach((s,i)=>{const o=this.Nr.get(s);if(t.push(this.Or.removeEntry(e,s,o.readTime)),i.isValidDocument()){const a=mo(this.Or.serializer,i);r=r.add(s.path.popLast());const u=ma(a);n+=u-o.size,t.push(this.Or.addEntry(e,s,a))}else if(n-=o.size,this.trackRemovals){const n=mo(this.Or.serializer,i.convertToNoDocument(de.min()));t.push(this.Or.addEntry(e,s,n))}}),r.forEach(n=>{t.push(this.Or.indexManager.addToCollectionParentIndex(e,n))}),t.push(this.Or.updateMetadata(e,n)),De.waitFor(t)}getFromCache(e,t){return this.Or.vr(e,t).next(e=>(this.Nr.set(t,{size:e.size,readTime:e.document.readTime}),e.document))}getAllFromCache(e,t){return this.Or.Fr(e,t).next(({documents:e,Mr:t})=>(t.forEach((t,n)=>{this.Nr.set(t,{size:n,readTime:e.get(t).readTime})}),e))}}function La(e){return on(e,yt)}function qa(e){return on(e,ht)}function Ua(e){const t=e.path.toArray();return[t.slice(0,t.length-2),t[t.length-2],t[t.length-1]]}function Ba(e,t){const n=t.documentKey.path.toArray();return[e,go(t.readTime),n.slice(0,n.length-2),n.length>0?n[n.length-1]:""]}function za(e,t){const n=e.path.toArray(),r=t.path.toArray();let s=0;for(let e=0;e<n.length-2&&e<r.length-2;++e)if(s=B(n[e],r[e]),s)return s;return s=B(n.length,r.length),s||(s=B(n[n.length-2],r[r.length-2]),s||B(n[n.length-1],r[r.length-1])
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */)}class $a{constructor(e,t){this.overlayedDocument=e,this.mutatedFields=t}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ja{constructor(e,t,n,r){this.remoteDocumentCache=e,this.mutationQueue=t,this.documentOverlayCache=n,this.indexManager=r}getDocument(e,t){let n=null;return this.documentOverlayCache.getOverlay(e,t).next(r=>(n=r,this.remoteDocumentCache.getEntry(e,t))).next(e=>(null!==n&&Gs(n.mutation,e,yn.empty(),he.now()),e))}getDocuments(e,t){return this.remoteDocumentCache.getEntries(e,t).next(t=>this.getLocalViewOfDocuments(e,t,vs()).next(()=>t))}getLocalViewOfDocuments(e,t,n=vs()){const r=ms();return this.populateOverlays(e,r,t).next(()=>this.computeViews(e,t,r,n).next(e=>{let t=ds();return e.forEach((e,n)=>{t=t.insert(e,n.overlayedDocument)}),t}))}getOverlayedDocuments(e,t){const n=ms();return this.populateOverlays(e,n,t).next(()=>this.computeViews(e,t,n,vs()))}populateOverlays(e,t,n){const r=[];return n.forEach(e=>{t.has(e)||r.push(e)}),this.documentOverlayCache.getOverlays(e,r).next(e=>{e.forEach((e,n)=>{t.set(e,n)})})}computeViews(e,t,n,r){let s=ls();const i=ps(),o=ps();return t.forEach((e,t)=>{const o=n.get(t.key);r.has(t.key)&&(void 0===o||o.mutation instanceof Hs)?s=s.insert(t.key,t):void 0!==o?(i.set(t.key,o.mutation.getFieldMask()),Gs(o.mutation,t,o.mutation.getFieldMask(),he.now())):i.set(t.key,yn.empty())}),this.recalculateAndSaveOverlays(e,s).next(e=>(e.forEach((e,t)=>i.set(e,t)),t.forEach((e,t)=>{var n;return o.set(e,new $a(t,null!==(n=i.get(e))&&void 0!==n?n:null))}),o))}recalculateAndSaveOverlays(e,t){const n=ps();let r=new hn((e,t)=>e-t),s=vs();return this.mutationQueue.getAllMutationBatchesAffectingDocumentKeys(e,t).next(e=>{for(const s of e)s.keys().forEach(e=>{const i=t.get(e);if(null===i)return;let o=n.get(e)||yn.empty();o=s.applyToLocalView(i,o),n.set(e,o);const a=(r.get(s.batchId)||vs()).add(e);r=r.insert(s.batchId,a)})}).next(()=>{const i=[],o=r.getReverseIterator();for(;o.hasNext();){const r=o.getNext(),a=r.key,u=r.value,c=gs();u.forEach(e=>{if(!s.has(e)){const r=$s(t.get(e),n.get(e));null!==r&&c.set(e,r),s=s.add(e)}}),i.push(this.documentOverlayCache.saveOverlays(e,a,c))}return De.waitFor(i)}).next(()=>n)}recalculateAndSaveOverlaysForDocumentKeys(e,t){return this.remoteDocumentCache.getEntries(e,t).next(t=>this.recalculateAndSaveOverlays(e,t))}getDocumentsMatchingQuery(e,t,n,r){return(function(e){return J.isDocumentKey(e.path)&&null===e.collectionGroup&&0===e.filters.length})(t)?this.getDocumentsMatchingDocumentQuery(e,t.path):Wr(t)?this.getDocumentsMatchingCollectionGroupQuery(e,t,n,r):this.getDocumentsMatchingCollectionQuery(e,t,n,r)}getNextDocuments(e,t,n,r){return this.remoteDocumentCache.getAllFromCollectionGroup(e,t,n,r).next(s=>{const i=r-s.size>0?this.documentOverlayCache.getOverlaysForCollectionGroup(e,t,n.largestBatchId,r-s.size):De.resolve(ms());let o=fe,a=s;return i.next(t=>De.forEach(t,(t,n)=>(o<n.largestBatchId&&(o=n.largestBatchId),s.get(t)?De.resolve():this.remoteDocumentCache.getEntry(e,t).next(e=>{a=a.insert(t,e)}))).next(()=>this.populateOverlays(e,t,s)).next(()=>this.computeViews(e,a,t,vs())).next(e=>({batchId:o,changes:fs(e)})))})}getDocumentsMatchingDocumentQuery(e,t){return this.getDocument(e,new J(t)).next(e=>{let t=ds();return e.isFoundDocument()&&(t=t.insert(e.key,e)),t})}getDocumentsMatchingCollectionGroupQuery(e,t,n,r){const s=t.collectionGroup;let i=ds();return this.indexManager.getCollectionParents(e,s).next(o=>De.forEach(o,o=>{const a=(function(e,t){return new jr(t,null,e.explicitOrderBy.slice(),e.filters.slice(),e.limit,e.limitType,e.startAt,e.endAt)})(t,o.child(s));return this.getDocumentsMatchingCollectionQuery(e,a,n,r).next(e=>{e.forEach((e,t)=>{i=i.insert(e,t)})})}).next(()=>i))}getDocumentsMatchingCollectionQuery(e,t,n,r){let s;return this.documentOverlayCache.getOverlaysForCollection(e,t.path,n.largestBatchId).next(i=>(s=i,this.remoteDocumentCache.getDocumentsMatchingQuery(e,t,n,s,r))).next(e=>{s.forEach((t,n)=>{const r=n.getKey();null===e.get(r)&&(e=e.insert(r,hr.newInvalidDocument(r)))});let n=ds();return e.forEach((e,r)=>{const i=s.get(e);void 0!==i&&Gs(i.mutation,r,yn.empty(),he.now()),ss(t,r)&&(n=n.insert(e,r))}),n})}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ga{constructor(e){this.serializer=e,this.Br=new Map,this.Lr=new Map}getBundleMetadata(e,t){return De.resolve(this.Br.get(t))}saveBundleMetadata(e,t){return this.Br.set(t.id,(function(e){return{id:e.id,version:e.version,createTime:Ri(e.createTime)}})(t)),De.resolve()}getNamedQuery(e,t){return De.resolve(this.Lr.get(t))}saveNamedQuery(e,t){return this.Lr.set(t.name,(function(e){return{name:e.name,query:bo(e.bundledQuery),readTime:Ri(e.readTime)}})(t)),De.resolve()}}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ka{constructor(){this.overlays=new hn(J.comparator),this.kr=new Map}getOverlay(e,t){return De.resolve(this.overlays.get(t))}getOverlays(e,t){const n=ms();return De.forEach(t,t=>this.getOverlay(e,t).next(e=>{null!==e&&n.set(t,e)})).next(()=>n)}saveOverlays(e,t,n){return n.forEach((n,r)=>{this.wt(e,t,r)}),De.resolve()}removeOverlaysForBatchId(e,t,n){const r=this.kr.get(n);return void 0!==r&&(r.forEach(e=>this.overlays=this.overlays.remove(e)),this.kr.delete(n)),De.resolve()}getOverlaysForCollection(e,t,n){const r=ms(),s=t.length+1,i=new J(t.child("")),o=this.overlays.getIteratorFrom(i);for(;o.hasNext();){const e=o.getNext().value,i=e.getKey();if(!t.isPrefixOf(i.path))break;i.path.length===s&&e.largestBatchId>n&&r.set(e.getKey(),e)}return De.resolve(r)}getOverlaysForCollectionGroup(e,t,n,r){let s=new hn((e,t)=>e-t);const i=this.overlays.getIterator();for(;i.hasNext();){const e=i.getNext().value;if(e.getKey().getCollectionGroup()===t&&e.largestBatchId>n){let t=s.get(e.largestBatchId);null===t&&(t=ms(),s=s.insert(e.largestBatchId,t)),t.set(e.getKey(),e)}}const o=ms(),a=s.getIterator();for(;a.hasNext()&&(a.getNext().value.forEach((e,t)=>o.set(e,t)),!(o.size()>=r)););return De.resolve(o)}wt(e,t,n){const r=this.overlays.get(n.key);if(null!==r){const e=this.kr.get(r.largestBatchId).delete(n.key);this.kr.set(r.largestBatchId,e)}this.overlays=this.overlays.insert(n.key,new ri(t,n));let s=this.kr.get(t);void 0===s&&(s=vs(),this.kr.set(t,s)),this.kr.set(t,s.add(n.key))}}
+/**
+   * @license
+   * Copyright 2024 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Qa{constructor(){this.sessionToken=vn.EMPTY_BYTE_STRING}getSessionToken(e){return De.resolve(this.sessionToken)}setSessionToken(e,t){return this.sessionToken=t,De.resolve()}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Wa{constructor(){this.qr=new mn(Ha.Qr),this.$r=new mn(Ha.Ur)}isEmpty(){return this.qr.isEmpty()}addReference(e,t){const n=new Ha(e,t);this.qr=this.qr.add(n),this.$r=this.$r.add(n)}Kr(e,t){e.forEach(e=>this.addReference(e,t))}removeReference(e,t){this.Wr(new Ha(e,t))}Gr(e,t){e.forEach(e=>this.removeReference(e,t))}zr(e){const t=new J(new H([])),n=new Ha(t,e),r=new Ha(t,e+1),s=[];return this.$r.forEachInRange([n,r],e=>{this.Wr(e),s.push(e.key)}),s}jr(){this.qr.forEach(e=>this.Wr(e))}Wr(e){this.qr=this.qr.delete(e),this.$r=this.$r.delete(e)}Jr(e){const t=new J(new H([])),n=new Ha(t,e),r=new Ha(t,e+1);let s=vs();return this.$r.forEachInRange([n,r],e=>{s=s.add(e.key)}),s}containsKey(e){const t=new Ha(e,0),n=this.qr.firstAfterOrEqual(t);return null!==n&&e.isEqual(n.key)}}class Ha{constructor(e,t){this.key=e,this.Hr=t}static Qr(e,t){return J.comparator(e.key,t.key)||B(e.Hr,t.Hr)}static Ur(e,t){return B(e.Hr,t.Hr)||J.comparator(e.key,t.key)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Xa{constructor(e,t){this.indexManager=e,this.referenceDelegate=t,this.mutationQueue=[],this.er=1,this.Yr=new mn(Ha.Qr)}checkEmpty(e){return De.resolve(0===this.mutationQueue.length)}addMutationBatch(e,t,n,r){const s=this.er;this.er++,this.mutationQueue.length>0&&this.mutationQueue[this.mutationQueue.length-1];const i=new ti(s,t,n,r);this.mutationQueue.push(i);for(const t of r)this.Yr=this.Yr.add(new Ha(t.key,s)),this.indexManager.addToCollectionParentIndex(e,t.key.path.popLast());return De.resolve(i)}lookupMutationBatch(e,t){return De.resolve(this.Zr(t))}getNextMutationBatchAfterBatchId(e,t){const n=t+1,r=this.Xr(n),s=r<0?0:r;return De.resolve(this.mutationQueue.length>s?this.mutationQueue[s]:null)}getHighestUnacknowledgedBatchId(){return De.resolve(0===this.mutationQueue.length?je:this.er-1)}getAllMutationBatches(e){return De.resolve(this.mutationQueue.slice())}getAllMutationBatchesAffectingDocumentKey(e,t){const n=new Ha(t,0),r=new Ha(t,Number.POSITIVE_INFINITY),s=[];return this.Yr.forEachInRange([n,r],e=>{const t=this.Zr(e.Hr);s.push(t)}),De.resolve(s)}getAllMutationBatchesAffectingDocumentKeys(e,t){let n=new mn(B);return t.forEach(e=>{const t=new Ha(e,0),r=new Ha(e,Number.POSITIVE_INFINITY);this.Yr.forEachInRange([t,r],e=>{n=n.add(e.Hr)})}),De.resolve(this.ei(n))}getAllMutationBatchesAffectingQuery(e,t){const n=t.path,r=n.length+1;let s=n;J.isDocumentKey(s)||(s=s.child(""));const i=new Ha(new J(s),0);let o=new mn(B);return this.Yr.forEachWhile(e=>{const t=e.key.path;return!!n.isPrefixOf(t)&&(t.length===r&&(o=o.add(e.Hr)),!0)},i),De.resolve(this.ei(o))}ei(e){const t=[];return e.forEach(e=>{const n=this.Zr(e);null!==n&&t.push(n)}),t}removeMutationBatch(e,t){S(0===this.ti(t.batchId,"removed"),55003),this.mutationQueue.shift();let n=this.Yr;return De.forEach(t.mutations,r=>{const s=new Ha(r.key,t.batchId);return n=n.delete(s),this.referenceDelegate.markPotentiallyOrphaned(e,r.key)}).next(()=>{this.Yr=n})}rr(e){}containsKey(e,t){const n=new Ha(t,0),r=this.Yr.firstAfterOrEqual(n);return De.resolve(t.isEqual(r&&r.key))}performConsistencyCheck(e){return this.mutationQueue.length,De.resolve()}ti(e,t){return this.Xr(e)}Xr(e){return 0===this.mutationQueue.length?0:e-this.mutationQueue[0].batchId}Zr(e){const t=this.Xr(e);return t<0||t>=this.mutationQueue.length?null:this.mutationQueue[t]}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ya{constructor(e){this.ni=e,this.docs=new hn(J.comparator),this.size=0}setIndexManager(e){this.indexManager=e}addEntry(e,t){const n=t.key,r=this.docs.get(n),s=r?r.size:0,i=this.ni(t);return this.docs=this.docs.insert(n,{document:t.mutableCopy(),size:i}),this.size+=i-s,this.indexManager.addToCollectionParentIndex(e,n.path.popLast())}removeEntry(e){const t=this.docs.get(e);t&&(this.docs=this.docs.remove(e),this.size-=t.size)}getEntry(e,t){const n=this.docs.get(t);return De.resolve(n?n.document.mutableCopy():hr.newInvalidDocument(t))}getEntries(e,t){let n=ls();return t.forEach(e=>{const t=this.docs.get(e);n=n.insert(e,t?t.document.mutableCopy():hr.newInvalidDocument(e))}),De.resolve(n)}getDocumentsMatchingQuery(e,t,n,r){let s=ls();const i=t.path,o=new J(i.child("__id-9223372036854775808__")),a=this.docs.getIteratorFrom(o);for(;a.hasNext();){const{key:e,value:{document:o}}=a.getNext();if(!i.isPrefixOf(e.path))break;e.path.length>i.length+1||Ee(_e(o),n)<=0||(r.has(o.key)||ss(t,o))&&(s=s.insert(o.key,o.mutableCopy()))}return De.resolve(s)}getAllFromCollectionGroup(e,t,n,r){T(9500)}ri(e,t){return De.forEach(this.docs,e=>t(e))}newChangeBuffer(e){return new Ja(this)}getSize(e){return De.resolve(this.size)}}class Ja extends Va{constructor(e){super(),this.Or=e}applyChanges(e){const t=[];return this.changes.forEach((n,r)=>{r.isValidDocument()?t.push(this.Or.addEntry(e,r)):this.Or.removeEntry(n)}),De.waitFor(t)}getFromCache(e,t){return this.Or.getEntry(e,t)}getAllFromCache(e,t){return this.Or.getEntries(e,t)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Za{constructor(e){this.persistence=e,this.ii=new us(e=>Lr(e),qr),this.lastRemoteSnapshotVersion=de.min(),this.highestTargetId=0,this.si=0,this.oi=new Wa,this.targetCount=0,this._i=Ia.ar()}forEachTarget(e,t){return this.ii.forEach((e,n)=>t(n)),De.resolve()}getLastRemoteSnapshotVersion(e){return De.resolve(this.lastRemoteSnapshotVersion)}getHighestSequenceNumber(e){return De.resolve(this.si)}allocateTargetId(e){return this.highestTargetId=this._i.next(),De.resolve(this.highestTargetId)}setTargetsMetadata(e,t,n){return n&&(this.lastRemoteSnapshotVersion=n),t>this.si&&(this.si=t),De.resolve()}hr(e){this.ii.set(e.target,e);const t=e.targetId;t>this.highestTargetId&&(this._i=new Ia(t),this.highestTargetId=t),e.sequenceNumber>this.si&&(this.si=e.sequenceNumber)}addTargetData(e,t){return this.hr(t),this.targetCount+=1,De.resolve()}updateTargetData(e,t){return this.hr(t),De.resolve()}removeTargetData(e,t){return this.ii.delete(t.target),this.oi.zr(t.targetId),this.targetCount-=1,De.resolve()}removeTargets(e,t,n){let r=0;const s=[];return this.ii.forEach((i,o)=>{o.sequenceNumber<=t&&null===n.get(o.targetId)&&(this.ii.delete(i),s.push(this.removeMatchingKeysForTargetId(e,o.targetId)),r++)}),De.waitFor(s).next(()=>r)}getTargetCount(e){return De.resolve(this.targetCount)}getTargetData(e,t){const n=this.ii.get(t)||null;return De.resolve(n)}addMatchingKeys(e,t,n){return this.oi.Kr(t,n),De.resolve()}removeMatchingKeys(e,t,n){this.oi.Gr(t,n);const r=this.persistence.referenceDelegate,s=[];return r&&t.forEach(t=>{s.push(r.markPotentiallyOrphaned(e,t))}),De.waitFor(s)}removeMatchingKeysForTargetId(e,t){return this.oi.zr(t),De.resolve()}getMatchingKeysForTargetId(e,t){const n=this.oi.Jr(t);return De.resolve(n)}containsKey(e,t){return De.resolve(this.oi.containsKey(t))}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class eu{constructor(e,t){this.ai={},this.overlays={},this.ui=new $e(0),this.ci=!1,this.ci=!0,this.li=new Qa,this.referenceDelegate=e(this),this.hi=new Za(this),this.indexManager=new ea,this.remoteDocumentCache=(function(e){return new Ya(e)})(e=>this.referenceDelegate.Pi(e)),this.serializer=new ho(t),this.Ti=new Ga(this.serializer)}start(){return Promise.resolve()}shutdown(){return this.ci=!1,Promise.resolve()}get started(){return this.ci}setDatabaseDeletedListener(){}setNetworkEnabled(){}getIndexManager(e){return this.indexManager}getDocumentOverlayCache(e){let t=this.overlays[e.toKey()];return t||(t=new Ka,this.overlays[e.toKey()]=t),t}getMutationQueue(e,t){let n=this.ai[e.toKey()];return n||(n=new Xa(t,this.referenceDelegate),this.ai[e.toKey()]=n),n}getGlobalsCache(){return this.li}getTargetCache(){return this.hi}getRemoteDocumentCache(){return this.remoteDocumentCache}getBundleCache(){return this.Ti}runTransaction(e,t,n){v("MemoryPersistence","Starting transaction:",e);const r=new tu(this.ui.next());return this.referenceDelegate.Ii(),n(r).next(e=>this.referenceDelegate.di(r).next(()=>e)).toPromise().then(e=>(r.raiseOnCommittedEvent(),e))}Ei(e,t){return De.or(Object.values(this.ai).map(n=>()=>n.containsKey(e,t)))}}class tu extends xe{constructor(e){super(),this.currentSequenceNumber=e}}class nu{constructor(e){this.persistence=e,this.Ai=new Wa,this.Ri=null}static Vi(e){return new nu(e)}get mi(){if(this.Ri)return this.Ri;throw T(60996)}addReference(e,t,n){return this.Ai.addReference(n,t),this.mi.delete(n.toString()),De.resolve()}removeReference(e,t,n){return this.Ai.removeReference(n,t),this.mi.add(n.toString()),De.resolve()}markPotentiallyOrphaned(e,t){return this.mi.add(t.toString()),De.resolve()}removeTarget(e,t){this.Ai.zr(t.targetId).forEach(e=>this.mi.add(e.toString()));const n=this.persistence.getTargetCache();return n.getMatchingKeysForTargetId(e,t.targetId).next(e=>{e.forEach(e=>this.mi.add(e.toString()))}).next(()=>n.removeTargetData(e,t))}Ii(){this.Ri=new Set}di(e){const t=this.persistence.getRemoteDocumentCache().newChangeBuffer();return De.forEach(this.mi,n=>{const r=J.fromPath(n);return this.fi(e,r).next(e=>{e||t.removeEntry(r,de.min())})}).next(()=>(this.Ri=null,t.apply(e)))}updateLimboDocument(e,t){return this.fi(e,t).next(e=>{e?this.mi.delete(t.toString()):this.mi.add(t.toString())})}Pi(e){return 0}fi(e,t){return De.or([()=>De.resolve(this.Ai.containsKey(t)),()=>this.persistence.getTargetCache().containsKey(e,t),()=>this.persistence.Ei(e,t)])}}class ru{constructor(e,t){this.persistence=e,this.gi=new us(e=>He(e.path),(e,t)=>e.isEqual(t)),this.garbageCollector=ka(this,t)}static Vi(e,t){return new ru(e,t)}Ii(){}di(e){return De.resolve()}forEachTarget(e,t){return this.persistence.getTargetCache().forEachTarget(e,t)}mr(e){const t=this.yr(e);return this.persistence.getTargetCache().getTargetCount(e).next(e=>t.next(t=>e+t))}yr(e){let t=0;return this.gr(e,e=>{t++}).next(()=>t)}gr(e,t){return De.forEach(this.gi,(n,r)=>this.Sr(e,n,r).next(e=>e?De.resolve():t(r)))}removeTargets(e,t,n){return this.persistence.getTargetCache().removeTargets(e,t,n)}removeOrphanedDocuments(e,t){let n=0;const r=this.persistence.getRemoteDocumentCache(),s=r.newChangeBuffer();return r.ri(e,r=>this.Sr(e,r,t).next(e=>{e||(n++,s.removeEntry(r,de.min()))})).next(()=>s.apply(e)).next(()=>n)}markPotentiallyOrphaned(e,t){return this.gi.set(t,e.currentSequenceNumber),De.resolve()}removeTarget(e,t){const n=t.withSequenceNumber(e.currentSequenceNumber);return this.persistence.getTargetCache().updateTargetData(e,n)}addReference(e,t,n){return this.gi.set(n,e.currentSequenceNumber),De.resolve()}removeReference(e,t,n){return this.gi.set(n,e.currentSequenceNumber),De.resolve()}updateLimboDocument(e,t){return this.gi.set(t,e.currentSequenceNumber),De.resolve()}Pi(e){let t=e.key.toString().length;return e.isFoundDocument()&&(t+=Wn(e.data.value)),t}Sr(e,t,n){return De.or([()=>this.persistence.Ei(e,t),()=>this.persistence.getTargetCache().containsKey(e,t),()=>{const e=this.gi.get(t);return De.resolve(void 0!==e&&e>n)}])}getCacheSize(e){return this.persistence.getRemoteDocumentCache().getSize(e)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class su{constructor(e){this.serializer=e}q(e,t,n,r){const s=new Ae("createOrUpgrade",t);n<1&&r>=1&&((function(e){e.createObjectStore(et)})(e),(function(e){e.createObjectStore(nt,{keyPath:"userId"});e.createObjectStore(rt,{keyPath:st,autoIncrement:!0}).createIndex(it,ot,{unique:!0}),e.createObjectStore(lt)})(e),iu(e),(function(e){e.createObjectStore(Ze)})(e));let i=De.resolve();return n<3&&r>=3&&(0!==n&&((function(e){e.deleteObjectStore(_t),e.deleteObjectStore(vt),e.deleteObjectStore(Ct)})(e),iu(e)),i=i.next(()=>(function(e){const t=e.store(Ct),n={highestTargetId:0,highestListenSequenceNumber:0,lastRemoteSnapshotVersion:de.min().toTimestamp(),targetCount:0};return t.put(xt,n)})(s))),n<4&&r>=4&&(0!==n&&(i=i.next(()=>(function(e,t){return t.store(rt).j().next(n=>{e.deleteObjectStore(rt),e.createObjectStore(rt,{keyPath:st,autoIncrement:!0}).createIndex(it,ot,{unique:!0});const r=t.store(rt),s=n.map(e=>r.put(e));return De.waitFor(s)})})(e,s))),i=i.next(()=>{!(function(e){e.createObjectStore(At,{keyPath:"clientId"})})(e)})),n<5&&r>=5&&(i=i.next(()=>this.pi(s))),n<6&&r>=6&&(i=i.next(()=>((function(e){e.createObjectStore(yt)})(e),this.yi(s)))),n<7&&r>=7&&(i=i.next(()=>this.wi(s))),n<8&&r>=8&&(i=i.next(()=>this.Si(e,s))),n<9&&r>=9&&(i=i.next(()=>{!(function(e){e.objectStoreNames.contains("remoteDocumentChanges")&&e.deleteObjectStore("remoteDocumentChanges")})(e)})),n<10&&r>=10&&(i=i.next(()=>this.bi(s))),n<11&&r>=11&&(i=i.next(()=>{!(function(e){e.createObjectStore(kt,{keyPath:"bundleId"})})(e),(function(e){e.createObjectStore(Ft,{keyPath:"name"})})(e)})),n<12&&r>=12&&(i=i.next(()=>{!(function(e){const t=e.createObjectStore($t,{keyPath:jt});t.createIndex(Gt,Kt,{unique:!1}),t.createIndex(Qt,Wt,{unique:!1})})(e)})),n<13&&r>=13&&(i=i.next(()=>(function(e){const t=e.createObjectStore(ht,{keyPath:dt});t.createIndex(ft,mt),t.createIndex(gt,pt)})(e)).next(()=>this.Di(e,s)).next(()=>e.deleteObjectStore(Ze))),n<14&&r>=14&&(i=i.next(()=>this.Ci(e,s))),n<15&&r>=15&&(i=i.next(()=>(function(e){e.createObjectStore(Rt,{keyPath:"indexId",autoIncrement:!0}).createIndex(Vt,"collectionGroup",{unique:!1});e.createObjectStore(Ot,{keyPath:Pt}).createIndex(Mt,Lt,{unique:!1});e.createObjectStore(qt,{keyPath:Ut}).createIndex(Bt,zt,{unique:!1})})(e))),n<16&&r>=16&&(i=i.next(()=>{t.objectStore(Ot).clear()}).next(()=>{t.objectStore(qt).clear()})),n<17&&r>=17&&(i=i.next(()=>{!(function(e){e.createObjectStore(Ht,{keyPath:"name"})})(e)})),n<18&&r>=18&&(0,l.isSafariOrWebkit)()&&(i=i.next(()=>{t.objectStore(Ot).clear()}).next(()=>{t.objectStore(qt).clear()})),i}yi(e){let t=0;return e.store(Ze).X((e,n)=>{t+=ma(n)}).next(()=>{const n={byteSize:t};return e.store(yt).put(wt,n)})}pi(e){const t=e.store(nt),n=e.store(rt);return t.j().next(t=>De.forEach(t,t=>{const r=IDBKeyRange.bound([t.userId,je],[t.userId,t.lastAcknowledgedBatchId]);return n.j(it,r).next(n=>De.forEach(n,n=>{S(n.userId===t.userId,18650,"Cannot process batch from unexpected user",{batchId:n.batchId});const r=wo(this.serializer,n);return fa(e,t.userId,r).next(()=>{})}))}))}wi(e){const t=e.store(_t),n=e.store(Ze);return e.store(Ct).get(xt).next(e=>{const r=[];return n.X((n,s)=>{const i=new H(n),o=(function(e){return[0,He(e)]})(i);r.push(t.get(o).next(n=>n?De.resolve():(n=>t.put({targetId:0,path:He(n),sequenceNumber:e.highestListenSequenceNumber}))(i)))}).next(()=>De.waitFor(r))})}Si(e,t){e.createObjectStore(Dt,{keyPath:Nt});const n=t.store(Dt),r=new ta,s=e=>{if(r.add(e)){const t=e.lastSegment(),r=e.popLast();return n.put({collectionId:t,parent:He(r)})}};return t.store(Ze).X({Z:!0},(e,t)=>{const n=new H(e);return s(n.popLast())}).next(()=>t.store(lt).X({Z:!0},([e,t,n],r)=>{const i=Je(t);return s(i.popLast())}))}bi(e){const t=e.store(vt);return t.X((e,n)=>{const r=vo(n),s=Io(this.serializer,r);return t.put(s)})}Di(e,t){const n=t.store(Ze),r=[];return n.X((e,n)=>{const s=t.store(ht),i=(function(e){return e.document?new J(H.fromString(e.document.name).popFirst(5)):e.noDocument?J.fromSegments(e.noDocument.path):e.unknownDocument?J.fromSegments(e.unknownDocument.path):T(36783)}
+/**
+          * @license
+          * Copyright 2017 Google LLC
+          *
+          * Licensed under the Apache License, Version 2.0 (the "License");
+          * you may not use this file except in compliance with the License.
+          * You may obtain a copy of the License at
+          *
+          *   http://www.apache.org/licenses/LICENSE-2.0
+          *
+          * Unless required by applicable law or agreed to in writing, software
+          * distributed under the License is distributed on an "AS IS" BASIS,
+          * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+          * See the License for the specific language governing permissions and
+          * limitations under the License.
+          */)(n).path.toArray(),o={prefixPath:i.slice(0,i.length-2),collectionGroup:i[i.length-2],documentId:i[i.length-1],readTime:n.readTime||[0,0],unknownDocument:n.unknownDocument,noDocument:n.noDocument,document:n.document,hasCommittedMutations:!!n.hasCommittedMutations};r.push(s.put(o))}).next(()=>De.waitFor(r))}Ci(e,t){const n=t.store(rt),r=Pa(this.serializer),s=new eu(nu.Vi,this.serializer.gt);return n.j().next(e=>{const n=new Map;return e.forEach(e=>{var t;let r=null!==(t=n.get(e.userId))&&void 0!==t?t:vs();wo(this.serializer,e).keys().forEach(e=>r=r.add(e)),n.set(e.userId,r)}),De.forEach(n,(e,n)=>{const i=new g(n),o=Do.yt(this.serializer,i),a=s.getIndexManager(i),u=ga.yt(i,this.serializer,a,s.referenceDelegate);return new ja(r,u,o,a).recalculateAndSaveOverlaysForDocumentKeys(new sn(t,$e.ue),e).next()})})}}function iu(e){e.createObjectStore(_t,{keyPath:Tt}).createIndex(Et,St,{unique:!0}),e.createObjectStore(vt,{keyPath:"targetId"}).createIndex(It,bt,{unique:!0}),e.createObjectStore(Ct)}const ou="IndexedDbPersistence",au=18e5,uu=5e3,cu="Failed to obtain exclusive access to the persistence layer. To allow shared access, multi-tab synchronization has to be enabled in all tabs. If you are using `experimentalForceOwningTab:true`, make sure that only one tab has persistence enabled at any given time.",lu="main";class hu{constructor(e,t,n,r,s,i,o,a,u,c,l=18){if(this.allowTabSynchronization=e,this.persistenceKey=t,this.clientId=n,this.Fi=s,this.window=i,this.document=o,this.Mi=u,this.xi=c,this.Oi=l,this.ui=null,this.ci=!1,this.isPrimary=!1,this.networkEnabled=!0,this.Ni=null,this.inForeground=!1,this.Bi=null,this.Li=null,this.ki=Number.NEGATIVE_INFINITY,this.qi=e=>Promise.resolve(),!hu.C())throw new D(C.UNIMPLEMENTED,"This platform is either missing IndexedDB or is known to have an incomplete implementation. Offline persistence has been disabled.");this.referenceDelegate=new Fa(this,r),this.Qi=t+lu,this.serializer=new ho(a),this.$i=new ke(this.Qi,this.Oi,new su(this.serializer)),this.li=new Ao,this.hi=new ba(this.referenceDelegate,this.serializer),this.remoteDocumentCache=Pa(this.serializer),this.Ti=new So,this.window&&this.window.localStorage?this.Ui=this.window.localStorage:(this.Ui=null,!1===c&&I(ou,"LocalStorage is unavailable. As a result, persistence may not work reliably. In particular enablePersistence() could fail immediately after refreshing the page."))}start(){return this.Ki().then(()=>{if(!this.isPrimary&&!this.allowTabSynchronization)throw new D(C.FAILED_PRECONDITION,cu);return this.Wi(),this.Gi(),this.zi(),this.runTransaction("getHighestListenSequenceNumber","readonly",e=>this.hi.getHighestSequenceNumber(e))}).then(e=>{this.ui=new $e(e,this.Mi)}).then(()=>{this.ci=!0}).catch(e=>(this.$i&&this.$i.close(),Promise.reject(e)))}ji(e){return this.qi=async t=>{if(this.started)return e(t)},e(this.isPrimary)}setDatabaseDeletedListener(e){this.$i.setDatabaseDeletedListener(e)}setNetworkEnabled(e){this.networkEnabled!==e&&(this.networkEnabled=e,this.Fi.enqueueAndForget(async()=>{this.started&&await this.Ki()}))}Ki(){return this.runTransaction("updateClientMetadataAndTryBecomePrimary","readwrite",e=>fu(e).put({clientId:this.clientId,updateTimeMs:Date.now(),networkEnabled:this.networkEnabled,inForeground:this.inForeground}).next(()=>{if(this.isPrimary)return this.Ji(e).next(e=>{e||(this.isPrimary=!1,this.Fi.enqueueRetryable(()=>this.qi(!1)))})}).next(()=>this.Hi(e)).next(t=>this.isPrimary&&!t?this.Yi(e).next(()=>!1):!!t&&this.Zi(e).next(()=>!0))).catch(e=>{if(Oe(e))return v(ou,"Failed to extend owner lease: ",e),this.isPrimary;if(!this.allowTabSynchronization)throw e;return v(ou,"Releasing owner lease after error during lease refresh",e),!1}).then(e=>{this.isPrimary!==e&&this.Fi.enqueueRetryable(()=>this.qi(e)),this.isPrimary=e})}Ji(e){return du(e).get(tt).next(e=>De.resolve(this.Xi(e)))}es(e){return fu(e).delete(this.clientId)}async ts(){if(this.isPrimary&&!this.ns(this.ki,au)){this.ki=Date.now();const e=await this.runTransaction("maybeGarbageCollectMultiClientState","readwrite-primary",e=>{const t=on(e,At);return t.j().next(e=>{const n=this.rs(e,au),r=e.filter(e=>-1===n.indexOf(e));return De.forEach(r,e=>t.delete(e.clientId)).next(()=>r)})}).catch(()=>[]);if(this.Ui)for(const t of e)this.Ui.removeItem(this.ss(t.clientId))}}zi(){this.Li=this.Fi.enqueueAfterDelay("client_metadata_refresh",4e3,()=>this.Ki().then(()=>this.ts()).then(()=>this.zi()))}Xi(e){return!!e&&e.ownerId===this.clientId}Hi(e){return this.xi?De.resolve(!0):du(e).get(tt).next(t=>{if(null!==t&&this.ns(t.leaseTimestampMs,uu)&&!this._s(t.ownerId)){if(this.Xi(t)&&this.networkEnabled)return!0;if(!this.Xi(t)){if(!t.allowTabSynchronization)throw new D(C.FAILED_PRECONDITION,cu);return!1}}return!(!this.networkEnabled||!this.inForeground)||fu(e).j().next(e=>void 0===this.rs(e,uu).find(e=>{if(this.clientId!==e.clientId){const t=!this.networkEnabled&&e.networkEnabled,n=!this.inForeground&&e.inForeground,r=this.networkEnabled===e.networkEnabled;if(t||n&&r)return!0}return!1}))}).next(e=>(this.isPrimary!==e&&v(ou,`Client ${e?"is":"is not"} eligible for a primary lease.`),e))}async shutdown(){this.ci=!1,this.us(),this.Li&&(this.Li.cancel(),this.Li=null),this.cs(),this.ls(),await this.$i.runTransaction("shutdown","readwrite",[et,At],e=>{const t=new sn(e,$e.ue);return this.Yi(t).next(()=>this.es(t))}),this.$i.close(),this.hs()}rs(e,t){return e.filter(e=>this.ns(e.updateTimeMs,t)&&!this._s(e.clientId))}Ps(){return this.runTransaction("getActiveClients","readonly",e=>fu(e).j().next(e=>this.rs(e,au).map(e=>e.clientId)))}get started(){return this.ci}getGlobalsCache(){return this.li}getMutationQueue(e,t){return ga.yt(e,this.serializer,t,this.referenceDelegate)}getTargetCache(){return this.hi}getRemoteDocumentCache(){return this.remoteDocumentCache}getIndexManager(e){return new sa(e,this.serializer.gt.databaseId)}getDocumentOverlayCache(e){return Do.yt(this.serializer,e)}getBundleCache(){return this.Ti}runTransaction(e,t,n){v(ou,"Starting transaction:",e);const r="readonly"===t?"readonly":"readwrite",s=(function(e){return 18===e?rn:17===e?nn:16===e?tn:15===e?en:14===e?Zt:13===e?Jt:12===e?Yt:11===e?Xt:void T(60245)})(this.Oi);let i;return this.$i.runTransaction(e,r,s,r=>(i=new sn(r,this.ui?this.ui.next():$e.ue),"readwrite-primary"===t?this.Ji(i).next(e=>!!e||this.Hi(i)).next(t=>{if(!t)throw I(`Failed to obtain primary lease for action '${e}'.`),this.isPrimary=!1,this.Fi.enqueueRetryable(()=>this.qi(!1)),new D(C.FAILED_PRECONDITION,Se);return n(i)}).next(e=>this.Zi(i).next(()=>e)):this.Ts(i).next(()=>n(i)))).then(e=>(i.raiseOnCommittedEvent(),e))}Ts(e){return du(e).get(tt).next(e=>{if(null!==e&&this.ns(e.leaseTimestampMs,uu)&&!this._s(e.ownerId)&&!this.Xi(e)&&!(this.xi||this.allowTabSynchronization&&e.allowTabSynchronization))throw new D(C.FAILED_PRECONDITION,cu)})}Zi(e){const t={ownerId:this.clientId,allowTabSynchronization:this.allowTabSynchronization,leaseTimestampMs:Date.now()};return du(e).put(tt,t)}static C(){return ke.C()}Yi(e){const t=du(e);return t.get(tt).next(e=>this.Xi(e)?(v(ou,"Releasing primary lease."),t.delete(tt)):De.resolve())}ns(e,t){const n=Date.now();return!(e<n-t||e>n&&(I(`Detected an update time that is in the future: ${e} > ${n}`),1))}Wi(){null!==this.document&&"function"==typeof this.document.addEventListener&&(this.Bi=()=>{this.Fi.enqueueAndForget(()=>(this.inForeground="visible"===this.document.visibilityState,this.Ki()))},this.document.addEventListener("visibilitychange",this.Bi),this.inForeground="visible"===this.document.visibilityState)}cs(){this.Bi&&(this.document.removeEventListener("visibilitychange",this.Bi),this.Bi=null)}Gi(){var e;"function"==typeof(null===(e=this.window)||void 0===e?void 0:e.addEventListener)&&(this.Ni=()=>{this.us();const e=/(?:Version|Mobile)\/1[456]/;(0,l.isSafari)()&&(navigator.appVersion.match(e)||navigator.userAgent.match(e))&&this.Fi.enterRestrictedMode(!0),this.Fi.enqueueAndForget(()=>this.shutdown())},this.window.addEventListener("pagehide",this.Ni))}ls(){this.Ni&&(this.window.removeEventListener("pagehide",this.Ni),this.Ni=null)}_s(e){var t;try{const n=null!==(null===(t=this.Ui)||void 0===t?void 0:t.getItem(this.ss(e)));return v(ou,`Client '${e}' ${n?"is":"is not"} zombied in LocalStorage`),n}catch(e){return I(ou,"Failed to get zombied client id.",e),!1}}us(){if(this.Ui)try{this.Ui.setItem(this.ss(this.clientId),String(Date.now()))}catch(e){I("Failed to set zombie client id.",e)}}hs(){if(this.Ui)try{this.Ui.removeItem(this.ss(this.clientId))}catch(e){}}ss(e){return`firestore_zombie_${this.persistenceKey}_${e}`}}function du(e){return on(e,et)}function fu(e){return on(e,At)}function mu(e,t){let n=e.projectId;return e.isDefaultDatabase||(n+="."+e.database),"firestore/"+t+"/"+n+"/"
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}class gu{constructor(e,t,n,r){this.targetId=e,this.fromCache=t,this.Is=n,this.ds=r}static Es(e,t){let n=vs(),r=vs();for(const e of t.docChanges)switch(e.type){case 0:n=n.add(e.doc.key);break;case 1:r=r.add(e.doc.key)}return new gu(e,t.fromCache,n,r)}}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class pu{constructor(){this._documentReadCount=0}get documentReadCount(){return this._documentReadCount}incrementDocumentReadCount(e){this._documentReadCount+=e}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class yu{constructor(){this.As=!1,this.Rs=!1,this.Vs=100,this.fs=(0,l.isSafari)()?8:Fe((0,l.getUA)())>0?6:4}initialize(e,t){this.gs=e,this.indexManager=t,this.As=!0}getDocumentsMatchingQuery(e,t,n,r){const s={result:null};return this.ps(e,t).next(e=>{s.result=e}).next(()=>{if(!s.result)return this.ys(e,t,r,n).next(e=>{s.result=e})}).next(()=>{if(s.result)return;const n=new pu;return this.ws(e,t,n).next(r=>{if(s.result=r,this.Rs)return this.Ss(e,t,n,r.size)})}).next(()=>s.result)}Ss(e,t,n,r){return n.documentReadCount<this.Vs?(w()<=c.LogLevel.DEBUG&&v("QueryEngine","SDK will not create cache indexes for query:",rs(t),"since it only creates cache indexes for collection contains","more than or equal to",this.Vs,"documents"),De.resolve()):(w()<=c.LogLevel.DEBUG&&v("QueryEngine","Query:",rs(t),"scans",n.documentReadCount,"local documents and returns",r,"documents as results."),n.documentReadCount>this.fs*r?(w()<=c.LogLevel.DEBUG&&v("QueryEngine","The SDK decides to create cache indexes for query:",rs(t),"as using cache indexes may help improve performance."),this.indexManager.createTargetIndexes(e,Xr(t))):De.resolve())}ps(e,t){if(Qr(t))return De.resolve(null);let n=Xr(t);return this.indexManager.getIndexType(e,n).next(r=>0===r?null:(null!==t.limit&&1===r&&(t=es(t,null,"F"),n=Xr(t)),this.indexManager.getDocumentsMatchingTarget(e,n).next(r=>{const s=vs(...r);return this.gs.getDocuments(e,s).next(r=>this.indexManager.getMinOffset(e,n).next(n=>{const i=this.bs(t,r);return this.Ds(t,i,s,n.readTime)?this.ps(e,es(t,null,"F")):this.vs(e,i,t,n)}))})))}ys(e,t,n,r){return Qr(t)||r.isEqual(de.min())?De.resolve(null):this.gs.getDocuments(e,n).next(s=>{const i=this.bs(t,s);return this.Ds(t,i,n,r)?De.resolve(null):(w()<=c.LogLevel.DEBUG&&v("QueryEngine","Re-using previous result from %s to execute query: %s",r.toString(),rs(t)),this.vs(e,i,t,be(r,fe)).next(e=>e))})}bs(e,t){let n=new mn(os(e));return t.forEach((t,r)=>{ss(e,r)&&(n=n.add(r))}),n}Ds(e,t,n,r){if(null===e.limit)return!1;if(n.size!==t.size)return!0;const s="F"===e.limitType?t.last():t.first();return!!s&&(s.hasPendingWrites||s.version.compareTo(r)>0)}ws(e,t,n){return w()<=c.LogLevel.DEBUG&&v("QueryEngine","Using full collection scan to execute query:",rs(t)),this.gs.getDocumentsMatchingQuery(e,t,Te.min(),n)}vs(e,t,n,r){return this.gs.getDocumentsMatchingQuery(e,n,r).next(e=>(t.forEach(t=>{e=e.insert(t.key,t)}),e))}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const wu="LocalStore",vu=3e8;class Iu{constructor(e,t,n,r){this.persistence=e,this.Cs=t,this.serializer=r,this.Fs=new hn(B),this.Ms=new us(e=>Lr(e),qr),this.xs=new Map,this.Os=e.getRemoteDocumentCache(),this.hi=e.getTargetCache(),this.Ti=e.getBundleCache(),this.Ns(n)}Ns(e){this.documentOverlayCache=this.persistence.getDocumentOverlayCache(e),this.indexManager=this.persistence.getIndexManager(e),this.mutationQueue=this.persistence.getMutationQueue(e,this.indexManager),this.localDocuments=new ja(this.Os,this.mutationQueue,this.documentOverlayCache,this.indexManager),this.Os.setIndexManager(this.indexManager),this.Cs.initialize(this.localDocuments,this.indexManager)}collectGarbage(e){return this.persistence.runTransaction("Collect garbage","readwrite-primary",t=>e.collect(t,this.Fs))}}function bu(e,t,n,r){return new Iu(e,t,n,r)}async function _u(e,t){const n=x(e);return await n.persistence.runTransaction("Handle user change","readonly",e=>{let r;return n.mutationQueue.getAllMutationBatches(e).next(s=>(r=s,n.Ns(t),n.mutationQueue.getAllMutationBatches(e))).next(t=>{const s=[],i=[];let o=vs();for(const e of r){s.push(e.batchId);for(const t of e.mutations)o=o.add(t.key)}for(const e of t){i.push(e.batchId);for(const t of e.mutations)o=o.add(t.key)}return n.localDocuments.getDocuments(e,o).next(e=>({Bs:e,removedBatchIds:s,addedBatchIds:i}))})})}function Tu(e,t){const n=x(e);return n.persistence.runTransaction("Acknowledge batch","readwrite-primary",e=>{const r=t.batch.keys(),s=n.Os.newChangeBuffer({trackRemovals:!0});return(function(e,t,n,r){const s=n.batch,i=s.keys();let o=De.resolve();return i.forEach(e=>{o=o.next(()=>r.getEntry(t,e)).next(t=>{const i=n.docVersions.get(e);S(null!==i,48541),t.version.compareTo(i)<0&&(s.applyToRemoteDocument(t,n),t.isValidDocument()&&(t.setReadTime(n.commitVersion),r.addEntry(t)))})}),o.next(()=>e.mutationQueue.removeMutationBatch(t,s))})(n,e,t,s).next(()=>s.apply(e)).next(()=>n.mutationQueue.performConsistencyCheck(e)).next(()=>n.documentOverlayCache.removeOverlaysForBatchId(e,r,t.batch.batchId)).next(()=>n.localDocuments.recalculateAndSaveOverlaysForDocumentKeys(e,(function(e){let t=vs();for(let n=0;n<e.mutationResults.length;++n)e.mutationResults[n].transformResults.length>0&&(t=t.add(e.batch.mutations[n].key));return t})(t))).next(()=>n.localDocuments.getDocuments(e,r))})}function Eu(e){const t=x(e);return t.persistence.runTransaction("Get last remote snapshot version","readonly",e=>t.hi.getLastRemoteSnapshotVersion(e))}function Su(e,t){const n=x(e),r=t.snapshotVersion;let s=n.Fs;return n.persistence.runTransaction("Apply remote event","readwrite-primary",e=>{const i=n.Os.newChangeBuffer({trackRemovals:!0});s=n.Fs;const o=[];t.targetChanges.forEach((i,a)=>{const u=s.get(a);if(!u)return;o.push(n.hi.removeMatchingKeys(e,i.removedDocuments,a).next(()=>n.hi.addMatchingKeys(e,i.addedDocuments,a)));let c=u.withSequenceNumber(e.currentSequenceNumber);null!==t.targetMismatches.get(a)?c=c.withResumeToken(vn.EMPTY_BYTE_STRING,de.min()).withLastLimboFreeSnapshotVersion(de.min()):i.resumeToken.approximateByteSize()>0&&(c=c.withResumeToken(i.resumeToken,r)),s=s.insert(a,c),(function(e,t,n){if(0===e.resumeToken.approximateByteSize())return!0;if(t.snapshotVersion.toMicroseconds()-e.snapshotVersion.toMicroseconds()>=vu)return!0;return n.addedDocuments.size+n.modifiedDocuments.size+n.removedDocuments.size>0})(u,c,i)&&o.push(n.hi.updateTargetData(e,c))});let a=ls(),u=vs();if(t.documentUpdates.forEach(r=>{t.resolvedLimboDocuments.has(r)&&o.push(n.persistence.referenceDelegate.updateLimboDocument(e,r))}),o.push(xu(e,i,t.documentUpdates).next(e=>{a=e.Ls,u=e.ks})),!r.isEqual(de.min())){const t=n.hi.getLastRemoteSnapshotVersion(e).next(t=>n.hi.setTargetsMetadata(e,e.currentSequenceNumber,r));o.push(t)}return De.waitFor(o).next(()=>i.apply(e)).next(()=>n.localDocuments.getLocalViewOfDocuments(e,a,u)).next(()=>a)}).then(e=>(n.Fs=s,e))}function xu(e,t,n){let r=vs(),s=vs();return n.forEach(e=>r=r.add(e)),t.getEntries(e,r).next(e=>{let r=ls();return n.forEach((n,i)=>{const o=e.get(n);i.isFoundDocument()!==o.isFoundDocument()&&(s=s.add(n)),i.isNoDocument()&&i.version.isEqual(de.min())?(t.removeEntry(n,i.readTime),r=r.insert(n,i)):!o.isValidDocument()||i.version.compareTo(o.version)>0||0===i.version.compareTo(o.version)&&o.hasPendingWrites?(t.addEntry(i),r=r.insert(n,i)):v(wu,"Ignoring outdated watch update for ",n,". Current version:",o.version," Watch version:",i.version)}),{Ls:r,ks:s}})}function Cu(e,t){const n=x(e);return n.persistence.runTransaction("Get next mutation batch","readonly",e=>(void 0===t&&(t=je),n.mutationQueue.getNextMutationBatchAfterBatchId(e,t)))}function Du(e,t){const n=x(e);return n.persistence.runTransaction("Allocate target","readwrite",e=>{let r;return n.hi.getTargetData(e,t).next(s=>s?(r=s,De.resolve(r)):n.hi.allocateTargetId(e).next(s=>(r=new lo(t,s,"TargetPurposeListen",e.currentSequenceNumber),n.hi.addTargetData(e,r).next(()=>r))))}).then(e=>{const r=n.Fs.get(e.targetId);return(null===r||e.snapshotVersion.compareTo(r.snapshotVersion)>0)&&(n.Fs=n.Fs.insert(e.targetId,e),n.Ms.set(t,e.targetId)),e})}async function Nu(e,t,n){const r=x(e),s=r.Fs.get(t),i=n?"readwrite":"readwrite-primary";try{n||await r.persistence.runTransaction("Release target",i,e=>r.persistence.referenceDelegate.removeTarget(e,s))}catch(e){if(!Oe(e))throw e;v(wu,`Failed to update sequence numbers for target ${t}: ${e}`)}r.Fs=r.Fs.remove(t),r.Ms.delete(s.target)}function Au(e,t,n){const r=x(e);let s=de.min(),i=vs();return r.persistence.runTransaction("Execute query","readwrite",e=>(function(e,t,n){const r=x(e),s=r.Ms.get(n);return void 0!==s?De.resolve(r.Fs.get(s)):r.hi.getTargetData(t,n)})(r,e,Xr(t)).next(t=>{if(t)return s=t.lastLimboFreeSnapshotVersion,r.hi.getMatchingKeysForTargetId(e,t.targetId).next(e=>{i=e})}).next(()=>r.Cs.getDocumentsMatchingQuery(e,t,n?s:de.min(),n?i:vs())).next(e=>(Ru(r,is(t),e),{documents:e,qs:i})))}function ku(e,t){const n=x(e),r=x(n.hi),s=n.Fs.get(t);return s?Promise.resolve(s.target):n.persistence.runTransaction("Get target data","readonly",e=>r.Et(e,t).next(e=>e?e.target:null))}function Fu(e,t){const n=x(e),r=n.xs.get(t)||de.min();return n.persistence.runTransaction("Get new document changes","readonly",e=>n.Os.getAllFromCollectionGroup(e,t,be(r,fe),Number.MAX_SAFE_INTEGER)).then(e=>(Ru(n,t,e),e))}function Ru(e,t,n){let r=e.xs.get(t)||de.min();n.forEach((e,t)=>{t.readTime.compareTo(r)>0&&(r=t.readTime)}),e.xs.set(t,r)}async function Vu(e,t,n,r){const s=x(e);let i=vs(),o=ls();for(const e of n){const n=t.Qs(e.metadata.name);e.document&&(i=i.add(n));const r=t.$s(e);r.setReadTime(t.Us(e.metadata.readTime)),o=o.insert(n,r)}const a=s.Os.newChangeBuffer({trackRemovals:!0}),u=await Du(s,(function(e){return Xr(Kr(H.fromString(`__bundle__/docs/${e}`)))})(r));return s.persistence.runTransaction("Apply bundle documents","readwrite",e=>xu(e,a,o).next(t=>(a.apply(e),t)).next(t=>s.hi.removeMatchingKeysForTargetId(e,u.targetId).next(()=>s.hi.addMatchingKeys(e,i,u.targetId)).next(()=>s.localDocuments.getLocalViewOfDocuments(e,t.Ls,t.ks)).next(()=>t.Ls)))}async function Ou(e,t,n=vs()){const r=await Du(e,Xr(bo(t.bundledQuery))),s=x(e);return s.persistence.runTransaction("Save named query","readwrite",e=>{const i=Ri(t.readTime);if(r.snapshotVersion.compareTo(i)>=0)return s.Ti.saveNamedQuery(e,t);const o=r.withResumeToken(vn.EMPTY_BYTE_STRING,i);return s.Fs=s.Fs.insert(o.targetId,o),s.hi.updateTargetData(e,o).next(()=>s.hi.removeMatchingKeysForTargetId(e,r.targetId)).next(()=>s.hi.addMatchingKeys(e,n,r.targetId)).next(()=>s.Ti.saveNamedQuery(e,t))})}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Pu="firestore_clients";function Mu(e,t){return`${Pu}_${e}_${t}`}const Lu="firestore_mutations";function qu(e,t,n){let r=`${Lu}_${e}_${n}`;return t.isAuthenticated()&&(r+=`_${t.uid}`),r}const Uu="firestore_targets";function Bu(e,t){return`${Uu}_${e}_${t}`}
+/**
+   * @license
+   * Copyright 2018 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const zu="SharedClientState";class $u{constructor(e,t,n,r){this.user=e,this.batchId=t,this.state=n,this.error=r}static Ks(e,t,n){const r=JSON.parse(n);let s,i="object"==typeof r&&-1!==["pending","acknowledged","rejected"].indexOf(r.state)&&(void 0===r.error||"object"==typeof r.error);return i&&r.error&&(i="string"==typeof r.error.message&&"string"==typeof r.error.code,i&&(s=new D(r.error.code,r.error.message))),i?new $u(e,t,r.state,s):(I(zu,`Failed to parse mutation state for ID '${t}': ${n}`),null)}Ws(){const e={state:this.state,updateTimeMs:Date.now()};return this.error&&(e.error={code:this.error.code,message:this.error.message}),JSON.stringify(e)}}class ju{constructor(e,t,n){this.targetId=e,this.state=t,this.error=n}static Ks(e,t){const n=JSON.parse(t);let r,s="object"==typeof n&&-1!==["not-current","current","rejected"].indexOf(n.state)&&(void 0===n.error||"object"==typeof n.error);return s&&n.error&&(s="string"==typeof n.error.message&&"string"==typeof n.error.code,s&&(r=new D(n.error.code,n.error.message))),s?new ju(e,n.state,r):(I(zu,`Failed to parse target state for ID '${e}': ${t}`),null)}Ws(){const e={state:this.state,updateTimeMs:Date.now()};return this.error&&(e.error={code:this.error.code,message:this.error.message}),JSON.stringify(e)}}class Gu{constructor(e,t){this.clientId=e,this.activeTargetIds=t}static Ks(e,t){const n=JSON.parse(t);let r="object"==typeof n&&n.activeTargetIds instanceof Array,s=bs();for(let e=0;r&&e<n.activeTargetIds.length;++e)r=Qe(n.activeTargetIds[e]),s=s.add(n.activeTargetIds[e]);return r?new Gu(e,s):(I(zu,`Failed to parse client data for instance '${e}': ${t}`),null)}}class Ku{constructor(e,t){this.clientId=e,this.onlineState=t}static Ks(e){const t=JSON.parse(e);return"object"==typeof t&&-1!==["Unknown","Online","Offline"].indexOf(t.onlineState)&&"string"==typeof t.clientId?new Ku(t.clientId,t.onlineState):(I(zu,`Failed to parse online state: ${e}`),null)}}class Qu{constructor(){this.activeTargetIds=bs()}Gs(e){this.activeTargetIds=this.activeTargetIds.add(e)}zs(e){this.activeTargetIds=this.activeTargetIds.delete(e)}Ws(){const e={activeTargetIds:this.activeTargetIds.toArray(),updateTimeMs:Date.now()};return JSON.stringify(e)}}class Wu{constructor(e,t,n,r,s){this.window=e,this.Fi=t,this.persistenceKey=n,this.js=r,this.syncEngine=null,this.onlineStateHandler=null,this.sequenceNumberHandler=null,this.Js=this.Hs.bind(this),this.Ys=new hn(B),this.started=!1,this.Zs=[];const i=n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");this.storage=this.window.localStorage,this.currentUser=s,this.Xs=Mu(this.persistenceKey,this.js),this.eo=(function(e){return`firestore_sequence_number_${e}`})(this.persistenceKey),this.Ys=this.Ys.insert(this.js,new Qu),this.no=new RegExp(`^${Pu}_${i}_([^_]*)$`),this.ro=new RegExp(`^${Lu}_${i}_(\\d+)(?:_(.*))?$`),this.io=new RegExp(`^${Uu}_${i}_(\\d+)$`),this.so=(function(e){return`firestore_online_state_${e}`})(this.persistenceKey),this.oo=(function(e){return`firestore_bundle_loaded_v2_${e}`})(this.persistenceKey),this.window.addEventListener("storage",this.Js)}static C(e){return!(!e||!e.localStorage)}async start(){const e=await this.syncEngine.Ps();for(const t of e){if(t===this.js)continue;const e=this.getItem(Mu(this.persistenceKey,t));if(e){const n=Gu.Ks(t,e);n&&(this.Ys=this.Ys.insert(n.clientId,n))}}this._o();const t=this.storage.getItem(this.so);if(t){const e=this.ao(t);e&&this.uo(e)}for(const e of this.Zs)this.Hs(e);this.Zs=[],this.window.addEventListener("pagehide",()=>this.shutdown()),this.started=!0}writeSequenceNumber(e){this.setItem(this.eo,JSON.stringify(e))}getAllActiveQueryTargets(){return this.co(this.Ys)}isActiveQueryTarget(e){let t=!1;return this.Ys.forEach((n,r)=>{r.activeTargetIds.has(e)&&(t=!0)}),t}addPendingMutation(e){this.lo(e,"pending")}updateMutationState(e,t,n){this.lo(e,t,n),this.ho(e)}addLocalQueryTarget(e,t=!0){let n="not-current";if(this.isActiveQueryTarget(e)){const t=this.storage.getItem(Bu(this.persistenceKey,e));if(t){const r=ju.Ks(e,t);r&&(n=r.state)}}return t&&this.Po.Gs(e),this._o(),n}removeLocalQueryTarget(e){this.Po.zs(e),this._o()}isLocalQueryTarget(e){return this.Po.activeTargetIds.has(e)}clearQueryState(e){this.removeItem(Bu(this.persistenceKey,e))}updateQueryState(e,t,n){this.To(e,t,n)}handleUserChange(e,t,n){t.forEach(e=>{this.ho(e)}),this.currentUser=e,n.forEach(e=>{this.addPendingMutation(e)})}setOnlineState(e){this.Io(e)}notifyBundleLoaded(e){this.Eo(e)}shutdown(){this.started&&(this.window.removeEventListener("storage",this.Js),this.removeItem(this.Xs),this.started=!1)}getItem(e){const t=this.storage.getItem(e);return v(zu,"READ",e,t),t}setItem(e,t){v(zu,"SET",e,t),this.storage.setItem(e,t)}removeItem(e){v(zu,"REMOVE",e),this.storage.removeItem(e)}Hs(e){const t=e;if(t.storageArea===this.storage){if(v(zu,"EVENT",t.key,t.newValue),t.key===this.Xs)return void I("Received WebStorage notification for local change. Another client might have garbage-collected our state");this.Fi.enqueueRetryable(async()=>{if(this.started){if(null!==t.key)if(this.no.test(t.key)){if(null==t.newValue){const e=this.Ao(t.key);return this.Ro(e,null)}{const e=this.Vo(t.key,t.newValue);if(e)return this.Ro(e.clientId,e)}}else if(this.ro.test(t.key)){if(null!==t.newValue){const e=this.mo(t.key,t.newValue);if(e)return this.fo(e)}}else if(this.io.test(t.key)){if(null!==t.newValue){const e=this.po(t.key,t.newValue);if(e)return this.yo(e)}}else if(t.key===this.so){if(null!==t.newValue){const e=this.ao(t.newValue);if(e)return this.uo(e)}}else if(t.key===this.eo){const e=(function(e){let t=$e.ue;if(null!=e)try{const n=JSON.parse(e);S("number"==typeof n,30636,{wo:e}),t=n}catch(e){I(zu,"Failed to read sequence number from WebStorage",e)}return t})(t.newValue);e!==$e.ue&&this.sequenceNumberHandler(e)}else if(t.key===this.oo){const e=this.So(t.newValue);await Promise.all(e.map(e=>this.syncEngine.bo(e)))}}else this.Zs.push(t)})}}get Po(){return this.Ys.get(this.js)}_o(){this.setItem(this.Xs,this.Po.Ws())}lo(e,t,n){const r=new $u(this.currentUser,e,t,n),s=qu(this.persistenceKey,this.currentUser,e);this.setItem(s,r.Ws())}ho(e){const t=qu(this.persistenceKey,this.currentUser,e);this.removeItem(t)}Io(e){const t={clientId:this.js,onlineState:e};this.storage.setItem(this.so,JSON.stringify(t))}To(e,t,n){const r=Bu(this.persistenceKey,e),s=new ju(e,t,n);this.setItem(r,s.Ws())}Eo(e){const t=JSON.stringify(Array.from(e));this.setItem(this.oo,t)}Ao(e){const t=this.no.exec(e);return t?t[1]:null}Vo(e,t){const n=this.Ao(e);return Gu.Ks(n,t)}mo(e,t){const n=this.ro.exec(e),r=Number(n[1]),s=void 0!==n[2]?n[2]:null;return $u.Ks(new g(s),r,t)}po(e,t){const n=this.io.exec(e),r=Number(n[1]);return ju.Ks(r,t)}ao(e){return Ku.Ks(e)}So(e){return JSON.parse(e)}async fo(e){if(e.user.uid===this.currentUser.uid)return this.syncEngine.Do(e.batchId,e.state,e.error);v(zu,`Ignoring mutation for non-active user ${e.user.uid}`)}yo(e){return this.syncEngine.vo(e.targetId,e.state,e.error)}Ro(e,t){const n=t?this.Ys.insert(e,t):this.Ys.remove(e),r=this.co(this.Ys),s=this.co(n),i=[],o=[];return s.forEach(e=>{r.has(e)||i.push(e)}),r.forEach(e=>{s.has(e)||o.push(e)}),this.syncEngine.Co(i,o).then(()=>{this.Ys=n})}uo(e){this.Ys.get(e.clientId)&&this.onlineStateHandler(e.onlineState)}co(e){let t=bs();return e.forEach((e,n)=>{t=t.unionWith(n.activeTargetIds)}),t}}class Hu{constructor(){this.Fo=new Qu,this.Mo={},this.onlineStateHandler=null,this.sequenceNumberHandler=null}addPendingMutation(e){}updateMutationState(e,t,n){}addLocalQueryTarget(e,t=!0){return t&&this.Fo.Gs(e),this.Mo[e]||"not-current"}updateQueryState(e,t,n){this.Mo[e]=t}removeLocalQueryTarget(e){this.Fo.zs(e)}isLocalQueryTarget(e){return this.Fo.activeTargetIds.has(e)}clearQueryState(e){delete this.Mo[e]}getAllActiveQueryTargets(){return this.Fo.activeTargetIds}isActiveQueryTarget(e){return this.Fo.activeTargetIds.has(e)}start(){return this.Fo=new Qu,Promise.resolve()}handleUserChange(e,t,n){}setOnlineState(e){}shutdown(){}writeSequenceNumber(e){}notifyBundleLoaded(e){}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Xu{xo(e){}shutdown(){}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Yu="ConnectivityMonitor";class Ju{constructor(){this.Oo=()=>this.No(),this.Bo=()=>this.Lo(),this.ko=[],this.qo()}xo(e){this.ko.push(e)}shutdown(){window.removeEventListener("online",this.Oo),window.removeEventListener("offline",this.Bo)}qo(){window.addEventListener("online",this.Oo),window.addEventListener("offline",this.Bo)}No(){v(Yu,"Network connectivity changed: AVAILABLE");for(const e of this.ko)e(0)}Lo(){v(Yu,"Network connectivity changed: UNAVAILABLE");for(const e of this.ko)e(1)}static C(){return void 0!==window.addEventListener&&void 0!==window.removeEventListener}}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */let Zu=null;function ec(){return null===Zu?Zu=268435456+Math.round(2147483648*Math.random()):Zu++,"0x"+Zu.toString(16)
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}const tc="RestConnection",nc={BatchGetDocuments:"batchGet",Commit:"commit",RunQuery:"runQuery",RunAggregationQuery:"runAggregationQuery"};class rc{get Qo(){return!1}constructor(e){this.databaseInfo=e,this.databaseId=e.databaseId;const t=e.ssl?"https":"http",n=encodeURIComponent(this.databaseId.projectId),r=encodeURIComponent(this.databaseId.database);this.$o=t+"://"+e.host,this.Uo=`projects/${n}/databases/${r}`,this.Ko=this.databaseId.database===Fn?`project_id=${n}`:`project_id=${n}&database_id=${r}`}Wo(e,t,n,r,s){const i=ec(),o=this.Go(e,t.toUriEncodedString());v(tc,`Sending RPC '${e}' ${i}:`,o,n);const a={"google-cloud-resource-prefix":this.Uo,"x-goog-request-params":this.Ko};this.zo(a,r,s);const{host:u}=new URL(o),c=(0,l.isCloudWorkstation)(u);return this.jo(e,o,a,n,c).then(t=>(v(tc,`Received RPC '${e}' ${i}: `,t),t),t=>{throw b(tc,`RPC '${e}' ${i} failed with error: `,t,"url: ",o,"request:",n),t})}Jo(e,t,n,r,s,i){return this.Wo(e,t,n,r,s)}zo(e,t,n){e["X-Goog-Api-Client"]="gl-js/ fire/"+p,e["Content-Type"]="text/plain",this.databaseInfo.appId&&(e["X-Firebase-GMPID"]=this.databaseInfo.appId),t&&t.headers.forEach((t,n)=>e[n]=t),n&&n.headers.forEach((t,n)=>e[n]=t)}Go(e,t){const n=nc[e];return`${this.$o}/v1/${t}:${n}`}terminate(){}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class sc{constructor(e){this.Ho=e.Ho,this.Yo=e.Yo}Zo(e){this.Xo=e}e_(e){this.t_=e}n_(e){this.r_=e}onMessage(e){this.i_=e}close(){this.Yo()}send(e){this.Ho(e)}s_(){this.Xo()}o_(){this.t_()}__(e){this.r_(e)}a_(e){this.i_(e)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const ic="WebChannelConnection";class oc extends rc{constructor(e){super(e),this.u_=[],this.forceLongPolling=e.forceLongPolling,this.autoDetectLongPolling=e.autoDetectLongPolling,this.useFetchStreams=e.useFetchStreams,this.longPollingOptions=e.longPollingOptions}jo(e,t,n,r,s){const i=ec();return new Promise((s,o)=>{const a=new d.XhrIo;a.setWithCredentials(!0),a.listenOnce(d.EventType.COMPLETE,()=>{try{switch(a.getLastErrorCode()){case d.ErrorCode.NO_ERROR:const t=a.getResponseJson();v(ic,`XHR for RPC '${e}' ${i} received:`,JSON.stringify(t)),s(t);break;case d.ErrorCode.TIMEOUT:v(ic,`RPC '${e}' ${i} timed out`),o(new D(C.DEADLINE_EXCEEDED,"Request time out"));break;case d.ErrorCode.HTTP_ERROR:const n=a.getStatus();if(v(ic,`RPC '${e}' ${i} failed with status:`,n,"response text:",a.getResponseText()),n>0){let e=a.getResponseJson();Array.isArray(e)&&(e=e[0]);const t=null==e?void 0:e.error;if(t&&t.status&&t.message){const e=(function(e){const t=e.toLowerCase().replace(/_/g,"-");return Object.values(C).indexOf(t)>=0?t:C.UNKNOWN})(t.status);o(new D(e,t.message))}else o(new D(C.UNKNOWN,"Server responded with status "+a.getStatus()))}else o(new D(C.UNAVAILABLE,"Connection failed."));break;default:T(9055,{c_:e,streamId:i,l_:a.getLastErrorCode(),h_:a.getLastError()})}}finally{v(ic,`RPC '${e}' ${i} completed.`)}});const u=JSON.stringify(r);v(ic,`RPC '${e}' ${i} sending request:`,r),a.send(t,"POST",u,n,15)})}P_(e,t,n){const r=ec(),s=[this.$o,"/","google.firestore.v1.Firestore","/",e,"/channel"],i=(0,d.createWebChannelTransport)(),o=(0,d.getStatEventTarget)(),a={httpSessionIdParam:"gsessionid",initMessageHeaders:{},messageUrlParams:{database:`projects/${this.databaseId.projectId}/databases/${this.databaseId.database}`},sendRawJson:!0,supportsCrossDomainXhr:!0,internalChannelParams:{forwardChannelRequestTimeoutMs:6e5},forceLongPolling:this.forceLongPolling,detectBufferingProxy:this.autoDetectLongPolling},u=this.longPollingOptions.timeoutSeconds;void 0!==u&&(a.longPollingTimeout=Math.round(1e3*u)),this.useFetchStreams&&(a.useFetchStreams=!0),this.zo(a.initMessageHeaders,t,n),a.encodeInitMessageHeaders=!0;const c=s.join("");v(ic,`Creating RPC '${e}' stream ${r}: ${c}`,a);const l=i.createWebChannel(c,a);this.T_(l);let h=!1,f=!1;const m=new sc({Ho:t=>{f?v(ic,`Not sending because RPC '${e}' stream ${r} is closed:`,t):(h||(v(ic,`Opening RPC '${e}' stream ${r} transport.`),l.open(),h=!0),v(ic,`RPC '${e}' stream ${r} sending:`,t),l.send(t))},Yo:()=>l.close()}),g=(e,t,n)=>{e.listen(t,e=>{try{n(e)}catch(e){setTimeout(()=>{throw e},0)}})};return g(l,d.WebChannel.EventType.OPEN,()=>{f||(v(ic,`RPC '${e}' stream ${r} transport opened.`),m.s_())}),g(l,d.WebChannel.EventType.CLOSE,()=>{f||(f=!0,v(ic,`RPC '${e}' stream ${r} transport closed`),m.__(),this.I_(l))}),g(l,d.WebChannel.EventType.ERROR,t=>{f||(f=!0,b(ic,`RPC '${e}' stream ${r} transport errored. Name:`,t.name,"Message:",t.message),m.__(new D(C.UNAVAILABLE,"The operation could not be completed")))}),g(l,d.WebChannel.EventType.MESSAGE,t=>{var n;if(!f){const s=t.data[0];S(!!s,16349);const i=s,o=(null==i?void 0:i.error)||(null===(n=i[0])||void 0===n?void 0:n.error);if(o){v(ic,`RPC '${e}' stream ${r} received error:`,o);const t=o.status;let n=(function(e){const t=oi[e];if(void 0!==t)return ci(t)})(t),s=o.message;void 0===n&&(n=C.INTERNAL,s="Unknown error status: "+t+" with message "+o.message),f=!0,m.__(new D(n,s)),l.close()}else v(ic,`RPC '${e}' stream ${r} received:`,s),m.a_(s)}}),g(o,d.Event.STAT_EVENT,t=>{t.stat===d.Stat.PROXY?v(ic,`RPC '${e}' stream ${r} detected buffering proxy`):t.stat===d.Stat.NOPROXY&&v(ic,`RPC '${e}' stream ${r} detected no buffering proxy`)}),setTimeout(()=>{m.o_()},0),m}terminate(){this.u_.forEach(e=>e.close()),this.u_=[]}T_(e){this.u_.push(e)}I_(e){this.u_=this.u_.filter(t=>t===e)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function ac(){return window}function uc(){return"undefined"!=typeof document?document:null}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function cc(e){return new Di(e,!0)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class lc{constructor(e,t,n=1e3,r=1.5,s=6e4){this.Fi=e,this.timerId=t,this.d_=n,this.E_=r,this.A_=s,this.R_=0,this.V_=null,this.m_=Date.now(),this.reset()}reset(){this.R_=0}f_(){this.R_=this.A_}g_(e){this.cancel();const t=Math.floor(this.R_+this.p_()),n=Math.max(0,Date.now()-this.m_),r=Math.max(0,t-n);r>0&&v("ExponentialBackoff",`Backing off for ${r} ms (base delay: ${this.R_} ms, delay with jitter: ${t} ms, last attempt: ${n} ms ago)`),this.V_=this.Fi.enqueueAfterDelay(this.timerId,r,()=>(this.m_=Date.now(),e())),this.R_*=this.E_,this.R_<this.d_&&(this.R_=this.d_),this.R_>this.A_&&(this.R_=this.A_)}y_(){null!==this.V_&&(this.V_.skipDelay(),this.V_=null)}cancel(){null!==this.V_&&(this.V_.cancel(),this.V_=null)}p_(){return(Math.random()-.5)*this.R_}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const hc="PersistentStream";class dc{constructor(e,t,n,r,s,i,o,a){this.Fi=e,this.w_=n,this.S_=r,this.connection=s,this.authCredentialsProvider=i,this.appCheckCredentialsProvider=o,this.listener=a,this.state=0,this.b_=0,this.D_=null,this.v_=null,this.stream=null,this.C_=0,this.F_=new lc(e,t)}M_(){return 1===this.state||5===this.state||this.x_()}x_(){return 2===this.state||3===this.state}start(){this.C_=0,4!==this.state?this.auth():this.O_()}async stop(){this.M_()&&await this.close(0)}N_(){this.state=0,this.F_.reset()}B_(){this.x_()&&null===this.D_&&(this.D_=this.Fi.enqueueAfterDelay(this.w_,6e4,()=>this.L_()))}k_(e){this.q_(),this.stream.send(e)}async L_(){if(this.x_())return this.close(0)}q_(){this.D_&&(this.D_.cancel(),this.D_=null)}Q_(){this.v_&&(this.v_.cancel(),this.v_=null)}async close(e,t){this.q_(),this.Q_(),this.F_.cancel(),this.b_++,4!==e?this.F_.reset():t&&t.code===C.RESOURCE_EXHAUSTED?(I(t.toString()),I("Using maximum backoff delay to prevent overloading the backend."),this.F_.f_()):t&&t.code===C.UNAUTHENTICATED&&3!==this.state&&(this.authCredentialsProvider.invalidateToken(),this.appCheckCredentialsProvider.invalidateToken()),null!==this.stream&&(this.U_(),this.stream.close(),this.stream=null),this.state=e,await this.listener.n_(t)}U_(){}auth(){this.state=1;const e=this.K_(this.b_),t=this.b_;Promise.all([this.authCredentialsProvider.getToken(),this.appCheckCredentialsProvider.getToken()]).then(([e,n])=>{this.b_===t&&this.W_(e,n)},t=>{e(()=>{const e=new D(C.UNKNOWN,"Fetching auth token failed: "+t.message);return this.G_(e)})})}W_(e,t){const n=this.K_(this.b_);this.stream=this.z_(e,t),this.stream.Zo(()=>{n(()=>this.listener.Zo())}),this.stream.e_(()=>{n(()=>(this.state=2,this.v_=this.Fi.enqueueAfterDelay(this.S_,1e4,()=>(this.x_()&&(this.state=3),Promise.resolve())),this.listener.e_()))}),this.stream.n_(e=>{n(()=>this.G_(e))}),this.stream.onMessage(e=>{n(()=>1==++this.C_?this.j_(e):this.onNext(e))})}O_(){this.state=5,this.F_.g_(async()=>{this.state=0,this.start()})}G_(e){return v(hc,`close with error: ${e}`),this.stream=null,this.close(4,e)}K_(e){return t=>{this.Fi.enqueueAndForget(()=>this.b_===e?t():(v(hc,"stream callback skipped by getCloseGuardedDispatcher."),Promise.resolve()))}}}class fc extends dc{constructor(e,t,n,r,s,i){super(e,"listen_stream_connection_backoff","listen_stream_idle","health_check_timeout",t,n,r,i),this.serializer=s}z_(e,t){return this.connection.P_("Listen",e,t)}j_(e){return this.onNext(e)}onNext(e){this.F_.reset();const t=Ki(this.serializer,e),n=(function(e){if(!("targetChange"in e))return de.min();const t=e.targetChange;return t.targetIds&&t.targetIds.length?de.min():t.readTime?Ri(t.readTime):de.min()})(e);return this.listener.J_(t,n)}H_(e){const t={};t.database=Bi(this.serializer),t.addTarget=(function(e,t){let n;const r=t.target;if(n=Ur(r)?{documents:Xi(e,r)}:{query:Yi(e,r).Vt},n.targetId=t.targetId,t.resumeToken.approximateByteSize()>0){n.resumeToken=ki(e,t.resumeToken);const r=Ni(e,t.expectedCount);null!==r&&(n.expectedCount=r)}else if(t.snapshotVersion.compareTo(de.min())>0){n.readTime=Ai(e,t.snapshotVersion.toTimestamp());const r=Ni(e,t.expectedCount);null!==r&&(n.expectedCount=r)}return n})(this.serializer,e);const n=eo(this.serializer,e);n&&(t.labels=n),this.k_(t)}Y_(e){const t={};t.database=Bi(this.serializer),t.removeTarget=e,this.k_(t)}}class mc extends dc{constructor(e,t,n,r,s,i){super(e,"write_stream_connection_backoff","write_stream_idle","health_check_timeout",t,n,r,i),this.serializer=s}get Z_(){return this.C_>0}start(){this.lastStreamToken=void 0,super.start()}U_(){this.Z_&&this.X_([])}z_(e,t){return this.connection.P_("Write",e,t)}j_(e){return S(!!e.streamToken,31322),this.lastStreamToken=e.streamToken,S(!e.writeResults||0===e.writeResults.length,55816),this.listener.ea()}onNext(e){S(!!e.streamToken,12678),this.lastStreamToken=e.streamToken,this.F_.reset();const t=Hi(e.writeResults,e.commitTime),n=Ri(e.commitTime);return this.listener.ta(n,t)}na(){const e={};e.database=Bi(this.serializer),this.k_(e)}X_(e){const t={streamToken:this.lastStreamToken,writes:e.map(e=>Qi(this.serializer,e))};this.k_(t)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class gc{}class pc extends gc{constructor(e,t,n,r){super(),this.authCredentials=e,this.appCheckCredentials=t,this.connection=n,this.serializer=r,this.ra=!1}ia(){if(this.ra)throw new D(C.FAILED_PRECONDITION,"The client has already been terminated.")}Wo(e,t,n,r){return this.ia(),Promise.all([this.authCredentials.getToken(),this.appCheckCredentials.getToken()]).then(([s,i])=>this.connection.Wo(e,Oi(t,n),r,s,i)).catch(e=>{throw"FirebaseError"===e.name?(e.code===C.UNAUTHENTICATED&&(this.authCredentials.invalidateToken(),this.appCheckCredentials.invalidateToken()),e):new D(C.UNKNOWN,e.toString())})}Jo(e,t,n,r,s){return this.ia(),Promise.all([this.authCredentials.getToken(),this.appCheckCredentials.getToken()]).then(([i,o])=>this.connection.Jo(e,Oi(t,n),r,i,o,s)).catch(e=>{throw"FirebaseError"===e.name?(e.code===C.UNAUTHENTICATED&&(this.authCredentials.invalidateToken(),this.appCheckCredentials.invalidateToken()),e):new D(C.UNKNOWN,e.toString())})}terminate(){this.ra=!0,this.connection.terminate()}}class yc{constructor(e,t){this.asyncQueue=e,this.onlineStateHandler=t,this.state="Unknown",this.sa=0,this.oa=null,this._a=!0}aa(){0===this.sa&&(this.ua("Unknown"),this.oa=this.asyncQueue.enqueueAfterDelay("online_state_timeout",1e4,()=>(this.oa=null,this.ca("Backend didn't respond within 10 seconds."),this.ua("Offline"),Promise.resolve())))}la(e){"Online"===this.state?this.ua("Unknown"):(this.sa++,this.sa>=1&&(this.ha(),this.ca(`Connection failed 1 times. Most recent error: ${e.toString()}`),this.ua("Offline")))}set(e){this.ha(),this.sa=0,"Online"===e&&(this._a=!1),this.ua(e)}ua(e){e!==this.state&&(this.state=e,this.onlineStateHandler(e))}ca(e){const t=`Could not reach Cloud Firestore backend. ${e}\nThis typically indicates that your device does not have a healthy Internet connection at the moment. The client will operate in offline mode until it is able to successfully connect to the backend.`;this._a?(I(t),this._a=!1):v("OnlineStateTracker",t)}ha(){null!==this.oa&&(this.oa.cancel(),this.oa=null)}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const wc="RemoteStore";class vc{constructor(e,t,n,r,s){this.localStore=e,this.datastore=t,this.asyncQueue=n,this.remoteSyncer={},this.Pa=[],this.Ta=new Map,this.Ia=new Set,this.da=[],this.Ea=s,this.Ea.xo(e=>{n.enqueueAndForget(async()=>{Dc(this)&&(v(wc,"Restarting streams for network reachability change."),await(async function(e){const t=x(e);t.Ia.add(4),await bc(t),t.Aa.set("Unknown"),t.Ia.delete(4),await Ic(t)})(this))})}),this.Aa=new yc(n,r)}}async function Ic(e){if(Dc(e))for(const t of e.da)await t(!0)}async function bc(e){for(const t of e.da)await t(!1)}function _c(e,t){const n=x(e);n.Ta.has(t.targetId)||(n.Ta.set(t.targetId,t),Cc(n)?xc(n):Qc(n).x_()&&Ec(n,t))}function Tc(e,t){const n=x(e),r=Qc(n);n.Ta.delete(t),r.x_()&&Sc(n,t),0===n.Ta.size&&(r.x_()?r.B_():Dc(n)&&n.Aa.set("Unknown"))}function Ec(e,t){if(e.Ra.$e(t.targetId),t.resumeToken.approximateByteSize()>0||t.snapshotVersion.compareTo(de.min())>0){const n=e.remoteSyncer.getRemoteKeysForTarget(t.targetId).size;t=t.withExpectedCount(n)}Qc(e).H_(t)}function Sc(e,t){e.Ra.$e(t),Qc(e).Y_(t)}function xc(e){e.Ra=new _i({getRemoteKeysForTarget:t=>e.remoteSyncer.getRemoteKeysForTarget(t),Et:t=>e.Ta.get(t)||null,lt:()=>e.datastore.serializer.databaseId}),Qc(e).start(),e.Aa.aa()}function Cc(e){return Dc(e)&&!Qc(e).M_()&&e.Ta.size>0}function Dc(e){return 0===x(e).Ia.size}function Nc(e){e.Ra=void 0}async function Ac(e){e.Aa.set("Online")}async function kc(e){e.Ta.forEach((t,n)=>{Ec(e,t)})}async function Fc(e,t){Nc(e),Cc(e)?(e.Aa.la(t),xc(e)):e.Aa.set("Unknown")}async function Rc(e,t,n){if(e.Aa.set("Online"),t instanceof Ii&&2===t.state&&t.cause)try{await(async function(e,t){const n=t.cause;for(const r of t.targetIds)e.Ta.has(r)&&(await e.remoteSyncer.rejectListen(r,n),e.Ta.delete(r),e.Ra.removeTarget(r))})(e,t)}catch(n){v(wc,"Failed to remove targets %s: %s ",t.targetIds.join(","),n),await Vc(e,n)}else if(t instanceof wi?e.Ra.Ye(t):t instanceof vi?e.Ra.it(t):e.Ra.et(t),!n.isEqual(de.min()))try{const t=await Eu(e.localStore);n.compareTo(t)>=0&&await(function(e,t){const n=e.Ra.Pt(t);return n.targetChanges.forEach((n,r)=>{if(n.resumeToken.approximateByteSize()>0){const s=e.Ta.get(r);s&&e.Ta.set(r,s.withResumeToken(n.resumeToken,t))}}),n.targetMismatches.forEach((t,n)=>{const r=e.Ta.get(t);if(!r)return;e.Ta.set(t,r.withResumeToken(vn.EMPTY_BYTE_STRING,r.snapshotVersion)),Sc(e,t);const s=new lo(r.target,t,n,r.sequenceNumber);Ec(e,s)}),e.remoteSyncer.applyRemoteEvent(n)})(e,n)}catch(t){v(wc,"Failed to raise snapshot:",t),await Vc(e,t)}}async function Vc(e,t,n){if(!Oe(t))throw t;e.Ia.add(1),await bc(e),e.Aa.set("Offline"),n||(n=()=>Eu(e.localStore)),e.asyncQueue.enqueueRetryable(async()=>{v(wc,"Retrying IndexedDB access"),await n(),e.Ia.delete(1),await Ic(e)})}function Oc(e,t){return t().catch(n=>Vc(e,n,t))}async function Pc(e){const t=x(e),n=Wc(t);let r=t.Pa.length>0?t.Pa[t.Pa.length-1].batchId:je;for(;Mc(t);)try{const e=await Cu(t.localStore,r);if(null===e){0===t.Pa.length&&n.B_();break}r=e.batchId,Lc(t,e)}catch(e){await Vc(t,e)}qc(t)&&Uc(t)}function Mc(e){return Dc(e)&&e.Pa.length<10}function Lc(e,t){e.Pa.push(t);const n=Wc(e);n.x_()&&n.Z_&&n.X_(t.mutations)}function qc(e){return Dc(e)&&!Wc(e).M_()&&e.Pa.length>0}function Uc(e){Wc(e).start()}async function Bc(e){Wc(e).na()}async function zc(e){const t=Wc(e);for(const n of e.Pa)t.X_(n.mutations)}async function $c(e,t,n){const r=e.Pa.shift(),s=ni.from(r,t,n);await Oc(e,()=>e.remoteSyncer.applySuccessfulWrite(s)),await Pc(e)}async function jc(e,t){t&&Wc(e).Z_&&await(async function(e,t){if((function(e){return ui(e)&&e!==C.ABORTED})(t.code)){const n=e.Pa.shift();Wc(e).N_(),await Oc(e,()=>e.remoteSyncer.rejectFailedWrite(n.batchId,t)),await Pc(e)}})(e,t),qc(e)&&Uc(e)}async function Gc(e,t){const n=x(e);n.asyncQueue.verifyOperationInProgress(),v(wc,"RemoteStore received new credentials");const r=Dc(n);n.Ia.add(3),await bc(n),r&&n.Aa.set("Unknown"),await n.remoteSyncer.handleCredentialChange(t),n.Ia.delete(3),await Ic(n)}async function Kc(e,t){const n=x(e);t?(n.Ia.delete(2),await Ic(n)):t||(n.Ia.add(2),await bc(n),n.Aa.set("Unknown"))}function Qc(e){return e.Va||(e.Va=(function(e,t,n){const r=x(e);return r.ia(),new fc(t,r.connection,r.authCredentials,r.appCheckCredentials,r.serializer,n)
+/**
+    * @license
+    * Copyright 2018 Google LLC
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copy of the License at
+    *
+    *   http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    */})(e.datastore,e.asyncQueue,{Zo:Ac.bind(null,e),e_:kc.bind(null,e),n_:Fc.bind(null,e),J_:Rc.bind(null,e)}),e.da.push(async t=>{t?(e.Va.N_(),Cc(e)?xc(e):e.Aa.set("Unknown")):(await e.Va.stop(),Nc(e))})),e.Va}function Wc(e){return e.ma||(e.ma=(function(e,t,n){const r=x(e);return r.ia(),new mc(t,r.connection,r.authCredentials,r.appCheckCredentials,r.serializer,n)})(e.datastore,e.asyncQueue,{Zo:()=>Promise.resolve(),e_:Bc.bind(null,e),n_:jc.bind(null,e),ea:zc.bind(null,e),ta:$c.bind(null,e)}),e.da.push(async t=>{t?(e.ma.N_(),await Pc(e)):(await e.ma.stop(),e.Pa.length>0&&(v(wc,`Stopping write stream with ${e.Pa.length} pending writes`),e.Pa=[]))})),e.ma
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}class Hc{constructor(e,t,n,r,s){this.asyncQueue=e,this.timerId=t,this.targetTimeMs=n,this.op=r,this.removalCallback=s,this.deferred=new N,this.then=this.deferred.promise.then.bind(this.deferred.promise),this.deferred.promise.catch(e=>{})}get promise(){return this.deferred.promise}static createAndSchedule(e,t,n,r,s){const i=Date.now()+n,o=new Hc(e,t,i,r,s);return o.start(n),o}start(e){this.timerHandle=setTimeout(()=>this.handleDelayElapsed(),e)}skipDelay(){return this.handleDelayElapsed()}cancel(e){null!==this.timerHandle&&(this.clearTimeout(),this.deferred.reject(new D(C.CANCELLED,"Operation cancelled"+(e?": "+e:""))))}handleDelayElapsed(){this.asyncQueue.enqueueAndForget(()=>null!==this.timerHandle?(this.clearTimeout(),this.op().then(e=>this.deferred.resolve(e))):Promise.resolve())}clearTimeout(){null!==this.timerHandle&&(this.removalCallback(this),clearTimeout(this.timerHandle),this.timerHandle=null)}}function Xc(e,t){if(I("AsyncQueue",`${t}: ${e}`),Oe(e))return new D(C.UNAVAILABLE,`${t}: ${e}`);throw e}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Yc{static emptySet(e){return new Yc(e.comparator)}constructor(e){this.comparator=e?(t,n)=>e(t,n)||J.comparator(t.key,n.key):(e,t)=>J.comparator(e.key,t.key),this.keyedMap=ds(),this.sortedSet=new hn(this.comparator)}has(e){return null!=this.keyedMap.get(e)}get(e){return this.keyedMap.get(e)}first(){return this.sortedSet.minKey()}last(){return this.sortedSet.maxKey()}isEmpty(){return this.sortedSet.isEmpty()}indexOf(e){const t=this.keyedMap.get(e);return t?this.sortedSet.indexOf(t):-1}get size(){return this.sortedSet.size}forEach(e){this.sortedSet.inorderTraversal((t,n)=>(e(t),!1))}add(e){const t=this.delete(e.key);return t.copy(t.keyedMap.insert(e.key,e),t.sortedSet.insert(e,null))}delete(e){const t=this.get(e);return t?this.copy(this.keyedMap.remove(e),this.sortedSet.remove(t)):this}isEqual(e){if(!(e instanceof Yc))return!1;if(this.size!==e.size)return!1;const t=this.sortedSet.getIterator(),n=e.sortedSet.getIterator();for(;t.hasNext();){const e=t.getNext().key,r=n.getNext().key;if(!e.isEqual(r))return!1}return!0}toString(){const e=[];return this.forEach(t=>{e.push(t.toString())}),0===e.length?"DocumentSet ()":"DocumentSet (\n  "+e.join("  \n")+"\n)"}copy(e,t){const n=new Yc;return n.comparator=this.comparator,n.keyedMap=e,n.sortedSet=t,n}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Jc{constructor(){this.fa=new hn(J.comparator)}track(e){const t=e.doc.key,n=this.fa.get(t);n?0!==e.type&&3===n.type?this.fa=this.fa.insert(t,e):3===e.type&&1!==n.type?this.fa=this.fa.insert(t,{type:n.type,doc:e.doc}):2===e.type&&2===n.type?this.fa=this.fa.insert(t,{type:2,doc:e.doc}):2===e.type&&0===n.type?this.fa=this.fa.insert(t,{type:0,doc:e.doc}):1===e.type&&0===n.type?this.fa=this.fa.remove(t):1===e.type&&2===n.type?this.fa=this.fa.insert(t,{type:1,doc:n.doc}):0===e.type&&1===n.type?this.fa=this.fa.insert(t,{type:2,doc:e.doc}):T(63341,{At:e,ga:n}):this.fa=this.fa.insert(t,e)}pa(){const e=[];return this.fa.inorderTraversal((t,n)=>{e.push(n)}),e}}class Zc{constructor(e,t,n,r,s,i,o,a,u){this.query=e,this.docs=t,this.oldDocs=n,this.docChanges=r,this.mutatedKeys=s,this.fromCache=i,this.syncStateChanged=o,this.excludesMetadataChanges=a,this.hasCachedResults=u}static fromInitialDocuments(e,t,n,r,s){const i=[];return t.forEach(e=>{i.push({type:0,doc:e})}),new Zc(e,t,Yc.emptySet(t),i,n,r,!0,!1,s)}get hasPendingWrites(){return!this.mutatedKeys.isEmpty()}isEqual(e){if(!(this.fromCache===e.fromCache&&this.hasCachedResults===e.hasCachedResults&&this.syncStateChanged===e.syncStateChanged&&this.mutatedKeys.isEqual(e.mutatedKeys)&&ts(this.query,e.query)&&this.docs.isEqual(e.docs)&&this.oldDocs.isEqual(e.oldDocs)))return!1;const t=this.docChanges,n=e.docChanges;if(t.length!==n.length)return!1;for(let e=0;e<t.length;e++)if(t[e].type!==n[e].type||!t[e].doc.isEqual(n[e].doc))return!1;return!0}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class el{constructor(){this.ya=void 0,this.wa=[]}Sa(){return this.wa.some(e=>e.ba())}}class tl{constructor(){this.queries=nl(),this.onlineState="Unknown",this.Da=new Set}terminate(){!(function(e,t){const n=x(e),r=n.queries;n.queries=nl(),r.forEach((e,n)=>{for(const e of n.wa)e.onError(t)})})(this,new D(C.ABORTED,"Firestore shutting down"))}}function nl(){return new us(e=>ns(e),ts)}async function rl(e,t){const n=x(e);let r=3;const s=t.query;let i=n.queries.get(s);i?!i.Sa()&&t.ba()&&(r=2):(i=new el,r=t.ba()?0:1);try{switch(r){case 0:i.ya=await n.onListen(s,!0);break;case 1:i.ya=await n.onListen(s,!1);break;case 2:await n.onFirstRemoteStoreListen(s)}}catch(e){const n=Xc(e,`Initialization of query '${rs(t.query)}' failed`);return void t.onError(n)}n.queries.set(s,i),i.wa.push(t),t.va(n.onlineState),i.ya&&t.Ca(i.ya)&&al(n)}async function sl(e,t){const n=x(e),r=t.query;let s=3;const i=n.queries.get(r);if(i){const e=i.wa.indexOf(t);e>=0&&(i.wa.splice(e,1),0===i.wa.length?s=t.ba()?0:1:!i.Sa()&&t.ba()&&(s=2))}switch(s){case 0:return n.queries.delete(r),n.onUnlisten(r,!0);case 1:return n.queries.delete(r),n.onUnlisten(r,!1);case 2:return n.onLastRemoteStoreUnlisten(r);default:return}}function il(e,t){const n=x(e);let r=!1;for(const e of t){const t=e.query,s=n.queries.get(t);if(s){for(const t of s.wa)t.Ca(e)&&(r=!0);s.ya=e}}r&&al(n)}function ol(e,t,n){const r=x(e),s=r.queries.get(t);if(s)for(const e of s.wa)e.onError(n);r.queries.delete(t)}function al(e){e.Da.forEach(e=>{e.next()})}var ul,cl;(cl=ul||(ul={})).Fa="default",cl.Cache="cache";class ll{constructor(e,t,n){this.query=e,this.Ma=t,this.xa=!1,this.Oa=null,this.onlineState="Unknown",this.options=n||{}}Ca(e){if(!this.options.includeMetadataChanges){const t=[];for(const n of e.docChanges)3!==n.type&&t.push(n);e=new Zc(e.query,e.docs,e.oldDocs,t,e.mutatedKeys,e.fromCache,e.syncStateChanged,!0,e.hasCachedResults)}let t=!1;return this.xa?this.Na(e)&&(this.Ma.next(e),t=!0):this.Ba(e,this.onlineState)&&(this.La(e),t=!0),this.Oa=e,t}onError(e){this.Ma.error(e)}va(e){this.onlineState=e;let t=!1;return this.Oa&&!this.xa&&this.Ba(this.Oa,e)&&(this.La(this.Oa),t=!0),t}Ba(e,t){if(!e.fromCache)return!0;if(!this.ba())return!0;const n="Offline"!==t;return(!this.options.ka||!n)&&(!e.docs.isEmpty()||e.hasCachedResults||"Offline"===t)}Na(e){if(e.docChanges.length>0)return!0;const t=this.Oa&&this.Oa.hasPendingWrites!==e.hasPendingWrites;return!(!e.syncStateChanged&&!t)&&!0===this.options.includeMetadataChanges}La(e){e=Zc.fromInitialDocuments(e.query,e.docs,e.mutatedKeys,e.fromCache,e.hasCachedResults),this.xa=!0,this.Ma.next(e)}ba(){return this.options.source!==ul.Cache}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class hl{constructor(e,t){this.qa=e,this.byteLength=t}Qa(){return"metadata"in this.qa}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class dl{constructor(e){this.serializer=e}Qs(e){return Li(this.serializer,e)}$s(e){return e.metadata.exists?ji(this.serializer,e.document,!1):hr.newNoDocument(this.Qs(e.metadata.name),this.Us(e.metadata.readTime))}Us(e){return Ri(e)}}class fl{constructor(e,t){this.$a=e,this.serializer=t,this.Ua=[],this.Ka=[],this.collectionGroups=new Set,this.progress=ml(e)}get queries(){return this.Ua}get documents(){return this.Ka}Wa(e){this.progress.bytesLoaded+=e.byteLength;let t=this.progress.documentsLoaded;if(e.qa.namedQuery)this.Ua.push(e.qa.namedQuery);else if(e.qa.documentMetadata){this.Ka.push({metadata:e.qa.documentMetadata}),e.qa.documentMetadata.exists||++t;const n=H.fromString(e.qa.documentMetadata.name);this.collectionGroups.add(n.get(n.length-2))}else e.qa.document&&(this.Ka[this.Ka.length-1].document=e.qa.document,++t);return t!==this.progress.documentsLoaded?(this.progress.documentsLoaded=t,Object.assign({},this.progress)):null}Ga(e){const t=new Map,n=new dl(this.serializer);for(const r of e)if(r.metadata.queries){const e=n.Qs(r.metadata.name);for(const n of r.metadata.queries){const r=(t.get(n)||vs()).add(e);t.set(n,r)}}return t}async za(e){const t=await Vu(e,new dl(this.serializer),this.Ka,this.$a.id),n=this.Ga(this.documents);for(const t of this.Ua)await Ou(e,t,n.get(t.name));return this.progress.taskState="Success",{progress:this.progress,ja:this.collectionGroups,Ja:t}}}function ml(e){return{taskState:"Running",documentsLoaded:0,bytesLoaded:0,totalDocuments:e.totalDocuments,totalBytes:e.totalBytes}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class gl{constructor(e){this.key=e}}class pl{constructor(e){this.key=e}}class yl{constructor(e,t){this.query=e,this.Ha=t,this.Ya=null,this.hasCachedResults=!1,this.current=!1,this.Za=vs(),this.mutatedKeys=vs(),this.Xa=os(e),this.eu=new Yc(this.Xa)}get tu(){return this.Ha}nu(e,t){const n=t?t.ru:new Jc,r=t?t.eu:this.eu;let s=t?t.mutatedKeys:this.mutatedKeys,i=r,o=!1;const a="F"===this.query.limitType&&r.size===this.query.limit?r.last():null,u="L"===this.query.limitType&&r.size===this.query.limit?r.first():null;if(e.inorderTraversal((e,t)=>{const c=r.get(e),l=ss(this.query,t)?t:null,h=!!c&&this.mutatedKeys.has(c.key),d=!!l&&(l.hasLocalMutations||this.mutatedKeys.has(l.key)&&l.hasCommittedMutations);let f=!1;c&&l?c.data.isEqual(l.data)?h!==d&&(n.track({type:3,doc:l}),f=!0):this.iu(c,l)||(n.track({type:2,doc:l}),f=!0,(a&&this.Xa(l,a)>0||u&&this.Xa(l,u)<0)&&(o=!0)):!c&&l?(n.track({type:0,doc:l}),f=!0):c&&!l&&(n.track({type:1,doc:c}),f=!0,(a||u)&&(o=!0)),f&&(l?(i=i.add(l),s=d?s.add(e):s.delete(e)):(i=i.delete(e),s=s.delete(e)))}),null!==this.query.limit)for(;i.size>this.query.limit;){const e="F"===this.query.limitType?i.last():i.first();i=i.delete(e.key),s=s.delete(e.key),n.track({type:1,doc:e})}return{eu:i,ru:n,Ds:o,mutatedKeys:s}}iu(e,t){return e.hasLocalMutations&&t.hasCommittedMutations&&!t.hasLocalMutations}applyChanges(e,t,n,r){const s=this.eu;this.eu=e.eu,this.mutatedKeys=e.mutatedKeys;const i=e.ru.pa();i.sort((e,t)=>(function(e,t){const n=e=>{switch(e){case 0:return 1;case 2:case 3:return 2;case 1:return 0;default:return T(20277,{At:e})}};return n(e)-n(t)}
+/**
+      * @license
+      * Copyright 2020 Google LLC
+      *
+      * Licensed under the Apache License, Version 2.0 (the "License");
+      * you may not use this file except in compliance with the License.
+      * You may obtain a copy of the License at
+      *
+      *   http://www.apache.org/licenses/LICENSE-2.0
+      *
+      * Unless required by applicable law or agreed to in writing, software
+      * distributed under the License is distributed on an "AS IS" BASIS,
+      * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+      * See the License for the specific language governing permissions and
+      * limitations under the License.
+      */)(e.type,t.type)||this.Xa(e.doc,t.doc)),this.su(n),r=null!=r&&r;const o=t&&!r?this.ou():[],a=0===this.Za.size&&this.current&&!r?1:0,u=a!==this.Ya;return this.Ya=a,0!==i.length||u?{snapshot:new Zc(this.query,e.eu,s,i,e.mutatedKeys,0===a,u,!1,!!n&&n.resumeToken.approximateByteSize()>0),_u:o}:{_u:o}}va(e){return this.current&&"Offline"===e?(this.current=!1,this.applyChanges({eu:this.eu,ru:new Jc,mutatedKeys:this.mutatedKeys,Ds:!1},!1)):{_u:[]}}au(e){return!this.Ha.has(e)&&!!this.eu.has(e)&&!this.eu.get(e).hasLocalMutations}su(e){e&&(e.addedDocuments.forEach(e=>this.Ha=this.Ha.add(e)),e.modifiedDocuments.forEach(e=>{}),e.removedDocuments.forEach(e=>this.Ha=this.Ha.delete(e)),this.current=e.current)}ou(){if(!this.current)return[];const e=this.Za;this.Za=vs(),this.eu.forEach(e=>{this.au(e.key)&&(this.Za=this.Za.add(e.key))});const t=[];return e.forEach(e=>{this.Za.has(e)||t.push(new pl(e))}),this.Za.forEach(n=>{e.has(n)||t.push(new gl(n))}),t}uu(e){this.Ha=e.qs,this.Za=vs();const t=this.nu(e.documents);return this.applyChanges(t,!0)}cu(){return Zc.fromInitialDocuments(this.query,this.eu,this.mutatedKeys,0===this.Ya,this.hasCachedResults)}}const wl="SyncEngine";class vl{constructor(e,t,n){this.query=e,this.targetId=t,this.view=n}}class Il{constructor(e){this.key=e,this.lu=!1}}class bl{constructor(e,t,n,r,s,i){this.localStore=e,this.remoteStore=t,this.eventManager=n,this.sharedClientState=r,this.currentUser=s,this.maxConcurrentLimboResolutions=i,this.hu={},this.Pu=new us(e=>ns(e),ts),this.Tu=new Map,this.Iu=new Set,this.du=new hn(J.comparator),this.Eu=new Map,this.Au=new Wa,this.Ru={},this.Vu=new Map,this.mu=Ia.ur(),this.onlineState="Unknown",this.fu=void 0}get isPrimaryClient(){return!0===this.fu}}async function _l(e,t,n=!0){const r=eh(e);let s;const i=r.Pu.get(t);return i?(r.sharedClientState.addLocalQueryTarget(i.targetId),s=i.view.cu()):s=await El(r,t,n,!0),s}async function Tl(e,t){const n=eh(e);await El(n,t,!0,!1)}async function El(e,t,n,r){const s=await Du(e.localStore,Xr(t)),i=s.targetId,o=e.sharedClientState.addLocalQueryTarget(i,n);let a;return r&&(a=await Sl(e,t,i,"current"===o,s.resumeToken)),e.isPrimaryClient&&n&&_c(e.remoteStore,s),a}async function Sl(e,t,n,r,s){e.gu=(t,n,r)=>(async function(e,t,n,r){let s=t.view.nu(n);s.Ds&&(s=await Au(e.localStore,t.query,!1).then(({documents:e})=>t.view.nu(e,s)));const i=r&&r.targetChanges.get(t.targetId),o=r&&null!=r.targetMismatches.get(t.targetId),a=t.view.applyChanges(s,e.isPrimaryClient,i,o);return ql(e,t.targetId,a._u),a.snapshot})(e,t,n,r);const i=await Au(e.localStore,t,!0),o=new yl(t,i.qs),a=o.nu(i.documents),u=yi.createSynthesizedTargetChangeForCurrentChange(n,r&&"Offline"!==e.onlineState,s),c=o.applyChanges(a,e.isPrimaryClient,u);ql(e,n,c._u);const l=new vl(t,n,o);return e.Pu.set(t,l),e.Tu.has(n)?e.Tu.get(n).push(t):e.Tu.set(n,[t]),c.snapshot}async function xl(e,t,n){const r=x(e),s=r.Pu.get(t),i=r.Tu.get(s.targetId);if(i.length>1)return r.Tu.set(s.targetId,i.filter(e=>!ts(e,t))),void r.Pu.delete(t);r.isPrimaryClient?(r.sharedClientState.removeLocalQueryTarget(s.targetId),r.sharedClientState.isActiveQueryTarget(s.targetId)||await Nu(r.localStore,s.targetId,!1).then(()=>{r.sharedClientState.clearQueryState(s.targetId),n&&Tc(r.remoteStore,s.targetId),Ml(r,s.targetId)}).catch(Ce)):(Ml(r,s.targetId),await Nu(r.localStore,s.targetId,!0))}async function Cl(e,t){const n=x(e),r=n.Pu.get(t),s=n.Tu.get(r.targetId);n.isPrimaryClient&&1===s.length&&(n.sharedClientState.removeLocalQueryTarget(r.targetId),Tc(n.remoteStore,r.targetId))}async function Dl(e,t,n){const r=th(e);try{const e=await(function(e,t){const n=x(e),r=he.now(),s=t.reduce((e,t)=>e.add(t.key),vs());let i,o;return n.persistence.runTransaction("Locally write mutations","readwrite",e=>{let a=ls(),u=vs();return n.Os.getEntries(e,s).next(e=>{a=e,a.forEach((e,t)=>{t.isValidDocument()||(u=u.add(e))})}).next(()=>n.localDocuments.getOverlayedDocuments(e,a)).next(s=>{i=s;const o=[];for(const e of t){const t=Ks(e,i.get(e.key).overlayedDocument);null!=t&&o.push(new Hs(e.key,t,lr(t.value.mapValue),Us.exists(!0)))}return n.mutationQueue.addMutationBatch(e,r,o,t)}).next(t=>{o=t;const r=t.applyToLocalDocumentSet(i,u);return n.documentOverlayCache.saveOverlays(e,t.batchId,r)})}).then(()=>({batchId:o.batchId,changes:fs(i)}))})(r.localStore,t);r.sharedClientState.addPendingMutation(e.batchId),(function(e,t,n){let r=e.Ru[e.currentUser.toKey()];r||(r=new hn(B)),r=r.insert(t,n),e.Ru[e.currentUser.toKey()]=r})(r,e.batchId,n),await zl(r,e.changes),await Pc(r.remoteStore)}catch(e){const t=Xc(e,"Failed to persist write");n.reject(t)}}async function Nl(e,t){const n=x(e);try{const e=await Su(n.localStore,t);t.targetChanges.forEach((e,t)=>{const r=n.Eu.get(t);r&&(S(e.addedDocuments.size+e.modifiedDocuments.size+e.removedDocuments.size<=1,22616),e.addedDocuments.size>0?r.lu=!0:e.modifiedDocuments.size>0?S(r.lu,14607):e.removedDocuments.size>0&&(S(r.lu,42227),r.lu=!1))}),await zl(n,e,t)}catch(e){await Ce(e)}}function Al(e,t,n){const r=x(e);if(r.isPrimaryClient&&0===n||!r.isPrimaryClient&&1===n){const e=[];r.Pu.forEach((n,r)=>{const s=r.view.va(t);s.snapshot&&e.push(s.snapshot)}),(function(e,t){const n=x(e);n.onlineState=t;let r=!1;n.queries.forEach((e,n)=>{for(const e of n.wa)e.va(t)&&(r=!0)}),r&&al(n)})(r.eventManager,t),e.length&&r.hu.J_(e),r.onlineState=t,r.isPrimaryClient&&r.sharedClientState.setOnlineState(t)}}async function kl(e,t,n){const r=x(e);r.sharedClientState.updateQueryState(t,"rejected",n);const s=r.Eu.get(t),i=s&&s.key;if(i){let e=new hn(J.comparator);e=e.insert(i,hr.newNoDocument(i,de.min()));const n=vs().add(i),s=new pi(de.min(),new Map,new hn(B),e,n);await Nl(r,s),r.du=r.du.remove(i),r.Eu.delete(t),Bl(r)}else await Nu(r.localStore,t,!1).then(()=>Ml(r,t,n)).catch(Ce)}async function Fl(e,t){const n=x(e),r=t.batch.batchId;try{const e=await Tu(n.localStore,t);Pl(n,r,null),Ol(n,r),n.sharedClientState.updateMutationState(r,"acknowledged"),await zl(n,e)}catch(e){await Ce(e)}}async function Rl(e,t,n){const r=x(e);try{const e=await(function(e,t){const n=x(e);return n.persistence.runTransaction("Reject batch","readwrite-primary",e=>{let r;return n.mutationQueue.lookupMutationBatch(e,t).next(t=>(S(null!==t,37113),r=t.keys(),n.mutationQueue.removeMutationBatch(e,t))).next(()=>n.mutationQueue.performConsistencyCheck(e)).next(()=>n.documentOverlayCache.removeOverlaysForBatchId(e,r,t)).next(()=>n.localDocuments.recalculateAndSaveOverlaysForDocumentKeys(e,r)).next(()=>n.localDocuments.getDocuments(e,r))})})(r.localStore,t);Pl(r,t,n),Ol(r,t),r.sharedClientState.updateMutationState(t,"rejected",n),await zl(r,e)}catch(n){await Ce(n)}}async function Vl(e,t){const n=x(e);Dc(n.remoteStore)||v(wl,"The network is disabled. The task returned by 'awaitPendingWrites()' will not complete until the network is enabled.");try{const e=await(function(e){const t=x(e);return t.persistence.runTransaction("Get highest unacknowledged batch id","readonly",e=>t.mutationQueue.getHighestUnacknowledgedBatchId(e))})(n.localStore);if(e===je)return void t.resolve();const r=n.Vu.get(e)||[];r.push(t),n.Vu.set(e,r)}catch(e){const n=Xc(e,"Initialization of waitForPendingWrites() operation failed");t.reject(n)}}function Ol(e,t){(e.Vu.get(t)||[]).forEach(e=>{e.resolve()}),e.Vu.delete(t)}function Pl(e,t,n){const r=x(e);let s=r.Ru[r.currentUser.toKey()];if(s){const e=s.get(t);e&&(n?e.reject(n):e.resolve(),s=s.remove(t)),r.Ru[r.currentUser.toKey()]=s}}function Ml(e,t,n=null){e.sharedClientState.removeLocalQueryTarget(t);for(const r of e.Tu.get(t))e.Pu.delete(r),n&&e.hu.pu(r,n);e.Tu.delete(t),e.isPrimaryClient&&e.Au.zr(t).forEach(t=>{e.Au.containsKey(t)||Ll(e,t)})}function Ll(e,t){e.Iu.delete(t.path.canonicalString());const n=e.du.get(t);null!==n&&(Tc(e.remoteStore,n),e.du=e.du.remove(t),e.Eu.delete(n),Bl(e))}function ql(e,t,n){for(const r of n)r instanceof gl?(e.Au.addReference(r.key,t),Ul(e,r)):r instanceof pl?(v(wl,"Document no longer in limbo: "+r.key),e.Au.removeReference(r.key,t),e.Au.containsKey(r.key)||Ll(e,r.key)):T(19791,{yu:r})}function Ul(e,t){const n=t.key,r=n.path.canonicalString();e.du.get(n)||e.Iu.has(r)||(v(wl,"New document in limbo: "+n),e.Iu.add(r),Bl(e))}function Bl(e){for(;e.Iu.size>0&&e.du.size<e.maxConcurrentLimboResolutions;){const t=e.Iu.values().next().value;e.Iu.delete(t);const n=new J(H.fromString(t)),r=e.mu.next();e.Eu.set(r,new Il(n)),e.du=e.du.insert(n,r),_c(e.remoteStore,new lo(Xr(Kr(n.path)),r,"TargetPurposeLimboResolution",$e.ue))}}async function zl(e,t,n){const r=x(e),s=[],i=[],o=[];r.Pu.isEmpty()||(r.Pu.forEach((e,a)=>{o.push(r.gu(a,t,n).then(e=>{var t;if((e||n)&&r.isPrimaryClient){const s=e?!e.fromCache:null===(t=null==n?void 0:n.targetChanges.get(a.targetId))||void 0===t?void 0:t.current;r.sharedClientState.updateQueryState(a.targetId,s?"current":"not-current")}if(e){s.push(e);const t=gu.Es(a.targetId,e);i.push(t)}}))}),await Promise.all(o),r.hu.J_(s),await(async function(e,t){const n=x(e);try{await n.persistence.runTransaction("notifyLocalViewChanges","readwrite",e=>De.forEach(t,t=>De.forEach(t.Is,r=>n.persistence.referenceDelegate.addReference(e,t.targetId,r)).next(()=>De.forEach(t.ds,r=>n.persistence.referenceDelegate.removeReference(e,t.targetId,r)))))}catch(e){if(!Oe(e))throw e;v(wu,"Failed to update sequence numbers: "+e)}for(const e of t){const t=e.targetId;if(!e.fromCache){const e=n.Fs.get(t),r=e.snapshotVersion,s=e.withLastLimboFreeSnapshotVersion(r);n.Fs=n.Fs.insert(t,s)}}})(r.localStore,i))}async function $l(e,t){const n=x(e);if(!n.currentUser.isEqual(t)){v(wl,"User change. New user:",t.toKey());const e=await _u(n.localStore,t);n.currentUser=t,(function(e,t){e.Vu.forEach(e=>{e.forEach(e=>{e.reject(new D(C.CANCELLED,t))})}),e.Vu.clear()})(n,"'waitForPendingWrites' promise is rejected due to a user change."),n.sharedClientState.handleUserChange(t,e.removedBatchIds,e.addedBatchIds),await zl(n,e.Bs)}}function jl(e,t){const n=x(e),r=n.Eu.get(t);if(r&&r.lu)return vs().add(r.key);{let e=vs();const r=n.Tu.get(t);if(!r)return e;for(const t of r){const r=n.Pu.get(t);e=e.unionWith(r.view.tu)}return e}}async function Gl(e,t){const n=x(e),r=await Au(n.localStore,t.query,!0),s=t.view.uu(r);return n.isPrimaryClient&&ql(n,t.targetId,s._u),s}async function Kl(e,t){const n=x(e);return Fu(n.localStore,t).then(e=>zl(n,e))}async function Ql(e,t,n,r){const s=x(e),i=await(function(e,t){const n=x(e),r=x(n.mutationQueue);return n.persistence.runTransaction("Lookup mutation documents","readonly",e=>r.Xn(e,t).next(t=>t?n.localDocuments.getDocuments(e,t):De.resolve(null)))})(s.localStore,t);null!==i?("pending"===n?await Pc(s.remoteStore):"acknowledged"===n||"rejected"===n?(Pl(s,t,r||null),Ol(s,t),(function(e,t){x(x(e).mutationQueue).rr(t)})(s.localStore,t)):T(6720,"Unknown batchState",{wu:n}),await zl(s,i)):v(wl,"Cannot apply mutation batch with id: "+t)}async function Wl(e,t){const n=x(e);if(eh(n),th(n),!0===t&&!0!==n.fu){const e=n.sharedClientState.getAllActiveQueryTargets(),t=await Hl(n,e.toArray());n.fu=!0,await Kc(n.remoteStore,!0);for(const e of t)_c(n.remoteStore,e)}else if(!1===t&&!1!==n.fu){const e=[];let t=Promise.resolve();n.Tu.forEach((r,s)=>{n.sharedClientState.isLocalQueryTarget(s)?e.push(s):t=t.then(()=>(Ml(n,s),Nu(n.localStore,s,!0))),Tc(n.remoteStore,s)}),await t,await Hl(n,e),(function(e){const t=x(e);t.Eu.forEach((e,n)=>{Tc(t.remoteStore,n)}),t.Au.jr(),t.Eu=new Map,t.du=new hn(J.comparator)})(n),n.fu=!1,await Kc(n.remoteStore,!1)}}async function Hl(e,t,n){const r=x(e),s=[],i=[];for(const e of t){let t;const n=r.Tu.get(e);if(n&&0!==n.length){t=await Du(r.localStore,Xr(n[0]));for(const e of n){const t=r.Pu.get(e),n=await Gl(r,t);n.snapshot&&i.push(n.snapshot)}}else{const n=await ku(r.localStore,e);t=await Du(r.localStore,n),await Sl(r,Xl(n),e,!1,t.resumeToken)}s.push(t)}return r.hu.J_(i),s}function Xl(e){return Gr(e.path,e.collectionGroup,e.orderBy,e.filters,e.limit,"F",e.startAt,e.endAt)}function Yl(e){return(function(e){return x(x(e).persistence).Ps()})(x(e).localStore)}async function Jl(e,t,n,r){const s=x(e);if(s.fu)return void v(wl,"Ignoring unexpected query state notification.");const i=s.Tu.get(t);if(i&&i.length>0)switch(n){case"current":case"not-current":{const e=await Fu(s.localStore,is(i[0])),r=pi.createSynthesizedRemoteEventForCurrentChange(t,"current"===n,vn.EMPTY_BYTE_STRING);await zl(s,e,r);break}case"rejected":await Nu(s.localStore,t,!0),Ml(s,t,r);break;default:T(64155,n)}}async function Zl(e,t,n){const r=eh(e);if(r.fu){for(const e of t){if(r.Tu.has(e)&&r.sharedClientState.isActiveQueryTarget(e)){v(wl,"Adding an already active target "+e);continue}const t=await ku(r.localStore,e),n=await Du(r.localStore,t);await Sl(r,Xl(t),n.targetId,!1,n.resumeToken),_c(r.remoteStore,n)}for(const e of n)r.Tu.has(e)&&await Nu(r.localStore,e,!1).then(()=>{Tc(r.remoteStore,e),Ml(r,e)}).catch(Ce)}}function eh(e){const t=x(e);return t.remoteStore.remoteSyncer.applyRemoteEvent=Nl.bind(null,t),t.remoteStore.remoteSyncer.getRemoteKeysForTarget=jl.bind(null,t),t.remoteStore.remoteSyncer.rejectListen=kl.bind(null,t),t.hu.J_=il.bind(null,t.eventManager),t.hu.pu=ol.bind(null,t.eventManager),t}function th(e){const t=x(e);return t.remoteStore.remoteSyncer.applySuccessfulWrite=Fl.bind(null,t),t.remoteStore.remoteSyncer.rejectFailedWrite=Rl.bind(null,t),t}function nh(e,t,n){const r=x(e);(async function(e,t,n){try{const r=await t.getMetadata();if(await(function(e,t){const n=x(e),r=Ri(t.createTime);return n.persistence.runTransaction("hasNewerBundle","readonly",e=>n.Ti.getBundleMetadata(e,t.id)).then(e=>!!e&&e.createTime.compareTo(r)>=0)})(e.localStore,r))return await t.close(),n._completeWith((function(e){return{taskState:"Success",documentsLoaded:e.totalDocuments,bytesLoaded:e.totalBytes,totalDocuments:e.totalDocuments,totalBytes:e.totalBytes}})(r)),Promise.resolve(new Set);n._updateProgress(ml(r));const s=new fl(r,t.serializer);let i=await t.Su();for(;i;){const e=await s.Wa(i);e&&n._updateProgress(e),i=await t.Su()}const o=await s.za(e.localStore);return await zl(e,o.Ja,void 0),await(function(e,t){const n=x(e);return n.persistence.runTransaction("Save bundle","readwrite",e=>n.Ti.saveBundleMetadata(e,t))})(e.localStore,r),n._completeWith(o.progress),Promise.resolve(o.ja)}catch(e){return b(wl,`Loading bundle failed with ${e}`),n._failWith(e),Promise.resolve(new Set)}}
+/**
+    * @license
+    * Copyright 2020 Google LLC
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copy of the License at
+    *
+    *   http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    */)(r,t,n).then(e=>{r.sharedClientState.notifyBundleLoaded(e)})}class rh{constructor(){this.kind="memory",this.synchronizeTabs=!1}async initialize(e){this.serializer=cc(e.databaseInfo.databaseId),this.sharedClientState=this.bu(e),this.persistence=this.Du(e),await this.persistence.start(),this.localStore=this.vu(e),this.gcScheduler=this.Cu(e,this.localStore),this.indexBackfillerScheduler=this.Fu(e,this.localStore)}Cu(e,t){return null}Fu(e,t){return null}vu(e){return bu(this.persistence,new yu,e.initialUser,this.serializer)}Du(e){return new eu(nu.Vi,this.serializer)}bu(e){return new Hu}async terminate(){var e,t;null===(e=this.gcScheduler)||void 0===e||e.stop(),null===(t=this.indexBackfillerScheduler)||void 0===t||t.stop(),this.sharedClientState.shutdown(),await this.persistence.shutdown()}}rh.provider={build:()=>new rh};class sh extends rh{constructor(e){super(),this.cacheSizeBytes=e}Cu(e,t){S(this.persistence.referenceDelegate instanceof ru,46915);const n=this.persistence.referenceDelegate.garbageCollector;return new Na(n,e.asyncQueue,t)}Du(e){const t=void 0!==this.cacheSizeBytes?da.withCacheSize(this.cacheSizeBytes):da.DEFAULT;return new eu(e=>ru.Vi(e,t),this.serializer)}}class ih extends rh{constructor(e,t,n){super(),this.Mu=e,this.cacheSizeBytes=t,this.forceOwnership=n,this.kind="persistent",this.synchronizeTabs=!1}async initialize(e){await super.initialize(e),await this.Mu.initialize(this,e),await th(this.Mu.syncEngine),await Pc(this.Mu.remoteStore),await this.persistence.ji(()=>(this.gcScheduler&&!this.gcScheduler.started&&this.gcScheduler.start(),this.indexBackfillerScheduler&&!this.indexBackfillerScheduler.started&&this.indexBackfillerScheduler.start(),Promise.resolve()))}vu(e){return bu(this.persistence,new yu,e.initialUser,this.serializer)}Cu(e,t){const n=this.persistence.referenceDelegate.garbageCollector;return new Na(n,e.asyncQueue,t)}Fu(e,t){const n=new ze(t,this.persistence);return new Be(e.asyncQueue,n)}Du(e){const t=mu(e.databaseInfo.databaseId,e.databaseInfo.persistenceKey),n=void 0!==this.cacheSizeBytes?da.withCacheSize(this.cacheSizeBytes):da.DEFAULT;return new hu(this.synchronizeTabs,t,e.clientId,n,e.asyncQueue,ac(),uc(),this.serializer,this.sharedClientState,!!this.forceOwnership)}bu(e){return new Hu}}class oh extends ih{constructor(e,t){super(e,t,!1),this.Mu=e,this.cacheSizeBytes=t,this.synchronizeTabs=!0}async initialize(e){await super.initialize(e);const t=this.Mu.syncEngine;this.sharedClientState instanceof Wu&&(this.sharedClientState.syncEngine={Do:Ql.bind(null,t),vo:Jl.bind(null,t),Co:Zl.bind(null,t),Ps:Yl.bind(null,t),bo:Kl.bind(null,t)},await this.sharedClientState.start()),await this.persistence.ji(async e=>{await Wl(this.Mu.syncEngine,e),this.gcScheduler&&(e&&!this.gcScheduler.started?this.gcScheduler.start():e||this.gcScheduler.stop()),this.indexBackfillerScheduler&&(e&&!this.indexBackfillerScheduler.started?this.indexBackfillerScheduler.start():e||this.indexBackfillerScheduler.stop())})}bu(e){const t=ac();if(!Wu.C(t))throw new D(C.UNIMPLEMENTED,"IndexedDB persistence is only available on platforms that support LocalStorage.");const n=mu(e.databaseInfo.databaseId,e.databaseInfo.persistenceKey);return new Wu(t,e.asyncQueue,n,e.clientId,e.initialUser)}}class ah{async initialize(e,t){this.localStore||(this.localStore=e.localStore,this.sharedClientState=e.sharedClientState,this.datastore=this.createDatastore(t),this.remoteStore=this.createRemoteStore(t),this.eventManager=this.createEventManager(t),this.syncEngine=this.createSyncEngine(t,!e.synchronizeTabs),this.sharedClientState.onlineStateHandler=e=>Al(this.syncEngine,e,1),this.remoteStore.remoteSyncer.handleCredentialChange=$l.bind(null,this.syncEngine),await Kc(this.remoteStore,this.syncEngine.isPrimaryClient))}createEventManager(e){return new tl}createDatastore(e){const t=cc(e.databaseInfo.databaseId),n=(function(e){return new oc(e)})(e.databaseInfo);return(function(e,t,n,r){return new pc(e,t,n,r)})(e.authCredentials,e.appCheckCredentials,n,t)}createRemoteStore(e){return(function(e,t,n,r,s){return new vc(e,t,n,r,s)})(this.localStore,this.datastore,e.asyncQueue,e=>Al(this.syncEngine,e,0),Ju.C()?new Ju:new Xu)}createSyncEngine(e,t){return(function(e,t,n,r,s,i,o){const a=new bl(e,t,n,r,s,i);return o&&(a.fu=!0),a})(this.localStore,this.remoteStore,this.eventManager,this.sharedClientState,e.initialUser,e.maxConcurrentLimboResolutions,t)}async terminate(){var e,t;await(async function(e){const t=x(e);v(wc,"RemoteStore shutting down."),t.Ia.add(5),await bc(t),t.Ea.shutdown(),t.Aa.set("Unknown")})(this.remoteStore),null===(e=this.datastore)||void 0===e||e.terminate(),null===(t=this.eventManager)||void 0===t||t.terminate()}}function uh(e,t=10240){let n=0;return{async read(){if(n<e.byteLength){const r={value:e.slice(n,n+t),done:!1};return n+=t,r}return{done:!0}},async cancel(){},releaseLock(){},closed:Promise.resolve()}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */ah.provider={build:()=>new ah};class ch{constructor(e){this.observer=e,this.muted=!1}next(e){this.muted||this.observer.next&&this.xu(this.observer.next,e)}error(e){this.muted||(this.observer.error?this.xu(this.observer.error,e):I("Uncaught Error in snapshot listener:",e.toString()))}Ou(){this.muted=!0}xu(e,t){setTimeout(()=>{this.muted||e(t)},0)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class lh{constructor(e,t){this.Nu=e,this.serializer=t,this.metadata=new N,this.buffer=new Uint8Array,this.Bu=new TextDecoder("utf-8"),this.Lu().then(e=>{e&&e.Qa()?this.metadata.resolve(e.qa.metadata):this.metadata.reject(new Error(`The first element of the bundle is not a metadata, it is\n             ${JSON.stringify(null==e?void 0:e.qa)}`))},e=>this.metadata.reject(e))}close(){return this.Nu.cancel()}async getMetadata(){return this.metadata.promise}async Su(){return await this.getMetadata(),this.Lu()}async Lu(){const e=await this.ku();if(null===e)return null;const t=this.Bu.decode(e),n=Number(t);isNaN(n)&&this.qu(`length string (${t}) is not valid number`);const r=await this.Qu(n);return new hl(JSON.parse(r),e.length+n)}$u(){return this.buffer.findIndex(e=>e==="{".charCodeAt(0))}async ku(){for(;this.$u()<0&&!await this.Uu(););if(0===this.buffer.length)return null;const e=this.$u();e<0&&this.qu("Reached the end of bundle when a length string is expected.");const t=this.buffer.slice(0,e);return this.buffer=this.buffer.slice(e),t}async Qu(e){for(;this.buffer.length<e;)await this.Uu()&&this.qu("Reached the end of bundle when more is expected.");const t=this.Bu.decode(this.buffer.slice(0,e));return this.buffer=this.buffer.slice(e),t}qu(e){throw this.Nu.cancel(),new Error(`Invalid bundle format: ${e}`)}async Uu(){const e=await this.Nu.read();if(!e.done){const t=new Uint8Array(this.buffer.length+e.value.length);t.set(this.buffer),t.set(e.value,this.buffer.length),this.buffer=t}return e.done}}
+/**
+   * @license
+   * Copyright 2025 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class hh{constructor(e,t){this.bundleData=e,this.serializer=t,this.cursor=0,this.elements=[];let n=this.Su();if(!n||!n.Qa())throw new Error(`The first element of the bundle is not a metadata object, it is\n         ${JSON.stringify(null==n?void 0:n.qa)}`);this.metadata=n;do{n=this.Su(),null!==n&&this.elements.push(n)}while(null!==n)}getMetadata(){return this.metadata}Ku(){return this.elements}Su(){if(this.cursor===this.bundleData.length)return null;const e=this.ku(),t=this.Qu(e);return new hl(JSON.parse(t),e)}Qu(e){if(this.cursor+e>this.bundleData.length)throw new D(C.INTERNAL,"Reached the end of bundle when more is expected.");return this.bundleData.slice(this.cursor,this.cursor+=e)}ku(){const e=this.cursor;let t=this.cursor;for(;t<this.bundleData.length;){if("{"===this.bundleData[t]){if(t===e)throw new Error("First character is a bracket and not a number");return this.cursor=t,Number(this.bundleData.slice(e,t))}t++}throw new Error("Reached the end of bundle when more is expected.")}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class dh{constructor(e){this.datastore=e,this.readVersions=new Map,this.mutations=[],this.committed=!1,this.lastTransactionError=null,this.writtenDocs=new Set}async lookup(e){if(this.ensureCommitNotCalled(),this.mutations.length>0)throw this.lastTransactionError=new D(C.INVALID_ARGUMENT,"Firestore transactions require all reads to be executed before all writes."),this.lastTransactionError;const t=await(async function(e,t){const n=x(e),r={documents:t.map(e=>Mi(n.serializer,e))},s=await n.Jo("BatchGetDocuments",n.serializer.databaseId,H.emptyPath(),r,t.length),i=new Map;s.forEach(e=>{const t=Gi(n.serializer,e);i.set(t.key.toString(),t)});const o=[];return t.forEach(e=>{const t=i.get(e.toString());S(!!t,55234,{key:e}),o.push(t)}),o})(this.datastore,e);return t.forEach(e=>this.recordVersion(e)),t}set(e,t){this.write(t.toMutation(e,this.precondition(e))),this.writtenDocs.add(e.toString())}update(e,t){try{this.write(t.toMutation(e,this.preconditionForUpdate(e)))}catch(e){this.lastTransactionError=e}this.writtenDocs.add(e.toString())}delete(e){this.write(new Zs(e,this.precondition(e))),this.writtenDocs.add(e.toString())}async commit(){if(this.ensureCommitNotCalled(),this.lastTransactionError)throw this.lastTransactionError;const e=this.readVersions;this.mutations.forEach(t=>{e.delete(t.key.toString())}),e.forEach((e,t)=>{const n=J.fromPath(t);this.mutations.push(new ei(n,this.precondition(n)))}),await(async function(e,t){const n=x(e),r={writes:t.map(e=>Qi(n.serializer,e))};await n.Wo("Commit",n.serializer.databaseId,H.emptyPath(),r)})(this.datastore,this.mutations),this.committed=!0}recordVersion(e){let t;if(e.isFoundDocument())t=e.version;else{if(!e.isNoDocument())throw T(50498,{Wu:e.constructor.name});t=de.min()}const n=this.readVersions.get(e.key.toString());if(n){if(!t.isEqual(n))throw new D(C.ABORTED,"Document version changed between two reads.")}else this.readVersions.set(e.key.toString(),t)}precondition(e){const t=this.readVersions.get(e.toString());return!this.writtenDocs.has(e.toString())&&t?t.isEqual(de.min())?Us.exists(!1):Us.updateTime(t):Us.none()}preconditionForUpdate(e){const t=this.readVersions.get(e.toString());if(!this.writtenDocs.has(e.toString())&&t){if(t.isEqual(de.min()))throw new D(C.INVALID_ARGUMENT,"Can't update a document that doesn't exist.");return Us.updateTime(t)}return Us.exists(!0)}write(e){this.ensureCommitNotCalled(),this.mutations.push(e)}ensureCommitNotCalled(){}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class fh{constructor(e,t,n,r,s){this.asyncQueue=e,this.datastore=t,this.options=n,this.updateFunction=r,this.deferred=s,this.Gu=n.maxAttempts,this.F_=new lc(this.asyncQueue,"transaction_retry")}zu(){this.Gu-=1,this.ju()}ju(){this.F_.g_(async()=>{const e=new dh(this.datastore),t=this.Ju(e);t&&t.then(t=>{this.asyncQueue.enqueueAndForget(()=>e.commit().then(()=>{this.deferred.resolve(t)}).catch(e=>{this.Hu(e)}))}).catch(e=>{this.Hu(e)})})}Ju(e){try{const t=this.updateFunction(e);return!Ge(t)&&t.catch&&t.then?t:(this.deferred.reject(Error("Transaction callback must return a Promise")),null)}catch(e){return this.deferred.reject(e),null}}Hu(e){this.Gu>0&&this.Yu(e)?(this.Gu-=1,this.asyncQueue.enqueueAndForget(()=>(this.ju(),Promise.resolve()))):this.deferred.reject(e)}Yu(e){if("FirebaseError"===e.name){const t=e.code;return"aborted"===t||"failed-precondition"===t||"already-exists"===t||!ui(t)}return!1}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const mh="FirestoreClient";class gh{constructor(e,t,n,r,s){this.authCredentials=e,this.appCheckCredentials=t,this.asyncQueue=n,this.databaseInfo=r,this.user=g.UNAUTHENTICATED,this.clientId=U.newId(),this.authCredentialListener=()=>Promise.resolve(),this.appCheckCredentialListener=()=>Promise.resolve(),this._uninitializedComponentsProvider=s,this.authCredentials.start(n,async e=>{v(mh,"Received user=",e.uid),await this.authCredentialListener(e),this.user=e}),this.appCheckCredentials.start(n,e=>(v(mh,"Received new app check token=",e),this.appCheckCredentialListener(e,this.user)))}get configuration(){return{asyncQueue:this.asyncQueue,databaseInfo:this.databaseInfo,clientId:this.clientId,authCredentials:this.authCredentials,appCheckCredentials:this.appCheckCredentials,initialUser:this.user,maxConcurrentLimboResolutions:100}}setCredentialChangeListener(e){this.authCredentialListener=e}setAppCheckTokenChangeListener(e){this.appCheckCredentialListener=e}terminate(){this.asyncQueue.enterRestrictedMode();const e=new N;return this.asyncQueue.enqueueAndForgetEvenWhileRestricted(async()=>{try{this._onlineComponents&&await this._onlineComponents.terminate(),this._offlineComponents&&await this._offlineComponents.terminate(),this.authCredentials.shutdown(),this.appCheckCredentials.shutdown(),e.resolve()}catch(t){const n=Xc(t,"Failed to shutdown persistence");e.reject(n)}}),e.promise}}async function ph(e,t){e.asyncQueue.verifyOperationInProgress(),v(mh,"Initializing OfflineComponentProvider");const n=e.configuration;await t.initialize(n);let r=n.initialUser;e.setCredentialChangeListener(async e=>{r.isEqual(e)||(await _u(t.localStore,e),r=e)}),t.persistence.setDatabaseDeletedListener(()=>{b("Terminating Firestore due to IndexedDb database deletion"),e.terminate().then(()=>{v("Terminating Firestore due to IndexedDb database deletion completed successfully")}).catch(e=>{b("Terminating Firestore due to IndexedDb database deletion failed",e)})}),e._offlineComponents=t}async function yh(e,t){e.asyncQueue.verifyOperationInProgress();const n=await wh(e);v(mh,"Initializing OnlineComponentProvider"),await t.initialize(n,e.configuration),e.setCredentialChangeListener(e=>Gc(t.remoteStore,e)),e.setAppCheckTokenChangeListener((e,n)=>Gc(t.remoteStore,n)),e._onlineComponents=t}async function wh(e){if(!e._offlineComponents)if(e._uninitializedComponentsProvider){v(mh,"Using user provided OfflineComponentProvider");try{await ph(e,e._uninitializedComponentsProvider._offline)}catch(t){const n=t;if(!(function(e){return"FirebaseError"===e.name?e.code===C.FAILED_PRECONDITION||e.code===C.UNIMPLEMENTED:!("undefined"!=typeof DOMException&&e instanceof DOMException)||22===e.code||20===e.code||11===e.code})(n))throw n;b("Error using user provided cache. Falling back to memory cache: "+n),await ph(e,new rh)}}else v(mh,"Using default OfflineComponentProvider"),await ph(e,new sh(void 0));return e._offlineComponents}async function vh(e){return e._onlineComponents||(e._uninitializedComponentsProvider?(v(mh,"Using user provided OnlineComponentProvider"),await yh(e,e._uninitializedComponentsProvider._online)):(v(mh,"Using default OnlineComponentProvider"),await yh(e,new ah))),e._onlineComponents}function Ih(e){return wh(e).then(e=>e.persistence)}function bh(e){return wh(e).then(e=>e.localStore)}function _h(e){return vh(e).then(e=>e.remoteStore)}function Th(e){return vh(e).then(e=>e.syncEngine)}function Eh(e){return vh(e).then(e=>e.datastore)}async function Sh(e){const t=await vh(e),n=t.eventManager;return n.onListen=_l.bind(null,t.syncEngine),n.onUnlisten=xl.bind(null,t.syncEngine),n.onFirstRemoteStoreListen=Tl.bind(null,t.syncEngine),n.onLastRemoteStoreUnlisten=Cl.bind(null,t.syncEngine),n}function xh(e){return e.asyncQueue.enqueue(async()=>{const t=await Ih(e),n=await _h(e);return t.setNetworkEnabled(!0),(function(e){const t=x(e);return t.Ia.delete(0),Ic(t)})(n)})}function Ch(e){return e.asyncQueue.enqueue(async()=>{const t=await Ih(e),n=await _h(e);return t.setNetworkEnabled(!1),(async function(e){const t=x(e);t.Ia.add(0),await bc(t),t.Aa.set("Offline")})(n)})}function Dh(e,t){const n=new N;return e.asyncQueue.enqueueAndForget(async()=>(async function(e,t,n){try{const r=await(function(e,t){const n=x(e);return n.persistence.runTransaction("read document","readonly",e=>n.localDocuments.getDocument(e,t))})(e,t);r.isFoundDocument()?n.resolve(r):r.isNoDocument()?n.resolve(null):n.reject(new D(C.UNAVAILABLE,"Failed to get document from cache. (However, this document may exist on the server. Run again without setting 'source' in the GetOptions to attempt to retrieve the document from the server.)"))}catch(e){const r=Xc(e,`Failed to get document '${t} from cache`);n.reject(r)}})(await bh(e),t,n)),n.promise}function Nh(e,t,n={}){const r=new N;return e.asyncQueue.enqueueAndForget(async()=>(function(e,t,n,r,s){const i=new ch({next:a=>{i.Ou(),t.enqueueAndForget(()=>sl(e,o));const u=a.docs.has(n);!u&&a.fromCache?s.reject(new D(C.UNAVAILABLE,"Failed to get document because the client is offline.")):u&&a.fromCache&&r&&"server"===r.source?s.reject(new D(C.UNAVAILABLE,'Failed to get document from server. (However, this document does exist in the local cache. Run again without setting source to "server" to retrieve the cached document.)')):s.resolve(a)},error:e=>s.reject(e)}),o=new ll(Kr(n.path),i,{includeMetadataChanges:!0,ka:!0});return rl(e,o)})(await Sh(e),e.asyncQueue,t,n,r)),r.promise}function Ah(e,t){const n=new N;return e.asyncQueue.enqueueAndForget(async()=>(async function(e,t,n){try{const r=await Au(e,t,!0),s=new yl(t,r.qs),i=s.nu(r.documents),o=s.applyChanges(i,!1);n.resolve(o.snapshot)}catch(e){const r=Xc(e,`Failed to execute query '${t} against cache`);n.reject(r)}})(await bh(e),t,n)),n.promise}function kh(e,t,n={}){const r=new N;return e.asyncQueue.enqueueAndForget(async()=>(function(e,t,n,r,s){const i=new ch({next:n=>{i.Ou(),t.enqueueAndForget(()=>sl(e,o)),n.fromCache&&"server"===r.source?s.reject(new D(C.UNAVAILABLE,'Failed to get documents from server. (However, these documents may exist in the local cache. Run again without setting source to "server" to retrieve the cached documents.)')):s.resolve(n)},error:e=>s.reject(e)}),o=new ll(n,i,{includeMetadataChanges:!0,ka:!0});return rl(e,o)})(await Sh(e),e.asyncQueue,t,n,r)),r.promise}function Fh(e,t,n){const r=new N;return e.asyncQueue.enqueueAndForget(async()=>{try{const s=await Eh(e);r.resolve((async function(e,t,n){var r;const s=x(e),{request:i,ft:o,parent:a}=Ji(s.serializer,Yr(t),n);s.connection.Qo||delete i.parent;const u=(await s.Jo("RunAggregationQuery",s.serializer.databaseId,a,i,1)).filter(e=>!!e.result);S(1===u.length,64727);const c=null===(r=u[0].result)||void 0===r?void 0:r.aggregateFields;return Object.keys(c).reduce((e,t)=>(e[o[t]]=c[t],e),{})})(s,t,n))}catch(e){r.reject(e)}}),r.promise}function Rh(e,t){const n=new ch(t);return e.asyncQueue.enqueueAndForget(async()=>(function(e,t){x(e).Da.add(t),t.next()})(await Sh(e),n)),()=>{n.Ou(),e.asyncQueue.enqueueAndForget(async()=>(function(e,t){x(e).Da.delete(t)})(await Sh(e),n))}}function Vh(e,t,n,r){const s=(function(e,t){let n;return n="string"==typeof e?q().encode(e):e,(function(e,t){return new lh(e,t)})((function(e,t){if(e instanceof Uint8Array)return uh(e,t);if(e instanceof ArrayBuffer)return uh(new Uint8Array(e),t);if(e instanceof ReadableStream)return e.getReader();throw new Error("Source of `toByteStreamReader` has to be a ArrayBuffer or ReadableStream")})(n),t)})(n,cc(t));e.asyncQueue.enqueueAndForget(async()=>{nh(await Th(e),s,r)})}function Oh(e,t){return e.asyncQueue.enqueue(async()=>(function(e,t){const n=x(e);return n.persistence.runTransaction("Get named query","readonly",e=>n.Ti.getNamedQuery(e,t))})(await bh(e),t))}function Ph(e,t){return(function(e,t){return new hh(e,t)})(e,t)}function Mh(e,t){return e.asyncQueue.enqueue(async()=>(async function(e,t){const n=x(e),r=n.indexManager,s=[];return n.persistence.runTransaction("Configure indexes","readwrite",e=>r.getFieldIndexes(e).next(n=>
+/**
+      * @license
+      * Copyright 2017 Google LLC
+      *
+      * Licensed under the Apache License, Version 2.0 (the "License");
+      * you may not use this file except in compliance with the License.
+      * You may obtain a copy of the License at
+      *
+      *   http://www.apache.org/licenses/LICENSE-2.0
+      *
+      * Unless required by applicable law or agreed to in writing, software
+      * distributed under the License is distributed on an "AS IS" BASIS,
+      * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+      * See the License for the specific language governing permissions and
+      * limitations under the License.
+      */
+(function(e,t,n,r,s){e=[...e],t=[...t],e.sort(n),t.sort(n);const i=e.length,o=t.length;let a=0,u=0;for(;a<o&&u<i;){const i=n(e[u],t[a]);i<0?s(e[u++]):i>0?r(t[a++]):(a++,u++)}for(;a<o;)r(t[a++]);for(;u<i;)s(e[u++])})(n,t,ye,t=>{s.push(r.addFieldIndex(e,t))},t=>{s.push(r.deleteFieldIndex(e,t))})).next(()=>De.waitFor(s)))})(await bh(e),t))}function Lh(e,t){return e.asyncQueue.enqueue(async()=>(function(e,t){x(e).Cs.Rs=t})(await bh(e),t))}function qh(e){return e.asyncQueue.enqueue(async()=>(function(e){const t=x(e),n=t.indexManager;return t.persistence.runTransaction("Delete All Indexes","readwrite",e=>n.deleteAllFieldIndexes(e))})(await bh(e)))}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Uh(e){const t={};return void 0!==e.timeoutSeconds&&(t.timeoutSeconds=e.timeoutSeconds),t
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}const Bh=new Map,zh="firestore.googleapis.com",$h=!0;
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class jh{constructor(e){var t,n;if(void 0===e.host){if(void 0!==e.ssl)throw new D(C.INVALID_ARGUMENT,"Can't provide ssl option if host option is not set");this.host=zh,this.ssl=$h}else this.host=e.host,this.ssl=null!==(t=e.ssl)&&void 0!==t?t:$h;if(this.isUsingEmulator=void 0!==e.emulatorOptions,this.credentials=e.credentials,this.ignoreUndefinedProperties=!!e.ignoreUndefinedProperties,this.localCache=e.localCache,void 0===e.cacheSizeBytes)this.cacheSizeBytes=ha;else{if(-1!==e.cacheSizeBytes&&e.cacheSizeBytes<xa)throw new D(C.INVALID_ARGUMENT,"cacheSizeBytes must be at least 1048576");this.cacheSizeBytes=e.cacheSizeBytes}ee("experimentalForceLongPolling",e.experimentalForceLongPolling,"experimentalAutoDetectLongPolling",e.experimentalAutoDetectLongPolling),this.experimentalForceLongPolling=!!e.experimentalForceLongPolling,this.experimentalForceLongPolling?this.experimentalAutoDetectLongPolling=!1:void 0===e.experimentalAutoDetectLongPolling?this.experimentalAutoDetectLongPolling=!0:this.experimentalAutoDetectLongPolling=!!e.experimentalAutoDetectLongPolling,this.experimentalLongPollingOptions=Uh(null!==(n=e.experimentalLongPollingOptions)&&void 0!==n?n:{}),(function(e){if(void 0!==e.timeoutSeconds){if(isNaN(e.timeoutSeconds))throw new D(C.INVALID_ARGUMENT,`invalid long polling timeout: ${e.timeoutSeconds} (must not be NaN)`);if(e.timeoutSeconds<5)throw new D(C.INVALID_ARGUMENT,`invalid long polling timeout: ${e.timeoutSeconds} (minimum allowed value is 5)`);if(e.timeoutSeconds>30)throw new D(C.INVALID_ARGUMENT,`invalid long polling timeout: ${e.timeoutSeconds} (maximum allowed value is 30)`)}}
+/**
+      * @license
+      * Copyright 2020 Google LLC
+      *
+      * Licensed under the Apache License, Version 2.0 (the "License");
+      * you may not use this file except in compliance with the License.
+      * You may obtain a copy of the License at
+      *
+      *   http://www.apache.org/licenses/LICENSE-2.0
+      *
+      * Unless required by applicable law or agreed to in writing, software
+      * distributed under the License is distributed on an "AS IS" BASIS,
+      * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+      * See the License for the specific language governing permissions and
+      * limitations under the License.
+      */)(this.experimentalLongPollingOptions),this.useFetchStreams=!!e.useFetchStreams}isEqual(e){return this.host===e.host&&this.ssl===e.ssl&&this.credentials===e.credentials&&this.cacheSizeBytes===e.cacheSizeBytes&&this.experimentalForceLongPolling===e.experimentalForceLongPolling&&this.experimentalAutoDetectLongPolling===e.experimentalAutoDetectLongPolling&&(function(e,t){return e.timeoutSeconds===t.timeoutSeconds})(this.experimentalLongPollingOptions,e.experimentalLongPollingOptions)&&this.ignoreUndefinedProperties===e.ignoreUndefinedProperties&&this.useFetchStreams===e.useFetchStreams}}class Gh{constructor(e,t,n,r){this._authCredentials=e,this._appCheckCredentials=t,this._databaseId=n,this._app=r,this.type="firestore-lite",this._persistenceKey="(lite)",this._settings=new jh({}),this._settingsFrozen=!1,this._emulatorOptions={},this._terminateTask="notTerminated"}get app(){if(!this._app)throw new D(C.FAILED_PRECONDITION,"Firestore was not initialized using the Firebase SDK. 'app' is not available");return this._app}get _initialized(){return this._settingsFrozen}get _terminated(){return"notTerminated"!==this._terminateTask}_setSettings(e){if(this._settingsFrozen)throw new D(C.FAILED_PRECONDITION,"Firestore has already been started and its settings can no longer be changed. You can only modify settings before calling any other methods on a Firestore object.");this._settings=new jh(e),this._emulatorOptions=e.emulatorOptions||{},void 0!==e.credentials&&(this._authCredentials=(function(e){if(!e)return new k;switch(e.type){case"firstParty":return new O(e.sessionIndex||"0",e.iamToken||null,e.authTokenFactory||null);case"provider":return e.client;default:throw new D(C.INVALID_ARGUMENT,"makeAuthCredentialsProvider failed due to invalid credential type")}})(e.credentials))}_getSettings(){return this._settings}_getEmulatorOptions(){return this._emulatorOptions}_freezeSettings(){return this._settingsFrozen=!0,this._settings}_delete(){return"notTerminated"===this._terminateTask&&(this._terminateTask=this._terminate()),this._terminateTask}async _restart(){"notTerminated"===this._terminateTask?await this._terminate():this._terminateTask="notTerminated"}toJSON(){return{app:this._app,databaseId:this._databaseId,settings:this._settings}}_terminate(){return(function(e){const t=Bh.get(e);t&&(v("ComponentProvider","Removing Datastore"),Bh.delete(e),t.terminate())})(this),Promise.resolve()}}function Kh(e,t,n,r={}){var s;e=ie(e,Gh);const i=(0,l.isCloudWorkstation)(t),o=e._getSettings(),a=Object.assign(Object.assign({},o),{emulatorOptions:e._getEmulatorOptions()}),u=`${t}:${n}`;i&&((0,l.pingServer)(`https://${u}`),(0,l.updateEmulatorBanner)("Firestore",!0)),o.host!==zh&&o.host!==u&&b("Host has been set in both settings() and connectFirestoreEmulator(), emulator host will be used.");const c=Object.assign(Object.assign({},o),{host:u,ssl:i,emulatorOptions:r});if(!(0,l.deepEqual)(c,a)&&(e._setSettings(c),r.mockUserToken)){let t,n;if("string"==typeof r.mockUserToken)t=r.mockUserToken,n=g.MOCK_USER;else{t=(0,l.createMockUserToken)(r.mockUserToken,null===(s=e._app)||void 0===s?void 0:s.options.projectId);const i=r.mockUserToken.sub||r.mockUserToken.user_id;if(!i)throw new D(C.INVALID_ARGUMENT,"mockUserToken must contain 'sub' or 'user_id' field!");n=new g(i)}e._authCredentials=new F(new A(t,n))}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Qh{constructor(e,t,n){this.converter=t,this._query=n,this.type="query",this.firestore=e}withConverter(e){return new Qh(this.firestore,e,this._query)}}i.Query=Qh;class Wh{constructor(e,t,n){this.converter=t,this._key=n,this.type="document",this.firestore=e}get _path(){return this._key.path}get id(){return this._key.path.lastSegment()}get path(){return this._key.path.canonicalString()}get parent(){return new Hh(this.firestore,this.converter,this._key.path.popLast())}withConverter(e){return new Wh(this.firestore,e,this._key)}toJSON(){return{type:Wh._jsonSchemaVersion,referencePath:this._key.toString()}}static fromJSON(e,t,n){if(ue(t,Wh._jsonSchema))return new Wh(e,n||null,new J(H.fromString(t.referencePath)))}}i.DocumentReference=Wh,Wh._jsonSchemaVersion="firestore/documentReference/1.0",Wh._jsonSchema={type:ae("string",Wh._jsonSchemaVersion),referencePath:ae("string")};class Hh extends Qh{constructor(e,t,n){super(e,t,Kr(n)),this._path=n,this.type="collection"}get id(){return this._query.path.lastSegment()}get path(){return this._query.path.canonicalString()}get parent(){const e=this._path.popLast();return e.isEmpty()?null:new Wh(this.firestore,null,new J(e))}withConverter(e){return new Hh(this.firestore,e,this._path)}}function Xh(e,t,...n){if(e=(0,l.getModularInstance)(e),1===arguments.length&&(t=U.newId()),Z("doc","path",t),e instanceof Gh){const r=H.fromString(t,...n);return te(r),new Wh(e,null,new J(r))}{if(!(e instanceof Wh||e instanceof Hh))throw new D(C.INVALID_ARGUMENT,"Expected first argument to collection() to be a CollectionReference, a DocumentReference or FirebaseFirestore");const r=e._path.child(H.fromString(t,...n));return te(r),new Wh(e.firestore,e instanceof Hh?e.converter:null,new J(r))}}function Yh(e,t){return e=(0,l.getModularInstance)(e),t=(0,l.getModularInstance)(t),e instanceof Qh&&t instanceof Qh&&e.firestore===t.firestore&&ts(e._query,t._query)&&e.converter===t.converter
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}i.CollectionReference=Hh;const Jh="AsyncQueue";class Zh{constructor(e=Promise.resolve()){this.Zu=[],this.Xu=!1,this.ec=[],this.tc=null,this.nc=!1,this.rc=!1,this.sc=[],this.F_=new lc(this,"async_queue_retry"),this.oc=()=>{const e=uc();e&&v(Jh,"Visibility state changed to "+e.visibilityState),this.F_.y_()},this._c=e;const t=uc();t&&"function"==typeof t.addEventListener&&t.addEventListener("visibilitychange",this.oc)}get isShuttingDown(){return this.Xu}enqueueAndForget(e){this.enqueue(e)}enqueueAndForgetEvenWhileRestricted(e){this.ac(),this.uc(e)}enterRestrictedMode(e){if(!this.Xu){this.Xu=!0,this.rc=e||!1;const t=uc();t&&"function"==typeof t.removeEventListener&&t.removeEventListener("visibilitychange",this.oc)}}enqueue(e){if(this.ac(),this.Xu)return new Promise(()=>{});const t=new N;return this.uc(()=>this.Xu&&this.rc?Promise.resolve():(e().then(t.resolve,t.reject),t.promise)).then(()=>t.promise)}enqueueRetryable(e){this.enqueueAndForget(()=>(this.Zu.push(e),this.cc()))}async cc(){if(0!==this.Zu.length){try{await this.Zu[0](),this.Zu.shift(),this.F_.reset()}catch(e){if(!Oe(e))throw e;v(Jh,"Operation failed with retryable error: "+e)}this.Zu.length>0&&this.F_.g_(()=>this.cc())}}uc(e){const t=this._c.then(()=>(this.nc=!0,e().catch(e=>{throw this.tc=e,this.nc=!1,I("INTERNAL UNHANDLED ERROR: ",ed(e)),e}).then(e=>(this.nc=!1,e))));return this._c=t,t}enqueueAfterDelay(e,t,n){this.ac(),this.sc.indexOf(e)>-1&&(t=0);const r=Hc.createAndSchedule(this,e,t,n,e=>this.lc(e));return this.ec.push(r),r}ac(){this.tc&&T(47125,{hc:ed(this.tc)})}verifyOperationInProgress(){}async Pc(){let e;do{e=this._c,await e}while(e!==this._c)}Tc(e){for(const t of this.ec)if(t.timerId===e)return!0;return!1}Ic(e){return this.Pc().then(()=>{this.ec.sort((e,t)=>e.targetTimeMs-t.targetTimeMs);for(const t of this.ec)if(t.skipDelay(),"all"!==e&&t.timerId===e)break;return this.Pc()})}dc(e){this.sc.push(e)}lc(e){const t=this.ec.indexOf(e);this.ec.splice(t,1)}}function ed(e){let t=e.message||"";return e.stack&&(t=e.stack.includes(e.message)?e.stack:e.message+"\n"+e.stack),t
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */}function td(e){return(function(e,t){if("object"!=typeof e||null===e)return!1;const n=e;for(const e of t)if(e in n&&"function"==typeof n[e])return!0;return!1}
+/**
+    * @license
+    * Copyright 2020 Google LLC
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copy of the License at
+    *
+    *   http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    */)(e,["next","error","complete"])}class nd{constructor(){this._progressObserver={},this._taskCompletionResolver=new N,this._lastProgress={taskState:"Running",totalBytes:0,totalDocuments:0,bytesLoaded:0,documentsLoaded:0}}onProgress(e,t,n){this._progressObserver={next:e,error:t,complete:n}}catch(e){return this._taskCompletionResolver.promise.catch(e)}then(e,t){return this._taskCompletionResolver.promise.then(e,t)}_completeWith(e){this._updateProgress(e),this._progressObserver.complete&&this._progressObserver.complete(),this._taskCompletionResolver.resolve(e)}_failWith(e){this._lastProgress.taskState="Error",this._progressObserver.next&&this._progressObserver.next(this._lastProgress),this._progressObserver.error&&this._progressObserver.error(e),this._taskCompletionResolver.reject(e)}_updateProgress(e){this._lastProgress=e,this._progressObserver.next&&this._progressObserver.next(e)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.LoadBundleTask=nd;i.CACHE_SIZE_UNLIMITED=-1;class rd extends Gh{constructor(e,t,n,r){super(e,t,n,r),this.type="firestore",this._queue=new Zh,this._persistenceKey=(null==r?void 0:r.name)||"[DEFAULT]"}async _terminate(){if(this._firestoreClient){const e=this._firestoreClient.terminate();this._queue=new Zh(e),this._firestoreClient=void 0,await e}}}function sd(e){if(e._terminated)throw new D(C.FAILED_PRECONDITION,"The client has already been terminated.");return e._firestoreClient||id(e),e._firestoreClient}function id(e){var t,n,r;const s=e._freezeSettings(),i=(function(e,t,n,r){return new kn(e,t,n,r.host,r.ssl,r.experimentalForceLongPolling,r.experimentalAutoDetectLongPolling,Uh(r.experimentalLongPollingOptions),r.useFetchStreams,r.isUsingEmulator)})(e._databaseId,(null===(t=e._app)||void 0===t?void 0:t.options.appId)||"",e._persistenceKey,s);e._componentsProvider||(null===(n=s.localCache)||void 0===n?void 0:n._offlineComponentProvider)&&(null===(r=s.localCache)||void 0===r?void 0:r._onlineComponentProvider)&&(e._componentsProvider={_offline:s.localCache._offlineComponentProvider,_online:s.localCache._onlineComponentProvider}),e._firestoreClient=new gh(e._authCredentials,e._appCheckCredentials,e._queue,i,e._componentsProvider&&(function(e){const t=null==e?void 0:e._online.build();return{_offline:null==e?void 0:e._offline.build(t),_online:t}})(e._componentsProvider))}function od(e,t,n){if((e=ie(e,rd))._firestoreClient||e._terminated)throw new D(C.FAILED_PRECONDITION,"Firestore has already been started and persistence can no longer be enabled. You can only enable persistence before calling any other methods on a Firestore object.");if(e._componentsProvider||e._getSettings().localCache)throw new D(C.FAILED_PRECONDITION,"SDK cache is already specified.");e._componentsProvider={_online:t,_offline:n},id(e)}function ad(e,t){const n=sd(e=ie(e,rd)),r=new nd;return Vh(n,e._databaseId,t,r),r}function ud(e,t){return Oh(sd(e=ie(e,rd)),t).then(t=>t?new Qh(e,null,t.query):null)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.Firestore=rd;class cd{constructor(e="count",t){this._internalFieldPath=t,this.type="AggregateField",this.aggregateType=e}}i.AggregateField=cd;class ld{constructor(e,t,n){this._userDataWriter=t,this._data=n,this.type="AggregateQuerySnapshot",this.query=e}data(){return this._userDataWriter.convertObjectMap(this._data)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.AggregateQuerySnapshot=ld;class hd{constructor(e){this._byteString=e}static fromBase64String(e){try{return new hd(vn.fromBase64String(e))}catch(e){throw new D(C.INVALID_ARGUMENT,"Failed to construct data from Base64 string: "+e)}}static fromUint8Array(e){return new hd(vn.fromUint8Array(e))}toBase64(){return this._byteString.toBase64()}toUint8Array(){return this._byteString.toUint8Array()}toString(){return"Bytes(base64: "+this.toBase64()+")"}isEqual(e){return this._byteString.isEqual(e._byteString)}toJSON(){return{type:hd._jsonSchemaVersion,bytes:this.toBase64()}}static fromJSON(e){if(ue(e,hd._jsonSchema))return hd.fromBase64String(e.bytes)}}i.Bytes=hd,hd._jsonSchemaVersion="firestore/bytes/1.0",hd._jsonSchema={type:ae("string",hd._jsonSchemaVersion),bytes:ae("string")};
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class dd{constructor(...e){for(let t=0;t<e.length;++t)if(0===e[t].length)throw new D(C.INVALID_ARGUMENT,"Invalid field name at argument $(i + 1). Field names must not be empty.");this._internalPath=new Y(e)}isEqual(e){return this._internalPath.isEqual(e._internalPath)}}i.FieldPath=dd;class fd{constructor(e){this._methodName=e}}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.FieldValue=fd;class md{constructor(e,t){if(!isFinite(e)||e<-90||e>90)throw new D(C.INVALID_ARGUMENT,"Latitude must be a number between -90 and 90, but was: "+e);if(!isFinite(t)||t<-180||t>180)throw new D(C.INVALID_ARGUMENT,"Longitude must be a number between -180 and 180, but was: "+t);this._lat=e,this._long=t}get latitude(){return this._lat}get longitude(){return this._long}isEqual(e){return this._lat===e._lat&&this._long===e._long}_compareTo(e){return B(this._lat,e._lat)||B(this._long,e._long)}toJSON(){return{latitude:this._lat,longitude:this._long,type:md._jsonSchemaVersion}}static fromJSON(e){if(ue(e,md._jsonSchema))return new md(e.latitude,e.longitude)}}i.GeoPoint=md,md._jsonSchemaVersion="firestore/geoPoint/1.0",md._jsonSchema={type:ae("string",md._jsonSchemaVersion),latitude:ae("number"),longitude:ae("number")};
+/**
+   * @license
+   * Copyright 2024 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class gd{constructor(e){this._values=(e||[]).map(e=>e)}toArray(){return this._values.map(e=>e)}isEqual(e){return(function(e,t){if(e.length!==t.length)return!1;for(let n=0;n<e.length;++n)if(e[n]!==t[n])return!1;return!0})(this._values,e._values)}toJSON(){return{type:gd._jsonSchemaVersion,vectorValues:this._values}}static fromJSON(e){if(ue(e,gd._jsonSchema)){if(Array.isArray(e.vectorValues)&&e.vectorValues.every(e=>"number"==typeof e))return new gd(e.vectorValues);throw new D(C.INVALID_ARGUMENT,"Expected 'vectorValues' field to be a number array")}}}i.VectorValue=gd,gd._jsonSchemaVersion="firestore/vectorValue/1.0",gd._jsonSchema={type:ae("string",gd._jsonSchemaVersion),vectorValues:ae("object")};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const pd=/^__.*__$/;class yd{constructor(e,t,n){this.data=e,this.fieldMask=t,this.fieldTransforms=n}toMutation(e,t){return null!==this.fieldMask?new Hs(e,this.data,this.fieldMask,t,this.fieldTransforms):new Ws(e,this.data,t,this.fieldTransforms)}}class wd{constructor(e,t,n){this.data=e,this.fieldMask=t,this.fieldTransforms=n}toMutation(e,t){return new Hs(e,this.data,this.fieldMask,t,this.fieldTransforms)}}function vd(e){switch(e){case 0:case 2:case 1:return!0;case 3:case 4:return!1;default:throw T(40011,{Ec:e})}}class Id{constructor(e,t,n,r,s,i){this.settings=e,this.databaseId=t,this.serializer=n,this.ignoreUndefinedProperties=r,void 0===s&&this.Ac(),this.fieldTransforms=s||[],this.fieldMask=i||[]}get path(){return this.settings.path}get Ec(){return this.settings.Ec}Rc(e){return new Id(Object.assign(Object.assign({},this.settings),e),this.databaseId,this.serializer,this.ignoreUndefinedProperties,this.fieldTransforms,this.fieldMask)}Vc(e){var t;const n=null===(t=this.path)||void 0===t?void 0:t.child(e),r=this.Rc({path:n,mc:!1});return r.fc(e),r}gc(e){var t;const n=null===(t=this.path)||void 0===t?void 0:t.child(e),r=this.Rc({path:n,mc:!1});return r.Ac(),r}yc(e){return this.Rc({path:void 0,mc:!0})}wc(e){return Ud(e,this.settings.methodName,this.settings.Sc||!1,this.path,this.settings.bc)}contains(e){return void 0!==this.fieldMask.find(t=>e.isPrefixOf(t))||void 0!==this.fieldTransforms.find(t=>e.isPrefixOf(t.field))}Ac(){if(this.path)for(let e=0;e<this.path.length;e++)this.fc(this.path.get(e))}fc(e){if(0===e.length)throw this.wc("Document fields must not be empty");if(vd(this.Ec)&&pd.test(e))throw this.wc('Document fields cannot begin and end with "__"')}}class bd{constructor(e,t,n){this.databaseId=e,this.ignoreUndefinedProperties=t,this.serializer=n||cc(e)}Dc(e,t,n,r=!1){return new Id({Ec:e,methodName:t,bc:n,path:Y.emptyPath(),mc:!1,Sc:r},this.databaseId,this.serializer,this.ignoreUndefinedProperties)}}function _d(e){const t=e._freezeSettings(),n=cc(e._databaseId);return new bd(e._databaseId,!!t.ignoreUndefinedProperties,n)}function Td(e,t,n,r,s,i={}){const o=e.Dc(i.merge||i.mergeFields?2:0,t,n,s);Pd("Data must be an object, but it was:",o,r);const a=Vd(r,o);let u,c;if(i.merge)u=new yn(o.fieldMask),c=o.fieldTransforms;else if(i.mergeFields){const e=[];for(const r of i.mergeFields){const s=Md(t,r,n);if(!o.contains(s))throw new D(C.INVALID_ARGUMENT,`Field '${s}' is specified in your field mask but missing from your input data.`);Bd(e,s)||e.push(s)}u=new yn(e),c=o.fieldTransforms.filter(e=>u.covers(e.field))}else u=null,c=o.fieldTransforms;return new yd(new cr(a),u,c)}class Ed extends fd{_toFieldTransform(e){if(2!==e.Ec)throw 1===e.Ec?e.wc(`${this._methodName}() can only appear at the top level of your update data`):e.wc(`${this._methodName}() cannot be used with set() unless you pass {merge:true}`);return e.fieldMask.push(e.path),null}isEqual(e){return e instanceof Ed}}function Sd(e,t,n){return new Id({Ec:3,bc:t.settings.bc,methodName:e._methodName,mc:n},t.databaseId,t.serializer,t.ignoreUndefinedProperties)}class xd extends fd{_toFieldTransform(e){return new Ms(e.path,new Ns)}isEqual(e){return e instanceof xd}}class Cd extends fd{constructor(e,t){super(e),this.vc=t}_toFieldTransform(e){const t=Sd(this,e,!0),n=this.vc.map(e=>Rd(e,t)),r=new As(n);return new Ms(e.path,r)}isEqual(e){return e instanceof Cd&&(0,l.deepEqual)(this.vc,e.vc)}}class Dd extends fd{constructor(e,t){super(e),this.vc=t}_toFieldTransform(e){const t=Sd(this,e,!0),n=this.vc.map(e=>Rd(e,t)),r=new Fs(n);return new Ms(e.path,r)}isEqual(e){return e instanceof Dd&&(0,l.deepEqual)(this.vc,e.vc)}}class Nd extends fd{constructor(e,t){super(e),this.Cc=t}_toFieldTransform(e){const t=new Vs(e.serializer,Es(e.serializer,this.Cc));return new Ms(e.path,t)}isEqual(e){return e instanceof Nd&&this.Cc===e.Cc}}function Ad(e,t,n,r){const s=e.Dc(1,t,n);Pd("Data must be an object, but it was:",s,r);const i=[],o=cr.empty();un(r,(e,r)=>{const a=qd(t,e,n);r=(0,l.getModularInstance)(r);const u=s.gc(a);if(r instanceof Ed)i.push(a);else{const e=Rd(r,u);null!=e&&(i.push(a),o.set(a,e))}});const a=new yn(i);return new wd(o,a,s.fieldTransforms)}function kd(e,t,n,r,s,i){const o=e.Dc(1,t,n),a=[Md(t,r,n)],u=[s];if(i.length%2!=0)throw new D(C.INVALID_ARGUMENT,`Function ${t}() needs to be called with an even number of arguments that alternate between field names and values.`);for(let e=0;e<i.length;e+=2)a.push(Md(t,i[e])),u.push(i[e+1]);const c=[],h=cr.empty();for(let e=a.length-1;e>=0;--e)if(!Bd(c,a[e])){const t=a[e];let n=u[e];n=(0,l.getModularInstance)(n);const r=o.gc(t);if(n instanceof Ed)c.push(t);else{const e=Rd(n,r);null!=e&&(c.push(t),h.set(t,e))}}const d=new yn(c);return new wd(h,d,o.fieldTransforms)}function Fd(e,t,n,r=!1){return Rd(n,e.Dc(r?4:3,t))}function Rd(e,t){if(Od(e=(0,l.getModularInstance)(e)))return Pd("Unsupported field value:",t,e),Vd(e,t);if(e instanceof fd)return(function(e,t){if(!vd(t.Ec))throw t.wc(`${e._methodName}() can only be used with update() and set()`);if(!t.path)throw t.wc(`${e._methodName}() is not currently supported inside arrays`);const n=e._toFieldTransform(t);n&&t.fieldTransforms.push(n)})(e,t),null;if(void 0===e&&t.ignoreUndefinedProperties)return null;if(t.path&&t.fieldMask.push(t.path),e instanceof Array){if(t.settings.mc&&4!==t.Ec)throw t.wc("Nested arrays are not supported");return(function(e,t){const n=[];let r=0;for(const s of e){let e=Rd(s,t.yc(r));null==e&&(e={nullValue:"NULL_VALUE"}),n.push(e),r++}return{arrayValue:{values:n}}})(e,t)}return(function(e,t){if(null===(e=(0,l.getModularInstance)(e)))return{nullValue:"NULL_VALUE"};if("number"==typeof e)return Es(t.serializer,e);if("boolean"==typeof e)return{booleanValue:e};if("string"==typeof e)return{stringValue:e};if(e instanceof Date){const n=he.fromDate(e);return{timestampValue:Ai(t.serializer,n)}}if(e instanceof he){const n=new he(e.seconds,1e3*Math.floor(e.nanoseconds/1e3));return{timestampValue:Ai(t.serializer,n)}}if(e instanceof md)return{geoPointValue:{latitude:e.latitude,longitude:e.longitude}};if(e instanceof hd)return{bytesValue:ki(t.serializer,e._byteString)};if(e instanceof Wh){const n=t.databaseId,r=e.firestore._databaseId;if(!r.isEqual(n))throw t.wc(`Document reference is for database ${r.projectId}/${r.database} but should be for database ${n.projectId}/${n.database}`);return{referenceValue:Vi(e.firestore._databaseId||t.databaseId,e._key.path)}}if(e instanceof gd)return(function(e,t){return{mapValue:{fields:{[Vn]:{stringValue:Mn},[Ln]:{arrayValue:{values:e.toArray().map(e=>{if("number"!=typeof e)throw t.wc("VectorValues must only contain numeric values.");return _s(t.serializer,e)})}}}}}})(e,t);throw t.wc(`Unsupported field value: ${se(e)}`)})(e,t)}function Vd(e,t){const n={};return ln(e)?t.path&&t.path.length>0&&t.fieldMask.push(t.path):un(e,(e,r)=>{const s=Rd(r,t.Vc(e));null!=s&&(n[e]=s)}),{mapValue:{fields:n}}}function Od(e){return!("object"!=typeof e||null===e||e instanceof Array||e instanceof Date||e instanceof he||e instanceof md||e instanceof hd||e instanceof Wh||e instanceof fd||e instanceof gd)}function Pd(e,t,n){if(!Od(n)||!re(n)){const r=se(n);throw"an object"===r?t.wc(e+" a custom object"):t.wc(e+" "+r)}}function Md(e,t,n){if((t=(0,l.getModularInstance)(t))instanceof dd)return t._internalPath;if("string"==typeof t)return qd(e,t);throw Ud("Field path arguments must be of type string or ",e,!1,void 0,n)}const Ld=new RegExp("[~\\*/\\[\\]]");function qd(e,t,n){if(t.search(Ld)>=0)throw Ud(`Invalid field path (${t}). Paths must not contain '~', '*', '/', '[', or ']'`,e,!1,void 0,n);try{return new dd(...t.split("."))._internalPath}catch(r){throw Ud(`Invalid field path (${t}). Paths must not be empty, begin with '.', end with '.', or contain '..'`,e,!1,void 0,n)}}function Ud(e,t,n,r,s){const i=r&&!r.isEmpty(),o=void 0!==s;let a=`Function ${t}() called with invalid data`;n&&(a+=" (via `toFirestore()`)"),a+=". ";let u="";return(i||o)&&(u+=" (found",i&&(u+=` in field ${r}`),o&&(u+=` in document ${s}`),u+=")"),new D(C.INVALID_ARGUMENT,a+e+u)}function Bd(e,t){return e.some(e=>e.isEqual(t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class zd{constructor(e,t,n,r,s){this._firestore=e,this._userDataWriter=t,this._key=n,this._document=r,this._converter=s}get id(){return this._key.path.lastSegment()}get ref(){return new Wh(this._firestore,this._converter,this._key)}exists(){return null!==this._document}data(){if(this._document){if(this._converter){const e=new $d(this._firestore,this._userDataWriter,this._key,this._document,null);return this._converter.fromFirestore(e)}return this._userDataWriter.convertValue(this._document.data.value)}}get(e){if(this._document){const t=this._document.data.field(jd("DocumentSnapshot.get",e));if(null!==t)return this._userDataWriter.convertValue(t)}}}class $d extends zd{data(){return super.data()}}function jd(e,t){return"string"==typeof t?qd(e,t):t instanceof dd?t._internalPath:t._delegate._internalPath}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Gd(e){if("L"===e.limitType&&0===e.explicitOrderBy.length)throw new D(C.UNIMPLEMENTED,"limitToLast() queries require specifying at least one orderBy() clause")}class Kd{}class Qd extends Kd{}i.QueryConstraint=Qd;class Wd extends Qd{constructor(e,t,n){super(),this._field=e,this._op=t,this._value=n,this.type="where"}static _create(e,t,n){return new Wd(e,t,n)}_apply(e){const t=this._parse(e);return rf(e._query,t),new Qh(e.firestore,e.converter,Zr(e._query,t))}_parse(e){const t=_d(e.firestore),n=(function(e,t,n,r,s,i,o){let a;if(s.isKeyField()){if("array-contains"===i||"array-contains-any"===i)throw new D(C.INVALID_ARGUMENT,`Invalid Query. You can't perform '${i}' queries on documentId().`);if("in"===i||"not-in"===i){nf(o,i);const t=[];for(const n of o)t.push(tf(r,e,n));a={arrayValue:{values:t}}}else a=tf(r,e,o)}else"in"!==i&&"not-in"!==i&&"array-contains-any"!==i||nf(o,i),a=Fd(n,t,o,"in"===i||"not-in"===i);return wr.create(s,i,a)})(e._query,"where",t,e.firestore._databaseId,this._field,this._op,this._value);return n}}i.QueryFieldFilterConstraint=Wd;class Hd extends Kd{constructor(e,t){super(),this.type=e,this._queryConstraints=t}static _create(e,t){return new Hd(e,t)}_parse(e){const t=this._queryConstraints.map(t=>t._parse(e)).filter(e=>e.getFilters().length>0);return 1===t.length?t[0]:vr.create(t,this._getOperator())}_apply(e){const t=this._parse(e);return 0===t.getFilters().length?e:((function(e,t){let n=e;const r=t.getFlattenedFilters();for(const e of r)rf(n,e),n=Zr(n,e)})(e._query,t),new Qh(e.firestore,e.converter,Zr(e._query,t)))}_getQueryConstraints(){return this._queryConstraints}_getOperator(){return"and"===this.type?"and":"or"}}i.QueryCompositeFilterConstraint=Hd;class Xd extends Qd{constructor(e,t){super(),this._field=e,this._direction=t,this.type="orderBy"}static _create(e,t){return new Xd(e,t)}_apply(e){const t=(function(e,t,n){if(null!==e.startAt)throw new D(C.INVALID_ARGUMENT,"Invalid query. You must not call startAt() or startAfter() before calling orderBy().");if(null!==e.endAt)throw new D(C.INVALID_ARGUMENT,"Invalid query. You must not call endAt() or endBefore() before calling orderBy().");return new gr(t,n)})(e._query,this._field,this._direction);return new Qh(e.firestore,e.converter,(function(e,t){const n=e.explicitOrderBy.concat([t]);return new jr(e.path,e.collectionGroup,n,e.filters.slice(),e.limit,e.limitType,e.startAt,e.endAt)})(e._query,t))}}i.QueryOrderByConstraint=Xd;class Yd extends Qd{constructor(e,t,n){super(),this.type=e,this._limit=t,this._limitType=n}static _create(e,t,n){return new Yd(e,t,n)}_apply(e){return new Qh(e.firestore,e.converter,es(e._query,this._limit,this._limitType))}}i.QueryLimitConstraint=Yd;class Jd extends Qd{constructor(e,t,n){super(),this.type=e,this._docOrFields=t,this._inclusive=n}static _create(e,t,n){return new Jd(e,t,n)}_apply(e){const t=ef(e,this.type,this._docOrFields,this._inclusive);return new Qh(e.firestore,e.converter,(function(e,t){return new jr(e.path,e.collectionGroup,e.explicitOrderBy.slice(),e.filters.slice(),e.limit,e.limitType,t,e.endAt)})(e._query,t))}}i.QueryStartAtConstraint=Jd;class Zd extends Qd{constructor(e,t,n){super(),this.type=e,this._docOrFields=t,this._inclusive=n}static _create(e,t,n){return new Zd(e,t,n)}_apply(e){const t=ef(e,this.type,this._docOrFields,this._inclusive);return new Qh(e.firestore,e.converter,(function(e,t){return new jr(e.path,e.collectionGroup,e.explicitOrderBy.slice(),e.filters.slice(),e.limit,e.limitType,e.startAt,t)})(e._query,t))}}function ef(e,t,n,r){if(n[0]=(0,l.getModularInstance)(n[0]),n[0]instanceof zd)return(function(e,t,n,r,s){if(!r)throw new D(C.NOT_FOUND,`Can't use a DocumentSnapshot that doesn't exist for ${n}().`);const i=[];for(const n of Hr(e))if(n.field.isKeyField())i.push(Hn(t,r.key));else{const e=r.data.field(n.field);if(Dn(e))throw new D(C.INVALID_ARGUMENT,'Invalid query. You are trying to start or end a query using a document for which the field "'+n.field+'" is an uncommitted server timestamp. (Since the value of this field is unknown, you cannot start/end a query with it.)');if(null===e){const e=n.field.canonicalString();throw new D(C.INVALID_ARGUMENT,`Invalid query. You are trying to start or end a query using a document for which the field '${e}' (used as the orderBy) does not exist.`)}i.push(e)}return new dr(i,s)})(e._query,e.firestore._databaseId,t,n[0]._document,r);{const s=_d(e.firestore);return(function(e,t,n,r,s,i){const o=e.explicitOrderBy;if(s.length>o.length)throw new D(C.INVALID_ARGUMENT,`Too many arguments provided to ${r}(). The number of arguments must be less than or equal to the number of orderBy() clauses`);const a=[];for(let i=0;i<s.length;i++){const u=s[i];if(o[i].field.isKeyField()){if("string"!=typeof u)throw new D(C.INVALID_ARGUMENT,`Invalid query. Expected a string for document ID in ${r}(), but got a ${typeof u}`);if(!Wr(e)&&-1!==u.indexOf("/"))throw new D(C.INVALID_ARGUMENT,`Invalid query. When querying a collection and ordering by documentId(), the value passed to ${r}() must be a plain document ID, but '${u}' contains a slash.`);const n=e.path.child(H.fromString(u));if(!J.isDocumentKey(n))throw new D(C.INVALID_ARGUMENT,`Invalid query. When querying a collection group and ordering by documentId(), the value passed to ${r}() must result in a valid document path, but '${n}' is not because it contains an odd number of segments.`);const s=new J(n);a.push(Hn(t,s))}else{const e=Fd(n,r,u);a.push(e)}}return new dr(a,i)})(e._query,e.firestore._databaseId,s,t,n,r)}}function tf(e,t,n){if("string"==typeof(n=(0,l.getModularInstance)(n))){if(""===n)throw new D(C.INVALID_ARGUMENT,"Invalid query. When querying with documentId(), you must provide a valid document ID, but it was an empty string.");if(!Wr(t)&&-1!==n.indexOf("/"))throw new D(C.INVALID_ARGUMENT,`Invalid query. When querying a collection by documentId(), you must provide a plain document ID, but '${n}' contains a '/' character.`);const r=t.path.child(H.fromString(n));if(!J.isDocumentKey(r))throw new D(C.INVALID_ARGUMENT,`Invalid query. When querying a collection group by documentId(), the value provided must result in a valid document path, but '${r}' is not because it has an odd number of segments (${r.length}).`);return Hn(e,new J(r))}if(n instanceof Wh)return Hn(e,n._key);throw new D(C.INVALID_ARGUMENT,`Invalid query. When querying with documentId(), you must provide a valid string or a DocumentReference, but it was: ${se(n)}.`)}function nf(e,t){if(!Array.isArray(e)||0===e.length)throw new D(C.INVALID_ARGUMENT,`Invalid Query. A non-empty array is required for '${t.toString()}' filters.`)}function rf(e,t){const n=(function(e,t){for(const n of e)for(const e of n.getFlattenedFilters())if(t.indexOf(e.op)>=0)return e.op;return null})(e.filters,(function(e){switch(e){case"!=":return["!=","not-in"];case"array-contains-any":case"in":return["not-in"];case"not-in":return["array-contains-any","in","not-in","!="];default:return[]}})(t.op));if(null!==n)throw n===t.op?new D(C.INVALID_ARGUMENT,`Invalid query. You cannot use more than one '${t.op.toString()}' filter.`):new D(C.INVALID_ARGUMENT,`Invalid query. You cannot use '${t.op.toString()}' filters with '${n.toString()}' filters.`)}function sf(e,t){if(!(t instanceof Wd||t instanceof Hd))throw new D(C.INVALID_ARGUMENT,`Function ${e}() requires AppliableConstraints created with a call to 'where(...)', 'or(...)', or 'and(...)'.`)}i.QueryEndAtConstraint=Zd;class of{convertValue(e,t="none"){switch(Un(e)){case 0:return null;case 1:return e.booleanValue;case 2:return _n(e.integerValue||e.doubleValue);case 3:return this.convertTimestamp(e.timestampValue);case 4:return this.convertServerTimestamp(e,t);case 5:return e.stringValue;case 6:return this.convertBytes(Tn(e.bytesValue));case 7:return this.convertReference(e.referenceValue);case 8:return this.convertGeoPoint(e.geoPointValue);case 9:return this.convertArray(e.arrayValue,t);case 11:return this.convertObject(e.mapValue,t);case 10:return this.convertVectorValue(e.mapValue);default:throw T(62114,{value:e})}}convertObject(e,t){return this.convertObjectMap(e.fields,t)}convertObjectMap(e,t="none"){const n={};return un(e,(e,r)=>{n[e]=this.convertValue(r,t)}),n}convertVectorValue(e){var t,n,r;const s=null===(r=null===(n=null===(t=e.fields)||void 0===t?void 0:t[Ln].arrayValue)||void 0===n?void 0:n.values)||void 0===r?void 0:r.map(e=>_n(e.doubleValue));return new gd(s)}convertGeoPoint(e){return new md(_n(e.latitude),_n(e.longitude))}convertArray(e,t){return(e.values||[]).map(e=>this.convertValue(e,t))}convertServerTimestamp(e,t){switch(t){case"previous":const n=Nn(e);return null==n?null:this.convertValue(n,t);case"estimate":return this.convertTimestamp(An(e));default:return null}}convertTimestamp(e){const t=bn(e);return new he(t.seconds,t.nanos)}convertDocumentKey(e,t){const n=H.fromString(e);S(co(n),9688,{name:e});const r=new Rn(n.get(1),n.get(3)),s=new J(n.popFirst(5));return r.isEqual(t)||I(`Document ${s} contains a document reference within a different database (${r.projectId}/${r.database}) which is not supported. It will be treated as a reference in the current database (${t.projectId}/${t.database}) instead.`),s}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function af(e,t,n){let r;return r=e?n&&(n.merge||n.mergeFields)?e.toFirestore(t,n):e.toFirestore(t):t,r}i.AbstractUserDataWriter=of;class uf extends of{constructor(e){super(),this.firestore=e}convertBytes(e){return new hd(e)}convertReference(e){const t=this.convertDocumentKey(e,this.firestore._databaseId);return new Wh(this.firestore,null,t)}}function cf(){return new cd("count")}const lf="NOT SUPPORTED";class hf{constructor(e,t){this.hasPendingWrites=e,this.fromCache=t}isEqual(e){return this.hasPendingWrites===e.hasPendingWrites&&this.fromCache===e.fromCache}}i.SnapshotMetadata=hf;class df extends zd{constructor(e,t,n,r,s,i){super(e,t,n,r,i),this._firestore=e,this._firestoreImpl=e,this.metadata=s}exists(){return super.exists()}data(e={}){if(this._document){if(this._converter){const t=new ff(this._firestore,this._userDataWriter,this._key,this._document,this.metadata,null);return this._converter.fromFirestore(t,e)}return this._userDataWriter.convertValue(this._document.data.value,e.serverTimestamps)}}get(e,t={}){if(this._document){const n=this._document.data.field(jd("DocumentSnapshot.get",e));if(null!==n)return this._userDataWriter.convertValue(n,t.serverTimestamps)}}toJSON(){if(this.metadata.hasPendingWrites)throw new D(C.FAILED_PRECONDITION,"DocumentSnapshot.toJSON() attempted to serialize a document with pending writes. Await waitForPendingWrites() before invoking toJSON().");const e=this._document,t={};return t.type=df._jsonSchemaVersion,t.bundle="",t.bundleSource="DocumentSnapshot",t.bundleName=this._key.toString(),e&&e.isValidDocument()&&e.isFoundDocument()?(this._userDataWriter.convertObjectMap(e.data.value.mapValue.fields,"previous"),t.bundle=(this._firestore,this.ref.path,"NOT SUPPORTED"),t):t}}i.DocumentSnapshot=df,df._jsonSchemaVersion="firestore/documentSnapshot/1.0",df._jsonSchema={type:ae("string",df._jsonSchemaVersion),bundleSource:ae("string","DocumentSnapshot"),bundleName:ae("string"),bundle:ae("string")};class ff extends df{data(e={}){return super.data(e)}}i.QueryDocumentSnapshot=ff;class mf{constructor(e,t,n,r){this._firestore=e,this._userDataWriter=t,this._snapshot=r,this.metadata=new hf(r.hasPendingWrites,r.fromCache),this.query=n}get docs(){const e=[];return this.forEach(t=>e.push(t)),e}get size(){return this._snapshot.docs.size}get empty(){return 0===this.size}forEach(e,t){this._snapshot.docs.forEach(n=>{e.call(t,new ff(this._firestore,this._userDataWriter,n.key,n,new hf(this._snapshot.mutatedKeys.has(n.key),this._snapshot.fromCache),this.query.converter))})}docChanges(e={}){const t=!!e.includeMetadataChanges;if(t&&this._snapshot.excludesMetadataChanges)throw new D(C.INVALID_ARGUMENT,"To include metadata changes with your document changes, you must also pass { includeMetadataChanges:true } to onSnapshot().");return this._cachedChanges&&this._cachedChangesIncludeMetadataChanges===t||(this._cachedChanges=(function(e,t){if(e._snapshot.oldDocs.isEmpty()){let t=0;return e._snapshot.docChanges.map(n=>{const r=new ff(e._firestore,e._userDataWriter,n.doc.key,n.doc,new hf(e._snapshot.mutatedKeys.has(n.doc.key),e._snapshot.fromCache),e.query.converter);return n.doc,{type:"added",doc:r,oldIndex:-1,newIndex:t++}})}{let n=e._snapshot.oldDocs;return e._snapshot.docChanges.filter(e=>t||3!==e.type).map(t=>{const r=new ff(e._firestore,e._userDataWriter,t.doc.key,t.doc,new hf(e._snapshot.mutatedKeys.has(t.doc.key),e._snapshot.fromCache),e.query.converter);let s=-1,i=-1;return 0!==t.type&&(s=n.indexOf(t.doc.key),n=n.delete(t.doc.key)),1!==t.type&&(n=n.add(t.doc),i=n.indexOf(t.doc.key)),{type:gf(t.type),doc:r,oldIndex:s,newIndex:i}})}})(this,t),this._cachedChangesIncludeMetadataChanges=t),this._cachedChanges}toJSON(){if(this.metadata.hasPendingWrites)throw new D(C.FAILED_PRECONDITION,"QuerySnapshot.toJSON() attempted to serialize a document with pending writes. Await waitForPendingWrites() before invoking toJSON().");const e={};e.type=mf._jsonSchemaVersion,e.bundleSource="QuerySnapshot",e.bundleName=U.newId(),this._firestore._databaseId.database,this._firestore._databaseId.projectId;const t=[],n=[],r=[];return this.docs.forEach(e=>{null!==e._document&&(t.push(e._document),n.push(this._userDataWriter.convertObjectMap(e._document.data.value.mapValue.fields,"previous")),r.push(e.ref.path))}),e.bundle=(this._firestore,this.query._query,e.bundleName,"NOT SUPPORTED"),e}}function gf(e){switch(e){case 0:return"added";case 2:case 3:return"modified";case 1:return"removed";default:return T(61501,{type:e})}}i.QuerySnapshot=mf,mf._jsonSchemaVersion="firestore/querySnapshot/1.0",mf._jsonSchema={type:ae("string",mf._jsonSchemaVersion),bundleSource:ae("string","QuerySnapshot"),bundleName:ae("string"),bundle:ae("string")};class pf extends of{constructor(e){super(),this.firestore=e}convertBytes(e){return new hd(e)}convertReference(e){const t=this.convertDocumentKey(e,this.firestore._databaseId);return new Wh(this.firestore,null,t)}}function yf(e,...t){var n,r,s;e=(0,l.getModularInstance)(e);let i={includeMetadataChanges:!1,source:"default"},o=0;"object"!=typeof t[o]||td(t[o])||(i=t[o++]);const a={includeMetadataChanges:i.includeMetadataChanges,source:i.source};if(td(t[o])){const e=t[o];t[o]=null===(n=e.next)||void 0===n?void 0:n.bind(e),t[o+1]=null===(r=e.error)||void 0===r?void 0:r.bind(e),t[o+2]=null===(s=e.complete)||void 0===s?void 0:s.bind(e)}let u,c,h;if(e instanceof Wh)c=ie(e.firestore,rd),h=Kr(e._key.path),u={next:n=>{t[o]&&t[o](vf(c,e,n))},error:t[o+1],complete:t[o+2]};else{const n=ie(e,Qh);c=ie(n.firestore,rd),h=n._query;const r=new pf(c);u={next:e=>{t[o]&&t[o](new mf(c,r,n,e))},error:t[o+1],complete:t[o+2]},Gd(e._query)}return(function(e,t,n,r){const s=new ch(r),i=new ll(t,s,n);return e.asyncQueue.enqueueAndForget(async()=>rl(await Sh(e),i)),()=>{s.Ou(),e.asyncQueue.enqueueAndForget(async()=>sl(await Sh(e),i))}})(sd(c),h,a,u)}function wf(e,t){return(function(e,t){const n=new N;return e.asyncQueue.enqueueAndForget(async()=>Dl(await Th(e),t,n)),n.promise})(sd(e),t)}function vf(e,t,n){const r=n.docs.get(t._key),s=new pf(e);return new df(e,s,t._key,r,new hf(n.hasPendingWrites,n.fromCache),t.converter)}function If(e,t){const n=ie(e.firestore,rd),r=sd(n),s=cn(t,(e,t)=>new si(t,e.aggregateType,e._internalFieldPath));return Fh(r,e._query,s).then(t=>(function(e,t,n){const r=new pf(e);return new ld(t,r,n)}
+/**
+    * @license
+    * Copyright 2023 Google LLC
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copy of the License at
+    *
+    *   http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    */)(n,e,t))}class bf{constructor(e){this.kind="memory",this._onlineComponentProvider=ah.provider,(null==e?void 0:e.garbageCollector)?this._offlineComponentProvider=e.garbageCollector._offlineComponentProvider:this._offlineComponentProvider={build:()=>new sh(void 0)}}toJSON(){return{kind:this.kind}}}class _f{constructor(e){let t;this.kind="persistent",(null==e?void 0:e.tabManager)?(e.tabManager._initialize(e),t=e.tabManager):(t=Cf(void 0),t._initialize(e)),this._onlineComponentProvider=t._onlineComponentProvider,this._offlineComponentProvider=t._offlineComponentProvider}toJSON(){return{kind:this.kind}}}class Tf{constructor(){this.kind="memoryEager",this._offlineComponentProvider=rh.provider}toJSON(){return{kind:this.kind}}}class Ef{constructor(e){this.kind="memoryLru",this._offlineComponentProvider={build:()=>new sh(e)}}toJSON(){return{kind:this.kind}}}class Sf{constructor(e){this.forceOwnership=e,this.kind="persistentSingleTab"}toJSON(){return{kind:this.kind}}_initialize(e){this._onlineComponentProvider=ah.provider,this._offlineComponentProvider={build:t=>new ih(t,null==e?void 0:e.cacheSizeBytes,this.forceOwnership)}}}class xf{constructor(){this.kind="PersistentMultipleTab"}toJSON(){return{kind:this.kind}}_initialize(e){this._onlineComponentProvider=ah.provider,this._offlineComponentProvider={build:t=>new oh(t,null==e?void 0:e.cacheSizeBytes)}}}function Cf(e){return new Sf(null==e?void 0:e.forceOwnership)}const Df={maxAttempts:5};
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Nf{constructor(e,t){this._firestore=e,this._commitHandler=t,this._mutations=[],this._committed=!1,this._dataReader=_d(e)}set(e,t,n){this._verifyNotCommitted();const r=Af(e,this._firestore),s=af(r.converter,t,n),i=Td(this._dataReader,"WriteBatch.set",r._key,s,null!==r.converter,n);return this._mutations.push(i.toMutation(r._key,Us.none())),this}update(e,t,n,...r){this._verifyNotCommitted();const s=Af(e,this._firestore);let i;return i="string"==typeof(t=(0,l.getModularInstance)(t))||t instanceof dd?kd(this._dataReader,"WriteBatch.update",s._key,t,n,r):Ad(this._dataReader,"WriteBatch.update",s._key,t),this._mutations.push(i.toMutation(s._key,Us.exists(!0))),this}delete(e){this._verifyNotCommitted();const t=Af(e,this._firestore);return this._mutations=this._mutations.concat(new Zs(t._key,Us.none())),this}commit(){return this._verifyNotCommitted(),this._committed=!0,this._mutations.length>0?this._commitHandler(this._mutations):Promise.resolve()}_verifyNotCommitted(){if(this._committed)throw new D(C.FAILED_PRECONDITION,"A write batch can no longer be used after commit() has been called.")}}function Af(e,t){if((e=(0,l.getModularInstance)(e)).firestore!==t)throw new D(C.INVALID_ARGUMENT,"Provided document reference is from a different Firestore instance.");return e}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.WriteBatch=Nf;class kf{constructor(e,t){this._firestore=e,this._transaction=t,this._dataReader=_d(e)}get(e){const t=Af(e,this._firestore),n=new uf(this._firestore);return this._transaction.lookup([t._key]).then(e=>{if(!e||1!==e.length)return T(24041);const r=e[0];if(r.isFoundDocument())return new zd(this._firestore,n,r.key,r,t.converter);if(r.isNoDocument())return new zd(this._firestore,n,t._key,null,t.converter);throw T(18433,{doc:r})})}set(e,t,n){const r=Af(e,this._firestore),s=af(r.converter,t,n),i=Td(this._dataReader,"Transaction.set",r._key,s,null!==r.converter,n);return this._transaction.set(r._key,i),this}update(e,t,n,...r){const s=Af(e,this._firestore);let i;return i="string"==typeof(t=(0,l.getModularInstance)(t))||t instanceof dd?kd(this._dataReader,"Transaction.update",s._key,t,n,r):Ad(this._dataReader,"Transaction.update",s._key,t),this._transaction.update(s._key,i),this}delete(e){const t=Af(e,this._firestore);return this._transaction.delete(t._key),this}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ff extends kf{constructor(e,t){super(e,t),this._firestore=e}get(e){const t=Af(e,this._firestore),n=new pf(this._firestore);return super.get(e).then(e=>new df(this._firestore,n,t._key,e._document,new hf(!1,!1),t.converter))}}function Rf(e,t){if("string"!=typeof e[t])throw new D(C.INVALID_ARGUMENT,"Missing string value for: "+t);return e[t]}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */i.Transaction=Ff;class Vf{constructor(e){this._firestore=e,this.type="PersistentCacheIndexManager"}}function Of(e,t){Lh(sd(e._firestore),t).then(e=>v(`setting persistent cache index auto creation isEnabled=${t} succeeded`)).catch(e=>b(`setting persistent cache index auto creation isEnabled=${t} failed`,e))}i.PersistentCacheIndexManager=Vf;const Pf=new WeakMap;i._TestingHooks=class{constructor(){throw new Error("instances of this class should not be created")}static onExistenceFilterMismatch(e){return Mf.instance.onExistenceFilterMismatch(e)}};class Mf{constructor(){this.Fc=new Map}static get instance(){return Lf||(Lf=new Mf,(function(e){if(li)throw new Error("a TestingHooksSpi instance is already set");li=e})(Lf)),Lf}ct(e){this.Fc.forEach(t=>t(e))}onExistenceFilterMismatch(e){const t=Symbol(),n=this.Fc;return n.set(t,e),()=>n.delete(t)}}let Lf=null;!(function(e,t=!0){!(function(e){p=e})(a.SDK_VERSION),(0,a._registerComponent)(new u.Component("firestore",(e,{instanceIdentifier:n,options:r})=>{const s=e.getProvider("app").getImmediate(),i=new rd(new R(e.getProvider("auth-internal")),new M(s,e.getProvider("app-check-internal")),(function(e,t){if(!Object.prototype.hasOwnProperty.apply(e.options,["projectId"]))throw new D(C.INVALID_ARGUMENT,'"projectId" not provided in firebase.initializeApp.');return new Rn(e.options.projectId,t)})(s,n),s);return r=Object.assign({useFetchStreams:t},r),i._setSettings(r),i},"PUBLIC").setMultipleInstances(!0)),(0,a.registerVersion)(f,m,e),(0,a.registerVersion)(f,m,"esm2017")})()},534,[535,536,539,537,542,543]);
+__d(function(g,r,_i,a,m,_e,d){Object.defineProperty(_e,"__esModule",{value:!0}),Object.defineProperty(_e,"FirebaseError",{enumerable:!0,get:function(){return n.FirebaseError}}),_e._DEFAULT_ENTRY_NAME=_e.SDK_VERSION=void 0,_e._addComponent=V,_e._addOrOverwriteComponent=function(e,t){e.container.addOrOverwriteComponent(t)},_e._apps=void 0,_e._clearComponents=function(){J.clear()}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e._components=void 0,_e._getProvider=K,_e._isFirebaseApp=q,_e._isFirebaseServerApp=function(e){if(null==e)return!1;return void 0!==e.settings},_e._registerComponent=W,_e._removeServiceInstance=function(e,t,n=z){K(e,t).clearInstance(n)},_e._serverApps=void 0,_e.deleteApp=te,_e.getApp=function(e=z){const t=L.get(e);if(!t&&e===z&&(0,n.getDefaultAppConfig)())return ee();if(!t)throw G.create("no-app",{appName:e});return t},_e.getApps=function(){return Array.from(L.values())},_e.initializeApp=ee,_e.initializeServerApp=function(t,i){if((0,n.isBrowser)()&&!(0,n.isWebWorker)())throw G.create("invalid-server-app-environment");void 0===i.automaticDataCollectionEnabled&&(i.automaticDataCollectionEnabled=!0);let s;s=q(t)?t.options:t;const o=Object.assign(Object.assign({},i),s);void 0!==o.releaseOnDeref&&delete o.releaseOnDeref;if(void 0!==i.releaseOnDeref&&'undefined'==typeof FinalizationRegistry)throw G.create("finalization-registry-not-supported",{});const c=''+(p=JSON.stringify(o),[...p].reduce((e,t)=>Math.imul(31,e)+t.charCodeAt(0)|0,0)),l=U.get(c);var p;if(l)return l.incRefCount(i.releaseOnDeref),l;const h=new e.ComponentContainer(c);for(const e of J.values())h.addComponent(e);const f=new Z(s,i,c,h);return U.set(c,f),f},_e.onLog=function(e,n){if(null!==e&&'function'!=typeof e)throw G.create("invalid-log-argument");(0,t.setUserLogHandler)(e,n)},_e.registerVersion=ae,_e.setLogLevel=function(e){(0,t.setLogLevel)(e)}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */;var e=r(d[0]),t=r(d[1]),n=r(d[2]),i=r(d[3]);
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class s{constructor(e){this.container=e}getPlatformInfoString(){return this.container.getProviders().map(e=>{if(o(e)){const t=e.getImmediate();return`${t.library}/${t.version}`}return null}).filter(e=>e).join(' ')}}function o(e){const t=e.getComponent();return"VERSION"===(null==t?void 0:t.type)}const c="@firebase/app",l="0.13.2",p=new t.Logger('@firebase/app'),h="@firebase/app-compat",f="@firebase/analytics-compat",u="@firebase/analytics",b="@firebase/app-check-compat",v="@firebase/app-check",_="@firebase/auth",C="@firebase/auth-compat",w="@firebase/database",D="@firebase/data-connect",y="@firebase/database-compat",E="@firebase/functions",S="@firebase/functions-compat",O="@firebase/installations",A="@firebase/installations-compat",I="@firebase/messaging",k="@firebase/messaging-compat",F="@firebase/performance",N="@firebase/performance-compat",$="@firebase/remote-config",P="@firebase/remote-config-compat",R="@firebase/storage",x="@firebase/storage-compat",j="@firebase/firestore",T="@firebase/ai",B="@firebase/firestore-compat",M="firebase",z=_e._DEFAULT_ENTRY_NAME='[DEFAULT]',H={[c]:'fire-core',[h]:'fire-core-compat',[u]:'fire-analytics',[f]:'fire-analytics-compat',[v]:'fire-app-check',[b]:'fire-app-check-compat',[_]:'fire-auth',[C]:'fire-auth-compat',[w]:'fire-rtdb',[D]:'fire-data-connect',[y]:'fire-rtdb-compat',[E]:'fire-fn',[S]:'fire-fn-compat',[O]:'fire-iid',[A]:'fire-iid-compat',[I]:'fire-fcm',[k]:'fire-fcm-compat',[F]:'fire-perf',[N]:'fire-perf-compat',[$]:'fire-rc',[P]:'fire-rc-compat',[R]:'fire-gcs',[x]:'fire-gcs-compat',[j]:'fire-fst',[B]:'fire-fst-compat',[T]:'fire-vertex','fire-js':'fire-js',[M]:'fire-js-all'},L=_e._apps=new Map,U=_e._serverApps=new Map,J=_e._components=new Map;function V(e,t){try{e.container.addComponent(t)}catch(n){p.debug(`Component ${t.name} failed to register with FirebaseApp ${e.name}`,n)}}function W(e){const t=e.name;if(J.has(t))return p.debug(`There were multiple attempts to register component ${t}.`),!1;J.set(t,e);for(const t of L.values())V(t,e);for(const t of U.values())V(t,e);return!0}function K(e,t){const n=e.container.getProvider('heartbeat').getImmediate({optional:!0});return n&&n.triggerHeartbeat(),e.container.getProvider(t)}function q(e){return void 0!==e.options}const Y={"no-app":"No Firebase App '{$appName}' has been created - call initializeApp() first","bad-app-name":"Illegal App name: '{$appName}'","duplicate-app":"Firebase App named '{$appName}' already exists with different options or config","app-deleted":"Firebase App named '{$appName}' already deleted","server-app-deleted":'Firebase Server App has been deleted',"no-options":'Need to provide options, when not being deployed to hosting via source.',"invalid-app-argument":"firebase.{$appName}() takes either no argument or a Firebase App instance.","invalid-log-argument":'First argument to `onLog` must be null or a function.',"idb-open":'Error thrown when opening IndexedDB. Original error: {$originalErrorMessage}.',"idb-get":'Error thrown when reading from IndexedDB. Original error: {$originalErrorMessage}.',"idb-set":'Error thrown when writing to IndexedDB. Original error: {$originalErrorMessage}.',"idb-delete":'Error thrown when deleting from IndexedDB. Original error: {$originalErrorMessage}.',"finalization-registry-not-supported":'FirebaseServerApp deleteOnDeref field defined but the JS runtime does not support FinalizationRegistry.',"invalid-server-app-environment":'FirebaseServerApp is not for use in browser environments.'},G=new n.ErrorFactory('app','Firebase',Y);
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class Q{constructor(t,n,i){this._isDeleted=!1,this._options=Object.assign({},t),this._config=Object.assign({},n),this._name=n.name,this._automaticDataCollectionEnabled=n.automaticDataCollectionEnabled,this._container=i,this.container.addComponent(new e.Component('app',()=>this,"PUBLIC"))}get automaticDataCollectionEnabled(){return this.checkDestroyed(),this._automaticDataCollectionEnabled}set automaticDataCollectionEnabled(e){this.checkDestroyed(),this._automaticDataCollectionEnabled=e}get name(){return this.checkDestroyed(),this._name}get options(){return this.checkDestroyed(),this._options}get config(){return this.checkDestroyed(),this._config}get container(){return this._container}get isDeleted(){return this._isDeleted}set isDeleted(e){this._isDeleted=e}checkDestroyed(){if(this.isDeleted)throw G.create("app-deleted",{appName:this._name})}}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function X(e,t){const i=(0,n.base64Decode)(e.split('.')[1]);if(null===i)return void console.error(`FirebaseServerApp ${t} is invalid: second part could not be parsed.`);if(void 0===JSON.parse(i).exp)return void console.error(`FirebaseServerApp ${t} is invalid: expiration claim could not be parsed`);1e3*JSON.parse(i).exp-(new Date).getTime()<=0&&console.error(`FirebaseServerApp ${t} is invalid: the token has expired.`)}class Z extends Q{constructor(e,t,n,i){const s=void 0===t.automaticDataCollectionEnabled||t.automaticDataCollectionEnabled,o={name:n,automaticDataCollectionEnabled:s};if(void 0!==e.apiKey)super(e,o,i);else{super(e.options,o,i)}this._serverConfig=Object.assign({automaticDataCollectionEnabled:s},t),this._serverConfig.authIdToken&&X(this._serverConfig.authIdToken,'authIdToken'),this._serverConfig.appCheckToken&&X(this._serverConfig.appCheckToken,'appCheckToken'),this._finalizationRegistry=null,'undefined'!=typeof FinalizationRegistry&&(this._finalizationRegistry=new FinalizationRegistry(()=>{this.automaticCleanup()})),this._refCount=0,this.incRefCount(this._serverConfig.releaseOnDeref),this._serverConfig.releaseOnDeref=void 0,t.releaseOnDeref=void 0,ae(c,l,'serverapp')}toJSON(){}get refCount(){return this._refCount}incRefCount(e){this.isDeleted||(this._refCount++,void 0!==e&&null!==this._finalizationRegistry&&this._finalizationRegistry.register(e,this))}decRefCount(){return this.isDeleted?0:--this._refCount}automaticCleanup(){te(this)}get settings(){return this.checkDestroyed(),this._serverConfig}checkDestroyed(){if(this.isDeleted)throw G.create("server-app-deleted")}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */_e.SDK_VERSION="11.10.0";function ee(t,i={}){let s=t;if('object'!=typeof i){i={name:i}}const o=Object.assign({name:z,automaticDataCollectionEnabled:!0},i),c=o.name;if('string'!=typeof c||!c)throw G.create("bad-app-name",{appName:String(c)});if(s||(s=(0,n.getDefaultAppConfig)()),!s)throw G.create("no-options");const l=L.get(c);if(l){if((0,n.deepEqual)(s,l.options)&&(0,n.deepEqual)(o,l.config))return l;throw G.create("duplicate-app",{appName:c})}const p=new e.ComponentContainer(c);for(const e of J.values())p.addComponent(e);const h=new Q(s,o,p);return L.set(c,h),h}async function te(e){let t=!1;const n=e.name;if(L.has(n))t=!0,L.delete(n);else if(U.has(n)){e.decRefCount()<=0&&(U.delete(n),t=!0)}t&&(await Promise.all(e.container.getProviders().map(e=>e.delete())),e.isDeleted=!0)}function ae(t,n,i){var s;let o=null!==(s=H[t])&&void 0!==s?s:t;i&&(o+=`-${i}`);const c=o.match(/\s|\//),l=n.match(/\s|\//);if(c||l){const e=[`Unable to register library "${o}" with version "${n}":`];return c&&e.push(`library name "${o}" contains illegal characters (whitespace or "/")`),c&&l&&e.push('and'),l&&e.push(`version name "${n}" contains illegal characters (whitespace or "/")`),void p.warn(e.join(' '))}W(new e.Component(`${o}-version`,()=>({library:o,version:n}),"VERSION"))}const re='firebase-heartbeat-store';let ne=null;function ie(){return ne||(ne=(0,i.openDB)("firebase-heartbeat-database",1,{upgrade:(e,t)=>{if(0===t)try{e.createObjectStore(re)}catch(e){console.warn(e)}}}).catch(e=>{throw G.create("idb-open",{originalErrorMessage:e.message})})),ne}async function se(e){try{const t=(await ie()).transaction(re),n=await t.objectStore(re).get(ce(e));return await t.done,n}catch(e){if(e instanceof n.FirebaseError)p.warn(e.message);else{const t=G.create("idb-get",{originalErrorMessage:null==e?void 0:e.message});p.warn(t.message)}}}async function oe(e,t){try{const n=(await ie()).transaction(re,'readwrite'),i=n.objectStore(re);await i.put(t,ce(e)),await n.done}catch(e){if(e instanceof n.FirebaseError)p.warn(e.message);else{const t=G.create("idb-set",{originalErrorMessage:null==e?void 0:e.message});p.warn(t.message)}}}function ce(e){return`${e.name}!${e.options.appId}`}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class le{constructor(e){this.container=e,this._heartbeatsCache=null;const t=this.container.getProvider('app').getImmediate();this._storage=new de(t),this._heartbeatsCachePromise=this._storage.read().then(e=>(this._heartbeatsCache=e,e))}async triggerHeartbeat(){var e,t;try{const n=this.container.getProvider('platform-logger').getImmediate().getPlatformInfoString(),i=pe();if(null==(null===(e=this._heartbeatsCache)||void 0===e?void 0:e.heartbeats)&&(this._heartbeatsCache=await this._heartbeatsCachePromise,null==(null===(t=this._heartbeatsCache)||void 0===t?void 0:t.heartbeats)))return;if(this._heartbeatsCache.lastSentHeartbeatDate===i||this._heartbeatsCache.heartbeats.some(e=>e.date===i))return;if(this._heartbeatsCache.heartbeats.push({date:i,agent:n}),this._heartbeatsCache.heartbeats.length>30){const e=ue(this._heartbeatsCache.heartbeats);this._heartbeatsCache.heartbeats.splice(e,1)}return this._storage.overwrite(this._heartbeatsCache)}catch(e){p.warn(e)}}async getHeartbeatsHeader(){var e;try{if(null===this._heartbeatsCache&&await this._heartbeatsCachePromise,null==(null===(e=this._heartbeatsCache)||void 0===e?void 0:e.heartbeats)||0===this._heartbeatsCache.heartbeats.length)return'';const t=pe(),{heartbeatsToSend:i,unsentEntries:s}=he(this._heartbeatsCache.heartbeats),o=(0,n.base64urlEncodeWithoutPadding)(JSON.stringify({version:2,heartbeats:i}));return this._heartbeatsCache.lastSentHeartbeatDate=t,s.length>0?(this._heartbeatsCache.heartbeats=s,await this._storage.overwrite(this._heartbeatsCache)):(this._heartbeatsCache.heartbeats=[],this._storage.overwrite(this._heartbeatsCache)),o}catch(e){return p.warn(e),''}}}function pe(){return(new Date).toISOString().substring(0,10)}function he(e,t=1024){const n=[];let i=e.slice();for(const s of e){const e=n.find(e=>e.agent===s.agent);if(e){if(e.dates.push(s.date),fe(n)>t){e.dates.pop();break}}else if(n.push({agent:s.agent,dates:[s.date]}),fe(n)>t){n.pop();break}i=i.slice(1)}return{heartbeatsToSend:n,unsentEntries:i}}class de{constructor(e){this.app=e,this._canUseIndexedDBPromise=this.runIndexedDBEnvironmentCheck()}async runIndexedDBEnvironmentCheck(){return!!(0,n.isIndexedDBAvailable)()&&(0,n.validateIndexedDBOpenable)().then(()=>!0).catch(()=>!1)}async read(){if(await this._canUseIndexedDBPromise){const e=await se(this.app);return(null==e?void 0:e.heartbeats)?e:{heartbeats:[]}}return{heartbeats:[]}}async overwrite(e){var t;if(await this._canUseIndexedDBPromise){const n=await this.read();return oe(this.app,{lastSentHeartbeatDate:null!==(t=e.lastSentHeartbeatDate)&&void 0!==t?t:n.lastSentHeartbeatDate,heartbeats:e.heartbeats})}}async add(e){var t;if(await this._canUseIndexedDBPromise){const n=await this.read();return oe(this.app,{lastSentHeartbeatDate:null!==(t=e.lastSentHeartbeatDate)&&void 0!==t?t:n.lastSentHeartbeatDate,heartbeats:[...n.heartbeats,...e.heartbeats]})}}}function fe(e){return(0,n.base64urlEncodeWithoutPadding)(JSON.stringify({version:2,heartbeats:e})).length}function ue(e){if(0===e.length)return-1;let t=0,n=e[0].date;for(let i=1;i<e.length;i++)e[i].date<n&&(n=e[i].date,t=i);return t}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */var be;be='',W(new e.Component('platform-logger',e=>new s(e),"PRIVATE")),W(new e.Component('heartbeat',e=>new le(e),"PRIVATE")),ae(c,l,be),ae(c,l,'esm2017'),ae('fire-js','')},535,[536,539,537,540]);
+__d(function(g,r,i,a,m,_e,d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.Provider=_e.ComponentContainer=_e.Component=void 0;var t=r(d[0]);
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+_e.Component=class{constructor(t,e,n){this.name=t,this.instanceFactory=e,this.type=n,this.multipleInstances=!1,this.serviceProps={},this.instantiationMode="LAZY",this.onInstanceCreated=null}setInstantiationMode(t){return this.instantiationMode=t,this}setMultipleInstances(t){return this.multipleInstances=t,this}setServiceProps(t){return this.serviceProps=t,this}setInstanceCreatedCallback(t){return this.onInstanceCreated=t,this}};const e='[DEFAULT]';
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class n{constructor(t,e){this.name=t,this.container=e,this.component=null,this.instances=new Map,this.instancesDeferred=new Map,this.instancesOptions=new Map,this.onInitCallbacks=new Map}get(e){const n=this.normalizeInstanceIdentifier(e);if(!this.instancesDeferred.has(n)){const e=new t.Deferred;if(this.instancesDeferred.set(n,e),this.isInitialized(n)||this.shouldAutoInitialize())try{const t=this.getOrInitializeService({instanceIdentifier:n});t&&e.resolve(t)}catch(t){}}return this.instancesDeferred.get(n).promise}getImmediate(t){var e;const n=this.normalizeInstanceIdentifier(null==t?void 0:t.identifier),s=null!==(e=null==t?void 0:t.optional)&&void 0!==e&&e;if(!this.isInitialized(n)&&!this.shouldAutoInitialize()){if(s)return null;throw Error(`Service ${this.name} is not available`)}try{return this.getOrInitializeService({instanceIdentifier:n})}catch(t){if(s)return null;throw t}}getComponent(){return this.component}setComponent(t){if(t.name!==this.name)throw Error(`Mismatching Component ${t.name} for Provider ${this.name}.`);if(this.component)throw Error(`Component for ${this.name} has already been provided`);if(this.component=t,this.shouldAutoInitialize()){if(s(t))try{this.getOrInitializeService({instanceIdentifier:e})}catch(t){}for(const[t,e]of this.instancesDeferred.entries()){const n=this.normalizeInstanceIdentifier(t);try{const t=this.getOrInitializeService({instanceIdentifier:n});e.resolve(t)}catch(t){}}}}clearInstance(t=e){this.instancesDeferred.delete(t),this.instancesOptions.delete(t),this.instances.delete(t)}async delete(){const t=Array.from(this.instances.values());await Promise.all([...t.filter(t=>'INTERNAL'in t).map(t=>t.INTERNAL.delete()),...t.filter(t=>'_delete'in t).map(t=>t._delete())])}isComponentSet(){return null!=this.component}isInitialized(t=e){return this.instances.has(t)}getOptions(t=e){return this.instancesOptions.get(t)||{}}initialize(t={}){const{options:e={}}=t,n=this.normalizeInstanceIdentifier(t.instanceIdentifier);if(this.isInitialized(n))throw Error(`${this.name}(${n}) has already been initialized`);if(!this.isComponentSet())throw Error(`Component ${this.name} has not been registered yet`);const s=this.getOrInitializeService({instanceIdentifier:n,options:e});for(const[t,e]of this.instancesDeferred.entries()){n===this.normalizeInstanceIdentifier(t)&&e.resolve(s)}return s}onInit(t,e){var n;const s=this.normalizeInstanceIdentifier(e),o=null!==(n=this.onInitCallbacks.get(s))&&void 0!==n?n:new Set;o.add(t),this.onInitCallbacks.set(s,o);const c=this.instances.get(s);return c&&t(c,s),()=>{o.delete(t)}}invokeOnInitCallbacks(t,e){const n=this.onInitCallbacks.get(e);if(n)for(const s of n)try{s(t,e)}catch(t){}}getOrInitializeService({instanceIdentifier:t,options:n={}}){let s=this.instances.get(t);if(!s&&this.component&&(s=this.component.instanceFactory(this.container,{instanceIdentifier:(o=t,o===e?void 0:o),options:n}),this.instances.set(t,s),this.instancesOptions.set(t,n),this.invokeOnInitCallbacks(s,t),this.component.onInstanceCreated))try{this.component.onInstanceCreated(this.container,t,s)}catch(t){}var o;return s||null}normalizeInstanceIdentifier(t=e){return this.component?this.component.multipleInstances?t:e:t}shouldAutoInitialize(){return!!this.component&&"EXPLICIT"!==this.component.instantiationMode}}function s(t){return"EAGER"===t.instantiationMode}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */_e.Provider=n;_e.ComponentContainer=class{constructor(t){this.name=t,this.providers=new Map}addComponent(t){const e=this.getProvider(t.name);if(e.isComponentSet())throw new Error(`Component ${t.name} has already been registered with ${this.name}`);e.setComponent(t)}addOrOverwriteComponent(t){this.getProvider(t.name).isComponentSet()&&this.providers.delete(t.name),this.addComponent(t)}getProvider(t){if(this.providers.has(t))return this.providers.get(t);const e=new n(t,this);return this.providers.set(t,e),e}getProviders(){return Array.from(this.providers.values())}}},536,[537]);
+__d(function(g,r,_i,_a2,m,_e,_d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.Sha1=_e.RANDOM_FACTOR=_e.MAX_VALUE_MILLIS=_e.FirebaseError=_e.ErrorFactory=_e.Deferred=_e.DecodeBase64StringError=_e.CONSTANTS=void 0,_e.areCookiesEnabled=function(){if('undefined'==typeof navigator||!navigator.cookieEnabled)return!1;return!0}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.assertionError=_e.assert=void 0,_e.async=function(e,t){return(...n)=>{Promise.resolve(!0).then(()=>{e(...n)}).catch(e=>{t&&t(e)})}},_e.base64urlEncodeWithoutPadding=_e.base64Encode=_e.base64Decode=_e.base64=void 0,_e.calculateBackoffMillis=function(e,t=V,n=F){const o=t*Math.pow(n,e),i=Math.round(H*o*(Math.random()-.5)*2);return Math.min(U,o+i)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.contains=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},_e.createMockUserToken=
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e,t){if(e.uid)throw new Error('The "uid" field is no longer supported by mockUserToken. Please use "sub" instead for Firebase Auth User ID.');const n=t||'demo-project',o=e.iat||0,i=e.sub||e.user_id;if(!i)throw new Error("mockUserToken must contain 'sub' or 'user_id' field!");const s=Object.assign({iss:`https://securetoken.google.com/${n}`,aud:n,iat:o,exp:o+3600,auth_time:o,sub:i,user_id:i,firebase:{sign_in_provider:'custom',identities:{}}},e);return[h(JSON.stringify({alg:'none',type:'JWT'})),h(JSON.stringify(s)),''].join('.')},_e.createSubscribe=function(e,t){const n=new j(e,t);return n.subscribe.bind(n)},_e.decode=void 0,_e.deepCopy=function(e){return d(void 0,e)},_e.deepEqual=function e(t,n){if(t===n)return!0;const o=Object.keys(t),i=Object.keys(n);for(const s of o){if(!i.includes(s))return!1;const o=t[s],a=n[s];if(L(o)&&L(a)){if(!e(o,a))return!1}else if(o!==a)return!1}for(const e of i)if(!o.includes(e))return!1;return!0},_e.deepExtend=d,_e.errorPrefix=R,_e.extractQuerystring=function(e){const t=e.indexOf('?');if(!t)return'';const n=e.indexOf('#',t);return e.substring(t,n>0?n:void 0)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.getExperimentalSetting=_e.getDefaults=_e.getDefaultEmulatorHostnameAndPort=_e.getDefaultEmulatorHost=_e.getDefaultAppConfig=void 0,_e.getGlobal=p,_e.getModularInstance=
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e){return e&&e._delegate?e._delegate:e},_e.getUA=D,_e.isAdmin=void 0,_e.isBrowser=function(){return!0},_e.isBrowserExtension=function(){const e='object'==typeof chrome?chrome.runtime:'object'==typeof browser?browser.runtime:void 0;return'object'==typeof e&&void 0!==e.id},_e.isCloudWorkstation=C,_e.isCloudflareWorker=function(){return'undefined'!=typeof navigator&&'Cloudflare-Workers'===navigator.userAgent},_e.isElectron=function(){return D().indexOf('Electron/')>=0},_e.isEmpty=function(e){for(const t in e)if(Object.prototype.hasOwnProperty.call(e,t))return!1;return!0},_e.isIE=function(){const e=D();return e.indexOf('MSIE ')>=0||e.indexOf('Trident/')>=0},_e.isIndexedDBAvailable=function(){try{return'object'==typeof indexedDB}catch(e){return!1}},_e.isMobileCordova=function(){return!!(window.cordova||window.phonegap||window.PhoneGap)&&/ios|iphone|ipod|ipad|android|blackberry|iemobile/i.test(D())},_e.isNode=T,_e.isNodeSdk=function(){return!0===t.NODE_CLIENT||!0===t.NODE_ADMIN},_e.isReactNative=function(){return'object'==typeof navigator&&'ReactNative'===navigator.product},_e.isSafari=function(){return!T()&&!!navigator.userAgent&&navigator.userAgent.includes('Safari')&&!navigator.userAgent.includes('Chrome')},_e.isSafariOrWebkit=function(){return!T()&&!!navigator.userAgent&&(navigator.userAgent.includes('Safari')||navigator.userAgent.includes('WebKit'))&&!navigator.userAgent.includes('Chrome')},_e.isUWP=function(){return D().indexOf('MSAppHost/')>=0},_e.isValidTimestamp=_e.isValidFormat=void 0,_e.isWebWorker=function(){return'undefined'!=typeof WorkerGlobalScope&&'undefined'!=typeof self&&self instanceof WorkerGlobalScope},_e.issuedAtTime=void 0,_e.jsonEval=B,_e.map=function(e,t,n){const o={};for(const i in e)Object.prototype.hasOwnProperty.call(e,i)&&(o[i]=t.call(n,e[i],i,e));return o},_e.ordinal=function(e){if(!Number.isFinite(e))return`${e}`;return e+$(e)},_e.pingServer=async function(e){return(await fetch(e,{credentials:'include'})).ok},_e.promiseWithTimeout=
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e,t=2e3){const n=new E;return setTimeout(()=>n.reject('timeout!'),t),e.then(n.resolve,n.reject),n.promise}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.querystring=function(e){const t=[];for(const[n,o]of Object.entries(e))Array.isArray(o)?o.forEach(e=>{t.push(encodeURIComponent(n)+'='+encodeURIComponent(e))}):t.push(encodeURIComponent(n)+'='+encodeURIComponent(o));return t.length?'&'+t.join('&'):''},_e.querystringDecode=function(e){const t={},n=e.replace(/^\?/,'').split('&');return n.forEach(e=>{if(e){const[n,o]=e.split('=');t[decodeURIComponent(n)]=decodeURIComponent(o)}}),t},_e.safeGet=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)?e[t]:void 0},_e.stringToByteArray=_e.stringLength=void 0,_e.stringify=function(e){return JSON.stringify(e)}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.updateEmulatorBanner=function(e,t){if('undefined'==typeof document||!C(window.location.host)||A[e]===t||A[e]||w)return;function n(e){return`__firebase__banner__${e}`}A[e]=t;const o='__firebase__banner',i=S().prod.length>0;function s(){const e=document.getElementById(o);e&&e.remove()}function a(e){e.style.display='flex',e.style.background='#7faaf0',e.style.position='fixed',e.style.bottom='5px',e.style.left='5px',e.style.padding='.5em',e.style.borderRadius='5px',e.style.alignItems='center'}function c(e,t){e.setAttribute('width','24'),e.setAttribute('id',t),e.setAttribute('height','24'),e.setAttribute('viewBox','0 0 24 24'),e.setAttribute('fill','none'),e.style.marginLeft='-6px'}function u(){const e=document.createElement('span');return e.style.cursor='pointer',e.style.marginLeft='16px',e.style.fontSize='24px',e.innerHTML=' &times;',e.onclick=()=>{w=!0,s()},e}function h(e,t){e.setAttribute('id',t),e.innerText='Learn more',e.href='https://firebase.google.com/docs/studio/preview-apps#preview-backend',e.setAttribute('target','__blank'),e.style.paddingLeft='5px',e.style.textDecoration='underline'}function l(){const e=O(o),t=n('text'),s=document.getElementById(t)||document.createElement('span'),l=n('learnmore'),d=document.getElementById(l)||document.createElement('a'),f=n('preprendIcon'),p=document.getElementById(f)||document.createElementNS('http://www.w3.org/2000/svg','svg');if(e.created){const t=e.element;a(t),h(d,l);const n=u();c(p,f),t.append(p,s,d,n),document.body.appendChild(t)}i?(s.innerText="Preview backend disconnected.",p.innerHTML="<g clip-path=\"url(#clip0_6013_33858)\">\n<path d=\"M4.8 17.6L12 5.6L19.2 17.6H4.8ZM6.91667 16.4H17.0833L12 7.93333L6.91667 16.4ZM12 15.6C12.1667 15.6 12.3056 15.5444 12.4167 15.4333C12.5389 15.3111 12.6 15.1667 12.6 15C12.6 14.8333 12.5389 14.6944 12.4167 14.5833C12.3056 14.4611 12.1667 14.4 12 14.4C11.8333 14.4 11.6889 14.4611 11.5667 14.5833C11.4556 14.6944 11.4 14.8333 11.4 15C11.4 15.1667 11.4556 15.3111 11.5667 15.4333C11.6889 15.5444 11.8333 15.6 12 15.6ZM11.4 13.6H12.6V10.4H11.4V13.6Z\" fill=\"#212121\"/>\n</g>\n<defs>\n<clipPath id=\"clip0_6013_33858\">\n<rect width=\"24\" height=\"24\" fill=\"white\"/>\n</clipPath>\n</defs>"):(p.innerHTML="<g clip-path=\"url(#clip0_6083_34804)\">\n<path d=\"M11.4 15.2H12.6V11.2H11.4V15.2ZM12 10C12.1667 10 12.3056 9.94444 12.4167 9.83333C12.5389 9.71111 12.6 9.56667 12.6 9.4C12.6 9.23333 12.5389 9.09444 12.4167 8.98333C12.3056 8.86111 12.1667 8.8 12 8.8C11.8333 8.8 11.6889 8.86111 11.5667 8.98333C11.4556 9.09444 11.4 9.23333 11.4 9.4C11.4 9.56667 11.4556 9.71111 11.5667 9.83333C11.6889 9.94444 11.8333 10 12 10ZM12 18.4C11.1222 18.4 10.2944 18.2333 9.51667 17.9C8.73889 17.5667 8.05556 17.1111 7.46667 16.5333C6.88889 15.9444 6.43333 15.2611 6.1 14.4833C5.76667 13.7056 5.6 12.8778 5.6 12C5.6 11.1111 5.76667 10.2833 6.1 9.51667C6.43333 8.73889 6.88889 8.06111 7.46667 7.48333C8.05556 6.89444 8.73889 6.43333 9.51667 6.1C10.2944 5.76667 11.1222 5.6 12 5.6C12.8889 5.6 13.7167 5.76667 14.4833 6.1C15.2611 6.43333 15.9389 6.89444 16.5167 7.48333C17.1056 8.06111 17.5667 8.73889 17.9 9.51667C18.2333 10.2833 18.4 11.1111 18.4 12C18.4 12.8778 18.2333 13.7056 17.9 14.4833C17.5667 15.2611 17.1056 15.9444 16.5167 16.5333C15.9389 17.1111 15.2611 17.5667 14.4833 17.9C13.7167 18.2333 12.8889 18.4 12 18.4ZM12 17.2C13.4444 17.2 14.6722 16.6944 15.6833 15.6833C16.6944 14.6722 17.2 13.4444 17.2 12C17.2 10.5556 16.6944 9.32778 15.6833 8.31667C14.6722 7.30555 13.4444 6.8 12 6.8C10.5556 6.8 9.32778 7.30555 8.31667 8.31667C7.30556 9.32778 6.8 10.5556 6.8 12C6.8 13.4444 7.30556 14.6722 8.31667 15.6833C9.32778 16.6944 10.5556 17.2 12 17.2Z\" fill=\"#212121\"/>\n</g>\n<defs>\n<clipPath id=\"clip0_6083_34804\">\n<rect width=\"24\" height=\"24\" fill=\"white\"/>\n</clipPath>\n</defs>",s.innerText='Preview backend running in this workspace.'),s.setAttribute('id',t)}'loading'===document.readyState?window.addEventListener('DOMContentLoaded',l):l()}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.validateArgCount=void 0,_e.validateCallback=function(e,t,n,o){if(o&&!n)return;if('function'!=typeof n)throw new Error(R(e,t)+'must be a valid function.')},_e.validateContextObject=function(e,t,n,o){if(o&&!n)return;if('object'!=typeof n||null===n)throw new Error(R(e,t)+'must be a valid context object.')}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,_e.validateIndexedDBOpenable=function(){return new Promise((e,t)=>{try{let n=!0;const o='validate-browser-context-for-indexeddb-analytics-module',i=self.indexedDB.open(o);i.onsuccess=()=>{i.result.close(),n||self.indexedDB.deleteDatabase(o),e(!0)},i.onupgradeneeded=()=>{n=!1},i.onerror=()=>{var e;t((null===(e=i.error)||void 0===e?void 0:e.message)||'')}}catch(e){t(e)}})},_e.validateNamespace=function(e,t,n){if(n&&!t)return;if('string'!=typeof t)throw new Error(R(e,'namespace')+'must be a valid firebase namespace.')};var e=r(_d[0]);
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const t=_e.CONSTANTS={NODE_CLIENT:!1,NODE_ADMIN:!1,SDK_VERSION:'${JSCORE_VERSION}'},n=function(e,t){if(!e)throw o(t)};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */_e.assert=n;const o=function(e){return new Error('Firebase Database ('+t.SDK_VERSION+') INTERNAL ASSERT FAILED: '+e)};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */_e.assertionError=o;const i=function(e){const t=[];let n=0;for(let o=0;o<e.length;o++){let i=e.charCodeAt(o);i<128?t[n++]=i:i<2048?(t[n++]=i>>6|192,t[n++]=63&i|128):55296==(64512&i)&&o+1<e.length&&56320==(64512&e.charCodeAt(o+1))?(i=65536+((1023&i)<<10)+(1023&e.charCodeAt(++o)),t[n++]=i>>18|240,t[n++]=i>>12&63|128,t[n++]=i>>6&63|128,t[n++]=63&i|128):(t[n++]=i>>12|224,t[n++]=i>>6&63|128,t[n++]=63&i|128)}return t},s=function(e){const t=[];let n=0,o=0;for(;n<e.length;){const i=e[n++];if(i<128)t[o++]=String.fromCharCode(i);else if(i>191&&i<224){const s=e[n++];t[o++]=String.fromCharCode((31&i)<<6|63&s)}else if(i>239&&i<365){const s=((7&i)<<18|(63&e[n++])<<12|(63&e[n++])<<6|63&e[n++])-65536;t[o++]=String.fromCharCode(55296+(s>>10)),t[o++]=String.fromCharCode(56320+(1023&s))}else{const s=e[n++],a=e[n++];t[o++]=String.fromCharCode((15&i)<<12|(63&s)<<6|63&a)}}return t.join('')},a=_e.base64={byteToCharMap_:null,charToByteMap_:null,byteToCharMapWebSafe_:null,charToByteMapWebSafe_:null,ENCODED_VALS_BASE:"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",get ENCODED_VALS(){return this.ENCODED_VALS_BASE+'+/='},get ENCODED_VALS_WEBSAFE(){return this.ENCODED_VALS_BASE+'-_.'},HAS_NATIVE_SUPPORT:'function'==typeof atob,encodeByteArray(e,t){if(!Array.isArray(e))throw Error('encodeByteArray takes an array as a parameter');this.init_();const n=t?this.byteToCharMapWebSafe_:this.byteToCharMap_,o=[];for(let t=0;t<e.length;t+=3){const i=e[t],s=t+1<e.length,a=s?e[t+1]:0,c=t+2<e.length,u=c?e[t+2]:0,h=i>>2,l=(3&i)<<4|a>>4;let d=(15&a)<<2|u>>6,f=63&u;c||(f=64,s||(d=64)),o.push(n[h],n[l],n[d],n[f])}return o.join('')},encodeString(e,t){return this.HAS_NATIVE_SUPPORT&&!t?btoa(e):this.encodeByteArray(i(e),t)},decodeString(e,t){return this.HAS_NATIVE_SUPPORT&&!t?atob(e):s(this.decodeStringToByteArray(e,t))},decodeStringToByteArray(e,t){this.init_();const n=t?this.charToByteMapWebSafe_:this.charToByteMap_,o=[];for(let t=0;t<e.length;){const i=n[e.charAt(t++)],s=t<e.length?n[e.charAt(t)]:0;++t;const a=t<e.length?n[e.charAt(t)]:64;++t;const u=t<e.length?n[e.charAt(t)]:64;if(++t,null==i||null==s||null==a||null==u)throw new c;const h=i<<2|s>>4;if(o.push(h),64!==a){const e=s<<4&240|a>>2;if(o.push(e),64!==u){const e=a<<6&192|u;o.push(e)}}}return o},init_(){if(!this.byteToCharMap_){this.byteToCharMap_={},this.charToByteMap_={},this.byteToCharMapWebSafe_={},this.charToByteMapWebSafe_={};for(let e=0;e<this.ENCODED_VALS.length;e++)this.byteToCharMap_[e]=this.ENCODED_VALS.charAt(e),this.charToByteMap_[this.byteToCharMap_[e]]=e,this.byteToCharMapWebSafe_[e]=this.ENCODED_VALS_WEBSAFE.charAt(e),this.charToByteMapWebSafe_[this.byteToCharMapWebSafe_[e]]=e,e>=this.ENCODED_VALS_BASE.length&&(this.charToByteMap_[this.ENCODED_VALS_WEBSAFE.charAt(e)]=e,this.charToByteMapWebSafe_[this.ENCODED_VALS.charAt(e)]=e)}}};class c extends Error{constructor(){super(...arguments),this.name='DecodeBase64StringError'}}_e.DecodeBase64StringError=c;const u=function(e){const t=i(e);return a.encodeByteArray(t,!0)};_e.base64Encode=u;const h=function(e){return u(e).replace(/\./g,'')};_e.base64urlEncodeWithoutPadding=h;const l=function(e){try{return a.decodeString(e,!0)}catch(e){console.error('base64Decode failed: ',e)}return null};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function d(e,t){if(!(t instanceof Object))return t;switch(t.constructor){case Date:return new Date(t.getTime());case Object:void 0===e&&(e={});break;case Array:e=[];break;default:return t}for(const n in t)t.hasOwnProperty(n)&&f(n)&&(e[n]=d(e[n],t[n]));return e}function f(e){return'__proto__'!==e}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function p(){return'undefined'!=typeof self?self:window}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */_e.base64Decode=l;const b=()=>{if('undefined'==typeof process||void 0===process.env)return;const e=process.env.__FIREBASE_DEFAULTS__;return e?JSON.parse(e):void 0},_=()=>{if('undefined'==typeof document)return;let e;try{e=document.cookie.match(/__FIREBASE_DEFAULTS__=([^;]+)/)}catch(e){return}const t=e&&l(e[1]);return t&&JSON.parse(t)},y=()=>{try{return(0,e.getDefaultsFromPostinstall)()||p().__FIREBASE_DEFAULTS__||b()||_()}catch(e){return void console.info(`Unable to get __FIREBASE_DEFAULTS__ due to: ${e}`)}};_e.getDefaults=y;const v=e=>{var t,n;return null===(n=null===(t=y())||void 0===t?void 0:t.emulatorHosts)||void 0===n?void 0:n[e]};_e.getDefaultEmulatorHost=v;_e.getDefaultEmulatorHostnameAndPort=e=>{const t=v(e);if(!t)return;const n=t.lastIndexOf(':');if(n<=0||n+1===t.length)throw new Error(`Invalid host ${t} with no separate hostname and port!`);const o=parseInt(t.substring(n+1),10);return'['===t[0]?[t.substring(1,n-1),o]:[t.substring(0,n),o]};_e.getDefaultAppConfig=()=>{var e;return null===(e=y())||void 0===e?void 0:e.config};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+_e.getExperimentalSetting=e=>{var t;return null===(t=y())||void 0===t?void 0:t[`_${e}`]};class E{constructor(){this.reject=()=>{},this.resolve=()=>{},this.promise=new Promise((e,t)=>{this.resolve=e,this.reject=t})}wrapCallback(e){return(t,n)=>{t?this.reject(t):this.resolve(n),'function'==typeof e&&(this.promise.catch(()=>{}),1===e.length?e(t):e(t,n))}}}
+/**
+   * @license
+   * Copyright 2025 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function C(e){try{return(e.startsWith('http://')||e.startsWith('https://')?new URL(e).hostname:e).endsWith('.cloudworkstations.dev')}catch(e){return!1}}_e.Deferred=E;const A={};function S(){const e={prod:[],emulator:[]};for(const t of Object.keys(A))A[t]?e.emulator.push(t):e.prod.push(t);return e}function O(e){let t=document.getElementById(e),n=!1;return t||(t=document.createElement('div'),t.setAttribute('id',e),n=!0),{created:n,element:t}}let w=!1;function D(){return'undefined'!=typeof navigator&&'string'==typeof navigator.userAgent?navigator.userAgent:''}function T(){var e;const t=null===(e=y())||void 0===e?void 0:e.forceEnvironment;if('node'===t)return!0;if('browser'===t)return!1;try{return'[object process]'===Object.prototype.toString.call(g.process)}catch(e){return!1}}class M extends Error{constructor(e,t,n){super(t),this.code=e,this.customData=n,this.name="FirebaseError",Object.setPrototypeOf(this,M.prototype),Error.captureStackTrace&&Error.captureStackTrace(this,k.prototype.create)}}_e.FirebaseError=M;class k{constructor(e,t,n){this.service=e,this.serviceName=t,this.errors=n}create(e,...t){const n=t[0]||{},o=`${this.service}/${e}`,i=this.errors[e],s=i?N(i,n):'Error',a=`${this.serviceName}: ${s} (${o}).`;return new M(o,a,n)}}function N(e,t){return e.replace(x,(e,n)=>{const o=t[n];return null!=o?String(o):`<${n}?>`})}_e.ErrorFactory=k;const x=/\{\$([^}]+)}/g;
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function B(e){return JSON.parse(e)}const I=function(e){let t={},n={},o={},i='';try{const s=e.split('.');t=B(l(s[0])||''),n=B(l(s[1])||''),i=s[2],o=n.d||{},delete n.d}catch(e){}return{header:t,claims:n,data:o,signature:i}};_e.decode=I;_e.isValidTimestamp=function(e){const t=I(e).claims,n=Math.floor((new Date).getTime()/1e3);let o=0,i=0;return'object'==typeof t&&(t.hasOwnProperty('nbf')?o=t.nbf:t.hasOwnProperty('iat')&&(o=t.iat),i=t.hasOwnProperty('exp')?t.exp:o+86400),!!n&&!!o&&!!i&&n>=o&&n<=i};_e.issuedAtTime=function(e){const t=I(e).claims;return'object'==typeof t&&t.hasOwnProperty('iat')?t.iat:null};_e.isValidFormat=function(e){const t=I(e).claims;return!!t&&'object'==typeof t&&t.hasOwnProperty('iat')};function L(e){return null!==e&&'object'==typeof e}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+_e.isAdmin=function(e){const t=I(e).claims;return'object'==typeof t&&!0===t.admin};_e.Sha1=class{constructor(){this.chain_=[],this.buf_=[],this.W_=[],this.pad_=[],this.inbuf_=0,this.total_=0,this.blockSize=64,this.pad_[0]=128;for(let e=1;e<this.blockSize;++e)this.pad_[e]=0;this.reset()}reset(){this.chain_[0]=1732584193,this.chain_[1]=4023233417,this.chain_[2]=2562383102,this.chain_[3]=271733878,this.chain_[4]=3285377520,this.inbuf_=0,this.total_=0}compress_(e,t){t||(t=0);const n=this.W_;if('string'==typeof e)for(let o=0;o<16;o++)n[o]=e.charCodeAt(t)<<24|e.charCodeAt(t+1)<<16|e.charCodeAt(t+2)<<8|e.charCodeAt(t+3),t+=4;else for(let o=0;o<16;o++)n[o]=e[t]<<24|e[t+1]<<16|e[t+2]<<8|e[t+3],t+=4;for(let e=16;e<80;e++){const t=n[e-3]^n[e-8]^n[e-14]^n[e-16];n[e]=4294967295&(t<<1|t>>>31)}let o,i,s=this.chain_[0],a=this.chain_[1],c=this.chain_[2],u=this.chain_[3],h=this.chain_[4];for(let e=0;e<80;e++){e<40?e<20?(o=u^a&(c^u),i=1518500249):(o=a^c^u,i=1859775393):e<60?(o=a&c|u&(a|c),i=2400959708):(o=a^c^u,i=3395469782);const t=(s<<5|s>>>27)+o+h+i+n[e]&4294967295;h=u,u=c,c=4294967295&(a<<30|a>>>2),a=s,s=t}this.chain_[0]=this.chain_[0]+s&4294967295,this.chain_[1]=this.chain_[1]+a&4294967295,this.chain_[2]=this.chain_[2]+c&4294967295,this.chain_[3]=this.chain_[3]+u&4294967295,this.chain_[4]=this.chain_[4]+h&4294967295}update(e,t){if(null==e)return;void 0===t&&(t=e.length);const n=t-this.blockSize;let o=0;const i=this.buf_;let s=this.inbuf_;for(;o<t;){if(0===s)for(;o<=n;)this.compress_(e,o),o+=this.blockSize;if('string'==typeof e){for(;o<t;)if(i[s]=e.charCodeAt(o),++s,++o,s===this.blockSize){this.compress_(i),s=0;break}}else for(;o<t;)if(i[s]=e[o],++s,++o,s===this.blockSize){this.compress_(i),s=0;break}}this.inbuf_=s,this.total_+=t}digest(){const e=[];let t=8*this.total_;this.inbuf_<56?this.update(this.pad_,56-this.inbuf_):this.update(this.pad_,this.blockSize-(this.inbuf_-56));for(let e=this.blockSize-1;e>=56;e--)this.buf_[e]=255&t,t/=256;this.compress_(this.buf_);let n=0;for(let t=0;t<5;t++)for(let o=24;o>=0;o-=8)e[n]=this.chain_[t]>>o&255,++n;return e}};class j{constructor(e,t){this.observers=[],this.unsubscribes=[],this.observerCount=0,this.task=Promise.resolve(),this.finalized=!1,this.onNoObservers=t,this.task.then(()=>{e(this)}).catch(e=>{this.error(e)})}next(e){this.forEachObserver(t=>{t.next(e)})}error(e){this.forEachObserver(t=>{t.error(e)}),this.close(e)}complete(){this.forEachObserver(e=>{e.complete()}),this.close()}subscribe(e,t,n){let o;if(void 0===e&&void 0===t&&void 0===n)throw new Error('Missing Observer.');o=P(e,['next','error','complete'])?e:{next:e,error:t,complete:n},void 0===o.next&&(o.next=W),void 0===o.error&&(o.error=W),void 0===o.complete&&(o.complete=W);const i=this.unsubscribeOne.bind(this,this.observers.length);return this.finalized&&this.task.then(()=>{try{this.finalError?o.error(this.finalError):o.complete()}catch(e){}}),this.observers.push(o),i}unsubscribeOne(e){void 0!==this.observers&&void 0!==this.observers[e]&&(delete this.observers[e],this.observerCount-=1,0===this.observerCount&&void 0!==this.onNoObservers&&this.onNoObservers(this))}forEachObserver(e){if(!this.finalized)for(let t=0;t<this.observers.length;t++)this.sendOne(t,e)}sendOne(e,t){this.task.then(()=>{if(void 0!==this.observers&&void 0!==this.observers[e])try{t(this.observers[e])}catch(e){'undefined'!=typeof console&&console.error&&console.error(e)}})}close(e){this.finalized||(this.finalized=!0,void 0!==e&&(this.finalError=e),this.task.then(()=>{this.observers=void 0,this.onNoObservers=void 0}))}}function P(e,t){if('object'!=typeof e||null===e)return!1;for(const n of t)if(n in e&&'function'==typeof e[n])return!0;return!1}function W(){}
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function R(e,t){return`${e} failed: ${t} argument `}_e.validateArgCount=function(e,t,n,o){let i;if(o<t?i='at least '+t:o>n&&(i=0===n?'none':'no more than '+n),i){throw new Error(e+' failed: Was called with '+o+(1===o?' argument.':' arguments.')+' Expects '+i+'.')}};_e.stringToByteArray=function(e){const t=[];let o=0;for(let i=0;i<e.length;i++){let s=e.charCodeAt(i);if(s>=55296&&s<=56319){const t=s-55296;i++,n(i<e.length,'Surrogate pair missing trail surrogate.');s=65536+(t<<10)+(e.charCodeAt(i)-56320)}s<128?t[o++]=s:s<2048?(t[o++]=s>>6|192,t[o++]=63&s|128):s<65536?(t[o++]=s>>12|224,t[o++]=s>>6&63|128,t[o++]=63&s|128):(t[o++]=s>>18|240,t[o++]=s>>12&63|128,t[o++]=s>>6&63|128,t[o++]=63&s|128)}return t};
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+_e.stringLength=function(e){let t=0;for(let n=0;n<e.length;n++){const o=e.charCodeAt(n);o<128?t++:o<2048?t+=2:o>=55296&&o<=56319?(t+=4,n++):t+=3}return t};const V=1e3,F=2,U=_e.MAX_VALUE_MILLIS=144e5,H=_e.RANDOM_FACTOR=.5;function $(e){const t=(e=Math.abs(e))%100;if(t>=10&&t<=20)return'th';const n=e%10;return 1===n?'st':2===n?'nd':3===n?'rd':'th'}},537,[538]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.getDefaultsFromPostinstall=void 0;e.getDefaultsFromPostinstall=()=>{}},538,[]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.Logger=e.LogLevel=void 0,e.setLogLevel=function(l){t.forEach(t=>{t.setLogLevel(l)})},e.setUserLogHandler=function(n,s){for(const u of t){let t=null;s&&s.level&&(t=o[s.level]),u.userLogHandler=null===n?null:(o,s,...u)=>{const h=u.map(t=>{if(null==t)return null;if('string'==typeof t)return t;if('number'==typeof t||'boolean'==typeof t)return t.toString();if(t instanceof Error)return t.message;try{return JSON.stringify(t)}catch(t){return null}}).filter(t=>t).join(' ');s>=(null!=t?t:o.logLevel)&&n({level:l[s].toLowerCase(),message:h,args:u,type:o.name})}}};
+/**
+   * @license
+   * Copyright 2017 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const t=[];var l;!(function(t){t[t.DEBUG=0]="DEBUG",t[t.VERBOSE=1]="VERBOSE",t[t.INFO=2]="INFO",t[t.WARN=3]="WARN",t[t.ERROR=4]="ERROR",t[t.SILENT=5]="SILENT"})(l||(e.LogLevel=l={}));const o={debug:l.DEBUG,verbose:l.VERBOSE,info:l.INFO,warn:l.WARN,error:l.ERROR,silent:l.SILENT},n=l.INFO,s={[l.DEBUG]:'log',[l.VERBOSE]:'log',[l.INFO]:'info',[l.WARN]:'warn',[l.ERROR]:'error'},u=(t,l,...o)=>{if(l<t.logLevel)return;const n=(new Date).toISOString(),u=s[l];if(!u)throw new Error(`Attempted to log a message with an invalid logType (value: ${l})`);console[u](`[${n}]  ${t.name}:`,...o)};e.Logger=class{constructor(l){this.name=l,this._logLevel=n,this._logHandler=u,this._userLogHandler=null,t.push(this)}get logLevel(){return this._logLevel}set logLevel(t){if(!(t in l))throw new TypeError(`Invalid value "${t}" assigned to \`logLevel\``);this._logLevel=t}setLogLevel(t){this._logLevel='string'==typeof t?o[t]:t}get logHandler(){return this._logHandler}set logHandler(t){if('function'!=typeof t)throw new TypeError('Value assigned to `logHandler` must be a function');this._logHandler=t}get userLogHandler(){return this._userLogHandler}set userLogHandler(t){this._userLogHandler=t}debug(...t){this._userLogHandler&&this._userLogHandler(this,l.DEBUG,...t),this._logHandler(this,l.DEBUG,...t)}log(...t){this._userLogHandler&&this._userLogHandler(this,l.VERBOSE,...t),this._logHandler(this,l.VERBOSE,...t)}info(...t){this._userLogHandler&&this._userLogHandler(this,l.INFO,...t),this._logHandler(this,l.INFO,...t)}warn(...t){this._userLogHandler&&this._userLogHandler(this,l.WARN,...t),this._logHandler(this,l.WARN,...t)}error(...t){this._userLogHandler&&this._userLogHandler(this,l.ERROR,...t),this._logHandler(this,l.ERROR,...t)}}},539,[]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.deleteDB=function(t,{blocked:o}={}){const s=indexedDB.deleteDatabase(t);o&&s.addEventListener('blocked',n=>o(n.oldVersion,n));return(0,n.w)(s).then(()=>{})},e.openDB=function(t,o,{blocked:s,upgrade:c,blocking:l,terminated:u}={}){const f=indexedDB.open(t,o),p=(0,n.w)(f);c&&f.addEventListener('upgradeneeded',t=>{c((0,n.w)(f.result),t.oldVersion,t.newVersion,(0,n.w)(f.transaction),t)});s&&f.addEventListener('blocked',n=>s(n.oldVersion,n.newVersion,n));return p.then(n=>{u&&n.addEventListener('close',()=>u()),l&&n.addEventListener('versionchange',n=>l(n.oldVersion,n.newVersion,n))}).catch(()=>{}),p},Object.defineProperty(e,"unwrap",{enumerable:!0,get:function(){return n.u}}),Object.defineProperty(e,"wrap",{enumerable:!0,get:function(){return n.w}});var n=r(d[0]);const t=['get','getKey','getAll','getAllKeys','count'],o=['put','add','delete','clear'],s=new Map;function c(n,c){if(!(n instanceof IDBDatabase)||c in n||'string'!=typeof c)return;if(s.get(c))return s.get(c);const l=c.replace(/FromIndex$/,''),u=c!==l,f=o.includes(l);if(!(l in(u?IDBIndex:IDBObjectStore).prototype)||!f&&!t.includes(l))return;const p=async function(n,...t){const o=this.transaction(n,f?'readwrite':'readonly');let s=o.store;return u&&(s=s.index(t.shift())),(await Promise.all([s[l](...t),f&&o.done]))[0]};return s.set(c,p),p}(0,n.r)(n=>Object.assign({},n,{get:(t,o,s)=>c(t,o)||n.get(t,o,s),has:(t,o)=>!!c(t,o)||n.has(t,o)}))},540,[541]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.i=e.a=void 0,e.r=function(t){I=t(I)},e.u=void 0,e.w=b;const t=(t,n)=>n.some(n=>t instanceof n);let n,o;e.i=t;const s=new WeakMap,c=new WeakMap,u=new WeakMap,f=new WeakMap,p=e.a=new WeakMap;function v(t){const n=new Promise((n,o)=>{const s=()=>{t.removeEventListener('success',c),t.removeEventListener('error',u)},c=()=>{n(b(t.result)),s()},u=()=>{o(t.error),s()};t.addEventListener('success',c),t.addEventListener('error',u)});return n.then(n=>{n instanceof IDBCursor&&s.set(n,t)}).catch(()=>{}),p.set(n,t),n}function D(t){if(c.has(t))return;const n=new Promise((n,o)=>{const s=()=>{t.removeEventListener('complete',c),t.removeEventListener('error',u),t.removeEventListener('abort',u)},c=()=>{n(),s()},u=()=>{o(t.error||new DOMException('AbortError','AbortError')),s()};t.addEventListener('complete',c),t.addEventListener('error',u),t.addEventListener('abort',u)});c.set(t,n)}let I={get(t,n,o){if(t instanceof IDBTransaction){if('done'===n)return c.get(t);if('objectStoreNames'===n)return t.objectStoreNames||u.get(t);if('store'===n)return o.objectStoreNames[1]?void 0:o.objectStore(o.objectStoreNames[0])}return b(t[n])},set:(t,n,o)=>(t[n]=o,!0),has:(t,n)=>t instanceof IDBTransaction&&('done'===n||'store'===n)||n in t};function B(c){return'function'==typeof c?(f=c)!==IDBDatabase.prototype.transaction||'objectStoreNames'in IDBTransaction.prototype?(o||(o=[IDBCursor.prototype.advance,IDBCursor.prototype.continue,IDBCursor.prototype.continuePrimaryKey])).includes(f)?function(...t){return f.apply(E(this),t),b(s.get(this))}:function(...t){return b(f.apply(E(this),t))}:function(t,...n){const o=f.call(E(this),t,...n);return u.set(o,t.sort?t.sort():[t]),b(o)}:(c instanceof IDBTransaction&&D(c),t(c,n||(n=[IDBDatabase,IDBObjectStore,IDBIndex,IDBCursor,IDBTransaction]))?new Proxy(c,I):c);var f}function b(t){if(t instanceof IDBRequest)return v(t);if(f.has(t))return f.get(t);const n=B(t);return n!==t&&(f.set(t,n),p.set(n,t)),n}const E=t=>p.get(t);e.u=E},541,[]);
+__d(function(_g,_r,i,_a,_m,_e,_d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=_e.Md5=_e.Integer=void 0;var t='undefined'!=typeof globalThis?globalThis:window,r=_e.default={};(function(){var t;
+/** @license
+           Copyright The Closure Library Authors.
+           SPDX-License-Identifier: Apache-2.0
+           */function o(){this.blockSize=-1,this.blockSize=64,this.g=Array(4),this.B=Array(this.blockSize),this.o=this.h=0,this.s()}function n(t,r,o){o||(o=0);var n=Array(16);if("string"==typeof r)for(var e=0;16>e;++e)n[e]=r.charCodeAt(o++)|r.charCodeAt(o++)<<8|r.charCodeAt(o++)<<16|r.charCodeAt(o++)<<24;else for(e=0;16>e;++e)n[e]=r[o++]|r[o++]<<8|r[o++]<<16|r[o++]<<24;r=t.g[0],o=t.g[1],e=t.g[2];var h=t.g[3],f=r+(h^o&(e^h))+n[0]+3614090360&4294967295;f=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=(o=(e=(h=(r=o+(f<<7&4294967295|f>>>25))+((f=h+(e^r&(o^e))+n[1]+3905402710&4294967295)<<12&4294967295|f>>>20))+((f=e+(o^h&(r^o))+n[2]+606105819&4294967295)<<17&4294967295|f>>>15))+((f=o+(r^e&(h^r))+n[3]+3250441966&4294967295)<<22&4294967295|f>>>10))+((f=r+(h^o&(e^h))+n[4]+4118548399&4294967295)<<7&4294967295|f>>>25))+((f=h+(e^r&(o^e))+n[5]+1200080426&4294967295)<<12&4294967295|f>>>20))+((f=e+(o^h&(r^o))+n[6]+2821735955&4294967295)<<17&4294967295|f>>>15))+((f=o+(r^e&(h^r))+n[7]+4249261313&4294967295)<<22&4294967295|f>>>10))+((f=r+(h^o&(e^h))+n[8]+1770035416&4294967295)<<7&4294967295|f>>>25))+((f=h+(e^r&(o^e))+n[9]+2336552879&4294967295)<<12&4294967295|f>>>20))+((f=e+(o^h&(r^o))+n[10]+4294925233&4294967295)<<17&4294967295|f>>>15))+((f=o+(r^e&(h^r))+n[11]+2304563134&4294967295)<<22&4294967295|f>>>10))+((f=r+(h^o&(e^h))+n[12]+1804603682&4294967295)<<7&4294967295|f>>>25))+((f=h+(e^r&(o^e))+n[13]+4254626195&4294967295)<<12&4294967295|f>>>20))+((f=e+(o^h&(r^o))+n[14]+2792965006&4294967295)<<17&4294967295|f>>>15))+((f=o+(r^e&(h^r))+n[15]+1236535329&4294967295)<<22&4294967295|f>>>10))+((f=r+(e^h&(o^e))+n[1]+4129170786&4294967295)<<5&4294967295|f>>>27))+((f=h+(o^e&(r^o))+n[6]+3225465664&4294967295)<<9&4294967295|f>>>23))+((f=e+(r^o&(h^r))+n[11]+643717713&4294967295)<<14&4294967295|f>>>18))+((f=o+(h^r&(e^h))+n[0]+3921069994&4294967295)<<20&4294967295|f>>>12))+((f=r+(e^h&(o^e))+n[5]+3593408605&4294967295)<<5&4294967295|f>>>27))+((f=h+(o^e&(r^o))+n[10]+38016083&4294967295)<<9&4294967295|f>>>23))+((f=e+(r^o&(h^r))+n[15]+3634488961&4294967295)<<14&4294967295|f>>>18))+((f=o+(h^r&(e^h))+n[4]+3889429448&4294967295)<<20&4294967295|f>>>12))+((f=r+(e^h&(o^e))+n[9]+568446438&4294967295)<<5&4294967295|f>>>27))+((f=h+(o^e&(r^o))+n[14]+3275163606&4294967295)<<9&4294967295|f>>>23))+((f=e+(r^o&(h^r))+n[3]+4107603335&4294967295)<<14&4294967295|f>>>18))+((f=o+(h^r&(e^h))+n[8]+1163531501&4294967295)<<20&4294967295|f>>>12))+((f=r+(e^h&(o^e))+n[13]+2850285829&4294967295)<<5&4294967295|f>>>27))+((f=h+(o^e&(r^o))+n[2]+4243563512&4294967295)<<9&4294967295|f>>>23))+((f=e+(r^o&(h^r))+n[7]+1735328473&4294967295)<<14&4294967295|f>>>18))+((f=o+(h^r&(e^h))+n[12]+2368359562&4294967295)<<20&4294967295|f>>>12))+((f=r+(o^e^h)+n[5]+4294588738&4294967295)<<4&4294967295|f>>>28))+((f=h+(r^o^e)+n[8]+2272392833&4294967295)<<11&4294967295|f>>>21))+((f=e+(h^r^o)+n[11]+1839030562&4294967295)<<16&4294967295|f>>>16))+((f=o+(e^h^r)+n[14]+4259657740&4294967295)<<23&4294967295|f>>>9))+((f=r+(o^e^h)+n[1]+2763975236&4294967295)<<4&4294967295|f>>>28))+((f=h+(r^o^e)+n[4]+1272893353&4294967295)<<11&4294967295|f>>>21))+((f=e+(h^r^o)+n[7]+4139469664&4294967295)<<16&4294967295|f>>>16))+((f=o+(e^h^r)+n[10]+3200236656&4294967295)<<23&4294967295|f>>>9))+((f=r+(o^e^h)+n[13]+681279174&4294967295)<<4&4294967295|f>>>28))+((f=h+(r^o^e)+n[0]+3936430074&4294967295)<<11&4294967295|f>>>21))+((f=e+(h^r^o)+n[3]+3572445317&4294967295)<<16&4294967295|f>>>16))+((f=o+(e^h^r)+n[6]+76029189&4294967295)<<23&4294967295|f>>>9))+((f=r+(o^e^h)+n[9]+3654602809&4294967295)<<4&4294967295|f>>>28))+((f=h+(r^o^e)+n[12]+3873151461&4294967295)<<11&4294967295|f>>>21))+((f=e+(h^r^o)+n[15]+530742520&4294967295)<<16&4294967295|f>>>16))+((f=o+(e^h^r)+n[2]+3299628645&4294967295)<<23&4294967295|f>>>9))+((f=r+(e^(o|~h))+n[0]+4096336452&4294967295)<<6&4294967295|f>>>26))+((f=h+(o^(r|~e))+n[7]+1126891415&4294967295)<<10&4294967295|f>>>22))+((f=e+(r^(h|~o))+n[14]+2878612391&4294967295)<<15&4294967295|f>>>17))+((f=o+(h^(e|~r))+n[5]+4237533241&4294967295)<<21&4294967295|f>>>11))+((f=r+(e^(o|~h))+n[12]+1700485571&4294967295)<<6&4294967295|f>>>26))+((f=h+(o^(r|~e))+n[3]+2399980690&4294967295)<<10&4294967295|f>>>22))+((f=e+(r^(h|~o))+n[10]+4293915773&4294967295)<<15&4294967295|f>>>17))+((f=o+(h^(e|~r))+n[1]+2240044497&4294967295)<<21&4294967295|f>>>11))+((f=r+(e^(o|~h))+n[8]+1873313359&4294967295)<<6&4294967295|f>>>26))+((f=h+(o^(r|~e))+n[15]+4264355552&4294967295)<<10&4294967295|f>>>22))+((f=e+(r^(h|~o))+n[6]+2734768916&4294967295)<<15&4294967295|f>>>17))+((f=o+(h^(e|~r))+n[13]+1309151649&4294967295)<<21&4294967295|f>>>11))+((h=(r=o+((f=r+(e^(o|~h))+n[4]+4149444226&4294967295)<<6&4294967295|f>>>26))+((f=h+(o^(r|~e))+n[11]+3174756917&4294967295)<<10&4294967295|f>>>22))^((e=h+((f=e+(r^(h|~o))+n[2]+718787259&4294967295)<<15&4294967295|f>>>17))|~r))+n[9]+3951481745&4294967295,t.g[0]=t.g[0]+r&4294967295,t.g[1]=t.g[1]+(e+(f<<21&4294967295|f>>>11))&4294967295,t.g[2]=t.g[2]+e&4294967295,t.g[3]=t.g[3]+h&4294967295}function e(t,r){var o=f;return Object.prototype.hasOwnProperty.call(o,t)?o[t]:o[t]=r(t)}function h(t,r){this.h=r;for(var o=[],n=!0,e=t.length-1;0<=e;e--){var h=0|t[e];n&&h==r||(o[e]=h,n=!1)}this.g=o}!(function(t,r){function o(){}o.prototype=r.prototype,t.D=r.prototype,t.prototype=new o,t.prototype.constructor=t,t.C=function(t,o,n){for(var e=Array(arguments.length-2),h=2;h<arguments.length;h++)e[h-2]=arguments[h];return r.prototype[o].apply(t,e)}})(o,function(){this.blockSize=-1}),o.prototype.s=function(){this.g[0]=1732584193,this.g[1]=4023233417,this.g[2]=2562383102,this.g[3]=271733878,this.o=this.h=0},o.prototype.u=function(t,r){void 0===r&&(r=t.length);for(var o=r-this.blockSize,e=this.B,h=this.h,f=0;f<r;){if(0==h)for(;f<=o;)n(this,t,f),f+=this.blockSize;if("string"==typeof t){for(;f<r;)if(e[h++]=t.charCodeAt(f++),h==this.blockSize){n(this,e),h=0;break}}else for(;f<r;)if(e[h++]=t[f++],h==this.blockSize){n(this,e),h=0;break}}this.h=h,this.o+=r},o.prototype.v=function(){var t=Array((56>this.h?this.blockSize:2*this.blockSize)-this.h);t[0]=128;for(var r=1;r<t.length-8;++r)t[r]=0;var o=8*this.o;for(r=t.length-8;r<t.length;++r)t[r]=255&o,o/=256;for(this.u(t),t=Array(16),r=o=0;4>r;++r)for(var n=0;32>n;n+=8)t[o++]=this.g[r]>>>n&255;return t};var f={};function s(t){return-128<=t&&128>t?e(t,function(t){return new h([0|t],0>t?-1:0)}):new h([0|t],0>t?-1:0)}function a(t){if(isNaN(t)||!isFinite(t))return g;if(0>t)return d(a(-t));for(var r=[],o=1,n=0;t>=o;n++)r[n]=t/o|0,o*=4294967296;return new h(r,0)}var g=s(0),u=s(1),p=s(16777216);function l(t){if(0!=t.h)return!1;for(var r=0;r<t.g.length;r++)if(0!=t.g[r])return!1;return!0}function c(t){return-1==t.h}function d(t){for(var r=t.g.length,o=[],n=0;n<r;n++)o[n]=~t.g[n];return new h(o,~t.h).add(u)}function y(t,r){return t.add(d(r))}function v(t,r){for(;(65535&t[r])!=t[r];)t[r+1]+=t[r]>>>16,t[r]&=65535,r++}function w(t,r){this.g=t,this.h=r}function m(t,r){if(l(r))throw Error("division by zero");if(l(t))return new w(g,g);if(c(t))return r=m(d(t),r),new w(d(r.g),d(r.h));if(c(r))return r=m(t,d(r)),new w(d(r.g),r.h);if(30<t.g.length){if(c(t)||c(r))throw Error("slowDivide_ only works with positive integers.");for(var o=u,n=r;0>=n.l(t);)o=b(o),n=b(n);var e=M(o,1),h=M(n,1);for(n=M(n,2),o=M(o,2);!l(n);){var f=h.add(n);0>=f.l(t)&&(e=e.add(o),h=f),n=M(n,1),o=M(o,1)}return r=y(t,e.j(r)),new w(e,r)}for(e=g;0<=t.l(r);){for(o=Math.max(1,Math.floor(t.m()/r.m())),n=48>=(n=Math.ceil(Math.log(o)/Math.LN2))?1:Math.pow(2,n-48),f=(h=a(o)).j(r);c(f)||0<f.l(t);)f=(h=a(o-=n)).j(r);l(h)&&(h=u),e=e.add(h),t=y(t,f)}return new w(e,t)}function b(t){for(var r=t.g.length+1,o=[],n=0;n<r;n++)o[n]=t.i(n)<<1|t.i(n-1)>>>31;return new h(o,t.h)}function M(t,r){var o=r>>5;r%=32;for(var n=t.g.length-o,e=[],f=0;f<n;f++)e[f]=0<r?t.i(f+o)>>>r|t.i(f+o+1)<<32-r:t.i(f+o);return new h(e,t.h)}(t=h.prototype).m=function(){if(c(this))return-d(this).m();for(var t=0,r=1,o=0;o<this.g.length;o++){var n=this.i(o);t+=(0<=n?n:4294967296+n)*r,r*=4294967296}return t},t.toString=function(t){if(2>(t=t||10)||36<t)throw Error("radix out of range: "+t);if(l(this))return"0";if(c(this))return"-"+d(this).toString(t);for(var r=a(Math.pow(t,6)),o=this,n="";;){var e=m(o,r).g,h=((0<(o=y(o,e.j(r))).g.length?o.g[0]:o.h)>>>0).toString(t);if(l(o=e))return h+n;for(;6>h.length;)h="0"+h;n=h+n}},t.i=function(t){return 0>t?0:t<this.g.length?this.g[t]:this.h},t.l=function(t){return c(t=y(this,t))?-1:l(t)?0:1},t.abs=function(){return c(this)?d(this):this},t.add=function(t){for(var r=Math.max(this.g.length,t.g.length),o=[],n=0,e=0;e<=r;e++){var f=n+(65535&this.i(e))+(65535&t.i(e)),s=(f>>>16)+(this.i(e)>>>16)+(t.i(e)>>>16);n=s>>>16,f&=65535,s&=65535,o[e]=s<<16|f}return new h(o,-2147483648&o[o.length-1]?-1:0)},t.j=function(t){if(l(this)||l(t))return g;if(c(this))return c(t)?d(this).j(d(t)):d(d(this).j(t));if(c(t))return d(this.j(d(t)));if(0>this.l(p)&&0>t.l(p))return a(this.m()*t.m());for(var r=this.g.length+t.g.length,o=[],n=0;n<2*r;n++)o[n]=0;for(n=0;n<this.g.length;n++)for(var e=0;e<t.g.length;e++){var f=this.i(n)>>>16,s=65535&this.i(n),u=t.i(e)>>>16,y=65535&t.i(e);o[2*n+2*e]+=s*y,v(o,2*n+2*e),o[2*n+2*e+1]+=f*y,v(o,2*n+2*e+1),o[2*n+2*e+1]+=s*u,v(o,2*n+2*e+1),o[2*n+2*e+2]+=f*u,v(o,2*n+2*e+2)}for(n=0;n<r;n++)o[n]=o[2*n+1]<<16|o[2*n];for(n=r;n<2*r;n++)o[n]=0;return new h(o,0)},t.A=function(t){return m(this,t).h},t.and=function(t){for(var r=Math.max(this.g.length,t.g.length),o=[],n=0;n<r;n++)o[n]=this.i(n)&t.i(n);return new h(o,this.h&t.h)},t.or=function(t){for(var r=Math.max(this.g.length,t.g.length),o=[],n=0;n<r;n++)o[n]=this.i(n)|t.i(n);return new h(o,this.h|t.h)},t.xor=function(t){for(var r=Math.max(this.g.length,t.g.length),o=[],n=0;n<r;n++)o[n]=this.i(n)^t.i(n);return new h(o,this.h^t.h)},o.prototype.digest=o.prototype.v,o.prototype.reset=o.prototype.s,o.prototype.update=o.prototype.u,_e.Md5=r.Md5=o,h.prototype.add=h.prototype.add,h.prototype.multiply=h.prototype.j,h.prototype.modulo=h.prototype.A,h.prototype.compare=h.prototype.l,h.prototype.toNumber=h.prototype.m,h.prototype.toString=h.prototype.toString,h.prototype.getBits=h.prototype.i,h.fromNumber=a,h.fromString=function t(r,o){if(0==r.length)throw Error("number format error: empty string");if(2>(o=o||10)||36<o)throw Error("radix out of range: "+o);if("-"==r.charAt(0))return d(t(r.substring(1),o));if(0<=r.indexOf("-"))throw Error('number format error: interior "-" character');for(var n=a(Math.pow(o,8)),e=g,h=0;h<r.length;h+=8){var f=Math.min(8,r.length-h),s=parseInt(r.substring(h,h+f),o);8>f?(f=a(Math.pow(o,f)),e=e.j(f).add(a(s))):e=(e=e.j(n)).add(a(s))}return e},_e.Integer=r.Integer=h}).apply(void 0!==t?t:'undefined'!=typeof self?self:window)},542,[]);
+__d(function(_g,_r,i,_a,_m,_e,_d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.getStatEventTarget=_e.default=_e.createWebChannelTransport=_e.XhrIo=_e.WebChannel=_e.Stat=_e.FetchXmlHttpFactory=_e.EventType=_e.Event=_e.ErrorCode=void 0;var t='undefined'!=typeof globalThis?globalThis:window,e=_e.default={};(function(){var n,s="function"==typeof Object.defineProperties?Object.defineProperty:function(t,e,n){return t==Array.prototype||t==Object.prototype||(t[e]=n.value),t};var r=(function(e){e=["object"==typeof globalThis&&globalThis,e,window,"object"==typeof self&&self,"object"==typeof t&&t];for(var n=0;n<e.length;++n){var s=e[n];if(s&&s.Math==Math)return s}throw Error("Cannot find global object")})(this);function o(t,e){t instanceof String&&(t+="");var n=0,s=!1,r={next:function(){if(!s&&n<t.length){var r=n++;return{value:e(r,t[r]),done:!1}}return s=!0,{done:!0,value:void 0}}};return r[Symbol.iterator]=function(){return r},r}!(function(t,e){if(e)t:{var n=r;t=t.split(".");for(var o=0;o<t.length-1;o++){var h=t[o];if(!(h in n))break t;n=n[h]}(e=e(o=n[t=t[t.length-1]]))!=o&&null!=e&&s(n,t,{configurable:!0,writable:!0,value:e})}})("Array.prototype.values",function(t){return t||function(){return o(this,function(t,e){return e})}});
+/** @license
+        Copyright The Closure Library Authors.
+        SPDX-License-Identifier: Apache-2.0
+        */
+var h=h||{},a=this||self;function l(t){var e=typeof t;return"array"==(e="object"!=e?e:t?Array.isArray(t)?"array":e:"null")||"object"==e&&"number"==typeof t.length}function u(t){var e=typeof t;return"object"==e&&null!=t||"function"==e}function c(t,e,n){return t.call.apply(t.bind,arguments)}function f(t,e,n){if(!t)throw Error();if(2<arguments.length){var s=Array.prototype.slice.call(arguments,2);return function(){var n=Array.prototype.slice.call(arguments);return Array.prototype.unshift.apply(n,s),t.apply(e,n)}}return function(){return t.apply(e,arguments)}}function g(t,e,n){return(g=Function.prototype.bind&&-1!=Function.prototype.bind.toString().indexOf("native code")?c:f).apply(null,arguments)}function p(t,e){var n=Array.prototype.slice.call(arguments,1);return function(){var e=n.slice();return e.push.apply(e,arguments),t.apply(this,e)}}function d(t,e){function n(){}n.prototype=e.prototype,t.aa=e.prototype,t.prototype=new n,t.prototype.constructor=t,t.Qb=function(t,n,s){for(var r=Array(arguments.length-2),o=2;o<arguments.length;o++)r[o-2]=arguments[o];return e.prototype[n].apply(t,r)}}function y(t){const e=t.length;if(0<e){const n=Array(e);for(let s=0;s<e;s++)n[s]=t[s];return n}return[]}function v(t,e){for(let e=1;e<arguments.length;e++){const n=arguments[e];if(l(n)){const e=t.length||0,s=n.length||0;t.length=e+s;for(let r=0;r<s;r++)t[e+r]=n[r]}else t.push(n)}}function m(t){return/^[\s\xa0]*$/.test(t)}function b(){var t=a.navigator;return t&&(t=t.userAgent)?t:""}function T(t){return T[" "](t),t}T[" "]=function(){};var w=!(-1==b().indexOf("Gecko")||-1!=b().toLowerCase().indexOf("webkit")&&-1==b().indexOf("Edge")||-1!=b().indexOf("Trident")||-1!=b().indexOf("MSIE")||-1!=b().indexOf("Edge"));function S(t,e,n){for(const s in t)e.call(n,t[s],s,t)}function E(t,e){for(const n in t)e.call(void 0,t[n],n,t)}function j(t){const e={};for(const n in t)e[n]=t[n];return e}const C="constructor hasOwnProperty isPrototypeOf propertyIsEnumerable toLocaleString toString valueOf".split(" ");function A(t,e){let n,s;for(let e=1;e<arguments.length;e++){for(n in s=arguments[e],s)t[n]=s[n];for(let e=0;e<C.length;e++)n=C[e],Object.prototype.hasOwnProperty.call(s,n)&&(t[n]=s[n])}}function I(t){var e=1;t=t.split(":");const n=[];for(;0<e&&t.length;)n.push(t.shift()),e--;return t.length&&n.push(t.join(":")),n}function R(t){a.setTimeout(()=>{throw t},0)}function O(){var t=D;let e=null;return t.g&&(e=t.g,t.g=t.g.next,t.g||(t.h=null),e.next=null),e}var P=new class{constructor(t,e){this.i=t,this.j=e,this.h=0,this.g=null}get(){let t;return 0<this.h?(this.h--,t=this.g,this.g=t.next,t.next=null):t=this.i(),t}}(()=>new x,t=>t.reset());class x{constructor(){this.next=this.g=this.h=null}set(t,e){this.h=t,this.g=e,this.next=null}reset(){this.next=this.g=this.h=null}}let _,M=!1,D=new class{constructor(){this.h=this.g=null}add(t,e){const n=P.get();n.set(t,e),this.h?this.h.next=n:this.g=n,this.h=n}},L=()=>{const t=a.Promise.resolve(void 0);_=()=>{t.then(H)}};var H=()=>{for(var t;t=O();){try{t.h.call(t.g)}catch(t){R(t)}var e=P;e.j(t),100>e.h&&(e.h++,t.next=e.g,e.g=t)}M=!1};function X(){this.s=this.s,this.C=this.C}function k(t,e){this.type=t,this.g=this.target=e,this.defaultPrevented=!1}X.prototype.s=!1,X.prototype.ma=function(){this.s||(this.s=!0,this.N())},X.prototype.N=function(){if(this.C)for(;this.C.length;)this.C.shift()()},k.prototype.h=function(){this.defaultPrevented=!0};var B=(function(){if(!a.addEventListener||!Object.defineProperty)return!1;var t=!1,e=Object.defineProperty({},"passive",{get:function(){t=!0}});try{const t=()=>{};a.addEventListener("test",t,e),a.removeEventListener("test",t,e)}catch(t){}return t})();function F(t,e){if(k.call(this,t?t.type:""),this.relatedTarget=this.g=this.target=null,this.button=this.screenY=this.screenX=this.clientY=this.clientX=0,this.key="",this.metaKey=this.shiftKey=this.altKey=this.ctrlKey=!1,this.state=null,this.pointerId=0,this.pointerType="",this.i=null,t){var n=this.type=t.type,s=t.changedTouches&&t.changedTouches.length?t.changedTouches[0]:null;if(this.target=t.target||t.srcElement,this.g=e,e=t.relatedTarget){if(w){t:{try{T(e.nodeName);var r=!0;break t}catch(t){}r=!1}r||(e=null)}}else"mouseover"==n?e=t.fromElement:"mouseout"==n&&(e=t.toElement);this.relatedTarget=e,s?(this.clientX=void 0!==s.clientX?s.clientX:s.pageX,this.clientY=void 0!==s.clientY?s.clientY:s.pageY,this.screenX=s.screenX||0,this.screenY=s.screenY||0):(this.clientX=void 0!==t.clientX?t.clientX:t.pageX,this.clientY=void 0!==t.clientY?t.clientY:t.pageY,this.screenX=t.screenX||0,this.screenY=t.screenY||0),this.button=t.button,this.key=t.key||"",this.ctrlKey=t.ctrlKey,this.altKey=t.altKey,this.shiftKey=t.shiftKey,this.metaKey=t.metaKey,this.pointerId=t.pointerId||0,this.pointerType="string"==typeof t.pointerType?t.pointerType:N[t.pointerType]||"",this.state=t.state,this.i=t,t.defaultPrevented&&F.aa.h.call(this)}}d(F,k);var N={2:"touch",3:"pen",4:"mouse"};F.prototype.h=function(){F.aa.h.call(this);var t=this.i;t.preventDefault?t.preventDefault():t.returnValue=!1};var U="closure_listenable_"+(1e6*Math.random()|0),K=0;function G(t,e,n,s,r){this.listener=t,this.proxy=null,this.src=e,this.type=n,this.capture=!!s,this.ha=r,this.key=++K,this.da=this.fa=!1}function Y(t){t.da=!0,t.listener=null,t.proxy=null,t.src=null,t.ha=null}function J(t){this.src=t,this.g={},this.h=0}function W(t,e){var n=e.type;if(n in t.g){var s,r=t.g[n],o=Array.prototype.indexOf.call(r,e,void 0);(s=0<=o)&&Array.prototype.splice.call(r,o,1),s&&(Y(e),0==t.g[n].length&&(delete t.g[n],t.h--))}}function q(t,e,n,s){for(var r=0;r<t.length;++r){var o=t[r];if(!o.da&&o.listener==e&&o.capture==!!n&&o.ha==s)return r}return-1}J.prototype.add=function(t,e,n,s,r){var o=t.toString();(t=this.g[o])||(t=this.g[o]=[],this.h++);var h=q(t,e,s,r);return-1<h?(e=t[h],n||(e.fa=!1)):((e=new G(e,this.src,o,!!s,r)).fa=n,t.push(e)),e};var V="closure_lm_"+(1e6*Math.random()|0),z={};function Z(t,e,n,s,r){if(s&&s.once)return tt(t,e,n,s,r);if(Array.isArray(e)){for(var o=0;o<e.length;o++)Z(t,e[o],n,s,r);return null}return n=ht(n),t&&t[U]?t.K(e,n,u(s)?!!s.capture:!!s,r):$(t,e,n,!1,s,r)}function $(t,e,n,s,r,o){if(!e)throw Error("Invalid event type");var h=u(r)?!!r.capture:!!r,a=rt(t);if(a||(t[V]=a=new J(t)),(n=a.add(e,n,s,h,o)).proxy)return n;if(s=Q(),n.proxy=s,s.src=t,s.listener=n,t.addEventListener)B||(r=h),void 0===r&&(r=!1),t.addEventListener(e.toString(),s,r);else if(t.attachEvent)t.attachEvent(nt(e.toString()),s);else{if(!t.addListener||!t.removeListener)throw Error("addEventListener and attachEvent are unavailable.");t.addListener(s)}return n}function Q(){const t=st;return function e(n){return t.call(e.src,e.listener,n)}}function tt(t,e,n,s,r){if(Array.isArray(e)){for(var o=0;o<e.length;o++)tt(t,e[o],n,s,r);return null}return n=ht(n),t&&t[U]?t.L(e,n,u(s)?!!s.capture:!!s,r):$(t,e,n,!0,s,r)}function et(t,e,n,s,r){if(Array.isArray(e))for(var o=0;o<e.length;o++)et(t,e[o],n,s,r);else s=u(s)?!!s.capture:!!s,n=ht(n),t&&t[U]?(t=t.i,(e=String(e).toString())in t.g&&(-1<(n=q(o=t.g[e],n,s,r))&&(Y(o[n]),Array.prototype.splice.call(o,n,1),0==o.length&&(delete t.g[e],t.h--)))):t&&(t=rt(t))&&(e=t.g[e.toString()],t=-1,e&&(t=q(e,n,s,r)),(n=-1<t?e[t]:null)&&it(n))}function it(t){if("number"!=typeof t&&t&&!t.da){var e=t.src;if(e&&e[U])W(e.i,t);else{var n=t.type,s=t.proxy;e.removeEventListener?e.removeEventListener(n,s,t.capture):e.detachEvent?e.detachEvent(nt(n),s):e.addListener&&e.removeListener&&e.removeListener(s),(n=rt(e))?(W(n,t),0==n.h&&(n.src=null,e[V]=null)):Y(t)}}}function nt(t){return t in z?z[t]:z[t]="on"+t}function st(t,e){if(t.da)t=!0;else{e=new F(e,this);var n=t.listener,s=t.ha||t.src;t.fa&&it(t),t=n.call(s,e)}return t}function rt(t){return(t=t[V])instanceof J?t:null}var ot="__closure_events_fn_"+(1e9*Math.random()>>>0);function ht(t){return"function"==typeof t?t:(t[ot]||(t[ot]=function(e){return t.handleEvent(e)}),t[ot])}function at(){X.call(this),this.i=new J(this),this.M=this,this.F=null}function lt(t,e){var n,s=t.F;if(s)for(n=[];s;s=s.F)n.push(s);if(t=t.M,s=e.type||e,"string"==typeof e)e=new k(e,t);else if(e instanceof k)e.target=e.target||t;else{var r=e;A(e=new k(s,t),r)}if(r=!0,n)for(var o=n.length-1;0<=o;o--){var h=e.g=n[o];r=ut(h,s,!0,e)&&r}if(r=ut(h=e.g=t,s,!0,e)&&r,r=ut(h,s,!1,e)&&r,n)for(o=0;o<n.length;o++)r=ut(h=e.g=n[o],s,!1,e)&&r}function ut(t,e,n,s){if(!(e=t.i.g[String(e)]))return!0;e=e.concat();for(var r=!0,o=0;o<e.length;++o){var h=e[o];if(h&&!h.da&&h.capture==n){var a=h.listener,l=h.ha||h.src;h.fa&&W(t.i,h),r=!1!==a.call(l,s)&&r}}return r&&!s.defaultPrevented}function ct(t,e,n){if("function"==typeof t)n&&(t=g(t,n));else{if(!t||"function"!=typeof t.handleEvent)throw Error("Invalid listener argument");t=g(t.handleEvent,t)}return 2147483647<Number(e)?-1:a.setTimeout(t,e||0)}function ft(t){t.g=ct(()=>{t.g=null,t.i&&(t.i=!1,ft(t))},t.l);const e=t.h;t.h=null,t.m.apply(null,e)}d(at,X),at.prototype[U]=!0,at.prototype.removeEventListener=function(t,e,n,s){et(this,t,e,n,s)},at.prototype.N=function(){if(at.aa.N.call(this),this.i){var t,e=this.i;for(t in e.g){for(var n=e.g[t],s=0;s<n.length;s++)Y(n[s]);delete e.g[t],e.h--}}this.F=null},at.prototype.K=function(t,e,n,s){return this.i.add(String(t),e,!1,n,s)},at.prototype.L=function(t,e,n,s){return this.i.add(String(t),e,!0,n,s)};class gt extends X{constructor(t,e){super(),this.m=t,this.l=e,this.h=null,this.i=!1,this.g=null}j(t){this.h=arguments,this.g?this.i=!0:ft(this)}N(){super.N(),this.g&&(a.clearTimeout(this.g),this.g=null,this.i=!1,this.h=null)}}function pt(t){X.call(this),this.h=t,this.g={}}d(pt,X);var dt=[];function yt(t){S(t.g,function(t,e){this.g.hasOwnProperty(e)&&it(t)},t),t.g={}}pt.prototype.N=function(){pt.aa.N.call(this),yt(this)},pt.prototype.handleEvent=function(){throw Error("EventHandler.handleEvent not implemented")};var vt=a.JSON.stringify,mt=a.JSON.parse,bt=class{stringify(t){return a.JSON.stringify(t,void 0)}parse(t){return a.JSON.parse(t,void 0)}};function Tt(){}function wt(t){return t.h||(t.h=t.i())}function St(){}Tt.prototype.h=null;var Et={OPEN:"a",kb:"b",Ja:"c",wb:"d"};function jt(){k.call(this,"d")}function Ct(){k.call(this,"c")}d(jt,k),d(Ct,k);var At={},It=null;function Rt(){return It=It||new at}function Ot(t){k.call(this,At.La,t)}function Pt(t){const e=Rt();lt(e,new Ot(e))}function xt(t,e){k.call(this,At.STAT_EVENT,t),this.stat=e}function _t(t){const e=Rt();lt(e,new xt(e,t))}function Mt(t,e){k.call(this,At.Ma,t),this.size=e}function Dt(t,e){if("function"!=typeof t)throw Error("Fn must not be null and must be a function");return a.setTimeout(function(){t()},e)}function Lt(){this.g=!0}function Ht(t,e,n,s,r,o){t.info(function(){if(t.g)if(o)for(var h="",a=o.split("&"),l=0;l<a.length;l++){var u=a[l].split("=");if(1<u.length){var c=u[0];u=u[1];var f=c.split("_");h=2<=f.length&&"type"==f[1]?h+(c+"=")+u+"&":h+(c+"=redacted&")}}else h=null;else h=o;return"XMLHTTP REQ ("+s+") [attempt "+r+"]: "+e+"\n"+n+"\n"+h})}function Xt(t,e,n,s,r,o,h){t.info(function(){return"XMLHTTP RESP ("+s+") [ attempt "+r+"]: "+e+"\n"+n+"\n"+o+" "+h})}function kt(t,e,n,s){t.info(function(){return"XMLHTTP TEXT ("+e+"): "+Ft(t,n)+(s?" "+s:"")})}function Bt(t,e){t.info(function(){return"TIMEOUT: "+e})}function Ft(t,e){if(!t.g)return e;if(!e)return null;try{var n=JSON.parse(e);if(n)for(t=0;t<n.length;t++)if(Array.isArray(n[t])){var s=n[t];if(!(2>s.length)){var r=s[1];if(Array.isArray(r)&&!(1>r.length)){var o=r[0];if("noop"!=o&&"stop"!=o&&"close"!=o)for(var h=1;h<r.length;h++)r[h]=""}}}return vt(n)}catch(t){return e}}At.La="serverreachability",d(Ot,k),At.STAT_EVENT="statevent",d(xt,k),At.Ma="timingevent",d(Mt,k),Lt.prototype.xa=function(){this.g=!1},Lt.prototype.info=function(){};var Nt,Ut={NO_ERROR:0,gb:1,tb:2,sb:3,nb:4,rb:5,ub:6,Ia:7,TIMEOUT:8,xb:9},Kt={lb:"complete",Hb:"success",Ja:"error",Ia:"abort",zb:"ready",Ab:"readystatechange",TIMEOUT:"timeout",vb:"incrementaldata",yb:"progress",ob:"downloadprogress",Pb:"uploadprogress"};function Gt(){}function Yt(t,e,n,s){this.j=t,this.i=e,this.l=n,this.R=s||1,this.U=new pt(this),this.I=45e3,this.H=null,this.o=!1,this.m=this.A=this.v=this.L=this.F=this.S=this.B=null,this.D=[],this.g=null,this.C=0,this.s=this.u=null,this.X=-1,this.J=!1,this.O=0,this.M=null,this.W=this.K=this.T=this.P=!1,this.h=new Jt}function Jt(){this.i=null,this.g="",this.h=!1}d(Gt,Tt),Gt.prototype.g=function(){return new XMLHttpRequest},Gt.prototype.i=function(){return{}},Nt=new Gt;var Wt={},qt={};function Vt(t,e,n){t.L=1,t.v=je(be(e)),t.m=n,t.P=!0,zt(t,null)}function zt(t,e){t.F=Date.now(),Qt(t),t.A=be(t.v);var n=t.A,s=t.R;Array.isArray(s)||(s=[String(s)]),Be(n.i,"t",s),t.C=0,n=t.j.J,t.h=new Jt,t.g=xi(t.j,n?e:null,!t.m),0<t.O&&(t.M=new gt(g(t.Y,t,t.g),t.O)),e=t.U,n=t.g,s=t.ca;var r="readystatechange";Array.isArray(r)||(r&&(dt[0]=r.toString()),r=dt);for(var o=0;o<r.length;o++){var h=Z(n,r[o],s||e.handleEvent,!1,e.h||e);if(!h)break;e.g[h.key]=h}e=t.H?j(t.H):{},t.m?(t.u||(t.u="POST"),e["Content-Type"]="application/x-www-form-urlencoded",t.g.ea(t.A,t.u,t.m,e)):(t.u="GET",t.g.ea(t.A,t.u,null,e)),Pt(),Ht(t.i,t.u,t.A,t.l,t.R,t.m)}function Zt(t){return!!t.g&&("GET"==t.u&&2!=t.L&&t.j.Ca)}function $t(t,e){var n=t.C,s=e.indexOf("\n",n);return-1==s?qt:(n=Number(e.substring(n,s)),isNaN(n)?Wt:(s+=1)+n>e.length?qt:(e=e.slice(s,s+n),t.C=s+n,e))}function Qt(t){t.S=Date.now()+t.I,te(t,t.I)}function te(t,e){if(null!=t.B)throw Error("WatchDog timer not null");t.B=Dt(g(t.ba,t),e)}function ee(t){t.B&&(a.clearTimeout(t.B),t.B=null)}function ie(t){0==t.j.G||t.J||Ai(t.j,t)}function ne(t){ee(t);var e=t.M;e&&"function"==typeof e.ma&&e.ma(),t.M=null,yt(t.U),t.g&&(e=t.g,t.g=null,e.abort(),e.ma())}function se(t,e){try{var n=t.j;if(0!=n.G&&(n.g==t||le(n.h,t)))if(!t.K&&le(n.h,t)&&3==n.G){try{var s=n.Da.g.parse(e)}catch(t){s=null}if(Array.isArray(s)&&3==s.length){var r=s;if(0==r[0]){t:if(!n.u){if(n.g){if(!(n.g.F+3e3<t.F))break t;Ci(n),pi(n)}Si(n),_t(18)}}else n.za=r[1],0<n.za-n.T&&37500>r[2]&&n.F&&0==n.v&&!n.C&&(n.C=Dt(g(n.Za,n),6e3));if(1>=ae(n.h)&&n.ca){try{n.ca()}catch(t){}n.ca=void 0}}else Ri(n,11)}else if((t.K||n.g==t)&&Ci(n),!m(e))for(r=n.Da.g.parse(e),e=0;e<r.length;e++){let u=r[e];if(n.T=u[0],u=u[1],2==n.G)if("c"==u[0]){n.K=u[1],n.ia=u[2];const e=u[3];null!=e&&(n.la=e,n.j.info("VER="+n.la));const r=u[4];null!=r&&(n.Aa=r,n.j.info("SVER="+n.Aa));const c=u[5];null!=c&&"number"==typeof c&&0<c&&(s=1.5*c,n.L=s,n.j.info("backChannelRequestTimeoutMs_="+s)),s=n;const f=t.g;if(f){const t=f.g?f.g.getResponseHeader("X-Client-Wire-Protocol"):null;if(t){var o=s.h;o.g||-1==t.indexOf("spdy")&&-1==t.indexOf("quic")&&-1==t.indexOf("h2")||(o.j=o.l,o.g=new Set,o.h&&(ue(o,o.h),o.h=null))}if(s.D){const t=f.g?f.g.getResponseHeader("X-HTTP-Session-Id"):null;t&&(s.ya=t,Ee(s.I,s.D,t))}}n.G=3,n.l&&n.l.ua(),n.ba&&(n.R=Date.now()-t.F,n.j.info("Handshake RTT: "+n.R+"ms"));var h=t;if((s=n).qa=Pi(s,s.J?s.ia:null,s.W),h.K){ce(s.h,h);var a=h,l=s.L;l&&(a.I=l),a.B&&(ee(a),Qt(a)),s.g=h}else wi(s);0<n.i.length&&yi(n)}else"stop"!=u[0]&&"close"!=u[0]||Ri(n,7);else 3==n.G&&("stop"==u[0]||"close"==u[0]?"stop"==u[0]?Ri(n,7):gi(n):"noop"!=u[0]&&n.l&&n.l.ta(u),n.v=0)}Pt()}catch(t){}}Yt.prototype.ca=function(t){t=t.target;const e=this.M;e&&3==ai(t)?e.j():this.Y(t)},Yt.prototype.Y=function(t){try{if(t==this.g)t:{const g=ai(this.g);var e=this.g.Ba();this.g.Z();if(!(3>g)&&(3!=g||this.g&&(this.h.h||this.g.oa()||li(this.g)))){this.J||4!=g||7==e||Pt(),ee(this);var n=this.g.Z();this.X=n;e:if(Zt(this)){var s=li(this.g);t="";var r=s.length,o=4==ai(this.g);if(!this.h.i){if("undefined"==typeof TextDecoder){ne(this),ie(this);var h="";break e}this.h.i=new a.TextDecoder}for(e=0;e<r;e++)this.h.h=!0,t+=this.h.i.decode(s[e],{stream:!(o&&e==r-1)});s.length=0,this.h.g+=t,this.C=0,h=this.h.g}else h=this.g.oa();if(this.o=200==n,Xt(this.i,this.u,this.A,this.l,this.R,g,n),this.o){if(this.T&&!this.K){e:{if(this.g){var l,u=this.g;if((l=u.g?u.g.getResponseHeader("X-HTTP-Initial-Response"):null)&&!m(l)){var c=l;break e}}c=null}if(!(n=c)){this.o=!1,this.s=3,_t(12),ne(this),ie(this);break t}kt(this.i,this.l,n,"Initial handshake response via X-HTTP-Initial-Response"),this.K=!0,se(this,n)}if(this.P){let t;for(n=!0;!this.J&&this.C<h.length;){if(t=$t(this,h),t==qt){4==g&&(this.s=4,_t(14),n=!1),kt(this.i,this.l,null,"[Incomplete Response]");break}if(t==Wt){this.s=4,_t(15),kt(this.i,this.l,h,"[Invalid Chunk]"),n=!1;break}kt(this.i,this.l,t,null),se(this,t)}if(Zt(this)&&0!=this.C&&(this.h.g=this.h.g.slice(this.C),this.C=0),4!=g||0!=h.length||this.h.h||(this.s=1,_t(16),n=!1),this.o=this.o&&n,n){if(0<h.length&&!this.W){this.W=!0;var f=this.j;f.g==this&&f.ba&&!f.M&&(f.j.info("Great, no buffering proxy detected. Bytes received: "+h.length),Ei(f),f.M=!0,_t(11))}}else kt(this.i,this.l,h,"[Invalid Chunked Response]"),ne(this),ie(this)}else kt(this.i,this.l,h,null),se(this,h);4==g&&ne(this),this.o&&!this.J&&(4==g?Ai(this.j,this):(this.o=!1,Qt(this)))}else ui(this.g),400==n&&0<h.indexOf("Unknown SID")?(this.s=3,_t(12)):(this.s=0,_t(13)),ne(this),ie(this)}}}catch(t){}},Yt.prototype.cancel=function(){this.J=!0,ne(this)},Yt.prototype.ba=function(){this.B=null;const t=Date.now();0<=t-this.S?(Bt(this.i,this.A),2!=this.L&&(Pt(),_t(17)),ne(this),this.s=2,ie(this)):te(this,this.S-t)};var re=class{constructor(t,e){this.g=t,this.map=e}};function oe(t){this.l=t||10,a.PerformanceNavigationTiming?t=0<(t=a.performance.getEntriesByType("navigation")).length&&("hq"==t[0].nextHopProtocol||"h2"==t[0].nextHopProtocol):t=!!(a.chrome&&a.chrome.loadTimes&&a.chrome.loadTimes()&&a.chrome.loadTimes().wasFetchedViaSpdy),this.j=t?this.l:1,this.g=null,1<this.j&&(this.g=new Set),this.h=null,this.i=[]}function he(t){return!!t.h||!!t.g&&t.g.size>=t.j}function ae(t){return t.h?1:t.g?t.g.size:0}function le(t,e){return t.h?t.h==e:!!t.g&&t.g.has(e)}function ue(t,e){t.g?t.g.add(e):t.h=e}function ce(t,e){t.h&&t.h==e?t.h=null:t.g&&t.g.has(e)&&t.g.delete(e)}function fe(t){if(null!=t.h)return t.i.concat(t.h.D);if(null!=t.g&&0!==t.g.size){let e=t.i;for(const n of t.g.values())e=e.concat(n.D);return e}return y(t.i)}function ge(t){if(t.V&&"function"==typeof t.V)return t.V();if("undefined"!=typeof Map&&t instanceof Map||"undefined"!=typeof Set&&t instanceof Set)return Array.from(t.values());if("string"==typeof t)return t.split("");if(l(t)){for(var e=[],n=t.length,s=0;s<n;s++)e.push(t[s]);return e}for(s in e=[],n=0,t)e[n++]=t[s];return e}function pe(t){if(t.na&&"function"==typeof t.na)return t.na();if(!t.V||"function"!=typeof t.V){if("undefined"!=typeof Map&&t instanceof Map)return Array.from(t.keys());if(!("undefined"!=typeof Set&&t instanceof Set)){if(l(t)||"string"==typeof t){var e=[];t=t.length;for(var n=0;n<t;n++)e.push(n);return e}e=[],n=0;for(const s in t)e[n++]=s;return e}}}function de(t,e){if(t.forEach&&"function"==typeof t.forEach)t.forEach(e,void 0);else if(l(t)||"string"==typeof t)Array.prototype.forEach.call(t,e,void 0);else for(var n=pe(t),s=ge(t),r=s.length,o=0;o<r;o++)e.call(void 0,s[o],n&&n[o],t)}oe.prototype.cancel=function(){if(this.i=fe(this),this.h)this.h.cancel(),this.h=null;else if(this.g&&0!==this.g.size){for(const t of this.g.values())t.cancel();this.g.clear()}};var ye=RegExp("^(?:([^:/?#.]+):)?(?://(?:([^\\\\/?#]*)@)?([^\\\\/?#]*?)(?::([0-9]+))?(?=[\\\\/?#]|$))?([^?#]+)?(?:\\?([^#]*))?(?:#([\\s\\S]*))?$");function ve(t,e){if(t){t=t.split("&");for(var n=0;n<t.length;n++){var s=t[n].indexOf("="),r=null;if(0<=s){var o=t[n].substring(0,s);r=t[n].substring(s+1)}else o=t[n];e(o,r?decodeURIComponent(r.replace(/\+/g," ")):"")}}}function me(t){if(this.g=this.o=this.j="",this.s=null,this.m=this.l="",this.h=!1,t instanceof me){this.h=t.h,Te(this,t.j),this.o=t.o,this.g=t.g,we(this,t.s),this.l=t.l;var e=t.i,n=new Le;n.i=e.i,e.g&&(n.g=new Map(e.g),n.h=e.h),Se(this,n),this.m=t.m}else t&&(e=String(t).match(ye))?(this.h=!1,Te(this,e[1]||"",!0),this.o=Ce(e[2]||""),this.g=Ce(e[3]||"",!0),we(this,e[4]),this.l=Ce(e[5]||"",!0),Se(this,e[6]||"",!0),this.m=Ce(e[7]||"")):(this.h=!1,this.i=new Le(null,this.h))}function be(t){return new me(t)}function Te(t,e,n){t.j=n?Ce(e,!0):e,t.j&&(t.j=t.j.replace(/:$/,""))}function we(t,e){if(e){if(e=Number(e),isNaN(e)||0>e)throw Error("Bad port number "+e);t.s=e}else t.s=null}function Se(t,e,n){e instanceof Le?(t.i=e,Ne(t.i,t.h)):(n||(e=Ae(e,Me)),t.i=new Le(e,t.h))}function Ee(t,e,n){t.i.set(e,n)}function je(t){return Ee(t,"zx",Math.floor(2147483648*Math.random()).toString(36)+Math.abs(Math.floor(2147483648*Math.random())^Date.now()).toString(36)),t}function Ce(t,e){return t?e?decodeURI(t.replace(/%25/g,"%2525")):decodeURIComponent(t):""}function Ae(t,e,n){return"string"==typeof t?(t=encodeURI(t).replace(e,Ie),n&&(t=t.replace(/%25([0-9a-fA-F]{2})/g,"%$1")),t):null}function Ie(t){return"%"+((t=t.charCodeAt(0))>>4&15).toString(16)+(15&t).toString(16)}me.prototype.toString=function(){var t=[],e=this.j;e&&t.push(Ae(e,Oe,!0),":");var n=this.g;return(n||"file"==e)&&(t.push("//"),(e=this.o)&&t.push(Ae(e,Oe,!0),"@"),t.push(encodeURIComponent(String(n)).replace(/%25([0-9a-fA-F]{2})/g,"%$1")),null!=(n=this.s)&&t.push(":",String(n))),(n=this.l)&&(this.g&&"/"!=n.charAt(0)&&t.push("/"),t.push(Ae(n,"/"==n.charAt(0)?xe:Pe,!0))),(n=this.i.toString())&&t.push("?",n),(n=this.m)&&t.push("#",Ae(n,De)),t.join("")};var Re,Oe=/[#\/\?@]/g,Pe=/[#\?:]/g,xe=/[#\?]/g,Me=/[#\?@]/g,De=/#/g;function Le(t,e){this.h=this.g=null,this.i=t||null,this.j=!!e}function He(t){t.g||(t.g=new Map,t.h=0,t.i&&ve(t.i,function(e,n){t.add(decodeURIComponent(e.replace(/\+/g," ")),n)}))}function Xe(t,e){He(t),e=Fe(t,e),t.g.has(e)&&(t.i=null,t.h-=t.g.get(e).length,t.g.delete(e))}function ke(t,e){return He(t),e=Fe(t,e),t.g.has(e)}function Be(t,e,n){Xe(t,e),0<n.length&&(t.i=null,t.g.set(Fe(t,e),y(n)),t.h+=n.length)}function Fe(t,e){return e=String(e),t.j&&(e=e.toLowerCase()),e}function Ne(t,e){e&&!t.j&&(He(t),t.i=null,t.g.forEach(function(t,e){var n=e.toLowerCase();e!=n&&(Xe(this,e),Be(this,n,t))},t)),t.j=e}function Ue(t,e){const n=new Lt;if(a.Image){const s=new Image;s.onload=p(Ge,n,"TestLoadImage: loaded",!0,e,s),s.onerror=p(Ge,n,"TestLoadImage: error",!1,e,s),s.onabort=p(Ge,n,"TestLoadImage: abort",!1,e,s),s.ontimeout=p(Ge,n,"TestLoadImage: timeout",!1,e,s),a.setTimeout(function(){s.ontimeout&&s.ontimeout()},1e4),s.src=t}else e(!1)}function Ke(t,e){const n=new Lt,s=new AbortController,r=setTimeout(()=>{s.abort(),Ge(n,"TestPingServer: timeout",!1,e)},1e4);fetch(t,{signal:s.signal}).then(t=>{clearTimeout(r),t.ok?Ge(n,"TestPingServer: ok",!0,e):Ge(n,"TestPingServer: server error",!1,e)}).catch(()=>{clearTimeout(r),Ge(n,"TestPingServer: error",!1,e)})}function Ge(t,e,n,s,r){try{r&&(r.onload=null,r.onerror=null,r.onabort=null,r.ontimeout=null),s(n)}catch(t){}}function Ye(){this.g=new bt}function Je(t,e,n){const s=n||"";try{de(t,function(t,n){let r=t;u(t)&&(r=vt(t)),e.push(s+n+"="+encodeURIComponent(r))})}catch(t){throw e.push(s+"type="+encodeURIComponent("_badmap")),t}}function We(t){this.l=t.Ub||null,this.j=t.eb||!1}function qe(t,e){at.call(this),this.D=t,this.o=e,this.m=void 0,this.status=this.readyState=0,this.responseType=this.responseText=this.response=this.statusText="",this.onreadystatechange=null,this.u=new Headers,this.h=null,this.B="GET",this.A="",this.g=!1,this.v=this.j=this.l=null}function Ve(t){t.j.read().then(t.Pa.bind(t)).catch(t.ga.bind(t))}function ze(t){t.readyState=4,t.l=null,t.j=null,t.v=null,Ze(t)}function Ze(t){t.onreadystatechange&&t.onreadystatechange.call(t)}function $e(t){let e="";return S(t,function(t,n){e+=n,e+=":",e+=t,e+="\r\n"}),e}function Qe(t,e,n){t:{for(s in n){var s=!1;break t}s=!0}s||(n=$e(n),"string"==typeof t?null!=n&&encodeURIComponent(String(n)):Ee(t,e,n))}function ti(t){at.call(this),this.headers=new Map,this.o=t||null,this.h=!1,this.v=this.g=null,this.D="",this.m=0,this.l="",this.j=this.B=this.u=this.A=!1,this.I=null,this.H="",this.J=!1}(n=Le.prototype).add=function(t,e){He(this),this.i=null,t=Fe(this,t);var n=this.g.get(t);return n||this.g.set(t,n=[]),n.push(e),this.h+=1,this},n.forEach=function(t,e){He(this),this.g.forEach(function(n,s){n.forEach(function(n){t.call(e,n,s,this)},this)},this)},n.na=function(){He(this);const t=Array.from(this.g.values()),e=Array.from(this.g.keys()),n=[];for(let s=0;s<e.length;s++){const r=t[s];for(let t=0;t<r.length;t++)n.push(e[s])}return n},n.V=function(t){He(this);let e=[];if("string"==typeof t)ke(this,t)&&(e=e.concat(this.g.get(Fe(this,t))));else{t=Array.from(this.g.values());for(let n=0;n<t.length;n++)e=e.concat(t[n])}return e},n.set=function(t,e){return He(this),this.i=null,ke(this,t=Fe(this,t))&&(this.h-=this.g.get(t).length),this.g.set(t,[e]),this.h+=1,this},n.get=function(t,e){return t&&0<(t=this.V(t)).length?String(t[0]):e},n.toString=function(){if(this.i)return this.i;if(!this.g)return"";const t=[],e=Array.from(this.g.keys());for(var n=0;n<e.length;n++){var s=e[n];const o=encodeURIComponent(String(s)),h=this.V(s);for(s=0;s<h.length;s++){var r=o;""!==h[s]&&(r+="="+encodeURIComponent(String(h[s]))),t.push(r)}}return this.i=t.join("&")},d(We,Tt),We.prototype.g=function(){return new qe(this.l,this.j)},We.prototype.i=(Re={},function(){return Re}),d(qe,at),(n=qe.prototype).open=function(t,e){if(0!=this.readyState)throw this.abort(),Error("Error reopening a connection");this.B=t,this.A=e,this.readyState=1,Ze(this)},n.send=function(t){if(1!=this.readyState)throw this.abort(),Error("need to call open() first. ");this.g=!0;const e={headers:this.u,method:this.B,credentials:this.m,cache:void 0};t&&(e.body=t),(this.D||a).fetch(new Request(this.A,e)).then(this.Sa.bind(this),this.ga.bind(this))},n.abort=function(){this.response=this.responseText="",this.u=new Headers,this.status=0,this.j&&this.j.cancel("Request was aborted.").catch(()=>{}),1<=this.readyState&&this.g&&4!=this.readyState&&(this.g=!1,ze(this)),this.readyState=0},n.Sa=function(t){if(this.g&&(this.l=t,this.h||(this.status=this.l.status,this.statusText=this.l.statusText,this.h=t.headers,this.readyState=2,Ze(this)),this.g&&(this.readyState=3,Ze(this),this.g)))if("arraybuffer"===this.responseType)t.arrayBuffer().then(this.Qa.bind(this),this.ga.bind(this));else if(void 0!==a.ReadableStream&&"body"in t){if(this.j=t.body.getReader(),this.o){if(this.responseType)throw Error('responseType must be empty for "streamBinaryChunks" mode responses.');this.response=[]}else this.response=this.responseText="",this.v=new TextDecoder;Ve(this)}else t.text().then(this.Ra.bind(this),this.ga.bind(this))},n.Pa=function(t){if(this.g){if(this.o&&t.value)this.response.push(t.value);else if(!this.o){var e=t.value?t.value:new Uint8Array(0);(e=this.v.decode(e,{stream:!t.done}))&&(this.response=this.responseText+=e)}t.done?ze(this):Ze(this),3==this.readyState&&Ve(this)}},n.Ra=function(t){this.g&&(this.response=this.responseText=t,ze(this))},n.Qa=function(t){this.g&&(this.response=t,ze(this))},n.ga=function(){this.g&&ze(this)},n.setRequestHeader=function(t,e){this.u.append(t,e)},n.getResponseHeader=function(t){return this.h&&this.h.get(t.toLowerCase())||""},n.getAllResponseHeaders=function(){if(!this.h)return"";const t=[],e=this.h.entries();for(var n=e.next();!n.done;)n=n.value,t.push(n[0]+": "+n[1]),n=e.next();return t.join("\r\n")},Object.defineProperty(qe.prototype,"withCredentials",{get:function(){return"include"===this.m},set:function(t){this.m=t?"include":"same-origin"}}),d(ti,at);var ei=/^https?$/i,ii=["POST","PUT"];function ni(t,e){t.h=!1,t.g&&(t.j=!0,t.g.abort(),t.j=!1),t.l=e,t.m=5,si(t),oi(t)}function si(t){t.A||(t.A=!0,lt(t,"complete"),lt(t,"error"))}function ri(t){if(t.h&&void 0!==h&&(!t.v[1]||4!=ai(t)||2!=t.Z()))if(t.u&&4==ai(t))ct(t.Ea,0,t);else if(lt(t,"readystatechange"),4==ai(t)){t.h=!1;try{const h=t.Z();t:switch(h){case 200:case 201:case 202:case 204:case 206:case 304:case 1223:var e=!0;break t;default:e=!1}var n;if(!(n=e)){var s;if(s=0===h){var r=String(t.D).match(ye)[1]||null;!r&&a.self&&a.self.location&&(r=a.self.location.protocol.slice(0,-1)),s=!ei.test(r?r.toLowerCase():"")}n=s}if(n)lt(t,"complete"),lt(t,"success");else{t.m=6;try{var o=2<ai(t)?t.g.statusText:""}catch(t){o=""}t.l=o+" ["+t.Z()+"]",si(t)}}finally{oi(t)}}}function oi(t,e){if(t.g){hi(t);const n=t.g,s=t.v[0]?()=>{}:null;t.g=null,t.v=null,e||lt(t,"ready");try{n.onreadystatechange=s}catch(t){}}}function hi(t){t.I&&(a.clearTimeout(t.I),t.I=null)}function ai(t){return t.g?t.g.readyState:0}function li(t){try{if(!t.g)return null;if("response"in t.g)return t.g.response;switch(t.H){case"":case"text":return t.g.responseText;case"arraybuffer":if("mozResponseArrayBuffer"in t.g)return t.g.mozResponseArrayBuffer}return null}catch(t){return null}}function ui(t){const e={};t=(t.g&&2<=ai(t)&&t.g.getAllResponseHeaders()||"").split("\r\n");for(let s=0;s<t.length;s++){if(m(t[s]))continue;var n=I(t[s]);const r=n[0];if("string"!=typeof(n=n[1]))continue;n=n.trim();const o=e[r]||[];e[r]=o,o.push(n)}E(e,function(t){return t.join(", ")})}function ci(t,e,n){return n&&n.internalChannelParams&&n.internalChannelParams[t]||e}function fi(t){this.Aa=0,this.i=[],this.j=new Lt,this.ia=this.qa=this.I=this.W=this.g=this.ya=this.D=this.H=this.m=this.S=this.o=null,this.Ya=this.U=0,this.Va=ci("failFast",!1,t),this.F=this.C=this.u=this.s=this.l=null,this.X=!0,this.za=this.T=-1,this.Y=this.v=this.B=0,this.Ta=ci("baseRetryDelayMs",5e3,t),this.cb=ci("retryDelaySeedMs",1e4,t),this.Wa=ci("forwardChannelMaxRetries",2,t),this.wa=ci("forwardChannelRequestTimeoutMs",2e4,t),this.pa=t&&t.xmlHttpFactory||void 0,this.Xa=t&&t.Tb||void 0,this.Ca=t&&t.useFetchStreams||!1,this.L=void 0,this.J=t&&t.supportsCrossDomainXhr||!1,this.K="",this.h=new oe(t&&t.concurrentRequestLimit),this.Da=new Ye,this.P=t&&t.fastHandshake||!1,this.O=t&&t.encodeInitMessageHeaders||!1,this.P&&this.O&&(this.O=!1),this.Ua=t&&t.Rb||!1,t&&t.xa&&this.j.xa(),t&&t.forceLongPolling&&(this.X=!1),this.ba=!this.P&&this.X&&t&&t.detectBufferingProxy||!1,this.ja=void 0,t&&t.longPollingTimeout&&0<t.longPollingTimeout&&(this.ja=t.longPollingTimeout),this.ca=void 0,this.R=0,this.M=!1,this.ka=this.A=null}function gi(t){if(di(t),3==t.G){var e=t.U++,n=be(t.I);if(Ee(n,"SID",t.K),Ee(n,"RID",e),Ee(n,"TYPE","terminate"),bi(t,n),(e=new Yt(t,t.j,e)).L=2,e.v=je(be(n)),n=!1,a.navigator&&a.navigator.sendBeacon)try{n=a.navigator.sendBeacon(e.v.toString(),"")}catch(t){}!n&&a.Image&&((new Image).src=e.v,n=!0),n||(e.g=xi(e.j,null),e.g.ea(e.v)),e.F=Date.now(),Qt(e)}Oi(t)}function pi(t){t.g&&(Ei(t),t.g.cancel(),t.g=null)}function di(t){pi(t),t.u&&(a.clearTimeout(t.u),t.u=null),Ci(t),t.h.cancel(),t.s&&("number"==typeof t.s&&a.clearTimeout(t.s),t.s=null)}function yi(t){if(!he(t.h)&&!t.s){t.s=!0;var e=t.Ga;_||L(),M||(_(),M=!0),D.add(e,t),t.B=0}}function vi(t,e){return!(ae(t.h)>=t.h.j-(t.s?1:0))&&(t.s?(t.i=e.D.concat(t.i),!0):!(1==t.G||2==t.G||t.B>=(t.Va?0:t.Wa))&&(t.s=Dt(g(t.Ga,t,e),Ii(t,t.B)),t.B++,!0))}function mi(t,e){var n;n=e?e.l:t.U++;const s=be(t.I);Ee(s,"SID",t.K),Ee(s,"RID",n),Ee(s,"AID",t.T),bi(t,s),t.m&&t.o&&Qe(s,t.m,t.o),n=new Yt(t,t.j,n,t.B+1),null===t.m&&(n.H=t.o),e&&(t.i=e.D.concat(t.i)),e=Ti(t,n,1e3),n.I=Math.round(.5*t.wa)+Math.round(.5*t.wa*Math.random()),ue(t.h,n),Vt(n,s,e)}function bi(t,e){t.H&&S(t.H,function(t,n){Ee(e,n,t)}),t.l&&de({},function(t,n){Ee(e,n,t)})}function Ti(t,e,n){n=Math.min(t.i.length,n);var s=t.l?g(t.l.Na,t.l,t):null;t:{var r=t.i;let e=-1;for(;;){const t=["count="+n];-1==e?0<n?(e=r[0].g,t.push("ofs="+e)):e=0:t.push("ofs="+e);let o=!0;for(let h=0;h<n;h++){let n=r[h].g;const a=r[h].map;if(n-=e,0>n)e=Math.max(0,r[h].g-100),o=!1;else try{Je(a,t,"req"+n+"_")}catch(t){s&&s(a)}}if(o){s=t.join("&");break t}}}return t=t.i.splice(0,n),e.D=t,s}function wi(t){if(!t.g&&!t.u){t.Y=1;var e=t.Fa;_||L(),M||(_(),M=!0),D.add(e,t),t.v=0}}function Si(t){return!(t.g||t.u||3<=t.v)&&(t.Y++,t.u=Dt(g(t.Fa,t),Ii(t,t.v)),t.v++,!0)}function Ei(t){null!=t.A&&(a.clearTimeout(t.A),t.A=null)}function ji(t){t.g=new Yt(t,t.j,"rpc",t.Y),null===t.m&&(t.g.H=t.o),t.g.O=0;var e=be(t.qa);Ee(e,"RID","rpc"),Ee(e,"SID",t.K),Ee(e,"AID",t.T),Ee(e,"CI",t.F?"0":"1"),!t.F&&t.ja&&Ee(e,"TO",t.ja),Ee(e,"TYPE","xmlhttp"),bi(t,e),t.m&&t.o&&Qe(e,t.m,t.o),t.L&&(t.g.I=t.L);var n=t.g;t=t.ia,n.L=1,n.v=je(be(e)),n.m=null,n.P=!0,zt(n,t)}function Ci(t){null!=t.C&&(a.clearTimeout(t.C),t.C=null)}function Ai(t,e){var n=null;if(t.g==e){Ci(t),Ei(t),t.g=null;var s=2}else{if(!le(t.h,e))return;n=e.D,ce(t.h,e),s=1}if(0!=t.G)if(e.o)if(1==s){n=e.m?e.m.length:0,e=Date.now()-e.F;var r=t.B;lt(s=Rt(),new Mt(s,n)),yi(t)}else wi(t);else if(3==(r=e.s)||0==r&&0<e.X||!(1==s&&vi(t,e)||2==s&&Si(t)))switch(n&&0<n.length&&(e=t.h,e.i=e.i.concat(n)),r){case 1:Ri(t,5);break;case 4:Ri(t,10);break;case 3:Ri(t,6);break;default:Ri(t,2)}}function Ii(t,e){let n=t.Ta+Math.floor(Math.random()*t.cb);return t.isActive()||(n*=2),n*e}function Ri(t,e){if(t.j.info("Error code "+e),2==e){var n=g(t.fb,t),s=t.Xa;const e=!s;s=new me(s||"//www.google.com/images/cleardot.gif"),a.location&&"http"==a.location.protocol||Te(s,"https"),je(s),e?Ue(s.toString(),n):Ke(s.toString(),n)}else _t(2);t.G=0,t.l&&t.l.sa(e),Oi(t),di(t)}function Oi(t){if(t.G=0,t.ka=[],t.l){const e=fe(t.h);0==e.length&&0==t.i.length||(v(t.ka,e),v(t.ka,t.i),t.h.i.length=0,y(t.i),t.i.length=0),t.l.ra()}}function Pi(t,e,n){var s=n instanceof me?be(n):new me(n);if(""!=s.g)e&&(s.g=e+"."+s.g),we(s,s.s);else{var r=a.location;s=r.protocol,e=e?e+"."+r.hostname:r.hostname,r=+r.port;var o=new me(null);s&&Te(o,s),e&&(o.g=e),r&&we(o,r),n&&(o.l=n),s=o}return n=t.D,e=t.ya,n&&e&&Ee(s,n,e),Ee(s,"VER",t.la),bi(t,s),s}function xi(t,e,n){if(e&&!t.J)throw Error("Can't create secondary domain capable XhrIo object.");return(e=t.Ca&&!t.pa?new ti(new We({eb:n})):new ti(t.pa)).Ha(t.J),e}function _i(){}function Mi(){}function Di(t,e){at.call(this),this.g=new fi(e),this.l=t,this.h=e&&e.messageUrlParams||null,t=e&&e.messageHeaders||null,e&&e.clientProtocolHeaderRequired&&(t?t["X-Client-Protocol"]="webchannel":t={"X-Client-Protocol":"webchannel"}),this.g.o=t,t=e&&e.initMessageHeaders||null,e&&e.messageContentType&&(t?t["X-WebChannel-Content-Type"]=e.messageContentType:t={"X-WebChannel-Content-Type":e.messageContentType}),e&&e.va&&(t?t["X-WebChannel-Client-Profile"]=e.va:t={"X-WebChannel-Client-Profile":e.va}),this.g.S=t,(t=e&&e.Sb)&&!m(t)&&(this.g.m=t),this.v=e&&e.supportsCrossDomainXhr||!1,this.u=e&&e.sendRawJson||!1,(e=e&&e.httpSessionIdParam)&&!m(e)&&(this.g.D=e,null!==(t=this.h)&&e in t&&(e in(t=this.h)&&delete t[e])),this.j=new Xi(this)}function Li(t){jt.call(this),t.__headers__&&(this.headers=t.__headers__,this.statusCode=t.__status__,delete t.__headers__,delete t.__status__);var e=t.__sm__;if(e){t:{for(const n in e){t=n;break t}t=void 0}(this.i=t)&&(t=this.i,e=null!==e&&t in e?e[t]:void 0),this.data=e}else this.data=t}function Hi(){Ct.call(this),this.status=1}function Xi(t){this.g=t}(n=ti.prototype).Ha=function(t){this.J=t},n.ea=function(t,e,n,s){if(this.g)throw Error("[goog.net.XhrIo] Object is active with another request="+this.D+"; newUri="+t);e=e?e.toUpperCase():"GET",this.D=t,this.l="",this.m=0,this.A=!1,this.h=!0,this.g=this.o?this.o.g():Nt.g(),this.v=this.o?wt(this.o):wt(Nt),this.g.onreadystatechange=g(this.Ea,this);try{this.B=!0,this.g.open(e,String(t),!0),this.B=!1}catch(t){return void ni(this,t)}if(t=n||"",n=new Map(this.headers),s)if(Object.getPrototypeOf(s)===Object.prototype)for(var r in s)n.set(r,s[r]);else{if("function"!=typeof s.keys||"function"!=typeof s.get)throw Error("Unknown input type for opt_headers: "+String(s));for(const t of s.keys())n.set(t,s.get(t))}s=Array.from(n.keys()).find(t=>"content-type"==t.toLowerCase()),r=a.FormData&&t instanceof a.FormData,!(0<=Array.prototype.indexOf.call(ii,e,void 0))||s||r||n.set("Content-Type","application/x-www-form-urlencoded;charset=utf-8");for(const[t,e]of n)this.g.setRequestHeader(t,e);this.H&&(this.g.responseType=this.H),"withCredentials"in this.g&&this.g.withCredentials!==this.J&&(this.g.withCredentials=this.J);try{hi(this),this.u=!0,this.g.send(t),this.u=!1}catch(t){ni(this,t)}},n.abort=function(t){this.g&&this.h&&(this.h=!1,this.j=!0,this.g.abort(),this.j=!1,this.m=t||7,lt(this,"complete"),lt(this,"abort"),oi(this))},n.N=function(){this.g&&(this.h&&(this.h=!1,this.j=!0,this.g.abort(),this.j=!1),oi(this,!0)),ti.aa.N.call(this)},n.Ea=function(){this.s||(this.B||this.u||this.j?ri(this):this.bb())},n.bb=function(){ri(this)},n.isActive=function(){return!!this.g},n.Z=function(){try{return 2<ai(this)?this.g.status:-1}catch(t){return-1}},n.oa=function(){try{return this.g?this.g.responseText:""}catch(t){return""}},n.Oa=function(t){if(this.g){var e=this.g.responseText;return t&&0==e.indexOf(t)&&(e=e.substring(t.length)),mt(e)}},n.Ba=function(){return this.m},n.Ka=function(){return"string"==typeof this.l?this.l:String(this.l)},(n=fi.prototype).la=8,n.G=1,n.connect=function(t,e,n,s){_t(0),this.W=t,this.H=e||{},n&&void 0!==s&&(this.H.OSID=n,this.H.OAID=s),this.F=this.X,this.I=Pi(this,null,this.W),yi(this)},n.Ga=function(t){if(this.s)if(this.s=null,1==this.G){if(!t){this.U=Math.floor(1e5*Math.random()),t=this.U++;const r=new Yt(this,this.j,t);let o=this.o;if(this.S&&(o?(o=j(o),A(o,this.S)):o=this.S),null!==this.m||this.O||(r.H=o,o=null),this.P)t:{for(var e=0,n=0;n<this.i.length;n++){var s=this.i[n];if(void 0===(s="__data__"in s.map&&"string"==typeof(s=s.map.__data__)?s.length:void 0))break;if(4096<(e+=s)){e=n;break t}if(4096===e||n===this.i.length-1){e=n+1;break t}}e=1e3}else e=1e3;e=Ti(this,r,e),Ee(n=be(this.I),"RID",t),Ee(n,"CVER",22),this.D&&Ee(n,"X-HTTP-Session-Id",this.D),bi(this,n),o&&(this.O?e="headers="+encodeURIComponent(String($e(o)))+"&"+e:this.m&&Qe(n,this.m,o)),ue(this.h,r),this.Ua&&Ee(n,"TYPE","init"),this.P?(Ee(n,"$req",e),Ee(n,"SID","null"),r.T=!0,Vt(r,n,null)):Vt(r,n,e),this.G=2}}else 3==this.G&&(t?mi(this,t):0==this.i.length||he(this.h)||mi(this))},n.Fa=function(){if(this.u=null,ji(this),this.ba&&!(this.M||null==this.g||0>=this.R)){var t=2*this.R;this.j.info("BP detection timer enabled: "+t),this.A=Dt(g(this.ab,this),t)}},n.ab=function(){this.A&&(this.A=null,this.j.info("BP detection timeout reached."),this.j.info("Buffering proxy detected and switch to long-polling!"),this.F=!1,this.M=!0,_t(10),pi(this),ji(this))},n.Za=function(){null!=this.C&&(this.C=null,pi(this),Si(this),_t(19))},n.fb=function(t){t?(this.j.info("Successfully pinged google.com"),_t(2)):(this.j.info("Failed to ping google.com"),_t(1))},n.isActive=function(){return!!this.l&&this.l.isActive(this)},(n=_i.prototype).ua=function(){},n.ta=function(){},n.sa=function(){},n.ra=function(){},n.isActive=function(){return!0},n.Na=function(){},Mi.prototype.g=function(t,e){return new Di(t,e)},d(Di,at),Di.prototype.m=function(){this.g.l=this.j,this.v&&(this.g.J=!0),this.g.connect(this.l,this.h||void 0)},Di.prototype.close=function(){gi(this.g)},Di.prototype.o=function(t){var e=this.g;if("string"==typeof t){var n={};n.__data__=t,t=n}else this.u&&((n={}).__data__=vt(t),t=n);e.i.push(new re(e.Ya++,t)),3==e.G&&yi(e)},Di.prototype.N=function(){this.g.l=null,delete this.j,gi(this.g),delete this.g,Di.aa.N.call(this)},d(Li,jt),d(Hi,Ct),d(Xi,_i),Xi.prototype.ua=function(){lt(this.g,"a")},Xi.prototype.ta=function(t){lt(this.g,new Li(t))},Xi.prototype.sa=function(t){lt(this.g,new Hi)},Xi.prototype.ra=function(){lt(this.g,"b")},Mi.prototype.createWebChannel=Mi.prototype.g,Di.prototype.send=Di.prototype.o,Di.prototype.open=Di.prototype.m,Di.prototype.close=Di.prototype.close,_e.createWebChannelTransport=e.createWebChannelTransport=function(){return new Mi},_e.getStatEventTarget=e.getStatEventTarget=function(){return Rt()},_e.Event=e.Event=At,_e.Stat=e.Stat={mb:0,pb:1,qb:2,Jb:3,Ob:4,Lb:5,Mb:6,Kb:7,Ib:8,Nb:9,PROXY:10,NOPROXY:11,Gb:12,Cb:13,Db:14,Bb:15,Eb:16,Fb:17,ib:18,hb:19,jb:20},Ut.NO_ERROR=0,Ut.TIMEOUT=8,Ut.HTTP_ERROR=6,_e.ErrorCode=e.ErrorCode=Ut,Kt.COMPLETE="complete",_e.EventType=e.EventType=Kt,St.EventType=Et,Et.OPEN="a",Et.CLOSE="b",Et.ERROR="c",Et.MESSAGE="d",at.prototype.listen=at.prototype.K,_e.WebChannel=e.WebChannel=St,_e.FetchXmlHttpFactory=e.FetchXmlHttpFactory=We,ti.prototype.listenOnce=ti.prototype.L,ti.prototype.getLastError=ti.prototype.Ka,ti.prototype.getLastErrorCode=ti.prototype.Ba,ti.prototype.getStatus=ti.prototype.Z,ti.prototype.getResponseJson=ti.prototype.Oa,ti.prototype.getResponseText=ti.prototype.oa,ti.prototype.send=ti.prototype.ea,ti.prototype.setWithCredentials=ti.prototype.Ha,_e.XhrIo=e.XhrIo=ti}).apply(void 0!==t?t:'undefined'!=typeof self?self:window)},543,[]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0});var n=r(d[0]);Object.keys(n).forEach(function(t){"default"!==t&&"__esModule"!==t&&(t in e&&e[t]===n[t]||Object.defineProperty(e,t,{enumerable:!0,get:function(){return n[t]}}))})},544,[545]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),Object.defineProperty(e,"ActionCodeOperation",{enumerable:!0,get:function(){return t.A}}),Object.defineProperty(e,"ActionCodeURL",{enumerable:!0,get:function(){return t.aj}}),Object.defineProperty(e,"AuthCredential",{enumerable:!0,get:function(){return t.M}}),Object.defineProperty(e,"AuthErrorCodes",{enumerable:!0,get:function(){return t.J}}),Object.defineProperty(e,"EmailAuthCredential",{enumerable:!0,get:function(){return t.N}}),Object.defineProperty(e,"EmailAuthProvider",{enumerable:!0,get:function(){return t.W}}),Object.defineProperty(e,"FacebookAuthProvider",{enumerable:!0,get:function(){return t.X}}),Object.defineProperty(e,"FactorId",{enumerable:!0,get:function(){return t.F}}),Object.defineProperty(e,"GithubAuthProvider",{enumerable:!0,get:function(){return t.Z}}),Object.defineProperty(e,"GoogleAuthProvider",{enumerable:!0,get:function(){return t.Y}}),Object.defineProperty(e,"OAuthCredential",{enumerable:!0,get:function(){return t.Q}}),Object.defineProperty(e,"OAuthProvider",{enumerable:!0,get:function(){return t._}}),Object.defineProperty(e,"OperationType",{enumerable:!0,get:function(){return t.O}}),Object.defineProperty(e,"PhoneAuthCredential",{enumerable:!0,get:function(){return t.U}}),Object.defineProperty(e,"PhoneAuthProvider",{enumerable:!0,get:function(){return t.P}}),Object.defineProperty(e,"PhoneMultiFactorGenerator",{enumerable:!0,get:function(){return t.n}}),Object.defineProperty(e,"ProviderId",{enumerable:!0,get:function(){return t.q}}),Object.defineProperty(e,"RecaptchaVerifier",{enumerable:!0,get:function(){return t.R}}),Object.defineProperty(e,"SAMLAuthProvider",{enumerable:!0,get:function(){return t.$}}),Object.defineProperty(e,"SignInMethod",{enumerable:!0,get:function(){return t.S}}),Object.defineProperty(e,"TotpMultiFactorGenerator",{enumerable:!0,get:function(){return t.T}}),Object.defineProperty(e,"TotpSecret",{enumerable:!0,get:function(){return t.o}}),Object.defineProperty(e,"TwitterAuthProvider",{enumerable:!0,get:function(){return t.a0}}),Object.defineProperty(e,"applyActionCode",{enumerable:!0,get:function(){return t.a8}}),Object.defineProperty(e,"beforeAuthStateChanged",{enumerable:!0,get:function(){return t.y}}),Object.defineProperty(e,"browserCookiePersistence",{enumerable:!0,get:function(){return t.a}}),Object.defineProperty(e,"browserLocalPersistence",{enumerable:!0,get:function(){return t.b}}),Object.defineProperty(e,"browserPopupRedirectResolver",{enumerable:!0,get:function(){return t.m}}),Object.defineProperty(e,"browserSessionPersistence",{enumerable:!0,get:function(){return t.c}}),Object.defineProperty(e,"checkActionCode",{enumerable:!0,get:function(){return t.a9}}),Object.defineProperty(e,"confirmPasswordReset",{enumerable:!0,get:function(){return t.a7}}),Object.defineProperty(e,"connectAuthEmulator",{enumerable:!0,get:function(){return t.L}}),Object.defineProperty(e,"createUserWithEmailAndPassword",{enumerable:!0,get:function(){return t.ab}}),Object.defineProperty(e,"debugErrorMap",{enumerable:!0,get:function(){return t.H}}),Object.defineProperty(e,"deleteUser",{enumerable:!0,get:function(){return t.G}}),Object.defineProperty(e,"fetchSignInMethodsForEmail",{enumerable:!0,get:function(){return t.ag}}),Object.defineProperty(e,"getAdditionalUserInfo",{enumerable:!0,get:function(){return t.ar}}),Object.defineProperty(e,"getAuth",{enumerable:!0,get:function(){return t.p}}),Object.defineProperty(e,"getIdToken",{enumerable:!0,get:function(){return t.ao}}),Object.defineProperty(e,"getIdTokenResult",{enumerable:!0,get:function(){return t.ap}}),Object.defineProperty(e,"getMultiFactorResolver",{enumerable:!0,get:function(){return t.at}}),Object.defineProperty(e,"getRedirectResult",{enumerable:!0,get:function(){return t.k}}),Object.defineProperty(e,"inMemoryPersistence",{enumerable:!0,get:function(){return t.V}}),Object.defineProperty(e,"indexedDBLocalPersistence",{enumerable:!0,get:function(){return t.i}}),Object.defineProperty(e,"initializeAuth",{enumerable:!0,get:function(){return t.K}}),Object.defineProperty(e,"initializeRecaptchaConfig",{enumerable:!0,get:function(){return t.v}}),Object.defineProperty(e,"isSignInWithEmailLink",{enumerable:!0,get:function(){return t.ae}}),Object.defineProperty(e,"linkWithCredential",{enumerable:!0,get:function(){return t.a3}}),Object.defineProperty(e,"linkWithPhoneNumber",{enumerable:!0,get:function(){return t.l}}),Object.defineProperty(e,"linkWithPopup",{enumerable:!0,get:function(){return t.e}}),Object.defineProperty(e,"linkWithRedirect",{enumerable:!0,get:function(){return t.h}}),Object.defineProperty(e,"multiFactor",{enumerable:!0,get:function(){return t.au}}),Object.defineProperty(e,"onAuthStateChanged",{enumerable:!0,get:function(){return t.z}}),Object.defineProperty(e,"onIdTokenChanged",{enumerable:!0,get:function(){return t.x}}),Object.defineProperty(e,"parseActionCodeURL",{enumerable:!0,get:function(){return t.ak}}),Object.defineProperty(e,"prodErrorMap",{enumerable:!0,get:function(){return t.I}}),Object.defineProperty(e,"reauthenticateWithCredential",{enumerable:!0,get:function(){return t.a4}}),Object.defineProperty(e,"reauthenticateWithPhoneNumber",{enumerable:!0,get:function(){return t.r}}),Object.defineProperty(e,"reauthenticateWithPopup",{enumerable:!0,get:function(){return t.f}}),Object.defineProperty(e,"reauthenticateWithRedirect",{enumerable:!0,get:function(){return t.j}}),Object.defineProperty(e,"reload",{enumerable:!0,get:function(){return t.as}}),Object.defineProperty(e,"revokeAccessToken",{enumerable:!0,get:function(){return t.E}}),Object.defineProperty(e,"sendEmailVerification",{enumerable:!0,get:function(){return t.ah}}),Object.defineProperty(e,"sendPasswordResetEmail",{enumerable:!0,get:function(){return t.a6}}),Object.defineProperty(e,"sendSignInLinkToEmail",{enumerable:!0,get:function(){return t.ad}}),Object.defineProperty(e,"setPersistence",{enumerable:!0,get:function(){return t.t}}),Object.defineProperty(e,"signInAnonymously",{enumerable:!0,get:function(){return t.a1}}),Object.defineProperty(e,"signInWithCredential",{enumerable:!0,get:function(){return t.a2}}),Object.defineProperty(e,"signInWithCustomToken",{enumerable:!0,get:function(){return t.a5}}),Object.defineProperty(e,"signInWithEmailAndPassword",{enumerable:!0,get:function(){return t.ac}}),Object.defineProperty(e,"signInWithEmailLink",{enumerable:!0,get:function(){return t.af}}),Object.defineProperty(e,"signInWithPhoneNumber",{enumerable:!0,get:function(){return t.s}}),Object.defineProperty(e,"signInWithPopup",{enumerable:!0,get:function(){return t.d}}),Object.defineProperty(e,"signInWithRedirect",{enumerable:!0,get:function(){return t.g}}),Object.defineProperty(e,"signOut",{enumerable:!0,get:function(){return t.D}}),Object.defineProperty(e,"unlink",{enumerable:!0,get:function(){return t.aq}}),Object.defineProperty(e,"updateCurrentUser",{enumerable:!0,get:function(){return t.C}}),Object.defineProperty(e,"updateEmail",{enumerable:!0,get:function(){return t.am}}),Object.defineProperty(e,"updatePassword",{enumerable:!0,get:function(){return t.an}}),Object.defineProperty(e,"updatePhoneNumber",{enumerable:!0,get:function(){return t.u}}),Object.defineProperty(e,"updateProfile",{enumerable:!0,get:function(){return t.al}}),Object.defineProperty(e,"useDeviceLanguage",{enumerable:!0,get:function(){return t.B}}),Object.defineProperty(e,"validatePassword",{enumerable:!0,get:function(){return t.w}}),Object.defineProperty(e,"verifyBeforeUpdateEmail",{enumerable:!0,get:function(){return t.ai}}),Object.defineProperty(e,"verifyPasswordResetCode",{enumerable:!0,get:function(){return t.aa}});var t=r(d[0]);r(d[1]),r(d[2]),r(d[3]),r(d[4]),r(d[5])},545,[546,535,537,539,547,536]);
+__d(function(e,t,n,i,r,s,a){Object.defineProperty(s,"__esModule",{value:!0}),s.A=s.$=void 0,s.B=function(e){(0,c.getModularInstance)(e).useDeviceLanguage()},s.C=function(e,t){return(0,c.getModularInstance)(e).updateCurrentUser(t)},s.D=function(e){return(0,c.getModularInstance)(e).signOut()},s.E=function(e,t){return xe(e).revokeAccessToken(t)},s.F=void 0,s.G=async function(e){return(0,c.getModularInstance)(e).delete()}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.J=s.I=s.H=void 0,s.K=tt,s.L=it,s.a0=s.a=s._=s.Z=s.Y=s.X=s.W=s.V=s.U=s.T=s.S=s.R=s.Q=s.P=s.O=s.N=s.M=void 0,s.a1=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+async function(e){var t;if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const n=xe(e);if(await n._initializationPromise,null===(t=n.currentUser)||void 0===t?void 0:t.isAnonymous)return new zt({user:n.currentUser,providerId:null,operationType:"signIn"});const i=await Wt(n,{returnSecureToken:!0}),r=await zt._fromIdTokenResponse(n,"signIn",i,!0);return await n._updateCurrentUser(r.user),r}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.a2=Zt,s.a3=en,s.a4=tn,s.a5=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+async function(e,t){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const n=xe(e),i=await nn(n,{token:t,returnSecureToken:!0}),r=await zt._fromIdTokenResponse(n,"signIn",i);return await n._updateCurrentUser(r.user),r}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.a6=async function(e,t,n){const i=xe(e),r={requestType:"PASSWORD_RESET",email:t,clientType:"CLIENT_TYPE_WEB"};n&&on(i,r,n);await Ze(i,r,"getOobCode",gt,"EMAIL_PASSWORD_PROVIDER")},s.a7=async function(e,t,n){await ut((0,c.getModularInstance)(e),{oobCode:t,newPassword:n}).catch(async t=>{throw"auth/password-does-not-meet-requirements"===t.code&&cn(e),t})},s.a8=async function(e,t){await ht((0,c.getModularInstance)(e),{oobCode:t})},s.a9=un,s.aA=zi,s.aB=function(e=(0,c.getUA)()){return/(iPad|iPhone|iPod).*OS 7_\d/i.test(e)||/(iPad|iPhone|iPod).*OS 8_\d/i.test(e)},s.aC=_,s.aD=A,s.aE=void 0,s.aF=Ie,s.aG=ye,s.aH=Vi,s.aI=Ci,s.aJ=function(){Pi.clear()},s.aK=xe,s.aM=s.aL=void 0,s.aN=Le,s.aO=Hn,s.aR=s.aQ=s.aP=void 0,s.aa=async function(e,t){const{data:n}=await un((0,c.getModularInstance)(e),t);return n.email},s.ab=async function(e,t,n){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const i=xe(e),r=Ze(i,{returnSecureToken:!0,email:t,password:n,clientType:"CLIENT_TYPE_WEB"},"signUpPassword",Wt,"EMAIL_PASSWORD_PROVIDER"),s=await r.catch(t=>{throw"auth/password-does-not-meet-requirements"===t.code&&cn(e),t}),a=await zt._fromIdTokenResponse(i,"signIn",s);return await i._updateCurrentUser(a.user),a},s.ac=function(e,t,n){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));return Zt((0,c.getModularInstance)(e),Dt.credential(t,n)).catch(async t=>{throw"auth/password-does-not-meet-requirements"===t.code&&cn(e),t})}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.ad=async function(e,t,n){const i=xe(e),r={requestType:"EMAIL_SIGNIN",email:t,clientType:"CLIENT_TYPE_WEB"};(function(e,t){A(t.handleCodeInApp,i,"argument-error"),t&&on(i,e,t)})(r,n),await Ze(i,r,"getOobCode",vt,"EMAIL_PASSWORD_PROVIDER")},s.ae=function(e,t){const n=Ct.parseLink(t);return"EMAIL_SIGNIN"===(null==n?void 0:n.operation)},s.af=async function(e,t,n){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const i=(0,c.getModularInstance)(e),r=Dt.credentialWithLink(t,n||R());return A(r._tenantId===(i.tenantId||null),i,"tenant-id-mismatch"),Zt(i,r)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.ag=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+async function(e,t){const n=P()?R():'http://localhost',i={identifier:t,continueUri:n},{signinMethods:r}=await dn((0,c.getModularInstance)(e),i);return r||[]},s.ah=async function(e,t){const n=(0,c.getModularInstance)(e),i={requestType:"VERIFY_EMAIL",idToken:await e.getIdToken()};t&&on(n.auth,i,t);const{email:r}=await ft(n.auth,i);r!==e.email&&await e.reload()},s.ai=async function(e,t,n){const i=(0,c.getModularInstance)(e),r={requestType:"VERIFY_AND_CHANGE_EMAIL",idToken:await e.getIdToken(),newEmail:t};n&&on(i.auth,r,n);const{email:s}=await It(i.auth,r);s!==e.email&&await e.reload()}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.aj=void 0,s.ak=function(e){return Ct.parseLink(e)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.al=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+async function(e,{displayName:t,photoURL:n}){if(void 0===t&&void 0===n)return;const i=(0,c.getModularInstance)(e),r={idToken:await i.getIdToken(),displayName:t,photoUrl:n,returnSecureToken:!0},s=await re(i,ln(i.auth,r));i.displayName=s.displayName||null,i.photoURL=s.photoUrl||null;const a=i.providerData.find(({providerId:e})=>"password"===e);a&&(a.displayName=i.displayName,a.photoURL=i.photoURL);await i._updateTokensIfNecessary(s)},s.am=function(e,t){const n=(0,c.getModularInstance)(e);if((0,o._isFirebaseServerApp)(n.auth.app))return Promise.reject(y(n.auth));return hn(n,t,null)},s.an=function(e,t){return hn((0,c.getModularInstance)(e),null,t)},s.ao=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e,t=!1){return(0,c.getModularInstance)(e).getIdToken(t)},s.ap=ee,s.aq=
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+async function(e,t){const n=(0,c.getModularInstance)(e);await Yt(!0,n,t);const{providerUserInfo:i}=await X(n.auth,{idToken:await n.getIdToken(),deleteProvider:[t]}),r=Bt(i||[]);n.providerData=n.providerData.filter(e=>r.has(e.providerId)),r.has("phone")||(n.phoneNumber=null);return await n.auth._persistUserIfCurrent(n),n},s.ar=function(e){const{user:t,_tokenResponse:n}=e;if(t.isAnonymous&&!n)return{providerId:null,isNewUser:!1,profile:null};return pn(n)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.as=ue,s.at=function(e,t){var n;const i=(0,c.getModularInstance)(e),r=t;return A(t.customData.operationType,i,"argument-error"),A(null===(n=r.customData._serverResponse)||void 0===n?void 0:n.mfaPendingCredential,i,"argument-error"),wn._fromError(i,r)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */,s.au=function(e){const t=(0,c.getModularInstance)(e);Pn.has(t)||Pn.set(t,Rn._fromUser(t));return Pn.get(t)},s.av=k,s.aw=Oe,s.ax=Pe,s.ay=I,s.az=hr,s.c=s.b=void 0,s.d=async function(e,t,n){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(_(e,"operation-not-supported-in-this-environment"));const i=xe(e);E(e,t,Lt);const r=_i(i,n);return new ki(i,"signInViaPopup",t,r).executeNotNull()},s.e=async function(e,t,n){const i=(0,c.getModularInstance)(e);E(i.auth,t,Lt);const r=_i(i.auth,n);return new ki(i.auth,"linkViaPopup",t,r,i).executeNotNull()},s.f=async function(e,t,n){const i=(0,c.getModularInstance)(e);if((0,o._isFirebaseServerApp)(i.auth.app))return Promise.reject(_(i.auth,"operation-not-supported-in-this-environment"));E(i.auth,t,Lt);const r=_i(i.auth,n);return new ki(i.auth,"reauthViaPopup",t,r,i).executeNotNull()},s.g=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(e,t,n){return Mi(e,t,n)},s.h=function(e,t,n){return Fi(e,t,n)},s.i=void 0,s.j=function(e,t,n){return Ui(e,t,n)},s.k=async function(e,t){return await xe(e)._initializationPromise,Vi(e,t,!1)},s.l=async function(e,t,n){const i=(0,c.getModularInstance)(e);await Yt(!1,i,"phone");const r=await gi(i.auth,t,(0,c.getModularInstance)(n));return new fi(r,e=>en(i,e))},s.o=s.n=s.m=void 0,s.p=function(e=(0,o.getApp)()){const t=(0,o._getProvider)(e,'auth');if(t.isInitialized())return t.getImmediate();const n=tt(e,{popupRedirectResolver:fr,persistence:[ii,Cn,Fn]}),i=(0,c.getExperimentalSetting)('authTokenSyncURL');if(i&&'boolean'==typeof isSecureContext&&isSecureContext){const e=new URL(i,location.origin);if(location.origin===e.origin){const t=Nr(e.toString());yn(n,t,()=>t(n.currentUser)),Tn(n,e=>t(e))}}const r=(0,c.getDefaultEmulatorHost)('auth');r&&it(n,`http://${r}`);return n},s.q=void 0,s.r=async function(e,t,n){const i=(0,c.getModularInstance)(e);if((0,o._isFirebaseServerApp)(i.auth.app))return Promise.reject(y(i.auth));const r=await gi(i.auth,t,(0,c.getModularInstance)(n));return new fi(r,e=>tn(i,e))},s.s=async function(e,t,n){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const i=xe(e),r=await gi(i,t,(0,c.getModularInstance)(n));return new fi(r,e=>Zt(i,e))},s.t=function(e,t){return(0,c.getModularInstance)(e).setPersistence(t)},s.u=async function(e,t){const n=(0,c.getModularInstance)(e);if((0,o._isFirebaseServerApp)(n.auth.app))return Promise.reject(y(n.auth));await Jt(n,t)},s.v=function(e){return et(e)},s.w=async function(e,t){return xe(e).validatePassword(t)},s.x=Tn,s.y=yn,s.z=function(e,t,n,i){return(0,c.getModularInstance)(e).onAuthStateChanged(t,n,i)};var o=t(a[0]),c=t(a[1]),u=t(a[2]),d=t(a[3]),l=t(a[4]);
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+s.F={PHONE:'phone',TOTP:'totp'},s.q={FACEBOOK:'facebook.com',GITHUB:'github.com',GOOGLE:'google.com',PASSWORD:'password',PHONE:'phone',TWITTER:'twitter.com'},s.S={EMAIL_LINK:'emailLink',EMAIL_PASSWORD:'password',FACEBOOK:'facebook.com',GITHUB:'github.com',GOOGLE:'google.com',PHONE:'phone',TWITTER:'twitter.com'},s.O={LINK:'link',REAUTHENTICATE:'reauthenticate',SIGN_IN:'signIn'},s.A={EMAIL_SIGNIN:'EMAIL_SIGNIN',PASSWORD_RESET:'PASSWORD_RESET',RECOVER_EMAIL:'RECOVER_EMAIL',REVERT_SECOND_FACTOR_ADDITION:'REVERT_SECOND_FACTOR_ADDITION',VERIFY_AND_CHANGE_EMAIL:'VERIFY_AND_CHANGE_EMAIL',VERIFY_EMAIL:'VERIFY_EMAIL'};function h(){return{"dependent-sdk-initialized-before-auth":"Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK."}}s.H=
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function(){return{"admin-restricted-operation":'This operation is restricted to administrators only.',"argument-error":'',"app-not-authorized":"This app, identified by the domain where it's hosted, is not authorized to use Firebase Authentication with the provided API key. Review your key configuration in the Google API console.","app-not-installed":"The requested mobile application corresponding to the identifier (Android package name or iOS bundle ID) provided is not installed on this device.","captcha-check-failed":"The reCAPTCHA response token provided is either invalid, expired, already used or the domain associated with it does not match the list of whitelisted domains.","code-expired":"The SMS code has expired. Please re-send the verification code to try again.","cordova-not-ready":'Cordova framework is not ready.',"cors-unsupported":'This browser is not supported.',"credential-already-in-use":'This credential is already associated with a different user account.',"custom-token-mismatch":'The custom token corresponds to a different audience.',"requires-recent-login":"This operation is sensitive and requires recent authentication. Log in again before retrying this request.","dependent-sdk-initialized-before-auth":"Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK.","dynamic-link-not-activated":"Please activate Dynamic Links in the Firebase Console and agree to the terms and conditions.","email-change-needs-verification":'Multi-factor users must always have a verified email.',"email-already-in-use":'The email address is already in use by another account.',"emulator-config-failed":"Auth instance has already been used to make a network call. Auth can no longer be configured to use the emulator. Try calling \"connectAuthEmulator()\" sooner.","expired-action-code":'The action code has expired.',"cancelled-popup-request":'This operation has been cancelled due to another conflicting popup being opened.',"internal-error":'An internal AuthError has occurred.',"invalid-app-credential":"The phone verification request contains an invalid application verifier. The reCAPTCHA token response is either invalid or expired.","invalid-app-id":'The mobile app identifier is not registered for the current project.',"invalid-user-token":"This user's credential isn't valid for this project. This can happen if the user's token has been tampered with, or if the user isn't for the project associated with this API key.","invalid-auth-event":'An internal AuthError has occurred.',"invalid-verification-code":"The SMS verification code used to create the phone auth credential is invalid. Please resend the verification code sms and be sure to use the verification code provided by the user.","invalid-continue-uri":'The continue URL provided in the request is invalid.',"invalid-cordova-configuration":"The following Cordova plugins must be installed to enable OAuth sign-in: cordova-plugin-buildinfo, cordova-universal-links-plugin, cordova-plugin-browsertab, cordova-plugin-inappbrowser and cordova-plugin-customurlscheme.","invalid-custom-token":'The custom token format is incorrect. Please check the documentation.',"invalid-dynamic-link-domain":'The provided dynamic link domain is not configured or authorized for the current project.',"invalid-email":'The email address is badly formatted.',"invalid-emulator-scheme":'Emulator URL must start with a valid scheme (http:// or https://).',"invalid-api-key":'Your API key is invalid, please check you have copied it correctly.',"invalid-cert-hash":'The SHA-1 certificate hash provided is invalid.',"invalid-credential":'The supplied auth credential is incorrect, malformed or has expired.',"invalid-message-payload":"The email template corresponding to this action contains invalid characters in its message. Please fix by going to the Auth email templates section in the Firebase Console.","invalid-multi-factor-session":'The request does not contain a valid proof of first factor successful sign-in.',"invalid-oauth-provider":"EmailAuthProvider is not supported for this operation. This operation only supports OAuth providers.","invalid-oauth-client-id":"The OAuth client ID provided is either invalid or does not match the specified API key.","unauthorized-domain":"This domain is not authorized for OAuth operations for your Firebase project. Edit the list of authorized domains from the Firebase console.","invalid-action-code":"The action code is invalid. This can happen if the code is malformed, expired, or has already been used.","wrong-password":'The password is invalid or the user does not have a password.',"invalid-persistence-type":'The specified persistence type is invalid. It can only be local, session or none.',"invalid-phone-number":"The format of the phone number provided is incorrect. Please enter the phone number in a format that can be parsed into E.164 format. E.164 phone numbers are written in the format [+][country code][subscriber number including area code].","invalid-provider-id":'The specified provider ID is invalid.',"invalid-recipient-email":"The email corresponding to this action failed to send as the provided recipient email address is invalid.","invalid-sender":"The email template corresponding to this action contains an invalid sender email or name. Please fix by going to the Auth email templates section in the Firebase Console.","invalid-verification-id":'The verification ID used to create the phone auth credential is invalid.',"invalid-tenant-id":"The Auth instance's tenant ID is invalid.","login-blocked":'Login blocked by user-provided method: {$originalMessage}',"missing-android-pkg-name":'An Android Package Name must be provided if the Android App is required to be installed.',"auth-domain-config-required":"Be sure to include authDomain when calling firebase.initializeApp(), by following the instructions in the Firebase console.","missing-app-credential":"The phone verification request is missing an application verifier assertion. A reCAPTCHA response token needs to be provided.","missing-verification-code":'The phone auth credential was created with an empty SMS verification code.',"missing-continue-uri":'A continue URL must be provided in the request.',"missing-iframe-start":'An internal AuthError has occurred.',"missing-ios-bundle-id":'An iOS Bundle ID must be provided if an App Store ID is provided.',"missing-or-invalid-nonce":"The request does not contain a valid nonce. This can occur if the SHA-256 hash of the provided raw nonce does not match the hashed nonce in the ID token payload.","missing-password":'A non-empty password must be provided',"missing-multi-factor-info":'No second factor identifier is provided.',"missing-multi-factor-session":'The request is missing proof of first factor successful sign-in.',"missing-phone-number":'To send verification codes, provide a phone number for the recipient.',"missing-verification-id":'The phone auth credential was created with an empty verification ID.',"app-deleted":'This instance of FirebaseApp has been deleted.',"multi-factor-info-not-found":'The user does not have a second factor matching the identifier provided.',"multi-factor-auth-required":'Proof of ownership of a second factor is required to complete sign-in.',"account-exists-with-different-credential":"An account already exists with the same email address but different sign-in credentials. Sign in using a provider associated with this email address.","network-request-failed":'A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred.',"no-auth-event":'An internal AuthError has occurred.',"no-such-provider":'User was not linked to an account with the given provider.',"null-user":"A null user object was provided as the argument for an operation which requires a non-null user object.","operation-not-allowed":"The given sign-in provider is disabled for this Firebase project. Enable it in the Firebase console, under the sign-in method tab of the Auth section.","operation-not-supported-in-this-environment":"This operation is not supported in the environment this application is running on. \"location.protocol\" must be http, https or chrome-extension and web storage must be enabled.","popup-blocked":'Unable to establish a connection with the popup. It may have been blocked by the browser.',"popup-closed-by-user":'The popup has been closed by the user before finalizing the operation.',"provider-already-linked":'User can only be linked to one identity for the given provider.',"quota-exceeded":"The project's quota for this operation has been exceeded.","redirect-cancelled-by-user":'The redirect operation has been cancelled by the user before finalizing.',"redirect-operation-pending":'A redirect sign-in operation is already pending.',"rejected-credential":'The request contains malformed or mismatching credentials.',"second-factor-already-in-use":'The second factor is already enrolled on this account.',"maximum-second-factor-count-exceeded":'The maximum allowed number of second factors on a user has been exceeded.',"tenant-id-mismatch":"The provided tenant ID does not match the Auth instance's tenant ID",timeout:'The operation has timed out.',"user-token-expired":"The user's credential is no longer valid. The user must sign in again.","too-many-requests":"We have blocked all requests from this device due to unusual activity. Try again later.","unauthorized-continue-uri":"The domain of the continue URL is not whitelisted.  Please whitelist the domain in the Firebase console.","unsupported-first-factor":'Enrolling a second factor or signing in with a multi-factor account requires sign-in with a supported first factor.',"unsupported-persistence-type":'The current environment does not support the specified persistence type.',"unsupported-tenant-operation":'This operation is not supported in a multi-tenant context.',"unverified-email":'The operation requires a verified email.',"user-cancelled":'The user did not grant your application the permissions it requested.',"user-not-found":"There is no user record corresponding to this identifier. The user may have been deleted.","user-disabled":'The user account has been disabled by an administrator.',"user-mismatch":'The supplied credentials do not correspond to the previously signed in user.',"user-signed-out":'',"weak-password":'The password must be 6 characters long or more.',"web-storage-unsupported":'This browser is not supported or 3rd party cookies and data may be disabled.',"already-initialized":"initializeAuth() has already been called with different options. To avoid this error, call initializeAuth() with the same options as when it was originally called, or call getAuth() to return the already initialized instance.","missing-recaptcha-token":'The reCAPTCHA token is missing when sending request to the backend.',"invalid-recaptcha-token":'The reCAPTCHA token is invalid when sending request to the backend.',"invalid-recaptcha-action":'The reCAPTCHA action is invalid when sending request to the backend.',"recaptcha-not-enabled":'reCAPTCHA Enterprise integration is not enabled for this project.',"missing-client-type":'The reCAPTCHA client type is missing when sending request to the backend.',"missing-recaptcha-version":'The reCAPTCHA version is missing when sending request to the backend.',"invalid-req-type":'Invalid request parameters.',"invalid-recaptcha-version":'The reCAPTCHA version is invalid when sending request to the backend.',"unsupported-password-policy-schema-version":'The password policy received from the backend uses a schema version that is not supported by this version of the Firebase SDK.',"password-does-not-meet-requirements":'The password does not meet the requirements.',"invalid-hosting-link-domain":"The provided Hosting link domain is not configured in Firebase Hosting or is not owned by the current project. This cannot be a default Hosting domain (`web.app` or `firebaseapp.com`)."}};const p=s.I=h,m=new c.ErrorFactory('auth','Firebase',{"dependent-sdk-initialized-before-auth":"Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK."}),f=(s.J={ADMIN_ONLY_OPERATION:'auth/admin-restricted-operation',ARGUMENT_ERROR:'auth/argument-error',APP_NOT_AUTHORIZED:'auth/app-not-authorized',APP_NOT_INSTALLED:'auth/app-not-installed',CAPTCHA_CHECK_FAILED:'auth/captcha-check-failed',CODE_EXPIRED:'auth/code-expired',CORDOVA_NOT_READY:'auth/cordova-not-ready',CORS_UNSUPPORTED:'auth/cors-unsupported',CREDENTIAL_ALREADY_IN_USE:'auth/credential-already-in-use',CREDENTIAL_MISMATCH:'auth/custom-token-mismatch',CREDENTIAL_TOO_OLD_LOGIN_AGAIN:'auth/requires-recent-login',DEPENDENT_SDK_INIT_BEFORE_AUTH:'auth/dependent-sdk-initialized-before-auth',DYNAMIC_LINK_NOT_ACTIVATED:'auth/dynamic-link-not-activated',EMAIL_CHANGE_NEEDS_VERIFICATION:'auth/email-change-needs-verification',EMAIL_EXISTS:'auth/email-already-in-use',EMULATOR_CONFIG_FAILED:'auth/emulator-config-failed',EXPIRED_OOB_CODE:'auth/expired-action-code',EXPIRED_POPUP_REQUEST:'auth/cancelled-popup-request',INTERNAL_ERROR:'auth/internal-error',INVALID_API_KEY:'auth/invalid-api-key',INVALID_APP_CREDENTIAL:'auth/invalid-app-credential',INVALID_APP_ID:'auth/invalid-app-id',INVALID_AUTH:'auth/invalid-user-token',INVALID_AUTH_EVENT:'auth/invalid-auth-event',INVALID_CERT_HASH:'auth/invalid-cert-hash',INVALID_CODE:'auth/invalid-verification-code',INVALID_CONTINUE_URI:'auth/invalid-continue-uri',INVALID_CORDOVA_CONFIGURATION:'auth/invalid-cordova-configuration',INVALID_CUSTOM_TOKEN:'auth/invalid-custom-token',INVALID_DYNAMIC_LINK_DOMAIN:'auth/invalid-dynamic-link-domain',INVALID_EMAIL:'auth/invalid-email',INVALID_EMULATOR_SCHEME:'auth/invalid-emulator-scheme',INVALID_IDP_RESPONSE:'auth/invalid-credential',INVALID_LOGIN_CREDENTIALS:'auth/invalid-credential',INVALID_MESSAGE_PAYLOAD:'auth/invalid-message-payload',INVALID_MFA_SESSION:'auth/invalid-multi-factor-session',INVALID_OAUTH_CLIENT_ID:'auth/invalid-oauth-client-id',INVALID_OAUTH_PROVIDER:'auth/invalid-oauth-provider',INVALID_OOB_CODE:'auth/invalid-action-code',INVALID_ORIGIN:'auth/unauthorized-domain',INVALID_PASSWORD:'auth/wrong-password',INVALID_PERSISTENCE:'auth/invalid-persistence-type',INVALID_PHONE_NUMBER:'auth/invalid-phone-number',INVALID_PROVIDER_ID:'auth/invalid-provider-id',INVALID_RECIPIENT_EMAIL:'auth/invalid-recipient-email',INVALID_SENDER:'auth/invalid-sender',INVALID_SESSION_INFO:'auth/invalid-verification-id',INVALID_TENANT_ID:'auth/invalid-tenant-id',MFA_INFO_NOT_FOUND:'auth/multi-factor-info-not-found',MFA_REQUIRED:'auth/multi-factor-auth-required',MISSING_ANDROID_PACKAGE_NAME:'auth/missing-android-pkg-name',MISSING_APP_CREDENTIAL:'auth/missing-app-credential',MISSING_AUTH_DOMAIN:'auth/auth-domain-config-required',MISSING_CODE:'auth/missing-verification-code',MISSING_CONTINUE_URI:'auth/missing-continue-uri',MISSING_IFRAME_START:'auth/missing-iframe-start',MISSING_IOS_BUNDLE_ID:'auth/missing-ios-bundle-id',MISSING_OR_INVALID_NONCE:'auth/missing-or-invalid-nonce',MISSING_MFA_INFO:'auth/missing-multi-factor-info',MISSING_MFA_SESSION:'auth/missing-multi-factor-session',MISSING_PHONE_NUMBER:'auth/missing-phone-number',MISSING_SESSION_INFO:'auth/missing-verification-id',MODULE_DESTROYED:'auth/app-deleted',NEED_CONFIRMATION:'auth/account-exists-with-different-credential',NETWORK_REQUEST_FAILED:'auth/network-request-failed',NULL_USER:'auth/null-user',NO_AUTH_EVENT:'auth/no-auth-event',NO_SUCH_PROVIDER:'auth/no-such-provider',OPERATION_NOT_ALLOWED:'auth/operation-not-allowed',OPERATION_NOT_SUPPORTED:'auth/operation-not-supported-in-this-environment',POPUP_BLOCKED:'auth/popup-blocked',POPUP_CLOSED_BY_USER:'auth/popup-closed-by-user',PROVIDER_ALREADY_LINKED:'auth/provider-already-linked',QUOTA_EXCEEDED:'auth/quota-exceeded',REDIRECT_CANCELLED_BY_USER:'auth/redirect-cancelled-by-user',REDIRECT_OPERATION_PENDING:'auth/redirect-operation-pending',REJECTED_CREDENTIAL:'auth/rejected-credential',SECOND_FACTOR_ALREADY_ENROLLED:'auth/second-factor-already-in-use',SECOND_FACTOR_LIMIT_EXCEEDED:'auth/maximum-second-factor-count-exceeded',TENANT_ID_MISMATCH:'auth/tenant-id-mismatch',TIMEOUT:'auth/timeout',TOKEN_EXPIRED:'auth/user-token-expired',TOO_MANY_ATTEMPTS_TRY_LATER:'auth/too-many-requests',UNAUTHORIZED_DOMAIN:'auth/unauthorized-continue-uri',UNSUPPORTED_FIRST_FACTOR:'auth/unsupported-first-factor',UNSUPPORTED_PERSISTENCE:'auth/unsupported-persistence-type',UNSUPPORTED_TENANT_OPERATION:'auth/unsupported-tenant-operation',UNVERIFIED_EMAIL:'auth/unverified-email',USER_CANCELLED:'auth/user-cancelled',USER_DELETED:'auth/user-not-found',USER_DISABLED:'auth/user-disabled',USER_MISMATCH:'auth/user-mismatch',USER_SIGNED_OUT:'auth/user-signed-out',WEAK_PASSWORD:'auth/weak-password',WEB_STORAGE_UNSUPPORTED:'auth/web-storage-unsupported',ALREADY_INITIALIZED:'auth/already-initialized',RECAPTCHA_NOT_ENABLED:'auth/recaptcha-not-enabled',MISSING_RECAPTCHA_TOKEN:'auth/missing-recaptcha-token',INVALID_RECAPTCHA_TOKEN:'auth/invalid-recaptcha-token',INVALID_RECAPTCHA_ACTION:'auth/invalid-recaptcha-action',MISSING_CLIENT_TYPE:'auth/missing-client-type',MISSING_RECAPTCHA_VERSION:'auth/missing-recaptcha-version',INVALID_RECAPTCHA_VERSION:'auth/invalid-recaptcha-version',INVALID_REQ_TYPE:'auth/invalid-req-type',INVALID_HOSTING_LINK_DOMAIN:'auth/invalid-hosting-link-domain'},new u.Logger('@firebase/auth'));function g(e,...t){f.logLevel<=u.LogLevel.WARN&&f.warn(`Auth (${o.SDK_VERSION}): ${e}`,...t)}function v(e,...t){f.logLevel<=u.LogLevel.ERROR&&f.error(`Auth (${o.SDK_VERSION}): ${e}`,...t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function I(e,...t){throw w(e,...t)}function _(e,...t){return w(e,...t)}function T(e,t,n){const i=Object.assign(Object.assign({},p()),{[t]:n});return new c.ErrorFactory('auth','Firebase',i).create(t,{appName:e.name})}function y(e){return T(e,"operation-not-supported-in-this-environment",'Operations that alter the current user are not supported in conjunction with FirebaseServerApp')}function E(e,t,n){if(!(t instanceof n))throw n.name!==t.constructor.name&&I(e,"argument-error"),T(e,"argument-error",`Type of ${t.constructor.name} does not match expected instance.Did you pass a reference from a different Auth SDK?`)}function w(e,...t){if('string'!=typeof e){const n=t[0],i=[...t.slice(1)];return i[0]&&(i[0].appName=e.name),e._errorFactory.create(n,...i)}return m.create(e,...t)}function A(e,t,...n){if(!e)throw w(t,...n)}function S(e){const t="INTERNAL ASSERTION FAILED: "+e;throw v(t),new Error(t)}function k(e,t){e||S(t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function R(){var e;return'undefined'!=typeof self&&(null===(e=self.location)||void 0===e?void 0:e.href)||''}function P(){return'http:'===N()||'https:'===N()}function N(){var e;return'undefined'!=typeof self&&(null===(e=self.location)||void 0===e?void 0:e.protocol)||null}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function b(){if('undefined'==typeof navigator)return null;const e=navigator;return e.languages&&e.languages[0]||e.language||null}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class O{constructor(e,t){this.shortDelay=e,this.longDelay=t,k(t>e,'Short delay should be less than long delay!'),this.isMobile=(0,c.isMobileCordova)()||(0,c.isReactNative)()}get(){return'undefined'!=typeof navigator&&navigator&&'onLine'in navigator&&'boolean'==typeof navigator.onLine&&(P()||(0,c.isBrowserExtension)()||'connection'in navigator)&&!navigator.onLine?Math.min(5e3,this.shortDelay):this.isMobile?this.longDelay:this.shortDelay}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function C(e,t){k(e.emulator,'Emulator should always be set here');const{url:n}=e.emulator;return t?`${n}${t.startsWith('/')?t.slice(1):t}`:n}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class D{static initialize(e,t,n){this.fetchImpl=e,t&&(this.headersImpl=t),n&&(this.responseImpl=n)}static fetch(){return this.fetchImpl?this.fetchImpl:'undefined'!=typeof self&&'fetch'in self?self.fetch:'undefined'!=typeof globalThis&&globalThis.fetch?globalThis.fetch:'undefined'!=typeof fetch?fetch:void S('Could not find fetch implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill')}static headers(){return this.headersImpl?this.headersImpl:'undefined'!=typeof self&&'Headers'in self?self.Headers:'undefined'!=typeof globalThis&&globalThis.Headers?globalThis.Headers:'undefined'!=typeof Headers?Headers:void S('Could not find Headers implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill')}static response(){return this.responseImpl?this.responseImpl:'undefined'!=typeof self&&'Response'in self?self.Response:'undefined'!=typeof globalThis&&globalThis.Response?globalThis.Response:'undefined'!=typeof Response?Response:void S('Could not find Response implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill')}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.aQ=D;const L={CREDENTIAL_MISMATCH:"custom-token-mismatch",MISSING_CUSTOM_TOKEN:"internal-error",INVALID_IDENTIFIER:"invalid-email",MISSING_CONTINUE_URI:"internal-error",INVALID_PASSWORD:"wrong-password",MISSING_PASSWORD:"missing-password",INVALID_LOGIN_CREDENTIALS:"invalid-credential",EMAIL_EXISTS:"email-already-in-use",PASSWORD_LOGIN_DISABLED:"operation-not-allowed",INVALID_IDP_RESPONSE:"invalid-credential",INVALID_PENDING_TOKEN:"invalid-credential",FEDERATED_USER_ID_ALREADY_LINKED:"credential-already-in-use",MISSING_REQ_TYPE:"internal-error",EMAIL_NOT_FOUND:"user-not-found",RESET_PASSWORD_EXCEED_LIMIT:"too-many-requests",EXPIRED_OOB_CODE:"expired-action-code",INVALID_OOB_CODE:"invalid-action-code",MISSING_OOB_CODE:"internal-error",CREDENTIAL_TOO_OLD_LOGIN_AGAIN:"requires-recent-login",INVALID_ID_TOKEN:"invalid-user-token",TOKEN_EXPIRED:"user-token-expired",USER_NOT_FOUND:"user-token-expired",TOO_MANY_ATTEMPTS_TRY_LATER:"too-many-requests",PASSWORD_DOES_NOT_MEET_REQUIREMENTS:"password-does-not-meet-requirements",INVALID_CODE:"invalid-verification-code",INVALID_SESSION_INFO:"invalid-verification-id",INVALID_TEMPORARY_PROOF:"invalid-credential",MISSING_SESSION_INFO:"missing-verification-id",SESSION_EXPIRED:"code-expired",MISSING_ANDROID_PACKAGE_NAME:"missing-android-pkg-name",UNAUTHORIZED_DOMAIN:"unauthorized-continue-uri",INVALID_OAUTH_CLIENT_ID:"invalid-oauth-client-id",ADMIN_ONLY_OPERATION:"admin-restricted-operation",INVALID_MFA_PENDING_CREDENTIAL:"invalid-multi-factor-session",MFA_ENROLLMENT_NOT_FOUND:"multi-factor-info-not-found",MISSING_MFA_ENROLLMENT_ID:"missing-multi-factor-info",MISSING_MFA_PENDING_CREDENTIAL:"missing-multi-factor-session",SECOND_FACTOR_EXISTS:"second-factor-already-in-use",SECOND_FACTOR_LIMIT_EXCEEDED:"maximum-second-factor-count-exceeded",BLOCKING_FUNCTION_ERROR_RESPONSE:"internal-error",RECAPTCHA_NOT_ENABLED:"recaptcha-not-enabled",MISSING_RECAPTCHA_TOKEN:"missing-recaptcha-token",INVALID_RECAPTCHA_TOKEN:"invalid-recaptcha-token",INVALID_RECAPTCHA_ACTION:"invalid-recaptcha-action",MISSING_CLIENT_TYPE:"missing-client-type",MISSING_RECAPTCHA_VERSION:"missing-recaptcha-version",INVALID_RECAPTCHA_VERSION:"invalid-recaptcha-version",INVALID_REQ_TYPE:"invalid-req-type"},M=["/v1/accounts:signInWithCustomToken","/v1/accounts:signInWithEmailLink","/v1/accounts:signInWithIdp","/v1/accounts:signInWithPassword","/v1/accounts:signInWithPhoneNumber","/v1/token"],U=new O(3e4,6e4);
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function F(e,t){return e.tenantId&&!t.tenantId?Object.assign(Object.assign({},t),{tenantId:e.tenantId}):t}async function V(e,t,n,i,r={}){return x(e,r,async()=>{let r={},s={};i&&("GET"===t?s=i:r={body:JSON.stringify(i)});const a=(0,c.querystring)(Object.assign({key:e.config.apiKey},s)).slice(1),o=await e._getAdditionalHeaders();o["Content-Type"]='application/json',e.languageCode&&(o["X-Firebase-Locale"]=e.languageCode);const u=Object.assign({method:t,headers:o},r);return(0,c.isCloudflareWorker)()||(u.referrerPolicy='no-referrer'),e.emulatorConfig&&(0,c.isCloudWorkstation)(e.emulatorConfig.host)&&(u.credentials='include'),D.fetch()(await j(e,e.config.apiHost,n,a),u)})}async function x(e,t,n){e._canInitEmulator=!1;const i=Object.assign(Object.assign({},L),t);try{const t=new W(e),r=await Promise.race([n(),t.promise]);t.clearNetworkTimeout();const s=await r.json();if('needConfirmation'in s)throw z(e,"account-exists-with-different-credential",s);if(r.ok&&!('errorMessage'in s))return s;{const t=r.ok?s.errorMessage:s.error.message,[n,a]=t.split(' : ');if("FEDERATED_USER_ID_ALREADY_LINKED"===n)throw z(e,"credential-already-in-use",s);if("EMAIL_EXISTS"===n)throw z(e,"email-already-in-use",s);if("USER_DISABLED"===n)throw z(e,"user-disabled",s);const o=i[n]||n.toLowerCase().replace(/[_\s]+/g,'-');if(a)throw T(e,o,a);I(e,o)}}catch(t){if(t instanceof c.FirebaseError)throw t;I(e,"network-request-failed",{message:String(t)})}}async function H(e,t,n,i,r={}){const s=await V(e,t,n,i,r);return'mfaPendingCredential'in s&&I(e,"multi-factor-auth-required",{_serverResponse:s}),s}async function j(e,t,n,i){const r=`${t}${n}?${i}`,s=e,a=s.config.emulator?C(e.config,r):`${e.config.apiScheme}://${r}`;if(M.includes(n)&&(await s._persistenceManagerAvailable,"COOKIE"===s._getPersistenceType())){return s._getPersistence()._getFinalTarget(a).toString()}return a}function q(e){switch(e){case'ENFORCE':return"ENFORCE";case'AUDIT':return"AUDIT";case'OFF':return"OFF";default:return"ENFORCEMENT_STATE_UNSPECIFIED"}}class W{clearNetworkTimeout(){clearTimeout(this.timer)}constructor(e){this.auth=e,this.timer=null,this.promise=new Promise((e,t)=>{this.timer=setTimeout(()=>t(_(this.auth,"network-request-failed")),U.get())})}}function z(e,t,n){const i={appName:e.name};n.email&&(i.email=n.email),n.phoneNumber&&(i.phoneNumber=n.phoneNumber);const r=_(e,t,i);return r.customData._tokenResponse=n,r}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function G(e){return void 0!==e&&void 0!==e.getResponse}function K(e){return void 0!==e&&void 0!==e.enterprise}class ${constructor(e){if(this.siteKey='',this.recaptchaEnforcementState=[],void 0===e.recaptchaKey)throw new Error('recaptchaKey undefined');this.siteKey=e.recaptchaKey.split('/')[3],this.recaptchaEnforcementState=e.recaptchaEnforcementState}getProviderEnforcementState(e){if(!this.recaptchaEnforcementState||0===this.recaptchaEnforcementState.length)return null;for(const t of this.recaptchaEnforcementState)if(t.provider&&t.provider===e)return q(t.enforcementState);return null}isProviderEnabled(e){return"ENFORCE"===this.getProviderEnforcementState(e)||"AUDIT"===this.getProviderEnforcementState(e)}isAnyProviderEnabled(){return this.isProviderEnabled("EMAIL_PASSWORD_PROVIDER")||this.isProviderEnabled("PHONE_PROVIDER")}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function B(e){return(await V(e,"GET","/v1/recaptchaParams")).recaptchaSiteKey||''}async function J(e,t){return V(e,"GET","/v2/recaptchaConfig",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function Y(e,t){return V(e,"POST","/v1/accounts:delete",t)}async function X(e,t){return V(e,"POST","/v1/accounts:update",t)}async function Q(e,t){return V(e,"POST","/v1/accounts:lookup",t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Z(e){if(e)try{const t=new Date(Number(e));if(!isNaN(t.getTime()))return t.toUTCString()}catch(e){}}async function ee(e,t=!1){const n=(0,c.getModularInstance)(e),i=await n.getIdToken(t),r=ne(i);A(r&&r.exp&&r.auth_time&&r.iat,n.auth,"internal-error");const s='object'==typeof r.firebase?r.firebase:void 0,a=null==s?void 0:s.sign_in_provider;return{claims:r,token:i,authTime:Z(te(r.auth_time)),issuedAtTime:Z(te(r.iat)),expirationTime:Z(te(r.exp)),signInProvider:a||null,signInSecondFactor:(null==s?void 0:s.sign_in_second_factor)||null}}function te(e){return 1e3*Number(e)}function ne(e){const[t,n,i]=e.split('.');if(void 0===t||void 0===n||void 0===i)return v('JWT malformed, contained fewer than 3 sections'),null;try{const e=(0,c.base64Decode)(n);return e?JSON.parse(e):(v('Failed to decode base64 JWT payload'),null)}catch(e){return v('Caught error parsing JWT payload as JSON',null==e?void 0:e.toString()),null}}function ie(e){const t=ne(e);return A(t,"internal-error"),A(void 0!==t.exp,"internal-error"),A(void 0!==t.iat,"internal-error"),Number(t.exp)-Number(t.iat)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function re(e,t,n=!1){if(n)return t;try{return await t}catch(t){throw t instanceof c.FirebaseError&&se(t)&&e.auth.currentUser===e&&await e.auth.signOut(),t}}function se({code:e}){return"auth/user-disabled"===e||"auth/user-token-expired"===e}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ae{constructor(e){this.user=e,this.isRunning=!1,this.timerId=null,this.errorBackoff=3e4}_start(){this.isRunning||(this.isRunning=!0,this.schedule())}_stop(){this.isRunning&&(this.isRunning=!1,null!==this.timerId&&clearTimeout(this.timerId))}getInterval(e){var t;if(e){const e=this.errorBackoff;return this.errorBackoff=Math.min(2*this.errorBackoff,96e4),e}{this.errorBackoff=3e4;const e=(null!==(t=this.user.stsTokenManager.expirationTime)&&void 0!==t?t:0)-Date.now()-3e5;return Math.max(0,e)}}schedule(e=!1){if(!this.isRunning)return;const t=this.getInterval(e);this.timerId=setTimeout(async()=>{await this.iteration()},t)}async iteration(){try{await this.user.getIdToken(!0)}catch(e){return void("auth/network-request-failed"===(null==e?void 0:e.code)&&this.schedule(!0))}this.schedule()}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class oe{constructor(e,t){this.createdAt=e,this.lastLoginAt=t,this._initializeTime()}_initializeTime(){this.lastSignInTime=Z(this.lastLoginAt),this.creationTime=Z(this.createdAt)}_copy(e){this.createdAt=e.createdAt,this.lastLoginAt=e.lastLoginAt,this._initializeTime()}toJSON(){return{createdAt:this.createdAt,lastLoginAt:this.lastLoginAt}}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function ce(e){var t;const n=e.auth,i=await e.getIdToken(),r=await re(e,Q(n,{idToken:i}));A(null==r?void 0:r.users.length,n,"internal-error");const s=r.users[0];e._notifyReloadListener(s);const a=(null===(t=s.providerUserInfo)||void 0===t?void 0:t.length)?le(s.providerUserInfo):[],o=de(e.providerData,a),c=e.isAnonymous,u=!(e.email&&s.passwordHash||(null==o?void 0:o.length)),d=!!c&&u,l={uid:s.localId,displayName:s.displayName||null,photoURL:s.photoUrl||null,email:s.email||null,emailVerified:s.emailVerified||!1,phoneNumber:s.phoneNumber||null,tenantId:s.tenantId||null,providerData:o,metadata:new oe(s.createdAt,s.lastLoginAt),isAnonymous:d};Object.assign(e,l)}async function ue(e){const t=(0,c.getModularInstance)(e);await ce(t),await t.auth._persistUserIfCurrent(t),t.auth._notifyListenersIfCurrent(t)}function de(e,t){return[...e.filter(e=>!t.some(t=>t.providerId===e.providerId)),...t]}function le(e){return e.map(e=>{var{providerId:t}=e,n=(0,d.__rest)(e,["providerId"]);return{providerId:t,uid:n.rawId||'',displayName:n.displayName||null,email:n.email||null,phoneNumber:n.phoneNumber||null,photoURL:n.photoUrl||null}})}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function he(e,t){const n=await x(e,{},async()=>{const n=(0,c.querystring)({grant_type:'refresh_token',refresh_token:t}).slice(1),{tokenApiHost:i,apiKey:r}=e.config,s=await j(e,i,"/v1/token",`key=${r}`),a=await e._getAdditionalHeaders();a["Content-Type"]='application/x-www-form-urlencoded';const o={method:"POST",headers:a,body:n};return e.emulatorConfig&&(0,c.isCloudWorkstation)(e.emulatorConfig.host)&&(o.credentials='include'),D.fetch()(s,o)});return{accessToken:n.access_token,expiresIn:n.expires_in,refreshToken:n.refresh_token}}async function pe(e,t){return V(e,"POST","/v2/accounts:revokeToken",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class me{constructor(){this.refreshToken=null,this.accessToken=null,this.expirationTime=null}get isExpired(){return!this.expirationTime||Date.now()>this.expirationTime-3e4}updateFromServerResponse(e){A(e.idToken,"internal-error"),A(void 0!==e.idToken,"internal-error"),A(void 0!==e.refreshToken,"internal-error");const t='expiresIn'in e&&void 0!==e.expiresIn?Number(e.expiresIn):ie(e.idToken);this.updateTokensAndExpiration(e.idToken,e.refreshToken,t)}updateFromIdToken(e){A(0!==e.length,"internal-error");const t=ie(e);this.updateTokensAndExpiration(e,null,t)}async getToken(e,t=!1){return t||!this.accessToken||this.isExpired?(A(this.refreshToken,e,"user-token-expired"),this.refreshToken?(await this.refresh(e,this.refreshToken),this.accessToken):null):this.accessToken}clearRefreshToken(){this.refreshToken=null}async refresh(e,t){const{accessToken:n,refreshToken:i,expiresIn:r}=await he(e,t);this.updateTokensAndExpiration(n,i,Number(r))}updateTokensAndExpiration(e,t,n){this.refreshToken=t||null,this.accessToken=e||null,this.expirationTime=Date.now()+1e3*n}static fromJSON(e,t){const{refreshToken:n,accessToken:i,expirationTime:r}=t,s=new me;return n&&(A('string'==typeof n,"internal-error",{appName:e}),s.refreshToken=n),i&&(A('string'==typeof i,"internal-error",{appName:e}),s.accessToken=i),r&&(A('number'==typeof r,"internal-error",{appName:e}),s.expirationTime=r),s}toJSON(){return{refreshToken:this.refreshToken,accessToken:this.accessToken,expirationTime:this.expirationTime}}_assign(e){this.accessToken=e.accessToken,this.refreshToken=e.refreshToken,this.expirationTime=e.expirationTime}_clone(){return Object.assign(new me,this.toJSON())}_performRefresh(){return S('not implemented')}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function fe(e,t){A('string'==typeof e||void 0===e,"internal-error",{appName:t})}class ge{constructor(e){var{uid:t,auth:n,stsTokenManager:i}=e,r=(0,d.__rest)(e,["uid","auth","stsTokenManager"]);this.providerId="firebase",this.proactiveRefresh=new ae(this),this.reloadUserInfo=null,this.reloadListener=null,this.uid=t,this.auth=n,this.stsTokenManager=i,this.accessToken=i.accessToken,this.displayName=r.displayName||null,this.email=r.email||null,this.emailVerified=r.emailVerified||!1,this.phoneNumber=r.phoneNumber||null,this.photoURL=r.photoURL||null,this.isAnonymous=r.isAnonymous||!1,this.tenantId=r.tenantId||null,this.providerData=r.providerData?[...r.providerData]:[],this.metadata=new oe(r.createdAt||void 0,r.lastLoginAt||void 0)}async getIdToken(e){const t=await re(this,this.stsTokenManager.getToken(this.auth,e));return A(t,this.auth,"internal-error"),this.accessToken!==t&&(this.accessToken=t,await this.auth._persistUserIfCurrent(this),this.auth._notifyListenersIfCurrent(this)),t}getIdTokenResult(e){return ee(this,e)}reload(){return ue(this)}_assign(e){this!==e&&(A(this.uid===e.uid,this.auth,"internal-error"),this.displayName=e.displayName,this.photoURL=e.photoURL,this.email=e.email,this.emailVerified=e.emailVerified,this.phoneNumber=e.phoneNumber,this.isAnonymous=e.isAnonymous,this.tenantId=e.tenantId,this.providerData=e.providerData.map(e=>Object.assign({},e)),this.metadata._copy(e.metadata),this.stsTokenManager._assign(e.stsTokenManager))}_clone(e){const t=new ge(Object.assign(Object.assign({},this),{auth:e,stsTokenManager:this.stsTokenManager._clone()}));return t.metadata._copy(this.metadata),t}_onReload(e){A(!this.reloadListener,this.auth,"internal-error"),this.reloadListener=e,this.reloadUserInfo&&(this._notifyReloadListener(this.reloadUserInfo),this.reloadUserInfo=null)}_notifyReloadListener(e){this.reloadListener?this.reloadListener(e):this.reloadUserInfo=e}_startProactiveRefresh(){this.proactiveRefresh._start()}_stopProactiveRefresh(){this.proactiveRefresh._stop()}async _updateTokensIfNecessary(e,t=!1){let n=!1;e.idToken&&e.idToken!==this.stsTokenManager.accessToken&&(this.stsTokenManager.updateFromServerResponse(e),n=!0),t&&await ce(this),await this.auth._persistUserIfCurrent(this),n&&this.auth._notifyListenersIfCurrent(this)}async delete(){if((0,o._isFirebaseServerApp)(this.auth.app))return Promise.reject(y(this.auth));const e=await this.getIdToken();return await re(this,Y(this.auth,{idToken:e})),this.stsTokenManager.clearRefreshToken(),this.auth.signOut()}toJSON(){return Object.assign(Object.assign({uid:this.uid,email:this.email||void 0,emailVerified:this.emailVerified,displayName:this.displayName||void 0,isAnonymous:this.isAnonymous,photoURL:this.photoURL||void 0,phoneNumber:this.phoneNumber||void 0,tenantId:this.tenantId||void 0,providerData:this.providerData.map(e=>Object.assign({},e)),stsTokenManager:this.stsTokenManager.toJSON(),_redirectEventId:this._redirectEventId},this.metadata.toJSON()),{apiKey:this.auth.config.apiKey,appName:this.auth.name})}get refreshToken(){return this.stsTokenManager.refreshToken||''}static _fromJSON(e,t){var n,i,r,s,a,o,c,u;const d=null!==(n=t.displayName)&&void 0!==n?n:void 0,l=null!==(i=t.email)&&void 0!==i?i:void 0,h=null!==(r=t.phoneNumber)&&void 0!==r?r:void 0,p=null!==(s=t.photoURL)&&void 0!==s?s:void 0,m=null!==(a=t.tenantId)&&void 0!==a?a:void 0,f=null!==(o=t._redirectEventId)&&void 0!==o?o:void 0,g=null!==(c=t.createdAt)&&void 0!==c?c:void 0,v=null!==(u=t.lastLoginAt)&&void 0!==u?u:void 0,{uid:I,emailVerified:_,isAnonymous:T,providerData:y,stsTokenManager:E}=t;A(I&&E,e,"internal-error");const w=me.fromJSON(this.name,E);A('string'==typeof I,e,"internal-error"),fe(d,e.name),fe(l,e.name),A('boolean'==typeof _,e,"internal-error"),A('boolean'==typeof T,e,"internal-error"),fe(h,e.name),fe(p,e.name),fe(m,e.name),fe(f,e.name),fe(g,e.name),fe(v,e.name);const S=new ge({uid:I,auth:e,email:l,emailVerified:_,displayName:d,isAnonymous:T,photoURL:p,phoneNumber:h,tenantId:m,stsTokenManager:w,createdAt:g,lastLoginAt:v});return y&&Array.isArray(y)&&(S.providerData=y.map(e=>Object.assign({},e))),f&&(S._redirectEventId=f),S}static async _fromIdTokenResponse(e,t,n=!1){const i=new me;i.updateFromServerResponse(t);const r=new ge({uid:t.localId,auth:e,stsTokenManager:i,isAnonymous:n});return await ce(r),r}static async _fromGetAccountInfoResponse(e,t,n){const i=t.users[0];A(void 0!==i.localId,"internal-error");const r=void 0!==i.providerUserInfo?le(i.providerUserInfo):[],s=!(i.email&&i.passwordHash||(null==r?void 0:r.length)),a=new me;a.updateFromIdToken(n);const o=new ge({uid:i.localId,auth:e,stsTokenManager:a,isAnonymous:s}),c={uid:i.localId,displayName:i.displayName||null,photoURL:i.photoUrl||null,email:i.email||null,emailVerified:i.emailVerified||!1,phoneNumber:i.phoneNumber||null,tenantId:i.tenantId||null,providerData:r,metadata:new oe(i.createdAt,i.lastLoginAt),isAnonymous:!(i.email&&i.passwordHash||(null==r?void 0:r.length))};return Object.assign(o,c),o}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.aL=ge;const ve=new Map;function Ie(e){k(e instanceof Function,'Expected a class definition');let t=ve.get(e);return t?(k(t instanceof e,'Instance stored in cache mismatched with class'),t):(t=new e,ve.set(e,t),t)}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class _e{constructor(){this.type="NONE",this.storage={}}async _isAvailable(){return!0}async _set(e,t){this.storage[e]=t}async _get(e){const t=this.storage[e];return void 0===t?null:t}async _remove(e){delete this.storage[e]}_addListener(e,t){}_removeListener(e,t){}}_e.type='NONE';const Te=s.V=_e;
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function ye(e,t,n){return`firebase:${e}:${t}:${n}`}class Ee{constructor(e,t,n){this.persistence=e,this.auth=t,this.userKey=n;const{config:i,name:r}=this.auth;this.fullUserKey=ye(this.userKey,i.apiKey,r),this.fullPersistenceKey=ye("persistence",i.apiKey,r),this.boundEventHandler=t._onStorageEvent.bind(t),this.persistence._addListener(this.fullUserKey,this.boundEventHandler)}setCurrentUser(e){return this.persistence._set(this.fullUserKey,e.toJSON())}async getCurrentUser(){const e=await this.persistence._get(this.fullUserKey);if(!e)return null;if('string'==typeof e){const t=await Q(this.auth,{idToken:e}).catch(()=>{});return t?ge._fromGetAccountInfoResponse(this.auth,t,e):null}return ge._fromJSON(this.auth,e)}removeCurrentUser(){return this.persistence._remove(this.fullUserKey)}savePersistenceForRedirect(){return this.persistence._set(this.fullPersistenceKey,this.persistence.type)}async setPersistence(e){if(this.persistence===e)return;const t=await this.getCurrentUser();return await this.removeCurrentUser(),this.persistence=e,t?this.setCurrentUser(t):void 0}delete(){this.persistence._removeListener(this.fullUserKey,this.boundEventHandler)}static async create(e,t,n="authUser"){if(!t.length)return new Ee(Ie(Te),e,n);const i=(await Promise.all(t.map(async e=>{if(await e._isAvailable())return e}))).filter(e=>e);let r=i[0]||Ie(Te);const s=ye(n,e.config.apiKey,e.name);let a=null;for(const n of t)try{const t=await n._get(s);if(t){let i;if('string'==typeof t){const n=await Q(e,{idToken:t}).catch(()=>{});if(!n)break;i=await ge._fromGetAccountInfoResponse(e,n,t)}else i=ge._fromJSON(e,t);n!==r&&(a=i),r=n;break}}catch(e){}const o=i.filter(e=>e._shouldAllowMigration);return r._shouldAllowMigration&&o.length?(r=o[0],a&&await r._set(s,a.toJSON()),await Promise.all(t.map(async e=>{if(e!==r)try{await e._remove(s)}catch(e){}})),new Ee(r,e,n)):new Ee(r,e,n)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function we(e){const t=e.toLowerCase();if(t.includes('opera/')||t.includes('opr/')||t.includes('opios/'))return"Opera";if(Re(t))return"IEMobile";if(t.includes('msie')||t.includes('trident/'))return"IE";if(t.includes('edge/'))return"Edge";if(Ae(t))return"Firefox";if(t.includes('silk/'))return"Silk";if(Ne(t))return"Blackberry";if(be(t))return"Webos";if(Se(t))return"Safari";if((t.includes('chrome/')||ke(t))&&!t.includes('edge/'))return"Chrome";if(Pe(t))return"Android";{const t=/([a-zA-Z\d\.]+)\/[a-zA-Z\d\.]*$/,n=e.match(t);if(2===(null==n?void 0:n.length))return n[1]}return"Other"}function Ae(e=(0,c.getUA)()){return/firefox\//i.test(e)}function Se(e=(0,c.getUA)()){const t=e.toLowerCase();return t.includes('safari/')&&!t.includes('chrome/')&&!t.includes('crios/')&&!t.includes('android')}function ke(e=(0,c.getUA)()){return/crios\//i.test(e)}function Re(e=(0,c.getUA)()){return/iemobile/i.test(e)}function Pe(e=(0,c.getUA)()){return/android/i.test(e)}function Ne(e=(0,c.getUA)()){return/blackberry/i.test(e)}function be(e=(0,c.getUA)()){return/webos/i.test(e)}function Oe(e=(0,c.getUA)()){return/iphone|ipad|ipod/i.test(e)||/macintosh/i.test(e)&&/mobile/i.test(e)}function Ce(e=(0,c.getUA)()){var t;return Oe(e)&&!!(null===(t=window.navigator)||void 0===t?void 0:t.standalone)}function De(e=(0,c.getUA)()){return Oe(e)||Pe(e)||be(e)||Ne(e)||/windows phone/i.test(e)||Re(e)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Le(e,t=[]){let n;switch(e){case"Browser":n=we((0,c.getUA)());break;case"Worker":n=`${we((0,c.getUA)())}-${e}`;break;default:n=e}const i=t.length?t.join(','):'FirebaseCore-web';return`${n}/JsCore/${o.SDK_VERSION}/${i}`}
+/**
+   * @license
+   * Copyright 2022 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Me{constructor(e){this.auth=e,this.queue=[]}pushCallback(e,t){const n=t=>new Promise((n,i)=>{try{n(e(t))}catch(e){i(e)}});n.onAbort=t,this.queue.push(n);const i=this.queue.length-1;return()=>{this.queue[i]=()=>Promise.resolve()}}async runMiddleware(e){if(this.auth.currentUser===e)return;const t=[];try{for(const n of this.queue)await n(e),n.onAbort&&t.push(n.onAbort)}catch(e){t.reverse();for(const e of t)try{e()}catch(e){}throw this.auth._errorFactory.create("login-blocked",{originalMessage:null==e?void 0:e.message})}}}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function Ue(e,t={}){return V(e,"GET","/v2/passwordPolicy",F(e,t))}
+/**
+   * @license
+   * Copyright 2023 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Fe{constructor(e){var t,n,i,r;const s=e.customStrengthOptions;this.customStrengthOptions={},this.customStrengthOptions.minPasswordLength=null!==(t=s.minPasswordLength)&&void 0!==t?t:6,s.maxPasswordLength&&(this.customStrengthOptions.maxPasswordLength=s.maxPasswordLength),void 0!==s.containsLowercaseCharacter&&(this.customStrengthOptions.containsLowercaseLetter=s.containsLowercaseCharacter),void 0!==s.containsUppercaseCharacter&&(this.customStrengthOptions.containsUppercaseLetter=s.containsUppercaseCharacter),void 0!==s.containsNumericCharacter&&(this.customStrengthOptions.containsNumericCharacter=s.containsNumericCharacter),void 0!==s.containsNonAlphanumericCharacter&&(this.customStrengthOptions.containsNonAlphanumericCharacter=s.containsNonAlphanumericCharacter),this.enforcementState=e.enforcementState,'ENFORCEMENT_STATE_UNSPECIFIED'===this.enforcementState&&(this.enforcementState='OFF'),this.allowedNonAlphanumericCharacters=null!==(i=null===(n=e.allowedNonAlphanumericCharacters)||void 0===n?void 0:n.join(''))&&void 0!==i?i:'',this.forceUpgradeOnSignin=null!==(r=e.forceUpgradeOnSignin)&&void 0!==r&&r,this.schemaVersion=e.schemaVersion}validatePassword(e){var t,n,i,r,s,a;const o={isValid:!0,passwordPolicy:this};return this.validatePasswordLengthOptions(e,o),this.validatePasswordCharacterOptions(e,o),o.isValid&&(o.isValid=null===(t=o.meetsMinPasswordLength)||void 0===t||t),o.isValid&&(o.isValid=null===(n=o.meetsMaxPasswordLength)||void 0===n||n),o.isValid&&(o.isValid=null===(i=o.containsLowercaseLetter)||void 0===i||i),o.isValid&&(o.isValid=null===(r=o.containsUppercaseLetter)||void 0===r||r),o.isValid&&(o.isValid=null===(s=o.containsNumericCharacter)||void 0===s||s),o.isValid&&(o.isValid=null===(a=o.containsNonAlphanumericCharacter)||void 0===a||a),o}validatePasswordLengthOptions(e,t){const n=this.customStrengthOptions.minPasswordLength,i=this.customStrengthOptions.maxPasswordLength;n&&(t.meetsMinPasswordLength=e.length>=n),i&&(t.meetsMaxPasswordLength=e.length<=i)}validatePasswordCharacterOptions(e,t){let n;this.updatePasswordCharacterOptionsStatuses(t,!1,!1,!1,!1);for(let i=0;i<e.length;i++)n=e.charAt(i),this.updatePasswordCharacterOptionsStatuses(t,n>='a'&&n<='z',n>='A'&&n<='Z',n>='0'&&n<='9',this.allowedNonAlphanumericCharacters.includes(n))}updatePasswordCharacterOptionsStatuses(e,t,n,i,r){this.customStrengthOptions.containsLowercaseLetter&&(e.containsLowercaseLetter||(e.containsLowercaseLetter=t)),this.customStrengthOptions.containsUppercaseLetter&&(e.containsUppercaseLetter||(e.containsUppercaseLetter=n)),this.customStrengthOptions.containsNumericCharacter&&(e.containsNumericCharacter||(e.containsNumericCharacter=i)),this.customStrengthOptions.containsNonAlphanumericCharacter&&(e.containsNonAlphanumericCharacter||(e.containsNonAlphanumericCharacter=r))}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ve{constructor(e,t,n,i){this.app=e,this.heartbeatServiceProvider=t,this.appCheckServiceProvider=n,this.config=i,this.currentUser=null,this.emulatorConfig=null,this.operations=Promise.resolve(),this.authStateSubscription=new He(this),this.idTokenSubscription=new He(this),this.beforeStateQueue=new Me(this),this.redirectUser=null,this.isProactiveRefreshEnabled=!1,this.EXPECTED_PASSWORD_POLICY_SCHEMA_VERSION=1,this._canInitEmulator=!0,this._isInitialized=!1,this._deleted=!1,this._initializationPromise=null,this._popupRedirectResolver=null,this._errorFactory=m,this._agentRecaptchaConfig=null,this._tenantRecaptchaConfigs={},this._projectPasswordPolicy=null,this._tenantPasswordPolicies={},this._resolvePersistenceManagerAvailable=void 0,this.lastNotifiedUid=void 0,this.languageCode=null,this.tenantId=null,this.settings={appVerificationDisabledForTesting:!1},this.frameworks=[],this.name=e.name,this.clientVersion=i.sdkClientVersion,this._persistenceManagerAvailable=new Promise(e=>this._resolvePersistenceManagerAvailable=e)}_initializeWithPersistence(e,t){return t&&(this._popupRedirectResolver=Ie(t)),this._initializationPromise=this.queue(async()=>{var n,i,r;if(!this._deleted&&(this.persistenceManager=await Ee.create(this,e),null===(n=this._resolvePersistenceManagerAvailable)||void 0===n||n.call(this),!this._deleted)){if(null===(i=this._popupRedirectResolver)||void 0===i?void 0:i._shouldInitProactively)try{await this._popupRedirectResolver._initialize(this)}catch(e){}await this.initializeCurrentUser(t),this.lastNotifiedUid=(null===(r=this.currentUser)||void 0===r?void 0:r.uid)||null,this._deleted||(this._isInitialized=!0)}}),this._initializationPromise}async _onStorageEvent(){if(this._deleted)return;const e=await this.assertedPersistence.getCurrentUser();return this.currentUser||e?this.currentUser&&e&&this.currentUser.uid===e.uid?(this._currentUser._assign(e),void await this.currentUser.getIdToken()):void await this._updateCurrentUser(e,!0):void 0}async initializeCurrentUserFromIdToken(e){try{const t=await Q(this,{idToken:e}),n=await ge._fromGetAccountInfoResponse(this,t,e);await this.directlySetCurrentUser(n)}catch(e){console.warn('FirebaseServerApp could not login user with provided authIdToken: ',e),await this.directlySetCurrentUser(null)}}async initializeCurrentUser(e){var t;if((0,o._isFirebaseServerApp)(this.app)){const e=this.app.settings.authIdToken;return e?new Promise(t=>{setTimeout(()=>this.initializeCurrentUserFromIdToken(e).then(t,t))}):this.directlySetCurrentUser(null)}const n=await this.assertedPersistence.getCurrentUser();let i=n,r=!1;if(e&&this.config.authDomain){await this.getOrInitRedirectPersistenceManager();const n=null===(t=this.redirectUser)||void 0===t?void 0:t._redirectEventId,s=null==i?void 0:i._redirectEventId,a=await this.tryRedirectSignIn(e);n&&n!==s||!(null==a?void 0:a.user)||(i=a.user,r=!0)}if(!i)return this.directlySetCurrentUser(null);if(!i._redirectEventId){if(r)try{await this.beforeStateQueue.runMiddleware(i)}catch(e){i=n,this._popupRedirectResolver._overrideRedirectResult(this,()=>Promise.reject(e))}return i?this.reloadAndSetCurrentUserOrClear(i):this.directlySetCurrentUser(null)}return A(this._popupRedirectResolver,this,"argument-error"),await this.getOrInitRedirectPersistenceManager(),this.redirectUser&&this.redirectUser._redirectEventId===i._redirectEventId?this.directlySetCurrentUser(i):this.reloadAndSetCurrentUserOrClear(i)}async tryRedirectSignIn(e){let t=null;try{t=await this._popupRedirectResolver._completeRedirectFn(this,e,!0)}catch(e){await this._setRedirectUser(null)}return t}async reloadAndSetCurrentUserOrClear(e){try{await ce(e)}catch(e){if("auth/network-request-failed"!==(null==e?void 0:e.code))return this.directlySetCurrentUser(null)}return this.directlySetCurrentUser(e)}useDeviceLanguage(){this.languageCode=b()}async _delete(){this._deleted=!0}async updateCurrentUser(e){if((0,o._isFirebaseServerApp)(this.app))return Promise.reject(y(this));const t=e?(0,c.getModularInstance)(e):null;return t&&A(t.auth.config.apiKey===this.config.apiKey,this,"invalid-user-token"),this._updateCurrentUser(t&&t._clone(this))}async _updateCurrentUser(e,t=!1){if(!this._deleted)return e&&A(this.tenantId===e.tenantId,this,"tenant-id-mismatch"),t||await this.beforeStateQueue.runMiddleware(e),this.queue(async()=>{await this.directlySetCurrentUser(e),this.notifyAuthListeners()})}async signOut(){return(0,o._isFirebaseServerApp)(this.app)?Promise.reject(y(this)):(await this.beforeStateQueue.runMiddleware(null),(this.redirectPersistenceManager||this._popupRedirectResolver)&&await this._setRedirectUser(null),this._updateCurrentUser(null,!0))}setPersistence(e){return(0,o._isFirebaseServerApp)(this.app)?Promise.reject(y(this)):this.queue(async()=>{await this.assertedPersistence.setPersistence(Ie(e))})}_getRecaptchaConfig(){return null==this.tenantId?this._agentRecaptchaConfig:this._tenantRecaptchaConfigs[this.tenantId]}async validatePassword(e){this._getPasswordPolicyInternal()||await this._updatePasswordPolicy();const t=this._getPasswordPolicyInternal();return t.schemaVersion!==this.EXPECTED_PASSWORD_POLICY_SCHEMA_VERSION?Promise.reject(this._errorFactory.create("unsupported-password-policy-schema-version",{})):t.validatePassword(e)}_getPasswordPolicyInternal(){return null===this.tenantId?this._projectPasswordPolicy:this._tenantPasswordPolicies[this.tenantId]}async _updatePasswordPolicy(){const e=await Ue(this),t=new Fe(e);null===this.tenantId?this._projectPasswordPolicy=t:this._tenantPasswordPolicies[this.tenantId]=t}_getPersistenceType(){return this.assertedPersistence.persistence.type}_getPersistence(){return this.assertedPersistence.persistence}_updateErrorMap(e){this._errorFactory=new c.ErrorFactory('auth','Firebase',e())}onAuthStateChanged(e,t,n){return this.registerStateListener(this.authStateSubscription,e,t,n)}beforeAuthStateChanged(e,t){return this.beforeStateQueue.pushCallback(e,t)}onIdTokenChanged(e,t,n){return this.registerStateListener(this.idTokenSubscription,e,t,n)}authStateReady(){return new Promise((e,t)=>{if(this.currentUser)e();else{const n=this.onAuthStateChanged(()=>{n(),e()},t)}})}async revokeAccessToken(e){if(this.currentUser){const t={providerId:'apple.com',tokenType:"ACCESS_TOKEN",token:e,idToken:await this.currentUser.getIdToken()};null!=this.tenantId&&(t.tenantId=this.tenantId),await pe(this,t)}}toJSON(){var e;return{apiKey:this.config.apiKey,authDomain:this.config.authDomain,appName:this.name,currentUser:null===(e=this._currentUser)||void 0===e?void 0:e.toJSON()}}async _setRedirectUser(e,t){const n=await this.getOrInitRedirectPersistenceManager(t);return null===e?n.removeCurrentUser():n.setCurrentUser(e)}async getOrInitRedirectPersistenceManager(e){if(!this.redirectPersistenceManager){const t=e&&Ie(e)||this._popupRedirectResolver;A(t,this,"argument-error"),this.redirectPersistenceManager=await Ee.create(this,[Ie(t._redirectPersistence)],"redirectUser"),this.redirectUser=await this.redirectPersistenceManager.getCurrentUser()}return this.redirectPersistenceManager}async _redirectUserForId(e){var t,n;return this._isInitialized&&await this.queue(async()=>{}),(null===(t=this._currentUser)||void 0===t?void 0:t._redirectEventId)===e?this._currentUser:(null===(n=this.redirectUser)||void 0===n?void 0:n._redirectEventId)===e?this.redirectUser:null}async _persistUserIfCurrent(e){if(e===this.currentUser)return this.queue(async()=>this.directlySetCurrentUser(e))}_notifyListenersIfCurrent(e){e===this.currentUser&&this.notifyAuthListeners()}_key(){return`${this.config.authDomain}:${this.config.apiKey}:${this.name}`}_startProactiveRefresh(){this.isProactiveRefreshEnabled=!0,this.currentUser&&this._currentUser._startProactiveRefresh()}_stopProactiveRefresh(){this.isProactiveRefreshEnabled=!1,this.currentUser&&this._currentUser._stopProactiveRefresh()}get _currentUser(){return this.currentUser}notifyAuthListeners(){var e,t;if(!this._isInitialized)return;this.idTokenSubscription.next(this.currentUser);const n=null!==(t=null===(e=this.currentUser)||void 0===e?void 0:e.uid)&&void 0!==t?t:null;this.lastNotifiedUid!==n&&(this.lastNotifiedUid=n,this.authStateSubscription.next(this.currentUser))}registerStateListener(e,t,n,i){if(this._deleted)return()=>{};const r='function'==typeof t?t:t.next.bind(t);let s=!1;const a=this._isInitialized?Promise.resolve():this._initializationPromise;if(A(a,this,"internal-error"),a.then(()=>{s||r(this.currentUser)}),'function'==typeof t){const r=e.addObserver(t,n,i);return()=>{s=!0,r()}}{const n=e.addObserver(t);return()=>{s=!0,n()}}}async directlySetCurrentUser(e){this.currentUser&&this.currentUser!==e&&this._currentUser._stopProactiveRefresh(),e&&this.isProactiveRefreshEnabled&&e._startProactiveRefresh(),this.currentUser=e,e?await this.assertedPersistence.setCurrentUser(e):await this.assertedPersistence.removeCurrentUser()}queue(e){return this.operations=this.operations.then(e,e),this.operations}get assertedPersistence(){return A(this.persistenceManager,this,"internal-error"),this.persistenceManager}_logFramework(e){e&&!this.frameworks.includes(e)&&(this.frameworks.push(e),this.frameworks.sort(),this.clientVersion=Le(this.config.clientPlatform,this._getFrameworks()))}_getFrameworks(){return this.frameworks}async _getAdditionalHeaders(){var e;const t={"X-Client-Version":this.clientVersion};this.app.options.appId&&(t["X-Firebase-gmpid"]=this.app.options.appId);const n=await(null===(e=this.heartbeatServiceProvider.getImmediate({optional:!0}))||void 0===e?void 0:e.getHeartbeatsHeader());n&&(t["X-Firebase-Client"]=n);const i=await this._getAppCheckToken();return i&&(t["X-Firebase-AppCheck"]=i),t}async _getAppCheckToken(){var e;if((0,o._isFirebaseServerApp)(this.app)&&this.app.settings.appCheckToken)return this.app.settings.appCheckToken;const t=await(null===(e=this.appCheckServiceProvider.getImmediate({optional:!0}))||void 0===e?void 0:e.getToken());return(null==t?void 0:t.error)&&g(`Error while retrieving App Check token: ${t.error}`),null==t?void 0:t.token}}function xe(e){return(0,c.getModularInstance)(e)}s.aM=Ve;class He{constructor(e){this.auth=e,this.observer=null,this.addObserver=(0,c.createSubscribe)(e=>this.observer=e)}get next(){return A(this.observer,this.auth,"internal-error"),this.observer.next.bind(this.observer)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */let je={async loadJS(){throw new Error('Unable to load external scripts')},recaptchaV2Script:'',recaptchaEnterpriseScript:'',gapiScript:''};function qe(e){return je.loadJS(e)}function We(e){return`__${e}${Math.floor(1e6*Math.random())}`}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const ze=1e12;class Ge{constructor(e){this.auth=e,this.counter=ze,this._widgets=new Map}render(e,t){const n=this.counter;return this._widgets.set(n,new Be(e,this.auth.name,t||{})),this.counter++,n}reset(e){var t;const n=e||ze;null===(t=this._widgets.get(n))||void 0===t||t.delete(),this._widgets.delete(n)}getResponse(e){var t;const n=e||ze;return(null===(t=this._widgets.get(n))||void 0===t?void 0:t.getResponse())||''}async execute(e){var t;const n=e||ze;return null===(t=this._widgets.get(n))||void 0===t||t.execute(),''}}class Ke{constructor(){this.enterprise=new $e}ready(e){e()}execute(e,t){return Promise.resolve('token')}render(e,t){return''}}class $e{ready(e){e()}execute(e,t){return Promise.resolve('token')}render(e,t){return''}}class Be{constructor(e,t,n){this.params=n,this.timerId=null,this.deleted=!1,this.responseToken=null,this.clickHandler=()=>{this.execute()};const i='string'==typeof e?document.getElementById(e):e;A(i,"argument-error",{appName:t}),this.container=i,this.isVisible='invisible'!==this.params.size,this.isVisible?this.execute():this.container.addEventListener('click',this.clickHandler)}getResponse(){return this.checkIfDeleted(),this.responseToken}delete(){this.checkIfDeleted(),this.deleted=!0,this.timerId&&(clearTimeout(this.timerId),this.timerId=null),this.container.removeEventListener('click',this.clickHandler)}execute(){this.checkIfDeleted(),this.timerId||(this.timerId=window.setTimeout(()=>{this.responseToken=Je(50);const{callback:e,'expired-callback':t}=this.params;if(e)try{e(this.responseToken)}catch(e){}this.timerId=window.setTimeout(()=>{if(this.timerId=null,this.responseToken=null,t)try{t()}catch(e){}this.isVisible&&this.execute()},6e4)},500))}checkIfDeleted(){if(this.deleted)throw new Error('reCAPTCHA mock was already deleted!')}}function Je(e){const t=[],n='1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';for(let i=0;i<e;i++)t.push(n.charAt(Math.floor(62*Math.random())));return t.join('')}const Ye='NO_RECAPTCHA';class Xe{constructor(e){this.type="recaptcha-enterprise",this.auth=xe(e)}async verify(e="verify",t=!1){async function n(e){if(!t){if(null==e.tenantId&&null!=e._agentRecaptchaConfig)return e._agentRecaptchaConfig.siteKey;if(null!=e.tenantId&&void 0!==e._tenantRecaptchaConfigs[e.tenantId])return e._tenantRecaptchaConfigs[e.tenantId].siteKey}return new Promise(async(t,n)=>{J(e,{clientType:"CLIENT_TYPE_WEB",version:"RECAPTCHA_ENTERPRISE"}).then(i=>{if(void 0!==i.recaptchaKey){const n=new $(i);return null==e.tenantId?e._agentRecaptchaConfig=n:e._tenantRecaptchaConfigs[e.tenantId]=n,t(n.siteKey)}n(new Error('recaptcha Enterprise site key undefined'))}).catch(e=>{n(e)})})}function i(t,n,i){const r=window.grecaptcha;K(r)?r.enterprise.ready(()=>{r.enterprise.execute(t,{action:e}).then(e=>{n(e)}).catch(()=>{n(Ye)})}):i(Error('No reCAPTCHA enterprise script loaded.'))}if(this.auth.settings.appVerificationDisabledForTesting){return(new Ke).execute('siteKey',{action:'verify'})}return new Promise((e,r)=>{n(this.auth).then(n=>{if(!t&&K(window.grecaptcha))i(n,e,r);else{let t=je.recaptchaEnterpriseScript;0!==t.length&&(t+=n),qe(t).then(()=>{i(n,e,r)}).catch(e=>{r(e)})}}).catch(e=>{r(e)})})}}async function Qe(e,t,n,i=!1,r=!1){const s=new Xe(e);let a;if(r)a=Ye;else try{a=await s.verify(n)}catch(e){a=await s.verify(n,!0)}const o=Object.assign({},t);if("mfaSmsEnrollment"===n||"mfaSmsSignIn"===n){if('phoneEnrollmentInfo'in o){const e=o.phoneEnrollmentInfo.phoneNumber,t=o.phoneEnrollmentInfo.recaptchaToken;Object.assign(o,{phoneEnrollmentInfo:{phoneNumber:e,recaptchaToken:t,captchaResponse:a,clientType:"CLIENT_TYPE_WEB",recaptchaVersion:"RECAPTCHA_ENTERPRISE"}})}else if('phoneSignInInfo'in o){const e=o.phoneSignInInfo.recaptchaToken;Object.assign(o,{phoneSignInInfo:{recaptchaToken:e,captchaResponse:a,clientType:"CLIENT_TYPE_WEB",recaptchaVersion:"RECAPTCHA_ENTERPRISE"}})}return o}return i?Object.assign(o,{captchaResp:a}):Object.assign(o,{captchaResponse:a}),Object.assign(o,{clientType:"CLIENT_TYPE_WEB"}),Object.assign(o,{recaptchaVersion:"RECAPTCHA_ENTERPRISE"}),o}async function Ze(e,t,n,i,r){var s,a;if("EMAIL_PASSWORD_PROVIDER"===r){if(null===(s=e._getRecaptchaConfig())||void 0===s?void 0:s.isProviderEnabled("EMAIL_PASSWORD_PROVIDER")){const r=await Qe(e,t,n,"getOobCode"===n);return i(e,r)}return i(e,t).catch(async r=>{if("auth/missing-recaptcha-token"===r.code){console.log(`${n} is protected by reCAPTCHA Enterprise for this project. Automatically triggering the reCAPTCHA flow and restarting the flow.`);const r=await Qe(e,t,n,"getOobCode"===n);return i(e,r)}return Promise.reject(r)})}if("PHONE_PROVIDER"===r){if(null===(a=e._getRecaptchaConfig())||void 0===a?void 0:a.isProviderEnabled("PHONE_PROVIDER")){const r=await Qe(e,t,n);return i(e,r).catch(async r=>{var s;if("AUDIT"===(null===(s=e._getRecaptchaConfig())||void 0===s?void 0:s.getProviderEnforcementState("PHONE_PROVIDER"))&&("auth/missing-recaptcha-token"===r.code||"auth/invalid-app-credential"===r.code)){console.log(`Failed to verify with reCAPTCHA Enterprise. Automatically triggering the reCAPTCHA v2 flow to complete the ${n} flow.`);const r=await Qe(e,t,n,!1,!0);return i(e,r)}return Promise.reject(r)})}{const r=await Qe(e,t,n,!1,!0);return i(e,r)}}return Promise.reject(r+' provider is not supported.')}async function et(e){const t=xe(e),n=await J(t,{clientType:"CLIENT_TYPE_WEB",version:"RECAPTCHA_ENTERPRISE"}),i=new $(n);if(null==t.tenantId?t._agentRecaptchaConfig=i:t._tenantRecaptchaConfigs[t.tenantId]=i,i.isAnyProviderEnabled()){new Xe(t).verify()}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function tt(e,t){const n=(0,o._getProvider)(e,'auth');if(n.isInitialized()){const e=n.getImmediate(),i=n.getOptions();if((0,c.deepEqual)(i,null!=t?t:{}))return e;I(e,"already-initialized")}return n.initialize({options:t})}function nt(e,t){const n=(null==t?void 0:t.persistence)||[],i=(Array.isArray(n)?n:[n]).map(Ie);(null==t?void 0:t.errorMap)&&e._updateErrorMap(t.errorMap),e._initializeWithPersistence(i,null==t?void 0:t.popupRedirectResolver)}function it(e,t,n){const i=xe(e);A(/^https?:\/\//.test(t),i,"invalid-emulator-scheme");const r=!!(null==n?void 0:n.disableWarnings),s=rt(t),{host:a,port:o}=st(t),u=null===o?'':`:${o}`,d={url:`${s}//${a}${u}/`},l=Object.freeze({host:a,port:o,protocol:s.replace(':',''),options:Object.freeze({disableWarnings:r})});if(!i._canInitEmulator)return A(i.config.emulator&&i.emulatorConfig,i,"emulator-config-failed"),void A((0,c.deepEqual)(d,i.config.emulator)&&(0,c.deepEqual)(l,i.emulatorConfig),i,"emulator-config-failed");i.config.emulator=d,i.emulatorConfig=l,i.settings.appVerificationDisabledForTesting=!0,(0,c.isCloudWorkstation)(a)?((0,c.pingServer)(`${s}//${a}${u}`),(0,c.updateEmulatorBanner)('Auth',!0)):r||ot()}function rt(e){const t=e.indexOf(':');return t<0?'':e.substr(0,t+1)}function st(e){const t=rt(e),n=/(\/\/)?([^?#/]+)/.exec(e.substr(t.length));if(!n)return{host:'',port:null};const i=n[2].split('@').pop()||'',r=/^(\[[^\]]+\])(:|$)/.exec(i);if(r){const e=r[1];return{host:e,port:at(i.substr(e.length+1))}}{const[e,t]=i.split(':');return{host:e,port:at(t)}}}function at(e){if(!e)return null;const t=Number(e);return isNaN(t)?null:t}function ot(){function e(){const e=document.createElement('p'),t=e.style;e.innerText='Running in emulator mode. Do not use with production credentials.',t.position='fixed',t.width='100%',t.backgroundColor='#ffffff',t.border='.1em solid #000000',t.color='#b50000',t.bottom='0px',t.left='0px',t.margin='0px',t.zIndex='10000',t.textAlign='center',e.classList.add('firebase-emulator-warning'),document.body.appendChild(e)}'undefined'!=typeof console&&'function'==typeof console.info&&console.info("WARNING: You are using the Auth Emulator, which is intended for local testing only.  Do not use with production credentials."),'undefined'!=typeof document&&('loading'===document.readyState?window.addEventListener('DOMContentLoaded',e):e())}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class ct{constructor(e,t){this.providerId=e,this.signInMethod=t}toJSON(){return S('not implemented')}_getIdTokenResponse(e){return S('not implemented')}_linkToIdToken(e,t){return S('not implemented')}_getReauthenticationResolver(e){return S('not implemented')}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function ut(e,t){return V(e,"POST","/v1/accounts:resetPassword",F(e,t))}async function dt(e,t){return V(e,"POST","/v1/accounts:update",t)}async function lt(e,t){return V(e,"POST","/v1/accounts:signUp",t)}async function ht(e,t){return V(e,"POST","/v1/accounts:update",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function pt(e,t){return H(e,"POST","/v1/accounts:signInWithPassword",F(e,t))}async function mt(e,t){return V(e,"POST","/v1/accounts:sendOobCode",F(e,t))}async function ft(e,t){return mt(e,t)}async function gt(e,t){return mt(e,t)}async function vt(e,t){return mt(e,t)}async function It(e,t){return mt(e,t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function _t(e,t){return H(e,"POST","/v1/accounts:signInWithEmailLink",F(e,t))}async function Tt(e,t){return H(e,"POST","/v1/accounts:signInWithEmailLink",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.M=ct;class yt extends ct{constructor(e,t,n,i=null){super("password",n),this._email=e,this._password=t,this._tenantId=i}static _fromEmailAndPassword(e,t){return new yt(e,t,"password")}static _fromEmailAndCode(e,t,n=null){return new yt(e,t,"emailLink",n)}toJSON(){return{email:this._email,password:this._password,signInMethod:this.signInMethod,tenantId:this._tenantId}}static fromJSON(e){const t='string'==typeof e?JSON.parse(e):e;if((null==t?void 0:t.email)&&(null==t?void 0:t.password)){if("password"===t.signInMethod)return this._fromEmailAndPassword(t.email,t.password);if("emailLink"===t.signInMethod)return this._fromEmailAndCode(t.email,t.password,t.tenantId)}return null}async _getIdTokenResponse(e){switch(this.signInMethod){case"password":return Ze(e,{returnSecureToken:!0,email:this._email,password:this._password,clientType:"CLIENT_TYPE_WEB"},"signInWithPassword",pt,"EMAIL_PASSWORD_PROVIDER");case"emailLink":return _t(e,{email:this._email,oobCode:this._password});default:I(e,"internal-error")}}async _linkToIdToken(e,t){switch(this.signInMethod){case"password":return Ze(e,{idToken:t,returnSecureToken:!0,email:this._email,password:this._password,clientType:"CLIENT_TYPE_WEB"},"signUpPassword",lt,"EMAIL_PASSWORD_PROVIDER");case"emailLink":return Tt(e,{idToken:t,email:this._email,oobCode:this._password});default:I(e,"internal-error")}}_getReauthenticationResolver(e){return this._getIdTokenResponse(e)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function Et(e,t){return H(e,"POST","/v1/accounts:signInWithIdp",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.N=yt;class wt extends ct{constructor(){super(...arguments),this.pendingToken=null}static _fromParams(e){const t=new wt(e.providerId,e.signInMethod);return e.idToken||e.accessToken?(e.idToken&&(t.idToken=e.idToken),e.accessToken&&(t.accessToken=e.accessToken),e.nonce&&!e.pendingToken&&(t.nonce=e.nonce),e.pendingToken&&(t.pendingToken=e.pendingToken)):e.oauthToken&&e.oauthTokenSecret?(t.accessToken=e.oauthToken,t.secret=e.oauthTokenSecret):I("argument-error"),t}toJSON(){return{idToken:this.idToken,accessToken:this.accessToken,secret:this.secret,nonce:this.nonce,pendingToken:this.pendingToken,providerId:this.providerId,signInMethod:this.signInMethod}}static fromJSON(e){const t='string'==typeof e?JSON.parse(e):e,{providerId:n,signInMethod:i}=t,r=(0,d.__rest)(t,["providerId","signInMethod"]);if(!n||!i)return null;const s=new wt(n,i);return s.idToken=r.idToken||void 0,s.accessToken=r.accessToken||void 0,s.secret=r.secret,s.nonce=r.nonce,s.pendingToken=r.pendingToken||null,s}_getIdTokenResponse(e){return Et(e,this.buildRequest())}_linkToIdToken(e,t){const n=this.buildRequest();return n.idToken=t,Et(e,n)}_getReauthenticationResolver(e){const t=this.buildRequest();return t.autoCreate=!1,Et(e,t)}buildRequest(){const e={requestUri:"http://localhost",returnSecureToken:!0};if(this.pendingToken)e.pendingToken=this.pendingToken;else{const t={};this.idToken&&(t.id_token=this.idToken),this.accessToken&&(t.access_token=this.accessToken),this.secret&&(t.oauth_token_secret=this.secret),t.providerId=this.providerId,this.nonce&&!this.pendingToken&&(t.nonce=this.nonce),e.postBody=(0,c.querystring)(t)}return e}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function At(e,t){return V(e,"POST","/v1/accounts:sendVerificationCode",F(e,t))}async function St(e,t){return H(e,"POST","/v1/accounts:signInWithPhoneNumber",F(e,t))}async function kt(e,t){const n=await H(e,"POST","/v1/accounts:signInWithPhoneNumber",F(e,t));if(n.temporaryProof)throw z(e,"account-exists-with-different-credential",n);return n}s.Q=wt;const Rt={USER_NOT_FOUND:"user-not-found"};async function Pt(e,t){return H(e,"POST","/v1/accounts:signInWithPhoneNumber",F(e,Object.assign(Object.assign({},t),{operation:'REAUTH'})),Rt)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Nt extends ct{constructor(e){super("phone","phone"),this.params=e}static _fromVerification(e,t){return new Nt({verificationId:e,verificationCode:t})}static _fromTokenResponse(e,t){return new Nt({phoneNumber:e,temporaryProof:t})}_getIdTokenResponse(e){return St(e,this._makeVerificationRequest())}_linkToIdToken(e,t){return kt(e,Object.assign({idToken:t},this._makeVerificationRequest()))}_getReauthenticationResolver(e){return Pt(e,this._makeVerificationRequest())}_makeVerificationRequest(){const{temporaryProof:e,phoneNumber:t,verificationId:n,verificationCode:i}=this.params;return e&&t?{temporaryProof:e,phoneNumber:t}:{sessionInfo:n,code:i}}toJSON(){const e={providerId:this.providerId};return this.params.phoneNumber&&(e.phoneNumber=this.params.phoneNumber),this.params.temporaryProof&&(e.temporaryProof=this.params.temporaryProof),this.params.verificationCode&&(e.verificationCode=this.params.verificationCode),this.params.verificationId&&(e.verificationId=this.params.verificationId),e}static fromJSON(e){'string'==typeof e&&(e=JSON.parse(e));const{verificationId:t,verificationCode:n,phoneNumber:i,temporaryProof:r}=e;return n||t||i||r?new Nt({verificationId:t,verificationCode:n,phoneNumber:i,temporaryProof:r}):null}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function bt(e){switch(e){case'recoverEmail':return"RECOVER_EMAIL";case'resetPassword':return"PASSWORD_RESET";case'signIn':return"EMAIL_SIGNIN";case'verifyEmail':return"VERIFY_EMAIL";case'verifyAndChangeEmail':return"VERIFY_AND_CHANGE_EMAIL";case'revertSecondFactorAddition':return"REVERT_SECOND_FACTOR_ADDITION";default:return null}}function Ot(e){const t=(0,c.querystringDecode)((0,c.extractQuerystring)(e)).link,n=t?(0,c.querystringDecode)((0,c.extractQuerystring)(t)).deep_link_id:null,i=(0,c.querystringDecode)((0,c.extractQuerystring)(e)).deep_link_id;return(i?(0,c.querystringDecode)((0,c.extractQuerystring)(i)).link:null)||i||n||t||e}s.U=Nt;class Ct{constructor(e){var t,n,i,r,s,a;const o=(0,c.querystringDecode)((0,c.extractQuerystring)(e)),u=null!==(t=o.apiKey)&&void 0!==t?t:null,d=null!==(n=o.oobCode)&&void 0!==n?n:null,l=bt(null!==(i=o.mode)&&void 0!==i?i:null);A(u&&d&&l,"argument-error"),this.apiKey=u,this.operation=l,this.code=d,this.continueUrl=null!==(r=o.continueUrl)&&void 0!==r?r:null,this.languageCode=null!==(s=o.lang)&&void 0!==s?s:null,this.tenantId=null!==(a=o.tenantId)&&void 0!==a?a:null}static parseLink(e){const t=Ot(e);try{return new Ct(t)}catch(e){return null}}}s.aj=Ct;class Dt{constructor(){this.providerId=Dt.PROVIDER_ID}static credential(e,t){return yt._fromEmailAndPassword(e,t)}static credentialWithLink(e,t){const n=Ct.parseLink(t);return A(n,"argument-error"),yt._fromEmailAndCode(e,n.code,n.tenantId)}}s.W=Dt,Dt.PROVIDER_ID="password",Dt.EMAIL_PASSWORD_SIGN_IN_METHOD="password",Dt.EMAIL_LINK_SIGN_IN_METHOD="emailLink";
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class Lt{constructor(e){this.providerId=e,this.defaultLanguageCode=null,this.customParameters={}}setDefaultLanguage(e){this.defaultLanguageCode=e}setCustomParameters(e){return this.customParameters=e,this}getCustomParameters(){return this.customParameters}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Mt extends Lt{constructor(){super(...arguments),this.scopes=[]}addScope(e){return this.scopes.includes(e)||this.scopes.push(e),this}getScopes(){return[...this.scopes]}}class Ut extends Mt{static credentialFromJSON(e){const t='string'==typeof e?JSON.parse(e):e;return A('providerId'in t&&'signInMethod'in t,"argument-error"),wt._fromParams(t)}credential(e){return this._credential(Object.assign(Object.assign({},e),{nonce:e.rawNonce}))}_credential(e){return A(e.idToken||e.accessToken,"argument-error"),wt._fromParams(Object.assign(Object.assign({},e),{providerId:this.providerId,signInMethod:this.providerId}))}static credentialFromResult(e){return Ut.oauthCredentialFromTaggedObject(e)}static credentialFromError(e){return Ut.oauthCredentialFromTaggedObject(e.customData||{})}static oauthCredentialFromTaggedObject({_tokenResponse:e}){if(!e)return null;const{oauthIdToken:t,oauthAccessToken:n,oauthTokenSecret:i,pendingToken:r,nonce:s,providerId:a}=e;if(!(n||i||t||r))return null;if(!a)return null;try{return new Ut(a)._credential({idToken:t,accessToken:n,nonce:s,pendingToken:r})}catch(e){return null}}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s._=Ut;class Ft extends Mt{constructor(){super("facebook.com")}static credential(e){return wt._fromParams({providerId:Ft.PROVIDER_ID,signInMethod:Ft.FACEBOOK_SIGN_IN_METHOD,accessToken:e})}static credentialFromResult(e){return Ft.credentialFromTaggedObject(e)}static credentialFromError(e){return Ft.credentialFromTaggedObject(e.customData||{})}static credentialFromTaggedObject({_tokenResponse:e}){if(!e||!('oauthAccessToken'in e))return null;if(!e.oauthAccessToken)return null;try{return Ft.credential(e.oauthAccessToken)}catch(e){return null}}}s.X=Ft,Ft.FACEBOOK_SIGN_IN_METHOD="facebook.com",Ft.PROVIDER_ID="facebook.com";
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class Vt extends Mt{constructor(){super("google.com"),this.addScope('profile')}static credential(e,t){return wt._fromParams({providerId:Vt.PROVIDER_ID,signInMethod:Vt.GOOGLE_SIGN_IN_METHOD,idToken:e,accessToken:t})}static credentialFromResult(e){return Vt.credentialFromTaggedObject(e)}static credentialFromError(e){return Vt.credentialFromTaggedObject(e.customData||{})}static credentialFromTaggedObject({_tokenResponse:e}){if(!e)return null;const{oauthIdToken:t,oauthAccessToken:n}=e;if(!t&&!n)return null;try{return Vt.credential(t,n)}catch(e){return null}}}s.Y=Vt,Vt.GOOGLE_SIGN_IN_METHOD="google.com",Vt.PROVIDER_ID="google.com";
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class xt extends Mt{constructor(){super("github.com")}static credential(e){return wt._fromParams({providerId:xt.PROVIDER_ID,signInMethod:xt.GITHUB_SIGN_IN_METHOD,accessToken:e})}static credentialFromResult(e){return xt.credentialFromTaggedObject(e)}static credentialFromError(e){return xt.credentialFromTaggedObject(e.customData||{})}static credentialFromTaggedObject({_tokenResponse:e}){if(!e||!('oauthAccessToken'in e))return null;if(!e.oauthAccessToken)return null;try{return xt.credential(e.oauthAccessToken)}catch(e){return null}}}s.Z=xt,xt.GITHUB_SIGN_IN_METHOD="github.com",xt.PROVIDER_ID="github.com";class Ht extends ct{constructor(e,t){super(e,e),this.pendingToken=t}_getIdTokenResponse(e){return Et(e,this.buildRequest())}_linkToIdToken(e,t){const n=this.buildRequest();return n.idToken=t,Et(e,n)}_getReauthenticationResolver(e){const t=this.buildRequest();return t.autoCreate=!1,Et(e,t)}toJSON(){return{signInMethod:this.signInMethod,providerId:this.providerId,pendingToken:this.pendingToken}}static fromJSON(e){const t='string'==typeof e?JSON.parse(e):e,{providerId:n,signInMethod:i,pendingToken:r}=t;return n&&i&&r&&n===i?new Ht(n,r):null}static _create(e,t){return new Ht(e,t)}buildRequest(){return{requestUri:"http://localhost",returnSecureToken:!0,pendingToken:this.pendingToken}}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.aR=Ht;class jt extends Lt{constructor(e){A(e.startsWith("saml."),"argument-error"),super(e)}static credentialFromResult(e){return jt.samlCredentialFromTaggedObject(e)}static credentialFromError(e){return jt.samlCredentialFromTaggedObject(e.customData||{})}static credentialFromJSON(e){const t=Ht.fromJSON(e);return A(t,"argument-error"),t}static samlCredentialFromTaggedObject({_tokenResponse:e}){if(!e)return null;const{pendingToken:t,providerId:n}=e;if(!t||!n)return null;try{return Ht._create(n,t)}catch(e){return null}}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.$=jt;class qt extends Mt{constructor(){super("twitter.com")}static credential(e,t){return wt._fromParams({providerId:qt.PROVIDER_ID,signInMethod:qt.TWITTER_SIGN_IN_METHOD,oauthToken:e,oauthTokenSecret:t})}static credentialFromResult(e){return qt.credentialFromTaggedObject(e)}static credentialFromError(e){return qt.credentialFromTaggedObject(e.customData||{})}static credentialFromTaggedObject({_tokenResponse:e}){if(!e)return null;const{oauthAccessToken:t,oauthTokenSecret:n}=e;if(!t||!n)return null;try{return qt.credential(t,n)}catch(e){return null}}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+async function Wt(e,t){return H(e,"POST","/v1/accounts:signUp",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.a0=qt,qt.TWITTER_SIGN_IN_METHOD="twitter.com",qt.PROVIDER_ID="twitter.com";class zt{constructor(e){this.user=e.user,this.providerId=e.providerId,this._tokenResponse=e._tokenResponse,this.operationType=e.operationType}static async _fromIdTokenResponse(e,t,n,i=!1){const r=await ge._fromIdTokenResponse(e,n,i),s=Gt(n);return new zt({user:r,providerId:s,_tokenResponse:n,operationType:t})}static async _forOperation(e,t,n){await e._updateTokensIfNecessary(n,!0);const i=Gt(n);return new zt({user:e,providerId:i,_tokenResponse:n,operationType:t})}}function Gt(e){return e.providerId?e.providerId:'phoneNumber'in e?"phone":null}class Kt extends c.FirebaseError{constructor(e,t,n,i){var r;super(t.code,t.message),this.operationType=n,this.user=i,Object.setPrototypeOf(this,Kt.prototype),this.customData={appName:e.name,tenantId:null!==(r=e.tenantId)&&void 0!==r?r:void 0,_serverResponse:t.customData._serverResponse,operationType:n}}static _fromErrorAndOperation(e,t,n,i){return new Kt(e,t,n,i)}}function $t(e,t,n,i){return("reauthenticate"===t?n._getReauthenticationResolver(e):n._getIdTokenResponse(e)).catch(n=>{if("auth/multi-factor-auth-required"===n.code)throw Kt._fromErrorAndOperation(e,n,t,i);throw n})}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Bt(e){return new Set(e.map(({providerId:e})=>e).filter(e=>!!e))}async function Jt(e,t,n=!1){const i=await re(e,t._linkToIdToken(e.auth,await e.getIdToken()),n);return zt._forOperation(e,"link",i)}async function Yt(e,t,n){await ce(t);const i=!1===e?"provider-already-linked":"no-such-provider";A(Bt(t.providerData).has(n)===e,t.auth,i)}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function Xt(e,t,n=!1){const{auth:i}=e;if((0,o._isFirebaseServerApp)(i.app))return Promise.reject(y(i));const r="reauthenticate";try{const s=await re(e,$t(i,r,t,e),n);A(s.idToken,i,"internal-error");const a=ne(s.idToken);A(a,i,"internal-error");const{sub:o}=a;return A(e.uid===o,i,"user-mismatch"),zt._forOperation(e,r,s)}catch(e){throw"auth/user-not-found"===(null==e?void 0:e.code)&&I(i,"user-mismatch"),e}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function Qt(e,t,n=!1){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const i="signIn",r=await $t(e,i,t),s=await zt._fromIdTokenResponse(e,i,r);return n||await e._updateCurrentUser(s.user),s}async function Zt(e,t){return Qt(xe(e),t)}async function en(e,t){const n=(0,c.getModularInstance)(e);return await Yt(!1,n,t.providerId),Jt(n,t)}async function tn(e,t){return Xt((0,c.getModularInstance)(e),t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function nn(e,t){return H(e,"POST","/v1/accounts:signInWithCustomToken",F(e,t))}class rn{constructor(e,t){this.factorId=e,this.uid=t.mfaEnrollmentId,this.enrollmentTime=new Date(t.enrolledAt).toUTCString(),this.displayName=t.displayName}static _fromServerResponse(e,t){return'phoneInfo'in t?sn._fromServerResponse(e,t):'totpInfo'in t?an._fromServerResponse(e,t):I(e,"internal-error")}}class sn extends rn{constructor(e){super("phone",e),this.phoneNumber=e.phoneInfo}static _fromServerResponse(e,t){return new sn(t)}}class an extends rn{constructor(e){super("totp",e)}static _fromServerResponse(e,t){return new an(t)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function on(e,t,n){var i;A((null===(i=n.url)||void 0===i?void 0:i.length)>0,e,"invalid-continue-uri"),A(void 0===n.dynamicLinkDomain||n.dynamicLinkDomain.length>0,e,"invalid-dynamic-link-domain"),A(void 0===n.linkDomain||n.linkDomain.length>0,e,"invalid-hosting-link-domain"),t.continueUrl=n.url,t.dynamicLinkDomain=n.dynamicLinkDomain,t.linkDomain=n.linkDomain,t.canHandleCodeInApp=n.handleCodeInApp,n.iOS&&(A(n.iOS.bundleId.length>0,e,"missing-ios-bundle-id"),t.iOSBundleId=n.iOS.bundleId),n.android&&(A(n.android.packageName.length>0,e,"missing-android-pkg-name"),t.androidInstallApp=n.android.installApp,t.androidMinimumVersionCode=n.android.minimumVersion,t.androidPackageName=n.android.packageName)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function cn(e){const t=xe(e);t._getPasswordPolicyInternal()&&await t._updatePasswordPolicy()}async function un(e,t){const n=(0,c.getModularInstance)(e),i=await ut(n,{oobCode:t}),r=i.requestType;switch(A(r,n,"internal-error"),r){case"EMAIL_SIGNIN":break;case"VERIFY_AND_CHANGE_EMAIL":A(i.newEmail,n,"internal-error");break;case"REVERT_SECOND_FACTOR_ADDITION":A(i.mfaInfo,n,"internal-error");default:A(i.email,n,"internal-error")}let s=null;return i.mfaInfo&&(s=rn._fromServerResponse(xe(n),i.mfaInfo)),{data:{email:("VERIFY_AND_CHANGE_EMAIL"===i.requestType?i.newEmail:i.email)||null,previousEmail:("VERIFY_AND_CHANGE_EMAIL"===i.requestType?i.email:i.newEmail)||null,multiFactorInfo:s},operation:r}}async function dn(e,t){return V(e,"POST","/v1/accounts:createAuthUri",F(e,t))}async function ln(e,t){return V(e,"POST","/v1/accounts:update",t)}async function hn(e,t,n){const{auth:i}=e,r={idToken:await e.getIdToken(),returnSecureToken:!0};t&&(r.email=t),n&&(r.password=n);const s=await re(e,dt(i,r));await e._updateTokensIfNecessary(s,!0)}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function pn(e){var t,n;if(!e)return null;const{providerId:i}=e,r=e.rawUserInfo?JSON.parse(e.rawUserInfo):{},s=e.isNewUser||"identitytoolkit#SignupNewUserResponse"===e.kind;if(!i&&(null==e?void 0:e.idToken)){const i=null===(n=null===(t=ne(e.idToken))||void 0===t?void 0:t.firebase)||void 0===n?void 0:n.sign_in_provider;if(i){return new mn(s,"anonymous"!==i&&"custom"!==i?i:null)}}if(!i)return null;switch(i){case"facebook.com":return new gn(s,r);case"github.com":return new vn(s,r);case"google.com":return new In(s,r);case"twitter.com":return new _n(s,r,e.screenName||null);case"custom":case"anonymous":return new mn(s,null);default:return new mn(s,i,r)}}class mn{constructor(e,t,n={}){this.isNewUser=e,this.providerId=t,this.profile=n}}class fn extends mn{constructor(e,t,n,i){super(e,t,n),this.username=i}}class gn extends mn{constructor(e,t){super(e,"facebook.com",t)}}class vn extends fn{constructor(e,t){super(e,"github.com",t,'string'==typeof(null==t?void 0:t.login)?null==t?void 0:t.login:null)}}class In extends mn{constructor(e,t){super(e,"google.com",t)}}class _n extends fn{constructor(e,t,n){super(e,"twitter.com",t,n)}}function Tn(e,t,n,i){return(0,c.getModularInstance)(e).onIdTokenChanged(t,n,i)}function yn(e,t,n){return(0,c.getModularInstance)(e).beforeAuthStateChanged(t,n)}class En{constructor(e,t,n){this.type=e,this.credential=t,this.user=n}static _fromIdtoken(e,t){return new En("enroll",e,t)}static _fromMfaPendingCredential(e){return new En("signin",e)}toJSON(){const e="enroll"===this.type?'idToken':'pendingCredential';return{multiFactorSession:{[e]:this.credential}}}static fromJSON(e){var t,n;if(null==e?void 0:e.multiFactorSession){if(null===(t=e.multiFactorSession)||void 0===t?void 0:t.pendingCredential)return En._fromMfaPendingCredential(e.multiFactorSession.pendingCredential);if(null===(n=e.multiFactorSession)||void 0===n?void 0:n.idToken)return En._fromIdtoken(e.multiFactorSession.idToken)}return null}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class wn{constructor(e,t,n){this.session=e,this.hints=t,this.signInResolver=n}static _fromError(e,t){const n=xe(e),i=t.customData._serverResponse,r=(i.mfaInfo||[]).map(e=>rn._fromServerResponse(n,e));A(i.mfaPendingCredential,n,"internal-error");const s=En._fromMfaPendingCredential(i.mfaPendingCredential);return new wn(s,r,async e=>{const r=await e._process(n,s);delete i.mfaInfo,delete i.mfaPendingCredential;const a=Object.assign(Object.assign({},i),{idToken:r.idToken,refreshToken:r.refreshToken});switch(t.operationType){case"signIn":const e=await zt._fromIdTokenResponse(n,t.operationType,a);return await n._updateCurrentUser(e.user),e;case"reauthenticate":return A(t.user,n,"internal-error"),zt._forOperation(t.user,t.operationType,a);default:I(n,"internal-error")}})}async resolveSignIn(e){const t=e;return this.signInResolver(t)}}function An(e,t){return V(e,"POST","/v2/accounts/mfaEnrollment:start",F(e,t))}function Sn(e,t){return V(e,"POST","/v2/accounts/mfaEnrollment:finalize",F(e,t))}function kn(e,t){return V(e,"POST","/v2/accounts/mfaEnrollment:finalize",F(e,t))}class Rn{constructor(e){this.user=e,this.enrolledFactors=[],e._onReload(t=>{t.mfaInfo&&(this.enrolledFactors=t.mfaInfo.map(t=>rn._fromServerResponse(e.auth,t)))})}static _fromUser(e){return new Rn(e)}async getSession(){return En._fromIdtoken(await this.user.getIdToken(),this.user)}async enroll(e,t){const n=e,i=await this.getSession(),r=await re(this.user,n._process(this.user.auth,i,t));return await this.user._updateTokensIfNecessary(r),this.user.reload()}async unenroll(e){const t='string'==typeof e?e:e.uid,n=await this.user.getIdToken();try{const e=await re(this.user,(i=this.user.auth,r={idToken:n,mfaEnrollmentId:t},V(i,"POST","/v2/accounts/mfaEnrollment:withdraw",F(i,r))));this.enrolledFactors=this.enrolledFactors.filter(({uid:e})=>e!==t),await this.user._updateTokensIfNecessary(e),await this.user.reload()}catch(e){throw e}var i,r}}const Pn=new WeakMap;const Nn='__sak';
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class bn{constructor(e,t){this.storageRetriever=e,this.type=t}_isAvailable(){try{return this.storage?(this.storage.setItem(Nn,'1'),this.storage.removeItem(Nn),Promise.resolve(!0)):Promise.resolve(!1)}catch(e){return Promise.resolve(!1)}}_set(e,t){return this.storage.setItem(e,JSON.stringify(t)),Promise.resolve()}_get(e){const t=this.storage.getItem(e);return Promise.resolve(t?JSON.parse(t):null)}_remove(e){return this.storage.removeItem(e),Promise.resolve()}get storage(){return this.storageRetriever()}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class On extends bn{constructor(){super(()=>window.localStorage,"LOCAL"),this.boundEventHandler=(e,t)=>this.onStorageEvent(e,t),this.listeners={},this.localCache={},this.pollTimer=null,this.fallbackToPolling=De(),this._shouldAllowMigration=!0}forAllChangedKeys(e){for(const t of Object.keys(this.listeners)){const n=this.storage.getItem(t),i=this.localCache[t];n!==i&&e(t,i,n)}}onStorageEvent(e,t=!1){if(!e.key)return void this.forAllChangedKeys((e,t,n)=>{this.notifyListeners(e,n)});const n=e.key;t?this.detachListener():this.stopPolling();const i=()=>{const e=this.storage.getItem(n);(t||this.localCache[n]!==e)&&this.notifyListeners(n,e)},r=this.storage.getItem(n);(0,c.isIE)()&&10===document.documentMode&&r!==e.newValue&&e.newValue!==e.oldValue?setTimeout(i,10):i()}notifyListeners(e,t){this.localCache[e]=t;const n=this.listeners[e];if(n)for(const e of Array.from(n))e(t?JSON.parse(t):t)}startPolling(){this.stopPolling(),this.pollTimer=setInterval(()=>{this.forAllChangedKeys((e,t,n)=>{this.onStorageEvent(new StorageEvent('storage',{key:e,oldValue:t,newValue:n}),!0)})},1e3)}stopPolling(){this.pollTimer&&(clearInterval(this.pollTimer),this.pollTimer=null)}attachListener(){window.addEventListener('storage',this.boundEventHandler)}detachListener(){window.removeEventListener('storage',this.boundEventHandler)}_addListener(e,t){0===Object.keys(this.listeners).length&&(this.fallbackToPolling?this.startPolling():this.attachListener()),this.listeners[e]||(this.listeners[e]=new Set,this.localCache[e]=this.storage.getItem(e)),this.listeners[e].add(t)}_removeListener(e,t){this.listeners[e]&&(this.listeners[e].delete(t),0===this.listeners[e].size&&delete this.listeners[e]),0===Object.keys(this.listeners).length&&(this.detachListener(),this.stopPolling())}async _set(e,t){await super._set(e,t),this.localCache[e]=JSON.stringify(t)}async _get(e){const t=await super._get(e);return this.localCache[e]=JSON.stringify(t),t}async _remove(e){await super._remove(e),delete this.localCache[e]}}On.type='LOCAL';const Cn=s.b=On;
+/**
+   * @license
+   * Copyright 2025 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Dn(e){var t,n;const i=e.replace(/[\\^$.*+?()[\]{}|]/g,'\\$&'),r=RegExp(`${i}=([^;]+)`);return null!==(n=null===(t=document.cookie.match(r))||void 0===t?void 0:t[1])&&void 0!==n?n:null}function Ln(e){return`${'http:'===window.location.protocol?'__dev_':'__HOST-'}FIREBASE_${e.split(':')[3]}`}class Mn{constructor(){this.type="COOKIE",this.listenerUnsubscribes=new Map}_getFinalTarget(e){const t=new URL(`${window.location.origin}/__cookies__`);return t.searchParams.set('finalTarget',e),t}async _isAvailable(){var e;return!('boolean'==typeof isSecureContext&&!isSecureContext)&&('undefined'!=typeof navigator&&'undefined'!=typeof document&&(null===(e=navigator.cookieEnabled)||void 0===e||e))}async _set(e,t){}async _get(e){if(!this._isAvailable())return null;const t=Ln(e);if(window.cookieStore){const e=await window.cookieStore.get(t);return null==e?void 0:e.value}return Dn(t)}async _remove(e){if(!this._isAvailable())return;if(!await this._get(e))return;const t=Ln(e);document.cookie=`${t}=;Max-Age=34560000;Partitioned;Secure;SameSite=Strict;Path=/;Priority=High`,await fetch("/__cookies__",{method:'DELETE'}).catch(()=>{})}_addListener(e,t){if(!this._isAvailable())return;const n=Ln(e);if(window.cookieStore){const e=e=>{const i=e.changed.find(e=>e.name===n);i&&t(i.value);e.deleted.find(e=>e.name===n)&&t(null)},i=()=>window.cookieStore.removeEventListener('change',e);return this.listenerUnsubscribes.set(t,i),window.cookieStore.addEventListener('change',e)}let i=Dn(n);const r=setInterval(()=>{const e=Dn(n);e!==i&&(t(e),i=e)},1e3);this.listenerUnsubscribes.set(t,()=>clearInterval(r))}_removeListener(e,t){const n=this.listenerUnsubscribes.get(t);n&&(n(),this.listenerUnsubscribes.delete(t))}}Mn.type='COOKIE';s.a=Mn;
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Un extends bn{constructor(){super(()=>window.sessionStorage,"SESSION")}_addListener(e,t){}_removeListener(e,t){}}Un.type='SESSION';const Fn=s.c=Un;
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function Vn(e){return Promise.all(e.map(async e=>{try{return{fulfilled:!0,value:await e}}catch(e){return{fulfilled:!1,reason:e}}}))}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class xn{constructor(e){this.eventTarget=e,this.handlersMap={},this.boundEventHandler=this.handleEvent.bind(this)}static _getInstance(e){const t=this.receivers.find(t=>t.isListeningto(e));if(t)return t;const n=new xn(e);return this.receivers.push(n),n}isListeningto(e){return this.eventTarget===e}async handleEvent(e){const t=e,{eventId:n,eventType:i,data:r}=t.data,s=this.handlersMap[i];if(!(null==s?void 0:s.size))return;t.ports[0].postMessage({status:"ack",eventId:n,eventType:i});const a=Array.from(s).map(async e=>e(t.origin,r)),o=await Vn(a);t.ports[0].postMessage({status:"done",eventId:n,eventType:i,response:o})}_subscribe(e,t){0===Object.keys(this.handlersMap).length&&this.eventTarget.addEventListener('message',this.boundEventHandler),this.handlersMap[e]||(this.handlersMap[e]=new Set),this.handlersMap[e].add(t)}_unsubscribe(e,t){this.handlersMap[e]&&t&&this.handlersMap[e].delete(t),t&&0!==this.handlersMap[e].size||delete this.handlersMap[e],0===Object.keys(this.handlersMap).length&&this.eventTarget.removeEventListener('message',this.boundEventHandler)}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function Hn(e="",t=10){let n='';for(let e=0;e<t;e++)n+=Math.floor(10*Math.random());return e+n}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */xn.receivers=[];class jn{constructor(e){this.target=e,this.handlers=new Set}removeMessageHandler(e){e.messageChannel&&(e.messageChannel.port1.removeEventListener('message',e.onMessage),e.messageChannel.port1.close()),this.handlers.delete(e)}async _send(e,t,n=50){const i='undefined'!=typeof MessageChannel?new MessageChannel:null;if(!i)throw new Error("connection_unavailable");let r,s;return new Promise((a,o)=>{const c=Hn('',20);i.port1.start();const u=setTimeout(()=>{o(new Error("unsupported_event"))},n);s={messageChannel:i,onMessage(e){const t=e;if(t.data.eventId===c)switch(t.data.status){case"ack":clearTimeout(u),r=setTimeout(()=>{o(new Error("timeout"))},3e3);break;case"done":clearTimeout(r),a(t.data.response);break;default:clearTimeout(u),clearTimeout(r),o(new Error("invalid_response"))}}},this.handlers.add(s),i.port1.addEventListener('message',s.onMessage),this.target.postMessage({eventType:e,eventId:c,data:t},[i.port2])}).finally(()=>{s&&this.removeMessageHandler(s)})}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function qn(){return window}function Wn(e){qn().location.href=e}
+/**
+   * @license
+   * Copyright 2020 Google LLC.
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function zn(){return void 0!==qn().WorkerGlobalScope&&'function'==typeof qn().importScripts}async function Gn(){if(!(null===navigator||void 0===navigator?void 0:navigator.serviceWorker))return null;try{return(await navigator.serviceWorker.ready).active}catch(e){return null}}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const Kn='firebaseLocalStorageDb',$n='firebaseLocalStorage',Bn='fbase_key';class Jn{constructor(e){this.request=e}toPromise(){return new Promise((e,t)=>{this.request.addEventListener('success',()=>{e(this.request.result)}),this.request.addEventListener('error',()=>{t(this.request.error)})})}}function Yn(e,t){return e.transaction([$n],t?'readwrite':'readonly').objectStore($n)}function Xn(){const e=indexedDB.deleteDatabase(Kn);return new Jn(e).toPromise()}function Qn(){const e=indexedDB.open(Kn,1);return new Promise((t,n)=>{e.addEventListener('error',()=>{n(e.error)}),e.addEventListener('upgradeneeded',()=>{const t=e.result;try{t.createObjectStore($n,{keyPath:Bn})}catch(e){n(e)}}),e.addEventListener('success',async()=>{const n=e.result;n.objectStoreNames.contains($n)?t(n):(n.close(),await Xn(),t(await Qn()))})})}async function Zn(e,t,n){const i=Yn(e,!0).put({[Bn]:t,value:n});return new Jn(i).toPromise()}async function ei(e,t){const n=Yn(e,!1).get(t),i=await new Jn(n).toPromise();return void 0===i?null:i.value}function ti(e,t){const n=Yn(e,!0).delete(t);return new Jn(n).toPromise()}class ni{constructor(){this.type="LOCAL",this._shouldAllowMigration=!0,this.listeners={},this.localCache={},this.pollTimer=null,this.pendingWrites=0,this.receiver=null,this.sender=null,this.serviceWorkerReceiverAvailable=!1,this.activeServiceWorker=null,this._workerInitializationPromise=this.initializeServiceWorkerMessaging().then(()=>{},()=>{})}async _openDb(){return this.db||(this.db=await Qn()),this.db}async _withRetries(e){let t=0;for(;;)try{const t=await this._openDb();return await e(t)}catch(e){if(t++>3)throw e;this.db&&(this.db.close(),this.db=void 0)}}async initializeServiceWorkerMessaging(){return zn()?this.initializeReceiver():this.initializeSender()}async initializeReceiver(){this.receiver=xn._getInstance(zn()?self:null),this.receiver._subscribe("keyChanged",async(e,t)=>({keyProcessed:(await this._poll()).includes(t.key)})),this.receiver._subscribe("ping",async(e,t)=>["keyChanged"])}async initializeSender(){var e,t;if(this.activeServiceWorker=await Gn(),!this.activeServiceWorker)return;this.sender=new jn(this.activeServiceWorker);const n=await this.sender._send("ping",{},800);n&&(null===(e=n[0])||void 0===e?void 0:e.fulfilled)&&(null===(t=n[0])||void 0===t?void 0:t.value.includes("keyChanged"))&&(this.serviceWorkerReceiverAvailable=!0)}async notifyServiceWorker(e){var t;if(this.sender&&this.activeServiceWorker&&((null===(t=null===navigator||void 0===navigator?void 0:navigator.serviceWorker)||void 0===t?void 0:t.controller)||null)===this.activeServiceWorker)try{await this.sender._send("keyChanged",{key:e},this.serviceWorkerReceiverAvailable?800:50)}catch(t){}}async _isAvailable(){try{if(!indexedDB)return!1;const e=await Qn();return await Zn(e,Nn,'1'),await ti(e,Nn),!0}catch(e){}return!1}async _withPendingWrite(e){this.pendingWrites++;try{await e()}finally{this.pendingWrites--}}async _set(e,t){return this._withPendingWrite(async()=>(await this._withRetries(n=>Zn(n,e,t)),this.localCache[e]=t,this.notifyServiceWorker(e)))}async _get(e){const t=await this._withRetries(t=>ei(t,e));return this.localCache[e]=t,t}async _remove(e){return this._withPendingWrite(async()=>(await this._withRetries(t=>ti(t,e)),delete this.localCache[e],this.notifyServiceWorker(e)))}async _poll(){const e=await this._withRetries(e=>{const t=Yn(e,!1).getAll();return new Jn(t).toPromise()});if(!e)return[];if(0!==this.pendingWrites)return[];const t=[],n=new Set;if(0!==e.length)for(const{fbase_key:i,value:r}of e)n.add(i),JSON.stringify(this.localCache[i])!==JSON.stringify(r)&&(this.notifyListeners(i,r),t.push(i));for(const e of Object.keys(this.localCache))this.localCache[e]&&!n.has(e)&&(this.notifyListeners(e,null),t.push(e));return t}notifyListeners(e,t){this.localCache[e]=t;const n=this.listeners[e];if(n)for(const e of Array.from(n))e(t)}startPolling(){this.stopPolling(),this.pollTimer=setInterval(async()=>this._poll(),800)}stopPolling(){this.pollTimer&&(clearInterval(this.pollTimer),this.pollTimer=null)}_addListener(e,t){0===Object.keys(this.listeners).length&&this.startPolling(),this.listeners[e]||(this.listeners[e]=new Set,this._get(e)),this.listeners[e].add(t)}_removeListener(e,t){this.listeners[e]&&(this.listeners[e].delete(t),0===this.listeners[e].size&&delete this.listeners[e]),0===Object.keys(this.listeners).length&&this.stopPolling()}}ni.type='LOCAL';const ii=s.i=ni;
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function ri(e,t){return V(e,"POST","/v2/accounts/mfaSignIn:start",F(e,t))}function si(e,t){return V(e,"POST","/v2/accounts/mfaSignIn:finalize",F(e,t))}function ai(e,t){return V(e,"POST","/v2/accounts/mfaSignIn:finalize",F(e,t))}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const oi=We('rcb'),ci=new O(3e4,6e4);class ui{constructor(){var e;this.hostLanguage='',this.counter=0,this.librarySeparatelyLoaded=!!(null===(e=qn().grecaptcha)||void 0===e?void 0:e.render)}load(e,t=""){return A(di(t),e,"argument-error"),this.shouldResolveImmediately(t)&&G(qn().grecaptcha)?Promise.resolve(qn().grecaptcha):new Promise((n,i)=>{const r=qn().setTimeout(()=>{i(_(e,"network-request-failed"))},ci.get());qn()[oi]=()=>{qn().clearTimeout(r),delete qn()[oi];const s=qn().grecaptcha;if(!s||!G(s))return void i(_(e,"internal-error"));const a=s.render;s.render=(e,t)=>{const n=a(e,t);return this.counter++,n},this.hostLanguage=t,n(s)};qe(`${je.recaptchaV2Script}?${(0,c.querystring)({onload:oi,render:'explicit',hl:t})}`).catch(()=>{clearTimeout(r),i(_(e,"internal-error"))})})}clearedOneInstance(){this.counter--}shouldResolveImmediately(e){var t;return!!(null===(t=qn().grecaptcha)||void 0===t?void 0:t.render)&&(e===this.hostLanguage||this.counter>0||this.librarySeparatelyLoaded)}}function di(e){return e.length<=6&&/^\s*[a-zA-Z0-9\-]*\s*$/.test(e)}class li{async load(e){return new Ge(e)}clearedOneInstance(){}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const hi='recaptcha',pi={theme:'light',type:'image'};function mi(){let e=null;return new Promise(t=>{'complete'!==document.readyState?(e=()=>t(),window.addEventListener('load',e)):t()}).catch(t=>{throw e&&window.removeEventListener('load',e),t})}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.R=class{constructor(e,t,n=Object.assign({},pi)){this.parameters=n,this.type=hi,this.destroyed=!1,this.widgetId=null,this.tokenChangeListeners=new Set,this.renderPromise=null,this.recaptcha=null,this.auth=xe(e),this.isInvisible='invisible'===this.parameters.size,A('undefined'!=typeof document,this.auth,"operation-not-supported-in-this-environment");const i='string'==typeof t?document.getElementById(t):t;A(i,this.auth,"argument-error"),this.container=i,this.parameters.callback=this.makeTokenCallback(this.parameters.callback),this._recaptchaLoader=this.auth.settings.appVerificationDisabledForTesting?new li:new ui,this.validateStartingState()}async verify(){this.assertNotDestroyed();const e=await this.render(),t=this.getAssertedRecaptcha(),n=t.getResponse(e);return n||new Promise(n=>{const i=e=>{e&&(this.tokenChangeListeners.delete(i),n(e))};this.tokenChangeListeners.add(i),this.isInvisible&&t.execute(e)})}render(){try{this.assertNotDestroyed()}catch(e){return Promise.reject(e)}return this.renderPromise||(this.renderPromise=this.makeRenderPromise().catch(e=>{throw this.renderPromise=null,e})),this.renderPromise}_reset(){this.assertNotDestroyed(),null!==this.widgetId&&this.getAssertedRecaptcha().reset(this.widgetId)}clear(){this.assertNotDestroyed(),this.destroyed=!0,this._recaptchaLoader.clearedOneInstance(),this.isInvisible||this.container.childNodes.forEach(e=>{this.container.removeChild(e)})}validateStartingState(){A(!this.parameters.sitekey,this.auth,"argument-error"),A(this.isInvisible||!this.container.hasChildNodes(),this.auth,"argument-error"),A('undefined'!=typeof document,this.auth,"operation-not-supported-in-this-environment")}makeTokenCallback(e){return t=>{if(this.tokenChangeListeners.forEach(e=>e(t)),'function'==typeof e)e(t);else if('string'==typeof e){const n=qn()[e];'function'==typeof n&&n(t)}}}assertNotDestroyed(){A(!this.destroyed,this.auth,"internal-error")}async makeRenderPromise(){if(await this.init(),!this.widgetId){let e=this.container;if(!this.isInvisible){const t=document.createElement('div');e.appendChild(t),e=t}this.widgetId=this.getAssertedRecaptcha().render(e,this.parameters)}return this.widgetId}async init(){A(P()&&!zn(),this.auth,"internal-error"),await mi(),this.recaptcha=await this._recaptchaLoader.load(this.auth,this.auth.languageCode||void 0);const e=await B(this.auth);A(e,this.auth,"internal-error"),this.parameters.sitekey=e}getAssertedRecaptcha(){return A(this.recaptcha,this.auth,"internal-error"),this.recaptcha}};class fi{constructor(e,t){this.verificationId=e,this.onConfirmation=t}confirm(e){const t=Nt._fromVerification(this.verificationId,e);return this.onConfirmation(t)}}async function gi(e,t,n){var i;if(!e._getRecaptchaConfig())try{await et(e)}catch(e){console.log('Failed to initialize reCAPTCHA Enterprise config. Triggering the reCAPTCHA v2 verification.')}try{let r;if(r='string'==typeof t?{phoneNumber:t}:t,'session'in r){const t=r.session;if('phoneNumber'in r){A("enroll"===t.type,e,"internal-error");const i={idToken:t.credential,phoneEnrollmentInfo:{phoneNumber:r.phoneNumber,clientType:"CLIENT_TYPE_WEB"}},s=Ze(e,i,"mfaSmsEnrollment",async(e,t)=>{if(t.phoneEnrollmentInfo.captchaResponse===Ye){A((null==n?void 0:n.type)===hi,e,"argument-error");return An(e,await vi(e,t,n))}return An(e,t)},"PHONE_PROVIDER");return(await s.catch(e=>Promise.reject(e))).phoneSessionInfo.sessionInfo}{A("signin"===t.type,e,"internal-error");const s=(null===(i=r.multiFactorHint)||void 0===i?void 0:i.uid)||r.multiFactorUid;A(s,e,"missing-multi-factor-info");const a={mfaPendingCredential:t.credential,mfaEnrollmentId:s,phoneSignInInfo:{clientType:"CLIENT_TYPE_WEB"}},o=Ze(e,a,"mfaSmsSignIn",async(e,t)=>{if(t.phoneSignInInfo.captchaResponse===Ye){A((null==n?void 0:n.type)===hi,e,"argument-error");return ri(e,await vi(e,t,n))}return ri(e,t)},"PHONE_PROVIDER");return(await o.catch(e=>Promise.reject(e))).phoneResponseInfo.sessionInfo}}{const t={phoneNumber:r.phoneNumber,clientType:"CLIENT_TYPE_WEB"},i=Ze(e,t,"sendVerificationCode",async(e,t)=>{if(t.captchaResponse===Ye){A((null==n?void 0:n.type)===hi,e,"argument-error");return At(e,await vi(e,t,n))}return At(e,t)},"PHONE_PROVIDER");return(await i.catch(e=>Promise.reject(e))).sessionInfo}}finally{null==n||n._reset()}}async function vi(e,t,n){A(n.type===hi,e,"argument-error");const i=await n.verify();A('string'==typeof i,e,"argument-error");const r=Object.assign({},t);if('phoneEnrollmentInfo'in r){const e=r.phoneEnrollmentInfo.phoneNumber,t=r.phoneEnrollmentInfo.captchaResponse,n=r.phoneEnrollmentInfo.clientType,s=r.phoneEnrollmentInfo.recaptchaVersion;return Object.assign(r,{phoneEnrollmentInfo:{phoneNumber:e,recaptchaToken:i,captchaResponse:t,clientType:n,recaptchaVersion:s}}),r}if('phoneSignInInfo'in r){const e=r.phoneSignInInfo.captchaResponse,t=r.phoneSignInInfo.clientType,n=r.phoneSignInInfo.recaptchaVersion;return Object.assign(r,{phoneSignInInfo:{recaptchaToken:i,captchaResponse:e,clientType:t,recaptchaVersion:n}}),r}return Object.assign(r,{recaptchaToken:i}),r}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ii{constructor(e){this.providerId=Ii.PROVIDER_ID,this.auth=xe(e)}verifyPhoneNumber(e,t){return gi(this.auth,e,(0,c.getModularInstance)(t))}static credential(e,t){return Nt._fromVerification(e,t)}static credentialFromResult(e){const t=e;return Ii.credentialFromTaggedObject(t)}static credentialFromError(e){return Ii.credentialFromTaggedObject(e.customData||{})}static credentialFromTaggedObject({_tokenResponse:e}){if(!e)return null;const{phoneNumber:t,temporaryProof:n}=e;return t&&n?Nt._fromTokenResponse(t,n):null}}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+function _i(e,t){return t?Ie(t):(A(e._popupRedirectResolver,e,"argument-error"),e._popupRedirectResolver)}
+/**
+   * @license
+   * Copyright 2019 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.P=Ii,Ii.PROVIDER_ID="phone",Ii.PHONE_SIGN_IN_METHOD="phone";class Ti extends ct{constructor(e){super("custom","custom"),this.params=e}_getIdTokenResponse(e){return Et(e,this._buildIdpRequest())}_linkToIdToken(e,t){return Et(e,this._buildIdpRequest(t))}_getReauthenticationResolver(e){return Et(e,this._buildIdpRequest())}_buildIdpRequest(e){const t={requestUri:this.params.requestUri,sessionId:this.params.sessionId,postBody:this.params.postBody,tenantId:this.params.tenantId,pendingToken:this.params.pendingToken,returnSecureToken:!0,returnIdpCredential:!0};return e&&(t.idToken=e),t}}function yi(e){return Qt(e.auth,new Ti(e),e.bypassAuthState)}function Ei(e){const{auth:t,user:n}=e;return A(n,t,"internal-error"),Xt(n,new Ti(e),e.bypassAuthState)}async function wi(e){const{auth:t,user:n}=e;return A(n,t,"internal-error"),Jt(n,new Ti(e),e.bypassAuthState)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Ai{constructor(e,t,n,i,r=!1){this.auth=e,this.resolver=n,this.user=i,this.bypassAuthState=r,this.pendingPromise=null,this.eventManager=null,this.filter=Array.isArray(t)?t:[t]}execute(){return new Promise(async(e,t)=>{this.pendingPromise={resolve:e,reject:t};try{this.eventManager=await this.resolver._initialize(this.auth),await this.onExecution(),this.eventManager.registerConsumer(this)}catch(e){this.reject(e)}})}async onAuthEvent(e){const{urlResponse:t,sessionId:n,postBody:i,tenantId:r,error:s,type:a}=e;if(s)return void this.reject(s);const o={auth:this.auth,requestUri:t,sessionId:n,tenantId:r||void 0,postBody:i||void 0,user:this.user,bypassAuthState:this.bypassAuthState};try{this.resolve(await this.getIdpTask(a)(o))}catch(e){this.reject(e)}}onError(e){this.reject(e)}getIdpTask(e){switch(e){case"signInViaPopup":case"signInViaRedirect":return yi;case"linkViaPopup":case"linkViaRedirect":return wi;case"reauthViaPopup":case"reauthViaRedirect":return Ei;default:I(this.auth,"internal-error")}}resolve(e){k(this.pendingPromise,'Pending promise was never set'),this.pendingPromise.resolve(e),this.unregisterAndCleanUp()}reject(e){k(this.pendingPromise,'Pending promise was never set'),this.pendingPromise.reject(e),this.unregisterAndCleanUp()}unregisterAndCleanUp(){this.eventManager&&this.eventManager.unregisterConsumer(this),this.pendingPromise=null,this.cleanUp()}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Si=new O(2e3,1e4);class ki extends Ai{constructor(e,t,n,i,r){super(e,t,i,r),this.provider=n,this.authWindow=null,this.pollId=null,ki.currentPopupAction&&ki.currentPopupAction.cancel(),ki.currentPopupAction=this}async executeNotNull(){const e=await this.execute();return A(e,this.auth,"internal-error"),e}async onExecution(){k(1===this.filter.length,'Popup operations only handle one event');const e=Hn();this.authWindow=await this.resolver._openPopup(this.auth,this.provider,this.filter[0],e),this.authWindow.associatedEvent=e,this.resolver._originValidation(this.auth).catch(e=>{this.reject(e)}),this.resolver._isIframeWebStorageSupported(this.auth,e=>{e||this.reject(_(this.auth,"web-storage-unsupported"))}),this.pollUserCancellation()}get eventId(){var e;return(null===(e=this.authWindow)||void 0===e?void 0:e.associatedEvent)||null}cancel(){this.reject(_(this.auth,"cancelled-popup-request"))}cleanUp(){this.authWindow&&this.authWindow.close(),this.pollId&&window.clearTimeout(this.pollId),this.authWindow=null,this.pollId=null,ki.currentPopupAction=null}pollUserCancellation(){const e=()=>{var t,n;(null===(n=null===(t=this.authWindow)||void 0===t?void 0:t.window)||void 0===n?void 0:n.closed)?this.pollId=window.setTimeout(()=>{this.pollId=null,this.reject(_(this.auth,"popup-closed-by-user"))},8e3):this.pollId=window.setTimeout(e,Si.get())};e()}}ki.currentPopupAction=null;
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const Ri='pendingRedirect',Pi=new Map;class Ni extends Ai{constructor(e,t,n=!1){super(e,["signInViaRedirect","linkViaRedirect","reauthViaRedirect","unknown"],t,void 0,n),this.eventId=null}async execute(){let e=Pi.get(this.auth._key());if(!e){try{const t=await bi(this.resolver,this.auth)?await super.execute():null;e=()=>Promise.resolve(t)}catch(t){e=()=>Promise.reject(t)}Pi.set(this.auth._key(),e)}return this.bypassAuthState||Pi.set(this.auth._key(),()=>Promise.resolve(null)),e()}async onAuthEvent(e){if("signInViaRedirect"===e.type)return super.onAuthEvent(e);if("unknown"!==e.type){if(e.eventId){const t=await this.auth._redirectUserForId(e.eventId);if(t)return this.user=t,super.onAuthEvent(e);this.resolve(null)}}else this.resolve(null)}async onExecution(){}cleanUp(){}}async function bi(e,t){const n=Li(t),i=Di(e);if(!await i._isAvailable())return!1;const r='true'===await i._get(n);return await i._remove(n),r}async function Oi(e,t){return Di(e)._set(Li(t),'true')}function Ci(e,t){Pi.set(e._key(),t)}function Di(e){return Ie(e._redirectPersistence)}function Li(e){return ye(Ri,e.config.apiKey,e.name)}async function Mi(e,t,n){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const i=xe(e);E(e,t,Lt),await i._initializationPromise;const r=_i(i,n);return await Oi(r,i),r._openRedirect(i,t,"signInViaRedirect")}async function Ui(e,t,n){const i=(0,c.getModularInstance)(e);if(E(i.auth,t,Lt),(0,o._isFirebaseServerApp)(i.auth.app))return Promise.reject(y(i.auth));await i.auth._initializationPromise;const r=_i(i.auth,n);await Oi(r,i.auth);const s=await xi(i);return r._openRedirect(i.auth,t,"reauthViaRedirect",s)}async function Fi(e,t,n){const i=(0,c.getModularInstance)(e);E(i.auth,t,Lt),await i.auth._initializationPromise;const r=_i(i.auth,n);await Yt(!1,i,t.providerId),await Oi(r,i.auth);const s=await xi(i);return r._openRedirect(i.auth,t,"linkViaRedirect",s)}async function Vi(e,t,n=!1){if((0,o._isFirebaseServerApp)(e.app))return Promise.reject(y(e));const i=xe(e),r=_i(i,t),s=new Ni(i,r,n),a=await s.execute();return a&&!n&&(delete a.user._redirectEventId,await i._persistUserIfCurrent(a.user),await i._setRedirectUser(null,t)),a}async function xi(e){const t=Hn(`${e.uid}:::`);return e._redirectEventId=t,await e.auth._setRedirectUser(e),await e.auth._persistUserIfCurrent(e),t}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */class Hi{constructor(e){this.auth=e,this.cachedEventUids=new Set,this.consumers=new Set,this.queuedRedirectEvent=null,this.hasHandledPotentialRedirect=!1,this.lastProcessedEventTime=Date.now()}registerConsumer(e){this.consumers.add(e),this.queuedRedirectEvent&&this.isEventForConsumer(this.queuedRedirectEvent,e)&&(this.sendToConsumer(this.queuedRedirectEvent,e),this.saveEventToCache(this.queuedRedirectEvent),this.queuedRedirectEvent=null)}unregisterConsumer(e){this.consumers.delete(e)}onEvent(e){if(this.hasEventBeenHandled(e))return!1;let t=!1;return this.consumers.forEach(n=>{this.isEventForConsumer(e,n)&&(t=!0,this.sendToConsumer(e,n),this.saveEventToCache(e))}),this.hasHandledPotentialRedirect||!Wi(e)||(this.hasHandledPotentialRedirect=!0,t||(this.queuedRedirectEvent=e,t=!0)),t}sendToConsumer(e,t){var n;if(e.error&&!qi(e)){const i=(null===(n=e.error.code)||void 0===n?void 0:n.split('auth/')[1])||"internal-error";t.onError(_(this.auth,i))}else t.onAuthEvent(e)}isEventForConsumer(e,t){const n=null===t.eventId||!!e.eventId&&e.eventId===t.eventId;return t.filter.includes(e.type)&&n}hasEventBeenHandled(e){return Date.now()-this.lastProcessedEventTime>=6e5&&this.cachedEventUids.clear(),this.cachedEventUids.has(ji(e))}saveEventToCache(e){this.cachedEventUids.add(ji(e)),this.lastProcessedEventTime=Date.now()}}function ji(e){return[e.type,e.eventId,e.sessionId,e.tenantId].filter(e=>e).join('-')}function qi({type:e,error:t}){return"unknown"===e&&"auth/no-auth-event"===(null==t?void 0:t.code)}function Wi(e){switch(e.type){case"signInViaRedirect":case"linkViaRedirect":case"reauthViaRedirect":return!0;case"unknown":return qi(e);default:return!1}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */async function zi(e,t={}){return V(e,"GET","/v1/projects",t)}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.aE=Hi;const Gi=/^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/,Ki=/^https?/;async function $i(e){if(e.config.emulator)return;const{authorizedDomains:t}=await zi(e);for(const e of t)try{if(Bi(e))return}catch(e){}I(e,"unauthorized-domain")}function Bi(e){const t=R(),{protocol:n,hostname:i}=new URL(t);if(e.startsWith('chrome-extension://')){const r=new URL(e);return''===r.hostname&&''===i?'chrome-extension:'===n&&e.replace('chrome-extension://','')===t.replace('chrome-extension://',''):'chrome-extension:'===n&&r.hostname===i}if(!Ki.test(n))return!1;if(Gi.test(e))return i===e;const r=e.replace(/\./g,'\\.');return new RegExp('^(.+\\.'+r+'|'+r+')$','i').test(i)}
+/**
+   * @license
+   * Copyright 2020 Google LLC.
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const Ji=new O(3e4,6e4);function Yi(){const e=qn().___jsl;if(null==e?void 0:e.H)for(const t of Object.keys(e.H))if(e.H[t].r=e.H[t].r||[],e.H[t].L=e.H[t].L||[],e.H[t].r=[...e.H[t].L],e.CP)for(let t=0;t<e.CP.length;t++)e.CP[t]=null}function Xi(e){return new Promise((t,n)=>{var i,r,s;function a(){Yi(),gapi.load('gapi.iframes',{callback:()=>{t(gapi.iframes.getContext())},ontimeout:()=>{Yi(),n(_(e,"network-request-failed"))},timeout:Ji.get()})}if(null===(r=null===(i=qn().gapi)||void 0===i?void 0:i.iframes)||void 0===r?void 0:r.Iframe)t(gapi.iframes.getContext());else{if(!(null===(s=qn().gapi)||void 0===s?void 0:s.load)){const t=We('iframefcb');return qn()[t]=()=>{gapi.load?a():n(_(e,"network-request-failed"))},qe(`${je.gapiScript}?onload=${t}`).catch(e=>n(e))}a()}}).catch(e=>{throw Qi=null,e})}let Qi=null;function Zi(e){return Qi=Qi||Xi(e),Qi}
+/**
+   * @license
+   * Copyright 2020 Google LLC.
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const er=new O(5e3,15e3),tr={style:{position:'absolute',top:'-100px',width:'1px',height:'1px'},'aria-hidden':'true',tabindex:'-1'},nr=new Map([["identitytoolkit.googleapis.com",'p'],['staging-identitytoolkit.sandbox.googleapis.com','s'],['test-identitytoolkit.sandbox.googleapis.com','t']]);function ir(e){const t=e.config;A(t.authDomain,e,"auth-domain-config-required");const n=t.emulator?C(t,"emulator/auth/iframe"):`https://${e.config.authDomain}/__/auth/iframe`,i={apiKey:t.apiKey,appName:e.name,v:o.SDK_VERSION},r=nr.get(e.config.apiHost);r&&(i.eid=r);const s=e._getFrameworks();return s.length&&(i.fw=s.join(',')),`${n}?${(0,c.querystring)(i).slice(1)}`}async function rr(e){const t=await Zi(e),n=qn().gapi;return A(n,e,"internal-error"),t.open({where:document.body,url:ir(e),messageHandlersFilter:n.iframes.CROSS_ORIGIN_IFRAMES_FILTER,attributes:tr,dontclear:!0},t=>new Promise(async(n,i)=>{await t.restyle({setHideOnLeave:!1});const r=_(e,"network-request-failed"),s=qn().setTimeout(()=>{i(r)},er.get());function a(){qn().clearTimeout(s),n(t)}t.ping(a).then(a,()=>{i(r)})}))}
+/**
+   * @license
+   * Copyright 2020 Google LLC.
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const sr={location:'yes',resizable:'yes',statusbar:'yes',toolbar:'no'};class ar{constructor(e){this.window=e,this.associatedEvent=null}close(){if(this.window)try{this.window.close()}catch(e){}}}function or(e,t,n,i=500,r=600){const s=Math.max((window.screen.availHeight-r)/2,0).toString(),a=Math.max((window.screen.availWidth-i)/2,0).toString();let o='';const u=Object.assign(Object.assign({},sr),{width:i.toString(),height:r.toString(),top:s,left:a}),d=(0,c.getUA)().toLowerCase();n&&(o=ke(d)?"_blank":n),Ae(d)&&(t=t||"http://localhost",u.scrollbars='yes');const l=Object.entries(u).reduce((e,[t,n])=>`${e}${t}=${n},`,'');if(Ce(d)&&'_self'!==o)return cr(t||'',o),new ar(null);const h=window.open(t||'',o,l);A(h,e,"popup-blocked");try{h.focus()}catch(e){}return new ar(h)}function cr(e,t){const n=document.createElement('a');n.href=e,n.target=t;const i=document.createEvent('MouseEvent');i.initMouseEvent('click',!0,!0,window,1,0,0,0,0,!1,!1,!1,!1,1,null),n.dispatchEvent(i)}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */s.aP=ar;const ur='__/auth/handler',dr='emulator/auth/handler',lr=encodeURIComponent('fac');async function hr(e,t,n,i,r,s){A(e.config.authDomain,e,"auth-domain-config-required"),A(e.config.apiKey,e,"invalid-api-key");const a={apiKey:e.config.apiKey,appName:e.name,authType:n,redirectUrl:i,v:o.SDK_VERSION,eventId:r};if(t instanceof Lt){t.setDefaultLanguage(e.languageCode),a.providerId=t.providerId||'',(0,c.isEmpty)(t.getCustomParameters())||(a.customParameters=JSON.stringify(t.getCustomParameters()));for(const[e,t]of Object.entries(s||{}))a[e]=t}if(t instanceof Mt){const e=t.getScopes().filter(e=>''!==e);e.length>0&&(a.scopes=e.join(','))}e.tenantId&&(a.tid=e.tenantId);const u=a;for(const e of Object.keys(u))void 0===u[e]&&delete u[e];const d=await e._getAppCheckToken(),l=d?`#${lr}=${encodeURIComponent(d)}`:'';return`${pr(e)}?${(0,c.querystring)(u).slice(1)}${l}`}function pr({config:e}){return e.emulator?C(e,dr):`https://${e.authDomain}/${ur}`}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */const mr='webStorageSupport';const fr=s.m=class{constructor(){this.eventManagers={},this.iframes={},this.originValidationPromises={},this._redirectPersistence=Fn,this._completeRedirectFn=Vi,this._overrideRedirectResult=Ci}async _openPopup(e,t,n,i){var r;k(null===(r=this.eventManagers[e._key()])||void 0===r?void 0:r.manager,'_initialize() not called before _openPopup()');return or(e,await hr(e,t,n,R(),i),Hn())}async _openRedirect(e,t,n,i){await this._originValidation(e);return Wn(await hr(e,t,n,R(),i)),new Promise(()=>{})}_initialize(e){const t=e._key();if(this.eventManagers[t]){const{manager:e,promise:n}=this.eventManagers[t];return e?Promise.resolve(e):(k(n,'If manager is not set, promise should be'),n)}const n=this.initAndGetManager(e);return this.eventManagers[t]={promise:n},n.catch(()=>{delete this.eventManagers[t]}),n}async initAndGetManager(e){const t=await rr(e),n=new Hi(e);return t.register('authEvent',t=>{A(null==t?void 0:t.authEvent,e,"invalid-auth-event");return{status:n.onEvent(t.authEvent)?"ACK":"ERROR"}},gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER),this.eventManagers[e._key()]={manager:n},this.iframes[e._key()]=t,n}_isIframeWebStorageSupported(e,t){this.iframes[e._key()].send(mr,{type:mr},n=>{var i;const r=null===(i=null==n?void 0:n[0])||void 0===i?void 0:i[mr];void 0!==r&&t(!!r),I(e,"internal-error")},gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER)}_originValidation(e){const t=e._key();return this.originValidationPromises[t]||(this.originValidationPromises[t]=$i(e)),this.originValidationPromises[t]}get _shouldInitProactively(){return De()||Se()||Oe()}};class gr{constructor(e){this.factorId=e}_process(e,t,n){switch(t.type){case"enroll":return this._finalizeEnroll(e,t.credential,n);case"signin":return this._finalizeSignIn(e,t.credential);default:return S('unexpected MultiFactorSessionType')}}}class vr extends gr{constructor(e){super("phone"),this.credential=e}static _fromCredential(e){return new vr(e)}_finalizeEnroll(e,t,n){return Sn(e,{idToken:t,displayName:n,phoneVerificationInfo:this.credential._makeVerificationRequest()})}_finalizeSignIn(e,t){return si(e,{mfaPendingCredential:t,phoneVerificationInfo:this.credential._makeVerificationRequest()})}}class Ir{constructor(){}static assertion(e){return vr._fromCredential(e)}}s.n=Ir,Ir.FACTOR_ID='phone';class _r{static assertionForEnrollment(e,t){return Tr._fromSecret(e,t)}static assertionForSignIn(e,t){return Tr._fromEnrollmentId(e,t)}static async generateSecret(e){var t;const n=e;A(void 0!==(null===(t=n.user)||void 0===t?void 0:t.auth),"internal-error");const i=await(r=n.user.auth,s={idToken:n.credential,totpEnrollmentInfo:{}},V(r,"POST","/v2/accounts/mfaEnrollment:start",F(r,s)));var r,s;return yr._fromStartTotpMfaEnrollmentResponse(i,n.user.auth)}}s.T=_r,_r.FACTOR_ID="totp";class Tr extends gr{constructor(e,t,n){super("totp"),this.otp=e,this.enrollmentId=t,this.secret=n}static _fromSecret(e,t){return new Tr(t,void 0,e)}static _fromEnrollmentId(e,t){return new Tr(t,e)}async _finalizeEnroll(e,t,n){return A(void 0!==this.secret,e,"argument-error"),kn(e,{idToken:t,displayName:n,totpVerificationInfo:this.secret._makeTotpVerificationInfo(this.otp)})}async _finalizeSignIn(e,t){A(void 0!==this.enrollmentId&&void 0!==this.otp,e,"argument-error");const n={verificationCode:this.otp};return ai(e,{mfaPendingCredential:t,mfaEnrollmentId:this.enrollmentId,totpVerificationInfo:n})}}class yr{constructor(e,t,n,i,r,s,a){this.sessionInfo=s,this.auth=a,this.secretKey=e,this.hashingAlgorithm=t,this.codeLength=n,this.codeIntervalSeconds=i,this.enrollmentCompletionDeadline=r}static _fromStartTotpMfaEnrollmentResponse(e,t){return new yr(e.totpSessionInfo.sharedSecretKey,e.totpSessionInfo.hashingAlgorithm,e.totpSessionInfo.verificationCodeLength,e.totpSessionInfo.periodSec,new Date(e.totpSessionInfo.finalizeEnrollmentTime).toUTCString(),e.totpSessionInfo.sessionInfo,t)}_makeTotpVerificationInfo(e){return{sessionInfo:this.sessionInfo,verificationCode:e}}generateQrCodeUrl(e,t){var n;let i=!1;return(Er(e)||Er(t))&&(i=!0),i&&(Er(e)&&(e=(null===(n=this.auth.currentUser)||void 0===n?void 0:n.email)||'unknownuser'),Er(t)&&(t=this.auth.name)),`otpauth://totp/${t}:${e}?secret=${this.secretKey}&issuer=${t}&algorithm=${this.hashingAlgorithm}&digits=${this.codeLength}`}}function Er(e){return void 0===e||0===(null==e?void 0:e.length)}s.o=yr;var wr="@firebase/auth",Ar="1.10.8";
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+class Sr{constructor(e){this.auth=e,this.internalListeners=new Map}getUid(){var e;return this.assertAuthConfigured(),(null===(e=this.auth.currentUser)||void 0===e?void 0:e.uid)||null}async getToken(e){if(this.assertAuthConfigured(),await this.auth._initializationPromise,!this.auth.currentUser)return null;return{accessToken:await this.auth.currentUser.getIdToken(e)}}addAuthTokenListener(e){if(this.assertAuthConfigured(),this.internalListeners.has(e))return;const t=this.auth.onIdTokenChanged(t=>{e((null==t?void 0:t.stsTokenManager.accessToken)||null)});this.internalListeners.set(e,t),this.updateProactiveRefresh()}removeAuthTokenListener(e){this.assertAuthConfigured();const t=this.internalListeners.get(e);t&&(this.internalListeners.delete(e),t(),this.updateProactiveRefresh())}assertAuthConfigured(){A(this.auth._initializationPromise,"dependent-sdk-initialized-before-auth")}updateProactiveRefresh(){this.internalListeners.size>0?this.auth._startProactiveRefresh():this.auth._stopProactiveRefresh()}}
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */function kr(e){switch(e){case"Node":return'node';case"ReactNative":return'rn';case"Worker":return'webworker';case"Cordova":return'cordova';case"WebExtension":return'web-extension';default:return}}
+/**
+   * @license
+   * Copyright 2021 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+const Rr=(0,c.getExperimentalSetting)('authIdTokenMaxAge')||300;let Pr=null;const Nr=e=>async t=>{const n=t&&await t.getIdTokenResult(),i=n&&((new Date).getTime()-Date.parse(n.issuedAtTime))/1e3;if(i&&i>Rr)return;const r=null==n?void 0:n.token;Pr!==r&&(Pr=r,await fetch(e,{method:r?'POST':'DELETE',headers:r?{Authorization:`Bearer ${r}`}:{}}))};var br;je={loadJS:e=>new Promise((t,n)=>{const i=document.createElement('script');var r,s;i.setAttribute('src',e),i.onload=t,i.onerror=e=>{const t=_("internal-error");t.customData=e,n(t)},i.type='text/javascript',i.charset='UTF-8',(null!==(s=null===(r=document.getElementsByTagName('head'))||void 0===r?void 0:r[0])&&void 0!==s?s:document).appendChild(i)}),gapiScript:'https://apis.google.com/js/api.js',recaptchaV2Script:'https://www.google.com/recaptcha/api.js',recaptchaEnterpriseScript:'https://www.google.com/recaptcha/enterprise.js?render='},br="Browser",(0,o._registerComponent)(new l.Component("auth",(e,{options:t})=>{const n=e.getProvider('app').getImmediate(),i=e.getProvider('heartbeat'),r=e.getProvider('app-check-internal'),{apiKey:s,authDomain:a}=n.options;A(s&&!s.includes(':'),"invalid-api-key",{appName:n.name});const o={apiKey:s,authDomain:a,clientPlatform:br,apiHost:"identitytoolkit.googleapis.com",tokenApiHost:"securetoken.googleapis.com",apiScheme:"https",sdkClientVersion:Le(br)},c=new Ve(n,i,r,o);return nt(c,t),c},"PUBLIC").setInstantiationMode("EXPLICIT").setInstanceCreatedCallback((e,t,n)=>{e.getProvider("auth-internal").initialize()})),(0,o._registerComponent)(new l.Component("auth-internal",e=>(e=>new Sr(e))(xe(e.getProvider("auth").getImmediate())),"PRIVATE").setInstantiationMode("EXPLICIT")),(0,o.registerVersion)(wr,Ar,kr(br)),(0,o.registerVersion)(wr,Ar,'esm2017')},546,[535,537,539,547,536]);
+__d(function(_g,_r,_i,_a,_m,_e,_d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.__addDisposableResource=k,_e.__assign=void 0,_e.__asyncDelegator=O,_e.__asyncGenerator=g,_e.__asyncValues=j,_e.__await=m,_e.__awaiter=l,_e.__classPrivateFieldGet=I,_e.__classPrivateFieldIn=R,_e.__classPrivateFieldSet=D,_e.__createBinding=void 0,_e.__decorate=o,_e.__disposeResources=F,_e.__esDecorate=i,_e.__exportStar=_,_e.__extends=t,_e.__generator=p,_e.__importDefault=T,_e.__importStar=x,_e.__makeTemplateObject=P,_e.__metadata=f,_e.__param=a,_e.__propKey=s,_e.__read=h,_e.__rest=n,_e.__rewriteRelativeImportExtension=C,_e.__runInitializers=c,_e.__setFunctionName=u,_e.__spread=v,_e.__spreadArray=w,_e.__spreadArrays=b,_e.__values=d,_e.default=void 0;var e=function(t,r){return e=Object.setPrototypeOf||{__proto__:[]}instanceof Array&&function(e,t){e.__proto__=t}||function(e,t){for(var r in t)Object.prototype.hasOwnProperty.call(t,r)&&(e[r]=t[r])},e(t,r)};function t(t,r){if("function"!=typeof r&&null!==r)throw new TypeError("Class extends value "+String(r)+" is not a constructor or null");function n(){this.constructor=t}e(t,r),t.prototype=null===r?Object.create(r):(n.prototype=r.prototype,new n)}var r=function(){return _e.__assign=r=Object.assign||function(e){for(var t,r=1,n=arguments.length;r<n;r++)for(var o in t=arguments[r])Object.prototype.hasOwnProperty.call(t,o)&&(e[o]=t[o]);return e},r.apply(this,arguments)};function n(e,t){var r={};for(var n in e)Object.prototype.hasOwnProperty.call(e,n)&&t.indexOf(n)<0&&(r[n]=e[n]);if(null!=e&&"function"==typeof Object.getOwnPropertySymbols){var o=0;for(n=Object.getOwnPropertySymbols(e);o<n.length;o++)t.indexOf(n[o])<0&&Object.prototype.propertyIsEnumerable.call(e,n[o])&&(r[n[o]]=e[n[o]])}return r}function o(e,t,r,n){var o,a=arguments.length,i=a<3?t:null===n?n=Object.getOwnPropertyDescriptor(t,r):n;if("object"==typeof Reflect&&"function"==typeof Reflect.decorate)i=Reflect.decorate(e,t,r,n);else for(var c=e.length-1;c>=0;c--)(o=e[c])&&(i=(a<3?o(i):a>3?o(t,r,i):o(t,r))||i);return a>3&&i&&Object.defineProperty(t,r,i),i}function a(e,t){return function(r,n){t(r,n,e)}}function i(e,t,r,n,o,a){function i(e){if(void 0!==e&&"function"!=typeof e)throw new TypeError("Function expected");return e}for(var c,s=n.kind,u="getter"===s?"get":"setter"===s?"set":"value",f=!t&&e?n.static?e:e.prototype:null,l=t||(f?Object.getOwnPropertyDescriptor(f,n.name):{}),p=!1,y=r.length-1;y>=0;y--){var _={};for(var d in n)_[d]="access"===d?{}:n[d];for(var d in n.access)_.access[d]=n.access[d];_.addInitializer=function(e){if(p)throw new TypeError("Cannot add initializers after decoration has completed");a.push(i(e||null))};var h=(0,r[y])("accessor"===s?{get:l.get,set:l.set}:l[u],_);if("accessor"===s){if(void 0===h)continue;if(null===h||"object"!=typeof h)throw new TypeError("Object expected");(c=i(h.get))&&(l.get=c),(c=i(h.set))&&(l.set=c),(c=i(h.init))&&o.unshift(c)}else(c=i(h))&&("field"===s?o.unshift(c):l[u]=c)}f&&Object.defineProperty(f,n.name,l),p=!0}function c(e,t,r){for(var n=arguments.length>2,o=0;o<t.length;o++)r=n?t[o].call(e,r):t[o].call(e);return n?r:void 0}function s(e){return"symbol"==typeof e?e:"".concat(e)}function u(e,t,r){return"symbol"==typeof t&&(t=t.description?"[".concat(t.description,"]"):""),Object.defineProperty(e,"name",{configurable:!0,value:r?"".concat(r," ",t):t})}function f(e,t){if("object"==typeof Reflect&&"function"==typeof Reflect.metadata)return Reflect.metadata(e,t)}function l(e,t,r,n){return new(r||(r=Promise))(function(o,a){function i(e){try{s(n.next(e))}catch(e){a(e)}}function c(e){try{s(n.throw(e))}catch(e){a(e)}}function s(e){var t;e.done?o(e.value):(t=e.value,t instanceof r?t:new r(function(e){e(t)})).then(i,c)}s((n=n.apply(e,t||[])).next())})}function p(e,t){var r,n,o,a={label:0,sent:function(){if(1&o[0])throw o[1];return o[1]},trys:[],ops:[]},i=Object.create(("function"==typeof Iterator?Iterator:Object).prototype);return i.next=c(0),i.throw=c(1),i.return=c(2),"function"==typeof Symbol&&(i[Symbol.iterator]=function(){return this}),i;function c(e){return function(t){return s([e,t])}}function s(c){if(r)throw new TypeError("Generator is already executing.");for(;i&&(i=0,c[0]&&(a=0)),a;)try{if(r=1,n&&(o=2&c[0]?n.return:c[0]?n.throw||((o=n.return)&&o.call(n),0):n.next)&&!(o=o.call(n,c[1])).done)return o;switch(n=0,o&&(c=[2&c[0],o.value]),c[0]){case 0:case 1:o=c;break;case 4:return a.label++,{value:c[1],done:!1};case 5:a.label++,n=c[1],c=[0];continue;case 7:c=a.ops.pop(),a.trys.pop();continue;default:if(!(o=a.trys,(o=o.length>0&&o[o.length-1])||6!==c[0]&&2!==c[0])){a=0;continue}if(3===c[0]&&(!o||c[1]>o[0]&&c[1]<o[3])){a.label=c[1];break}if(6===c[0]&&a.label<o[1]){a.label=o[1],o=c;break}if(o&&a.label<o[2]){a.label=o[2],a.ops.push(c);break}o[2]&&a.ops.pop(),a.trys.pop();continue}c=t.call(e,a)}catch(e){c=[6,e],n=0}finally{r=o=0}if(5&c[0])throw c[1];return{value:c[0]?c[1]:void 0,done:!0}}}_e.__assign=r;var y=_e.__createBinding=Object.create?function(e,t,r,n){void 0===n&&(n=r);var o=Object.getOwnPropertyDescriptor(t,r);o&&!("get"in o?!t.__esModule:o.writable||o.configurable)||(o={enumerable:!0,get:function(){return t[r]}}),Object.defineProperty(e,n,o)}:function(e,t,r,n){void 0===n&&(n=r),e[n]=t[r]};function _(e,t){for(var r in e)"default"===r||Object.prototype.hasOwnProperty.call(t,r)||y(t,e,r)}function d(e){var t="function"==typeof Symbol&&Symbol.iterator,r=t&&e[t],n=0;if(r)return r.call(e);if(e&&"number"==typeof e.length)return{next:function(){return e&&n>=e.length&&(e=void 0),{value:e&&e[n++],done:!e}}};throw new TypeError(t?"Object is not iterable.":"Symbol.iterator is not defined.")}function h(e,t){var r="function"==typeof Symbol&&e[Symbol.iterator];if(!r)return e;var n,o,a=r.call(e),i=[];try{for(;(void 0===t||t-- >0)&&!(n=a.next()).done;)i.push(n.value)}catch(e){o={error:e}}finally{try{n&&!n.done&&(r=a.return)&&r.call(a)}finally{if(o)throw o.error}}return i}function v(){for(var e=[],t=0;t<arguments.length;t++)e=e.concat(h(arguments[t]));return e}function b(){for(var e=0,t=0,r=arguments.length;t<r;t++)e+=arguments[t].length;var n=Array(e),o=0;for(t=0;t<r;t++)for(var a=arguments[t],i=0,c=a.length;i<c;i++,o++)n[o]=a[i];return n}function w(e,t,r){if(r||2===arguments.length)for(var n,o=0,a=t.length;o<a;o++)!n&&o in t||(n||(n=Array.prototype.slice.call(t,0,o)),n[o]=t[o]);return e.concat(n||Array.prototype.slice.call(t))}function m(e){return this instanceof m?(this.v=e,this):new m(e)}function g(e,t,r){if(!Symbol.asyncIterator)throw new TypeError("Symbol.asyncIterator is not defined.");var n,o=r.apply(e,t||[]),a=[];return n=Object.create(("function"==typeof AsyncIterator?AsyncIterator:Object).prototype),i("next"),i("throw"),i("return",function(e){return function(t){return Promise.resolve(t).then(e,u)}}),n[Symbol.asyncIterator]=function(){return this},n;function i(e,t){o[e]&&(n[e]=function(t){return new Promise(function(r,n){a.push([e,t,r,n])>1||c(e,t)})},t&&(n[e]=t(n[e])))}function c(e,t){try{(r=o[e](t)).value instanceof m?Promise.resolve(r.value.v).then(s,u):f(a[0][2],r)}catch(e){f(a[0][3],e)}var r}function s(e){c("next",e)}function u(e){c("throw",e)}function f(e,t){e(t),a.shift(),a.length&&c(a[0][0],a[0][1])}}function O(e){var t,r;return t={},n("next"),n("throw",function(e){throw e}),n("return"),t[Symbol.iterator]=function(){return this},t;function n(n,o){t[n]=e[n]?function(t){return(r=!r)?{value:m(e[n](t)),done:!1}:o?o(t):t}:o}}function j(e){if(!Symbol.asyncIterator)throw new TypeError("Symbol.asyncIterator is not defined.");var t,r=e[Symbol.asyncIterator];return r?r.call(e):(e=d(e),t={},n("next"),n("throw"),n("return"),t[Symbol.asyncIterator]=function(){return this},t);function n(r){t[r]=e[r]&&function(t){return new Promise(function(n,a){o(n,a,(t=e[r](t)).done,t.value)})}}function o(e,t,r,n){Promise.resolve(n).then(function(t){e({value:t,done:r})},t)}}function P(e,t){return Object.defineProperty?Object.defineProperty(e,"raw",{value:t}):e.raw=t,e}var S=Object.create?function(e,t){Object.defineProperty(e,"default",{enumerable:!0,value:t})}:function(e,t){e.default=t},E=function(e){return E=Object.getOwnPropertyNames||function(e){var t=[];for(var r in e)Object.prototype.hasOwnProperty.call(e,r)&&(t[t.length]=r);return t},E(e)};function x(e){if(e&&e.__esModule)return e;var t={};if(null!=e)for(var r=E(e),n=0;n<r.length;n++)"default"!==r[n]&&y(t,e,r[n]);return S(t,e),t}function T(e){return e&&e.__esModule?e:{default:e}}function I(e,t,r,n){if("a"===r&&!n)throw new TypeError("Private accessor was defined without a getter");if("function"==typeof t?e!==t||!n:!t.has(e))throw new TypeError("Cannot read private member from an object whose class did not declare it");return"m"===r?n:"a"===r?n.call(e):n?n.value:t.get(e)}function D(e,t,r,n,o){if("m"===n)throw new TypeError("Private method is not writable");if("a"===n&&!o)throw new TypeError("Private accessor was defined without a setter");if("function"==typeof t?e!==t||!o:!t.has(e))throw new TypeError("Cannot write private member to an object whose class did not declare it");return"a"===n?o.call(e,r):o?o.value=r:t.set(e,r),r}function R(e,t){if(null===t||"object"!=typeof t&&"function"!=typeof t)throw new TypeError("Cannot use 'in' operator on non-object");return"function"==typeof e?t===e:e.has(t)}function k(e,t,r){if(null!=t){if("object"!=typeof t&&"function"!=typeof t)throw new TypeError("Object expected.");var n,o;if(r){if(!Symbol.asyncDispose)throw new TypeError("Symbol.asyncDispose is not defined.");n=t[Symbol.asyncDispose]}if(void 0===n){if(!Symbol.dispose)throw new TypeError("Symbol.dispose is not defined.");n=t[Symbol.dispose],r&&(o=n)}if("function"!=typeof n)throw new TypeError("Object not disposable.");o&&(n=function(){try{o.call(this)}catch(e){return Promise.reject(e)}}),e.stack.push({value:t,dispose:n,async:r})}else r&&e.stack.push({async:!0});return t}var A="function"==typeof SuppressedError?SuppressedError:function(e,t,r){var n=new Error(r);return n.name="SuppressedError",n.error=e,n.suppressed=t,n};function F(e){function t(t){e.error=e.hasError?new A(t,e.error,"An error was suppressed during disposal."):t,e.hasError=!0}var r,n=0;return(function o(){for(;r=e.stack.pop();)try{if(!r.async&&1===n)return n=0,e.stack.push(r),Promise.resolve().then(o);if(r.dispose){var a=r.dispose.call(r.value);if(r.async)return n|=2,Promise.resolve(a).then(o,function(e){return t(e),o()})}else n|=1}catch(e){t(e)}if(1===n)return e.hasError?Promise.reject(e.error):Promise.resolve();if(e.hasError)throw e.error})()}function C(e,t,r,n){if("string"==typeof e&&/^\.\.?\//.test(e)){if(r)for(var o in r){var a=e.slice(-o.length);if(a===o||n&&a.toLowerCase()===o.toLowerCase()){var i=r[o];return i===o?e:e.slice(0,-o.length)+i}}return e.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i,function(e,r,n,o,a){return r?t?".jsx":".js":!n||o&&a?n+o+"."+a.toLowerCase()+"js":e})}return e}_e.default={__extends:t,__assign:r,__rest:n,__decorate:o,__param:a,__esDecorate:i,__runInitializers:c,__propKey:s,__setFunctionName:u,__metadata:f,__awaiter:l,__generator:p,__createBinding:y,__exportStar:_,__values:d,__read:h,__spread:v,__spreadArrays:b,__spreadArray:w,__await:m,__asyncGenerator:g,__asyncDelegator:O,__asyncValues:j,__makeTemplateObject:P,__importStar:x,__importDefault:T,__classPrivateFieldGet:I,__classPrivateFieldSet:D,__classPrivateFieldIn:R,__addDisposableResource:k,__disposeResources:F,__rewriteRelativeImportExtension:C}},547,[]);
+__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.db=e.configured=e.auth=e.app=void 0;var u=r(d[1]),l=r(d[2]),n=r(d[3]),p=t(r(d[4]));const f=e.configured=!(!p.default||!p.default.apiKey||String(p.default.apiKey).includes("VOTRE")),o=e.app=f?(0,u.getApps)().length?(0,u.getApps)()[0]:(0,u.initializeApp)(p.default):null;e.auth=o?(0,l.getAuth)(o):null,e.db=o?(0,n.getFirestore)(o):null},548,[1,549,544,533,550]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0});var n=r(d[0]);Object.keys(n).forEach(function(t){"default"!==t&&"__esModule"!==t&&(t in e&&e[t]===n[t]||Object.defineProperty(e,t,{enumerable:!0,get:function(){return n[t]}}))});
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+/**
+   * @license
+   * Copyright 2020 Google LLC
+   *
+   * Licensed under the Apache License, Version 2.0 (the "License");
+   * you may not use this file except in compliance with the License.
+   * You may obtain a copy of the License at
+   *
+   *   http://www.apache.org/licenses/LICENSE-2.0
+   *
+   * Unless required by applicable law or agreed to in writing, software
+   * distributed under the License is distributed on an "AS IS" BASIS,
+   * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   * See the License for the specific language governing permissions and
+   * limitations under the License.
+   */
+(0,n.registerVersion)("firebase","11.10.0",'app')},549,[535]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;e.default={apiKey:"VOTRE_API_KEY",authDomain:"VOTRE_PROJET.firebaseapp.com",projectId:"VOTRE_PROJET",storageBucket:"VOTRE_PROJET.appspot.com",messagingSenderId:"VOTRE_SENDER_ID",appId:"VOTRE_APP_ID",searchFunctionUrl:""}},550,[]);
+__d(function(g,_r,i,_a,m,_e,d){Object.defineProperty(_e,"__esModule",{value:!0}),_e.MenuProvider=function({children:e}){const[u,o]=(0,t.useState)(!1),c={open:u,openMenu:()=>o(!0),closeMenu:()=>o(!1)};return(0,n.jsx)(r.Provider,{value:c,children:e})},_e.useMenu=void 0;var e,t=(function(t,n){if(!n&&t&&t.__esModule)return t;var r,u,o=Object.defineProperty,c={__proto__:null,default:t};if(Object(t)!==t)return c;if(e||"function"!=typeof WeakMap||(e=new WeakMap),e){if(e.has(t))return e.get(t);e.set(t,c)}for(u in t)"default"!==u&&{}.hasOwnProperty.call(t,u)&&((r=o&&Object.getOwnPropertyDescriptor(t,u))&&(r.get||r.set)?o(c,u,r):c[u]=t[u]);return c})(_r(d[0])),n=_r(d[1]);const r=(0,t.createContext)(null);_e.useMenu=()=>(0,t.useContext)(r)},551,[16,423]);
+__d(function(g,_r,i,_a,m,_e,_d){var e=_r(_d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){const{onYouTubeMessage:e}=(0,r.usePlayer)(),t=(0,n.useRef)(null);(0,n.useEffect)(()=>{let n=!1;const o=[],r=(e,n)=>{const o=t.current?.contentWindow;if(!o)return;const r="load"===e?"loadVideoById":"seek"===e?"seekTo":`${e}Video`,s="load"===e?[n]:"seek"===e?[n,!0]:[];o.postMessage(JSON.stringify({event:"command",func:r,args:s}),"*")};window.__ustifyYT={send:(e,t)=>{n?r(e,t):o.push([e,t])}};const s=(t,n,o)=>{e({nativeEvent:{data:JSON.stringify({type:"state",state:t,currentTime:n,duration:o})}})},d=e=>{try{const t="string"==typeof e.data?JSON.parse(e.data):e.data;if(!t||void 0===t.id||!t.event)return;if("listening"===t.event){if(!n)for(n=!0;o.length;){const[e,t]=o.shift();r(e,t)}return}"infoDelivery"===t.event&&t.info?s(a[String(t.info.playerState)]||"unstarted",t.info.currentTime||0,t.info.duration||0):"onStateChange"===t.event&&s(a[String(t.data)]||"unstarted")}catch(e){}};window.addEventListener("message",d);const u=()=>{t.current?.contentWindow?.postMessage(JSON.stringify({event:"listening"}),"*")};u();const l=setInterval(()=>{n||u()},500);return()=>{clearInterval(l),window.removeEventListener("message",d),delete window.__ustifyYT}},[e]);const d=`https://www.youtube.com/embed/?enablejsapi=1&controls=0&disablekb=1&modestbranding=1&playsinline=1&rel=0&origin=${encodeURIComponent(window.location.origin)}`;return(0,s.jsx)(o.default,{pointerEvents:"none",style:{position:"absolute",bottom:0,left:0,opacity:.01},children:(0,s.jsx)("iframe",{ref:t,src:d,width:"2",height:"2",title:"youtube-player",allow:"autoplay; encrypted-media; fullscreen",style:{border:0}})})};var t,n=(function(e,n){if(!n&&e&&e.__esModule)return e;var o,r,s=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,a)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((o=s&&Object.getOwnPropertyDescriptor(e,r))&&(o.get||o.set)?s(a,r,o):a[r]=e[r]);return a})(_r(_d[1])),o=e(_r(_d[2])),r=_r(_d[3]),s=_r(_d[4]);const a={"-1":"unstarted",0:"ended",1:"playing",2:"paused",3:"buffering",5:"cued"}},552,[1,16,131,514,423]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){const{open:e,closeMenu:t}=(0,s.useMenu)(),c=(0,u.useNavigation)(),v=(0,a.useRef)(new l.default.Value(-300)).current,y=(0,a.useRef)(new l.default.Value(0)).current;return(0,a.useEffect)(()=>{l.default.parallel([l.default.spring(v,{toValue:e?0:-300,useNativeDriver:!0,speed:14,bounciness:4}),l.default.timing(y,{toValue:e?1:0,duration:200,useNativeDriver:!0})]).start()},[e]),(0,p.jsxs)(o.default,{style:[n.default.absoluteFill,b.root,{pointerEvents:e?"auto":"none"}],children:[(0,p.jsx)(l.default.View,{style:[b.overlay,{opacity:y}],children:(0,p.jsx)(r.default,{style:n.default.absoluteFill,activeOpacity:1,onPress:t})}),(0,p.jsx)(l.default.View,{style:[b.panel,{transform:[{translateX:v}]}],children:(0,p.jsx)(f.SidebarContent,{onNavigate:e=>{t(),c.navigate(e)}})})]})};var t,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var o,l,r=Object.defineProperty,n={__proto__:null,default:e};if(Object(e)!==e)return n;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,n)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((o=r&&Object.getOwnPropertyDescriptor(e,l))&&(o.get||o.set)?r(n,l,o):n[l]=e[l]);return n})(_r(d[1])),o=e(_r(d[2])),l=e(_r(d[3])),r=e(_r(d[4])),n=e(_r(d[5])),u=_r(d[6]),s=_r(d[7]),f=_r(d[8]),c=_r(d[9]),p=_r(d[10]);const b=n.default.create({root:{zIndex:50,elevation:50},overlay:Object.assign({},n.default.absoluteFillObject,{backgroundColor:"rgba(0,0,0,0.6)"}),panel:{position:"absolute",top:0,bottom:0,left:0,width:280,backgroundColor:c.COLORS.sidebar,shadowColor:"#000",shadowOpacity:.6,shadowRadius:24}})},553,[1,16,131,266,554,29,158,551,555,556,423]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,n=e(_r(d[1])),a=e(_r(d[2])),s=(function(e,n){if(!n&&e&&e.__esModule)return e;var a,s,r=Object.defineProperty,o={__proto__:null,default:e};if(Object(e)!==e)return o;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,o)}for(s in e)"default"!==s&&{}.hasOwnProperty.call(e,s)&&((a=r&&Object.getOwnPropertyDescriptor(e,s))&&(a.get||a.set)?r(o,s,a):o[s]=e[s]);return o})(_r(d[3])),r=s,o=e(_r(d[4])),l=e(_r(d[5])),u=e(_r(d[6])),c=e(_r(d[7]));var f=["activeOpacity","delayPressIn","delayPressOut","delayLongPress","disabled","focusable","onLongPress","onPress","onPressIn","onPressOut","rejectResponderTermination","style"];function y(e,t){var u=e.activeOpacity,y=e.delayPressIn,p=e.delayPressOut,b=e.delayLongPress,v=e.disabled,O=e.focusable,_=e.onLongPress,h=e.onPress,j=e.onPressIn,k=e.onPressOut,L=e.rejectResponderTermination,w=e.style,C=(0,a.default)(e,f),M=(0,s.useRef)(null),R=(0,o.default)(t,M),S=(0,s.useState)('0s'),D=S[0],E=S[1],I=(0,s.useState)(null),T=I[0],N=I[1],W=(0,s.useCallback)((e,t)=>{N(e),E(t?t/1e3+"s":'0s')},[N,E]),x=(0,s.useCallback)(e=>{W(null!=u?u:.2,e)},[u,W]),A=(0,s.useCallback)(e=>{W(null,e)},[W]),G=(0,s.useMemo)(()=>({cancelable:!L,disabled:v,delayLongPress:b,delayPressStart:y,delayPressEnd:p,onLongPress:_,onPress:h,onPressStart(e){var t=null!=e.dispatchConfig?'onResponderGrant'===e.dispatchConfig.registrationName:'keydown'===e.type;x(t?0:150),null!=j&&j(e)},onPressEnd(e){A(250),null!=k&&k(e)}}),[b,y,p,v,_,h,j,k,L,x,A]),q=(0,l.default)(M,G);return r.createElement(c.default,(0,n.default)({},C,q,{accessibilityDisabled:v,focusable:!v&&!1!==O,pointerEvents:v?'box-none':void 0,ref:R,style:[P.root,!v&&P.actionable,w,null!=T&&{opacity:T},{transitionDuration:D}]}))}var P=u.default.create({root:{transitionProperty:'opacity',transitionDuration:'0.15s',userSelect:'none'},actionable:{cursor:'pointer',touchAction:'manipulation'}}),p=r.memo(r.forwardRef(y));p.displayName='TouchableOpacity';_e.default=p},554,[1,21,30,16,144,368,29,131]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.SidebarContent=b,_e.default=function(){const e=(0,f.useNavigation)(),[t,n]=(0,a.useState)("Accueil");return(0,h.jsx)(b,{active:t,setActive:n,onNavigate:t=>e.navigate(t)})};var t,a=(function(e,a){if(!a&&e&&e.__esModule)return e;var n,l,o=Object.defineProperty,r={__proto__:null,default:e};if(Object(e)!==e)return r;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,r)}for(l in e)"default"!==l&&{}.hasOwnProperty.call(e,l)&&((n=o&&Object.getOwnPropertyDescriptor(e,l))&&(n.get||n.set)?o(r,l,n):r[l]=e[l]);return r})(_r(d[1])),n=e(_r(d[2])),l=e(_r(d[3])),o=e(_r(d[4])),r=e(_r(d[5])),s=e(_r(d[6])),c=e(_r(d[7])),u=_r(d[8]),f=_r(d[9]),p=_r(d[10]),x=_r(d[11]),y=e(_r(d[12])),h=_r(d[13]);const O=[{name:"Accueil",icon:"home"},{name:"Recherche",icon:"search"},{name:"Biblioth\xe8que",icon:"library"}];function b({onNavigate:e,active:t,setActive:a}){return(0,h.jsxs)(n.default,{style:v.sidebar,children:[(0,h.jsxs)(n.default,{style:v.logoRow,children:[(0,h.jsx)(y.default,{size:32}),(0,h.jsx)(l.default,{style:v.logoText,children:"Ustify"})]}),(0,h.jsx)(n.default,{style:v.nav,children:O.map(n=>(0,h.jsxs)(o.default,{style:v.navItem,onPress:()=>{a?.(n.name),e?.(n.name)},children:[(0,h.jsx)(u.Ionicons,{name:n.icon,size:26,color:t===n.name?x.COLORS.text:x.COLORS.subtext}),(0,h.jsx)(l.default,{style:[v.navText,t===n.name&&{color:x.COLORS.text,fontWeight:"700"}],children:n.name})]},n.name))}),(0,h.jsx)(n.default,{style:v.divider}),(0,h.jsx)(l.default,{style:v.sectionTitle,children:"Vos playlists"}),(0,h.jsx)(s.default,{style:v.playlists,children:p.PLAYLISTS.map(e=>(0,h.jsxs)(o.default,{style:v.playlistRow,children:[(0,h.jsx)(r.default,{source:{uri:e.cover},style:v.playlistCover}),(0,h.jsxs)(n.default,{style:{flex:1},children:[(0,h.jsx)(l.default,{style:v.playlistName,numberOfLines:1,children:e.name}),(0,h.jsxs)(l.default,{style:v.playlistSub,children:["Playlist \xb7 ",e.count]})]})]},e.id))})]})}const v=c.default.create({sidebar:{width:280,flex:1,backgroundColor:x.COLORS.sidebar,paddingTop:24,paddingHorizontal:12,paddingBottom:12},logoRow:{flexDirection:"row",alignItems:"center",gap:10,paddingHorizontal:12,paddingBottom:20},logoText:{color:x.COLORS.text,fontSize:22,fontWeight:"800"},nav:{gap:4},navItem:{flexDirection:"row",alignItems:"center",gap:16,paddingVertical:10,paddingHorizontal:12,borderRadius:6},navText:{color:x.COLORS.subtext,fontSize:16,fontWeight:"600"},divider:{height:1,backgroundColor:"#282828",marginVertical:14,marginHorizontal:12},sectionTitle:{color:x.COLORS.subtext,fontSize:12,fontWeight:"700",textTransform:"uppercase",letterSpacing:1,paddingHorizontal:12,paddingBottom:8},playlists:{flex:1},playlistRow:{flexDirection:"row",alignItems:"center",gap:12,padding:8,borderRadius:6},playlistCover:{width:48,height:48,borderRadius:4,backgroundColor:x.COLORS.card},playlistName:{color:x.COLORS.text,fontSize:15,fontWeight:"600"},playlistSub:{color:x.COLORS.subtext,fontSize:13,marginTop:2}})},555,[1,16,131,160,554,319,277,29,425,158,531,556,557,423]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.COLORS=void 0;e.COLORS={bg:"#121212",sidebar:"#000000",card:"#181818",cardHover:"#282828",input:"#1f1f1f",green:"#1ed760",greenDark:"#1fdf64",text:"#ffffff",subtext:"#b3b3b3",tile:"rgba(255,255,255,0.1)"}},556,[]);
+__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({size:t=32}){return(0,s.jsx)(n.default,{style:[u.circle,{width:t,height:t,borderRadius:t/2}],children:(0,s.jsx)(l.Ionicons,{name:"play",size:.55*t,color:"#000",style:{marginLeft:.07*t}})})};t(r(d[1]));var n=t(r(d[2])),c=t(r(d[3])),l=r(d[4]),o=r(d[5]),s=r(d[6]);const u=c.default.create({circle:{backgroundColor:o.COLORS.green,alignItems:"center",justifyContent:"center"}})},557,[1,16,131,29,425,556,423]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(){const e=(0,c.useNavigation)(),{track:t,isPlaying:f,togglePlay:x,next:j,position:O,duration:v}=(0,p.usePlayer)(),P=(0,r.useRef)(new l.default.Value(0)).current;if((0,r.useEffect)(()=>{l.default.spring(P,{toValue:t?1:0,useNativeDriver:!0,speed:12,bounciness:6}).start()},[!!t]),!t)return null;const _=v>0?O/v*100:0;return(0,b.jsx)(l.default.View,{style:[w.wrap,{transform:[{translateY:P.interpolate({inputRange:[0,1],outputRange:[80,0]})}],opacity:P}],children:(0,b.jsxs)(s.default,{style:w.container,activeOpacity:.95,onPress:()=>e.navigate("NowPlaying"),children:[(0,b.jsx)(a.default,{source:{uri:t.cover},style:w.cover}),(0,b.jsxs)(o.default,{style:w.info,children:[(0,b.jsx)(n.default,{style:w.title,numberOfLines:1,children:t.title}),(0,b.jsx)(n.default,{style:w.artist,numberOfLines:1,children:t.artist})]}),(0,b.jsx)(s.default,{onPress:x,style:w.btn,hitSlop:8,children:f?(0,b.jsx)(h.default,{size:16,color:y.COLORS.text}):(0,b.jsx)(u.Ionicons,{name:"play",size:22,color:"#fff"})}),(0,b.jsx)(s.default,{onPress:j,style:w.btn,hitSlop:8,children:(0,b.jsx)(u.Ionicons,{name:"play-skip-forward",size:20,color:"#fff"})}),(0,b.jsx)(o.default,{style:w.progress,children:(0,b.jsx)(o.default,{style:[w.progressFill,{width:`${_}%`}]})})]})})};var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var o,n,a=Object.defineProperty,s={__proto__:null,default:e};if(Object(e)!==e)return s;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,s)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((o=a&&Object.getOwnPropertyDescriptor(e,n))&&(o.get||o.set)?a(s,n,o):s[n]=e[n]);return s})(_r(d[1])),o=e(_r(d[2])),n=e(_r(d[3])),a=e(_r(d[4])),s=e(_r(d[5])),l=e(_r(d[6])),f=e(_r(d[7])),u=_r(d[8]),c=_r(d[9]),p=_r(d[10]),h=e(_r(d[11])),y=_r(d[12]),b=_r(d[13]);const w=f.default.create({wrap:{paddingHorizontal:8,paddingBottom:4,backgroundColor:"transparent"},container:{flexDirection:"row",alignItems:"center",backgroundColor:"#2a2a2a",borderRadius:8,padding:8,paddingBottom:12,shadowColor:"#000",shadowOpacity:.4,shadowRadius:8,shadowOffset:{width:0,height:4}},cover:{width:44,height:44,borderRadius:6,backgroundColor:"#333"},info:{flex:1,marginLeft:10},title:{color:"#fff",fontSize:14,fontWeight:"600"},artist:{color:y.COLORS.subtext,fontSize:12,marginTop:2},btn:{padding:6},progress:{position:"absolute",bottom:0,left:8,right:8,height:2,borderRadius:1,backgroundColor:"rgba(255,255,255,0.25)",overflow:"hidden"},progressFill:{height:2,backgroundColor:"#fff"}})},558,[1,16,131,160,319,554,266,29,425,158,514,559,556,423]);
+__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({size:e=16,color:t=o.COLORS.green}){const n=[(0,r.useRef)(new u.default.Value(.3)).current,(0,r.useRef)(new u.default.Value(.7)).current,(0,r.useRef)(new u.default.Value(.45)).current];return(0,r.useEffect)(()=>{const e=n.map((e,t)=>u.default.loop(u.default.sequence([u.default.timing(e,{toValue:1,duration:320+110*t,useNativeDriver:!0}),u.default.timing(e,{toValue:.25,duration:320,useNativeDriver:!0})])));return e.forEach(e=>e.start()),()=>e.forEach(e=>e.stop())},[]),(0,f.jsx)(a.default,{style:[l.row,{height:e}],children:n.map((r,a)=>(0,f.jsx)(u.default.View,{style:[l.bar,{width:Math.max(2,e/5),height:e,backgroundColor:t,transform:[{scaleY:r}]}]},a))})};var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var a,u,n=Object.defineProperty,o={__proto__:null,default:e};if(Object(e)!==e)return o;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,o)}for(u in e)"default"!==u&&{}.hasOwnProperty.call(e,u)&&((a=n&&Object.getOwnPropertyDescriptor(e,u))&&(a.get||a.set)?n(o,u,a):o[u]=e[u]);return o})(_r(d[1])),a=e(_r(d[2])),u=e(_r(d[3])),n=e(_r(d[4])),o=_r(d[5]),f=_r(d[6]);const l=n.default.create({row:{flexDirection:"row",alignItems:"center",gap:2},bar:{borderRadius:1}})},559,[1,16,131,266,29,556,423]);
+__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(){const t=(0,f.useNavigation)(),{track:c,isPlaying:b,position:S,duration:C,shuffle:R,repeat:L,liked:I,isLocal:w,togglePlay:z,seekTo:P,next:k,previous:v,toggleShuffle:W,cycleRepeat:D,toggleLike:T}=(0,x.usePlayer)();if(!c)return(0,j.jsx)(s.default,{style:y.bar});const _=!!I[c.id];return(0,j.jsxs)(s.default,{style:y.bar,children:[(0,j.jsxs)(n.default,{style:y.left,onPress:()=>t.navigate("NowPlaying"),children:[(0,j.jsx)(l.default,{source:{uri:c.cover},style:y.cover}),(0,j.jsxs)(s.default,{style:y.leftInfo,children:[(0,j.jsx)(o.default,{style:y.title,numberOfLines:1,children:c.title}),(0,j.jsx)(o.default,{style:y.artist,numberOfLines:1,children:c.artist})]}),(0,j.jsx)(n.default,{onPress:()=>T(c.id),children:(0,j.jsx)(u.Ionicons,{name:_?"heart":"heart-outline",size:20,color:_?O.COLORS.green:O.COLORS.subtext})})]}),(0,j.jsxs)(s.default,{style:y.center,children:[(0,j.jsxs)(s.default,{style:y.controls,children:[(0,j.jsx)(n.default,{onPress:W,children:(0,j.jsx)(u.Ionicons,{name:"shuffle",size:18,color:R?O.COLORS.green:O.COLORS.subtext})}),(0,j.jsx)(n.default,{onPress:v,children:(0,j.jsx)(u.Ionicons,{name:"play-skip-back",size:22,color:O.COLORS.text})}),(0,j.jsx)(n.default,{style:y.playBtn,onPress:z,children:(0,j.jsx)(u.Ionicons,{name:b?"pause":"play",size:20,color:"#000"})}),(0,j.jsx)(n.default,{onPress:k,children:(0,j.jsx)(u.Ionicons,{name:"play-skip-forward",size:22,color:O.COLORS.text})}),(0,j.jsx)(n.default,{onPress:D,children:(0,j.jsx)(u.Ionicons,{name:"repeat",size:18,color:"off"!==L?O.COLORS.green:O.COLORS.subtext})})]}),(0,j.jsxs)(s.default,{style:y.progressRow,children:[(0,j.jsx)(o.default,{style:y.time,children:p(S)}),(0,j.jsx)(s.default,{style:y.progressWrap,children:(0,j.jsx)(h.default,{value:S,maximum:C||1,onSeek:t=>P(t)})}),(0,j.jsx)(o.default,{style:y.time,children:p(C)})]})]}),(0,j.jsxs)(s.default,{style:y.right,children:[(0,j.jsx)(u.Ionicons,{name:w?"musical-notes":"logo-youtube",size:18,color:O.COLORS.subtext}),(0,j.jsx)(u.Ionicons,{name:"volume-high",size:20,color:O.COLORS.subtext})]})]})};t(r(d[1]));var s=t(r(d[2])),o=t(r(d[3])),l=t(r(d[4])),n=t(r(d[5])),c=t(r(d[6])),u=r(d[7]),f=r(d[8]),x=r(d[9]),h=t(r(d[10])),O=r(d[11]),j=r(d[12]);const p=t=>{const s=Math.floor((t||0)/1e3);return`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`};const y=c.default.create({bar:{height:90,backgroundColor:O.COLORS.sidebar,borderTopWidth:c.default.hairlineWidth,borderTopColor:"#282828",flexDirection:"row",alignItems:"center",paddingHorizontal:16,gap:16},left:{flexDirection:"row",alignItems:"center",width:"30%",gap:12},cover:{width:56,height:56,borderRadius:4,backgroundColor:O.COLORS.card},leftInfo:{flex:1},title:{color:O.COLORS.text,fontSize:14,fontWeight:"600"},artist:{color:O.COLORS.subtext,fontSize:12,marginTop:2},center:{flex:1,alignItems:"center"},controls:{flexDirection:"row",alignItems:"center",gap:20},playBtn:{width:36,height:36,borderRadius:18,backgroundColor:O.COLORS.text,alignItems:"center",justifyContent:"center"},progressRow:{flexDirection:"row",alignItems:"center",gap:8,width:"100%",maxWidth:560,marginTop:2},progressWrap:{flex:1},time:{color:O.COLORS.subtext,fontSize:11,width:36,textAlign:"center"},right:{width:"30%",flexDirection:"row",justifyContent:"flex-end",gap:16}})},560,[1,16,131,160,319,554,29,425,158,514,561,556,423]);
+__d(function(g,_r,i,_a,m,_e,d){var t=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({value:t,maximum:e,onSeek:o}){const[l,s]=(0,n.useState)(1),c=e>0?Math.min(1,Math.max(0,t/e)):0;return(0,u.jsxs)(r.default,{activeOpacity:1,onPress:t=>{const n=t.nativeEvent.locationX??t.nativeEvent.offsetX??0;l>0&&o&&o(n/l*e)},onLayout:t=>s(t.nativeEvent.layout.width),style:f.track,children:[(0,u.jsx)(a.default,{style:[f.fill,{width:100*c+"%"}]}),(0,u.jsx)(a.default,{style:[f.thumb,{left:100*c+"%"}]})]})};var e,n=(function(t,n){if(!n&&t&&t.__esModule)return t;var a,r,o=Object.defineProperty,u={__proto__:null,default:t};if(Object(t)!==t)return u;if(e||"function"!=typeof WeakMap||(e=new WeakMap),e){if(e.has(t))return e.get(t);e.set(t,u)}for(r in t)"default"!==r&&{}.hasOwnProperty.call(t,r)&&((a=o&&Object.getOwnPropertyDescriptor(t,r))&&(a.get||a.set)?o(u,r,a):u[r]=t[r]);return u})(_r(d[1])),a=t(_r(d[2])),r=t(_r(d[3])),o=t(_r(d[4])),u=_r(d[5]);const f=o.default.create({track:{height:24,width:"100%",justifyContent:"center"},fill:{height:4,backgroundColor:"#fff",borderRadius:2},thumb:{position:"absolute",width:12,height:12,borderRadius:6,backgroundColor:"#fff",marginLeft:-6,top:6}})},561,[1,16,131,554,29,423]);
+__d(function(g,r,_i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({navigation:t}){const{playTracks:s,playTrackAt:O}=(0,S.usePlayer)(),b=(new Date).getHours(),L=b<12?"Bonjour":b<18?"Bon apr\xe8s-midi":"Bonsoir";return(0,C.jsxs)(i.default,{style:T.outer,children:[(0,C.jsx)(c.LinearGradient,{colors:["#2e2e2e",j.COLORS.bg],style:T.topGradient}),(0,C.jsxs)(o.default,{style:T.container,contentContainerStyle:{paddingBottom:32},showsVerticalScrollIndicator:!1,children:[(0,C.jsxs)(i.default,{style:T.header,children:[(0,C.jsx)(l.default,{style:T.greeting,children:L}),(0,C.jsx)(h.default,{})]}),(0,C.jsx)(i.default,{style:T.grid,children:f.PLAYLISTS.slice(0,6).map(t=>(0,C.jsxs)(x.default,{style:T.tile,children:[(0,C.jsx)(n.default,{source:{uri:t.cover},style:T.tileCover}),(0,C.jsx)(l.default,{style:T.tileName,numberOfLines:2,children:t.name})]},t.id))}),f.SHELVES.map(n=>{return(0,C.jsxs)(i.default,{children:[(0,C.jsx)(l.default,{style:T.sectionTitle,children:n.title}),(0,C.jsx)(o.default,{horizontal:!0,showsHorizontalScrollIndicator:!1,contentContainerStyle:{paddingHorizontal:16},children:(s=n.type,"tracks"===s?f.TRACKS:f.PLAYLISTS).map((i,l)=>(0,C.jsx)(y.default,{cover:i.cover,title:i.title||i.name,subtitle:"tracks"===n.type?i.artist:`Playlist \xb7 ${i.count} titres`,onPress:()=>{"tracks"===n.type&&(O(l,f.TRACKS),t.navigate("NowPlaying"))}},i.id))})]},n.id);var s}),(0,C.jsx)(l.default,{style:T.sectionTitle,children:"Tous les titres"}),f.TRACKS.map((t,i)=>(0,C.jsx)(p.default,{track:t,queue:f.TRACKS,index:i},t.id)),(0,C.jsxs)(x.default,{style:T.playAll,onPress:()=>{s(f.TRACKS,0),t.navigate("NowPlaying")},children:[(0,C.jsx)(u.Ionicons,{name:"play-circle",size:30,color:j.COLORS.green}),(0,C.jsx)(l.default,{style:T.playAllText,children:"Tout lire"})]})]})]})};t(r(d[1]));var i=t(r(d[2])),l=t(r(d[3])),o=t(r(d[4])),n=t(r(d[5])),s=t(r(d[6])),c=r(d[7]),u=r(d[8]),f=r(d[9]),p=t(r(d[10])),x=t(r(d[11])),y=t(r(d[12])),h=t(r(d[13])),S=r(d[14]),j=r(d[15]),C=r(d[16]);const T=s.default.create({outer:{flex:1,backgroundColor:j.COLORS.bg},topGradient:{position:"absolute",top:0,left:0,right:0,height:240},container:{width:"100%",flex:1},header:{flexDirection:"row",alignItems:"center",justifyContent:"space-between",paddingHorizontal:16,paddingTop:60,paddingBottom:16},greeting:{color:j.COLORS.text,fontSize:28,fontWeight:"800"},grid:{flexDirection:"row",flexWrap:"wrap",paddingHorizontal:16,gap:8,marginBottom:8},tile:{flex:1,flexDirection:"row",alignItems:"center",backgroundColor:"rgba(255,255,255,0.1)",borderRadius:6,overflow:"hidden",minWidth:140},tileCover:{width:64,height:64,backgroundColor:"#333"},tileName:{color:j.COLORS.text,fontWeight:"700",fontSize:13,marginLeft:10,flex:1},sectionTitle:{color:j.COLORS.text,fontSize:22,fontWeight:"800",paddingHorizontal:16,marginTop:24,marginBottom:12},playAll:{flexDirection:"row",alignItems:"center",justifyContent:"center",gap:8,marginHorizontal:16,marginTop:24,backgroundColor:"rgba(30,215,96,0.12)",borderRadius:500,paddingVertical:12},playAllText:{color:j.COLORS.green,fontWeight:"700",fontSize:15}})},562,[1,16,131,160,277,319,29,420,425,531,563,564,565,566,514,556,423]);
+__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({track:t,queue:l,index:j}){const{playTrackAt:h,track:w,isPlaying:L}=(0,u.usePlayer)(),R=w?.id===t.id;return(0,O.jsxs)(f.default,{style:b.row,onPress:()=>h(j,l),children:[(0,O.jsx)(s.default,{source:{uri:t.cover},style:b.cover}),(0,O.jsxs)(o.default,{style:b.info,children:[(0,O.jsx)(n.default,{style:[b.title,R&&{color:y.COLORS.green}],numberOfLines:1,children:t.title}),(0,O.jsxs)(o.default,{style:b.subRow,children:[!t.downloaded&&(0,O.jsx)(c.Ionicons,{name:"logo-youtube",size:12,color:y.COLORS.subtext}),(0,O.jsx)(n.default,{style:b.artist,numberOfLines:1,children:t.artist})]})]}),R&&(L?(0,O.jsx)(x.default,{size:16}):(0,O.jsx)(c.Ionicons,{name:"pause",size:20,color:y.COLORS.green}))]})};t(r(d[1]));var o=t(r(d[2])),n=t(r(d[3])),s=t(r(d[4])),l=t(r(d[5])),c=r(d[6]),u=r(d[7]),f=t(r(d[8])),x=t(r(d[9])),y=r(d[10]),O=r(d[11]);const b=l.default.create({row:{flexDirection:"row",alignItems:"center",paddingVertical:8,paddingHorizontal:16},cover:{width:52,height:52,borderRadius:4,backgroundColor:"#282828"},info:{flex:1,marginLeft:12},title:{color:"#fff",fontSize:16,fontWeight:"600"},subRow:{flexDirection:"row",alignItems:"center",marginTop:3},artist:{color:y.COLORS.subtext,fontSize:13,marginLeft:4}})},563,[1,16,131,160,319,29,425,514,564,559,556,423]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function(e){let{children:l,onPress:o,style:c}=e,f=(0,t.default)(e,u);const p=(0,r.useRef)(new n.default.Value(1)).current;return(0,a.jsx)(s.default,Object.assign({activeOpacity:1,onPress:o,onPressIn:()=>n.default.spring(p,{toValue:.95,useNativeDriver:!0,speed:40,bounciness:4}).start(),onPressOut:()=>n.default.spring(p,{toValue:1,useNativeDriver:!0,speed:40,bounciness:4}).start(),style:c},f,{children:(0,a.jsx)(n.default.View,{style:{transform:[{scale:p}]},children:l})}))};var t=e(_r(d[1])),r=(function(e,t){if(!t&&e&&e.__esModule)return e;var r,n,s=Object.defineProperty,a={__proto__:null,default:e};if(Object(e)!==e)return a;if(l||"function"!=typeof WeakMap||(l=new WeakMap),l){if(l.has(e))return l.get(e);l.set(e,a)}for(n in e)"default"!==n&&{}.hasOwnProperty.call(e,n)&&((r=s&&Object.getOwnPropertyDescriptor(e,n))&&(r.get||r.set)?s(a,n,r):a[n]=e[n]);return a})(_r(d[2])),n=e(_r(d[3])),s=e(_r(d[4])),a=_r(d[5]);const u=["children","onPress","style"];var l},564,[1,30,16,266,554,423]);
+__d(function(g,r,i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({cover:t,title:n,subtitle:u,onPress:O,size:y=160}){return(0,f.jsxs)(h.default,{style:[b.card,{width:y}],onPress:O,children:[(0,f.jsxs)(o.default,{style:b.coverWrap,children:[(0,f.jsx)(l.default,{source:{uri:t},style:[b.cover,{width:y,height:y}]}),(0,f.jsx)(o.default,{style:b.playFab,children:(0,f.jsx)(c.Ionicons,{name:"play",size:20,color:"#000",style:{marginLeft:2}})})]}),(0,f.jsx)(s.default,{style:b.title,numberOfLines:1,children:n}),(0,f.jsx)(s.default,{style:b.subtitle,numberOfLines:2,children:u})]})};t(r(d[1]));var o=t(r(d[2])),s=t(r(d[3])),l=t(r(d[4])),n=t(r(d[5])),c=r(d[6]),h=t(r(d[7])),u=r(d[8]),f=r(d[9]);const b=n.default.create({card:{marginRight:16},coverWrap:{position:"relative"},cover:{borderRadius:8,backgroundColor:u.COLORS.card,shadowColor:"#000",shadowOpacity:.4,shadowRadius:8,shadowOffset:{width:0,height:4}},playFab:{position:"absolute",right:8,bottom:8,width:44,height:44,borderRadius:22,backgroundColor:u.COLORS.green,alignItems:"center",justifyContent:"center",shadowColor:"#000",shadowOpacity:.5,shadowRadius:8,shadowOffset:{width:0,height:4}},title:{color:u.COLORS.text,fontSize:15,fontWeight:"700",marginTop:8},subtitle:{color:u.COLORS.subtext,fontSize:13,marginTop:2}})},565,[1,16,131,160,319,29,425,564,556,423]);
+__d(function(g,r,i,a,m,e,d){var n=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function(){const{openMenu:n}=(0,l.useMenu)(),{width:f}=(0,u.default)();return f>=900?null:(0,c.jsx)(t.default,{onPress:n,hitSlop:12,style:{padding:4},children:(0,c.jsx)(o.Ionicons,{name:"menu",size:28,color:s.COLORS.text})})};n(r(d[1]));var t=n(r(d[2])),u=n(r(d[3])),o=r(d[4]),l=r(d[5]),s=r(d[6]),c=r(d[7])},566,[1,16,554,156,425,551,556,423]);
+__d(function(g,_r,_i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({navigation:e}){const[t,c]=(0,o.useState)(""),[O,w]=(0,o.useState)([]),[T,z]=(0,o.useState)([]),[v,L]=(0,o.useState)(!1),[k,P]=(0,o.useState)(!1),{playYouTubeItem:H}=(0,y.usePlayer)(),I=t.trim().toLowerCase();(0,o.useEffect)(()=>{if(!I)return z([]),void P(!1);L(!0),P(!1);const e=setTimeout(async()=>{try{const e=await(0,j.searchYouTube)(t.trim());z(e.slice(0,12))}catch(e){z([])}finally{L(!1)}},350);return()=>clearTimeout(e)},[I]);const W=(0,o.useMemo)(()=>I?{tracks:f.TRACKS.filter(e=>e.title.toLowerCase().includes(I)||e.artist.toLowerCase().includes(I)),playlists:f.PLAYLISTS.filter(e=>e.name.toLowerCase().includes(I)),artists:[...new Set(f.TRACKS.map(e=>e.artist))].filter(e=>e.toLowerCase().includes(I))}:{tracks:[],playlists:[],artists:[]},[I]),A=W.tracks.length+W.playlists.length+W.artists.length>0;return(0,C.jsx)(r.default,{style:b.outer,children:(0,C.jsxs)(l.default,{style:b.container,contentContainerStyle:{paddingBottom:32},keyboardShouldPersistTaps:"handled",children:[(0,C.jsxs)(r.default,{style:b.titleRow,children:[(0,C.jsx)(s.default,{style:b.title,children:"Rechercher"}),(0,C.jsx)(p.default,{})]}),(0,C.jsxs)(r.default,{style:b.searchBox,children:[(0,C.jsx)(u.Ionicons,{name:"search",size:20,color:S.COLORS.subtext}),(0,C.jsx)(i.default,{style:b.input,placeholder:"Que voulez-vous \xe9couter ?",placeholderTextColor:S.COLORS.subtext,value:t,onChangeText:c,onSubmitEditing:()=>{I&&!O.includes(t.trim())&&w([t.trim(),...O].slice(0,6))},returnKeyType:"search",autoCorrect:!1}),t.length>0&&(0,C.jsx)(a.default,{onPress:()=>c(""),children:(0,C.jsx)(u.Ionicons,{name:"close-circle",size:20,color:S.COLORS.subtext})})]}),0===I.length?(0,C.jsxs)(r.default,{children:[O.length>0&&(0,C.jsxs)(r.default,{children:[(0,C.jsx)(s.default,{style:b.sectionTitle,children:"Recherches r\xe9centes"}),(0,C.jsx)(r.default,{style:b.recents,children:O.map(e=>(0,C.jsxs)(x.default,{style:b.recentChip,onPress:()=>c(e),children:[(0,C.jsx)(u.Ionicons,{name:"time-outline",size:14,color:S.COLORS.subtext}),(0,C.jsx)(s.default,{style:b.recentText,children:e})]},e))})]}),(0,C.jsx)(s.default,{style:b.sectionTitle,children:"Parcourir tout"}),(0,C.jsx)(r.default,{style:b.categories,children:R.map(e=>(0,C.jsxs)(a.default,{style:[b.category,{backgroundColor:e.color}],children:[(0,C.jsx)(s.default,{style:b.categoryName,children:e.name}),(0,C.jsx)(n.default,{source:{uri:e.cover},style:b.categoryCover})]},e.name))})]}):(0,C.jsxs)(r.default,{children:[!A&&(0,C.jsxs)(s.default,{style:b.noResult,children:["Aucun r\xe9sultat local pour \xab ",t.trim()," \xbb \u2014 voir les r\xe9sultats YouTube ci-dessous"]}),W.tracks.length>0&&(0,C.jsxs)(r.default,{children:[(0,C.jsx)(s.default,{style:b.sectionTitle,children:"Titres"}),W.tracks.map(e=>{const t=f.TRACKS.findIndex(t=>t.id===e.id);return(0,C.jsx)(h.default,{track:e,queue:f.TRACKS,index:t},e.id)})]}),W.artists.length>0&&(0,C.jsxs)(r.default,{children:[(0,C.jsx)(s.default,{style:b.sectionTitle,children:"Artistes"}),W.artists.map(e=>{const t=f.TRACKS.find(t=>t.artist===e);return(0,C.jsxs)(r.default,{style:b.artistRow,children:[(0,C.jsx)(n.default,{source:{uri:t.cover},style:b.artistAvatar}),(0,C.jsx)(s.default,{style:b.artistName,children:e})]},e)})]}),W.playlists.length>0&&(0,C.jsxs)(r.default,{children:[(0,C.jsx)(s.default,{style:b.sectionTitle,children:"Playlists"}),W.playlists.map(e=>(0,C.jsxs)(r.default,{style:b.artistRow,children:[(0,C.jsx)(n.default,{source:{uri:e.cover},style:b.playlistCover}),(0,C.jsxs)(r.default,{children:[(0,C.jsx)(s.default,{style:b.artistName,children:e.name}),(0,C.jsxs)(s.default,{style:b.playlistSub,children:["Playlist \xb7 ",e.count," titres"]})]})]},e.id))]}),(0,C.jsx)(s.default,{style:b.sectionTitle,children:"R\xe9sultats YouTube"}),v&&(0,C.jsx)(s.default,{style:b.ytState,children:"Recherche sur YouTube\u2026"}),!v&&T.map(t=>(0,C.jsxs)(x.default,{style:b.ytRow,onPress:()=>{H({id:`yt-${t.id}`,title:t.title,artist:t.channel,cover:t.cover,duration:0,downloaded:!1,youtubeId:t.id}),e.navigate("NowPlaying")},children:[(0,C.jsx)(n.default,{source:{uri:t.cover},style:b.ytThumb}),(0,C.jsxs)(r.default,{style:{flex:1},children:[(0,C.jsx)(s.default,{style:b.ytTitle,numberOfLines:2,children:t.title}),(0,C.jsx)(s.default,{style:b.ytChannel,numberOfLines:1,children:t.channel})]}),(0,C.jsx)(u.Ionicons,{name:"logo-youtube",size:18,color:S.COLORS.subtext})]},t.id)),!v&&!T.length&&(0,C.jsx)(s.default,{style:b.ytState,children:"R\xe9sultats YouTube indisponibles : d\xe9ployez la Cloud Function Firebase (voir README) ou lancez l'app en natif."})]})]})})};var t,o=(function(e,o){if(!o&&e&&e.__esModule)return e;var r,s,i=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(s in e)"default"!==s&&{}.hasOwnProperty.call(e,s)&&((r=i&&Object.getOwnPropertyDescriptor(e,s))&&(r.get||r.set)?i(l,s,r):l[s]=e[s]);return l})(_r(d[1])),r=e(_r(d[2])),s=e(_r(d[3])),i=e(_r(d[4])),l=e(_r(d[5])),a=e(_r(d[6])),n=e(_r(d[7])),c=(e(_r(d[8])),e(_r(d[9]))),u=_r(d[10]),f=_r(d[11]),h=e(_r(d[12])),p=e(_r(d[13])),x=e(_r(d[14])),y=_r(d[15]),j=_r(d[16]),S=_r(d[17]),C=_r(d[18]);const R=[{name:"Pop",color:"#8d67ab",cover:"https://picsum.photos/seed/pop/200/200"},{name:"Hip-Hop",color:"#1ed760",cover:"https://picsum.photos/seed/hiphop/200/200"},{name:"Rock",color:"#e13300",cover:"https://picsum.photos/seed/rock/200/200"},{name:"\xc9lectro",color:"#148aee",cover:"https://picsum.photos/seed/electro/200/200"},{name:"Jazz",color:"#d4a017",cover:"https://picsum.photos/seed/jazz/200/200"},{name:"Fran\xe7ais",color:"#e05d9d",cover:"https://picsum.photos/seed/french/200/200"}];const b=c.default.create({outer:{flex:1,backgroundColor:S.COLORS.bg},container:{width:"100%",flex:1},titleRow:{flexDirection:"row",alignItems:"center",justifyContent:"space-between",paddingRight:16,paddingTop:60,paddingBottom:16},title:{color:S.COLORS.text,fontSize:28,fontWeight:"800",paddingLeft:16},searchBox:{flexDirection:"row",alignItems:"center",backgroundColor:"#1f1f1f",borderRadius:500,marginHorizontal:16,paddingHorizontal:14,paddingVertical:10,gap:8},input:{flex:1,color:S.COLORS.text,fontSize:16},sectionTitle:{color:S.COLORS.text,fontSize:20,fontWeight:"800",paddingHorizontal:16,marginTop:24,marginBottom:8},recents:{flexDirection:"row",flexWrap:"wrap",gap:8,paddingHorizontal:16},recentChip:{flexDirection:"row",alignItems:"center",gap:6,backgroundColor:S.COLORS.card,borderRadius:500,paddingVertical:8,paddingHorizontal:12},recentText:{color:S.COLORS.text,fontSize:13,fontWeight:"600"},categories:{flexDirection:"row",flexWrap:"wrap",paddingHorizontal:16,gap:10},category:{width:"47%",height:100,borderRadius:8,padding:12,justifyContent:"flex-end",overflow:"hidden"},categoryName:{color:"#fff",fontWeight:"700",fontSize:16},categoryCover:{position:"absolute",right:-12,bottom:-12,width:64,height:64,borderRadius:4,transform:[{rotate:"25deg"}],shadowColor:"#000",shadowOpacity:.4,shadowRadius:6},noResult:{color:S.COLORS.text,fontSize:18,fontWeight:"700",paddingHorizontal:16,marginTop:24},noResultSub:{color:S.COLORS.subtext,fontSize:14,paddingHorizontal:16,marginTop:8},artistRow:{flexDirection:"row",alignItems:"center",gap:12,paddingVertical:8,paddingHorizontal:16},artistAvatar:{width:48,height:48,borderRadius:24,backgroundColor:S.COLORS.card},artistName:{color:S.COLORS.text,fontSize:16,fontWeight:"600"},playlistCover:{width:48,height:48,borderRadius:4,backgroundColor:S.COLORS.card},playlistSub:{color:S.COLORS.subtext,fontSize:13,marginTop:2},ytState:{color:S.COLORS.subtext,fontSize:14,paddingHorizontal:16},ytRow:{flexDirection:"row",alignItems:"center",gap:12,paddingVertical:8,paddingHorizontal:16},ytThumb:{width:100,height:56,borderRadius:6,backgroundColor:S.COLORS.card},ytTitle:{color:S.COLORS.text,fontSize:15,fontWeight:"600"},ytChannel:{color:S.COLORS.subtext,fontSize:13,marginTop:2},iframeWrap:{paddingHorizontal:16,marginTop:4}})},567,[1,16,131,160,568,277,554,319,85,29,425,531,563,566,564,514,532,556,423]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=void 0;var t,n=S(_r(d[1])),r=e(_r(d[2])),o=S(_r(d[3])),a=e(_r(d[4])),l=e(_r(d[5])),u=e(_r(d[6])),s=e(_r(d[7])),c=e(_r(d[8])),p=e(_r(d[9])),h=_r(d[10]),v=e(_r(d[11])),f=e(_r(d[12]));function S(e,n){if(!n&&e&&e.__esModule)return e;var r,o,a=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(o in e)"default"!==o&&{}.hasOwnProperty.call(e,o)&&((r=a&&Object.getOwnPropertyDescriptor(e,o))&&(r.get||r.set)?a(l,o,r):l[o]=e[o]);return l}var R=(e,t)=>{var n=e.selectionEnd,r=e.selectionStart,o=t.start,a=t.end;return o!==r||a!==n},C=(e,t)=>{if(R(e,t)){var n=t.start,r=t.end;try{e.setSelectionRange(n,r||n)}catch(e){}}},y=Object.assign({},o.defaultProps,o.accessibilityProps,o.clickProps,o.focusProps,o.keyboardProps,o.mouseProps,o.touchProps,o.styleProps,{autoCapitalize:!0,autoComplete:!0,autoCorrect:!0,autoFocus:!0,defaultValue:!0,disabled:!0,lang:!0,maxLength:!0,onChange:!0,onScroll:!0,placeholder:!0,pointerEvents:!0,readOnly:!0,rows:!0,spellCheck:!0,value:!0,type:!0}),b=e=>(0,a.default)(e,y);function x(e){return e.isComposing||229===e.keyCode}var k=null,w=n.forwardRef((e,t)=>{var o,a,v=e.autoCapitalize,S=void 0===v?'sentences':v,R=e.autoComplete,y=e.autoCompleteType,w=e.autoCorrect,E=void 0===w||w,O=e.blurOnSubmit,P=e.caretHidden,M=e.clearTextOnFocus,_=e.dir,F=e.editable,z=e.enterKeyHint,j=e.inputMode,D=e.keyboardType,H=e.multiline,K=void 0!==H&&H,L=e.numberOfLines,N=e.onBlur,W=e.onChange,q=e.onChangeText,A=e.onContentSizeChange,B=e.onFocus,G=e.onKeyPress,I=e.onLayout,$=e.onMoveShouldSetResponder,V=e.onMoveShouldSetResponderCapture,J=e.onResponderEnd,Q=e.onResponderGrant,U=e.onResponderMove,X=e.onResponderReject,Y=e.onResponderRelease,Z=e.onResponderStart,ee=e.onResponderTerminate,te=e.onResponderTerminationRequest,ne=e.onScrollShouldSetResponder,re=e.onScrollShouldSetResponderCapture,oe=e.onSelectionChange,ae=e.onSelectionChangeShouldSetResponder,le=e.onSelectionChangeShouldSetResponderCapture,ue=e.onStartShouldSetResponder,de=e.onStartShouldSetResponderCapture,ie=e.onSubmitEditing,se=e.placeholderTextColor,ce=e.readOnly,pe=void 0!==ce&&ce,he=e.returnKeyType,ve=e.rows,fe=e.secureTextEntry,Se=void 0!==fe&&fe,Re=e.selection,Ce=e.selectTextOnFocus,ge=e.showSoftInputOnFocus,ye=e.spellCheck;if(null!=j)a=j,o='email'===j?'email':'tel'===j?'tel':'search'===j?'search':'url'===j?'url':'text';else if(null!=D)switch(D){case'email-address':o='email';break;case'number-pad':case'numeric':a='numeric';break;case'decimal-pad':a='decimal';break;case'phone-pad':o='tel';break;case'search':case'web-search':o='search';break;case'url':o='url';break;default:o='text'}Se&&(o='password');var me=n.useRef({height:null,width:null}),be=n.useRef(null),xe=n.useRef(null),ke=n.useRef(!1);n.useEffect(()=>{be.current&&xe.current&&C(be.current,xe.current),ke.current=Se},[Se]);var we=n.useCallback(e=>{if(K&&A&&null!=e){var t=e.scrollHeight,n=e.scrollWidth;t===me.current.height&&n===me.current.width||(me.current.height=t,me.current.width=n,A({nativeEvent:{contentSize:{height:me.current.height,width:me.current.width}}}))}},[K,A]),Te=n.useMemo(()=>e=>{null!=e&&(e.clear=function(){null!=e&&(e.value='')},e.isFocused=function(){return null!=e&&f.default.currentlyFocusedField()===e},we(e))},[we]);(0,u.default)(()=>{var e=be.current;null!=e&&null!=Re&&C(e,Re),document.activeElement===e&&(f.default._currentlyFocusedNode=e)},[be,Re]);var Ee=K?'textarea':'input';(0,l.default)(be,I),(0,p.default)(be,{onMoveShouldSetResponder:$,onMoveShouldSetResponderCapture:V,onResponderEnd:J,onResponderGrant:Q,onResponderMove:U,onResponderReject:X,onResponderRelease:Y,onResponderStart:Z,onResponderTerminate:ee,onResponderTerminationRequest:te,onScrollShouldSetResponder:ne,onScrollShouldSetResponderCapture:re,onSelectionChangeShouldSetResponder:ae,onSelectionChangeShouldSetResponderCapture:le,onStartShouldSetResponder:ue,onStartShouldSetResponderCapture:de});var Oe=(0,h.useLocaleContext)().direction,Pe=b(e);Pe.autoCapitalize=S,Pe.autoComplete=R||y||'on',Pe.autoCorrect=E?'on':'off',Pe.dir=void 0!==_?_:'auto',Pe.enterKeyHint=z||he,Pe.inputMode=a,Pe.onBlur=function(e){f.default._currentlyFocusedNode=null,N&&(e.nativeEvent.text=e.target.value,N(e))},Pe.onChange=function(e){var t=e.target,n=t.value;e.nativeEvent.text=n,we(t),W&&W(e),q&&q(n)},Pe.onFocus=function(e){var t=e.target;B&&(e.nativeEvent.text=t.value,B(e)),null!=t&&(f.default._currentlyFocusedNode=t,M&&(t.value=''),Ce&&(null!=k&&clearTimeout(k),k=setTimeout(()=>{null!=t&&document.activeElement===t&&t.select()},0)))},Pe.onKeyDown=function(e){var t=e.target;e.stopPropagation();var n=null==O?!K:O,r=e.nativeEvent,o=x(r);G&&G(e),'Enter'!==e.key||e.shiftKey||o||e.isDefaultPrevented()||(!O&&K||!ie||(e.preventDefault(),r.text=e.target.value,ie(e)),n&&null!=t&&setTimeout(()=>t.blur(),0))},Pe.onSelect=function(e){try{var t=e.target,n={start:t.selectionStart,end:t.selectionEnd};oe&&(e.nativeEvent.selection=n,e.nativeEvent.text=e.target.value,oe(e)),ke.current===Se&&(xe.current=n)}catch(e){}},Pe.readOnly=!0===pe||!1===F,Pe.rows=K?null!=ve?ve:L:1,Pe.spellCheck=null!=ye?ye:E,Pe.style=[{'--placeholderTextColor':se},T.textinput$raw,T.placeholder,e.style,P&&T.caretHidden],Pe.type=K?void 0:o,Pe.virtualkeyboardpolicy=!1===ge?'manual':'auto';var Me=(0,c.default)(Pe),Fe=(0,s.default)(be,Me,Te,t);Pe.ref=Fe;var ze=null!=e.lang?(0,h.getLocaleDirection)(e.lang):null,je=e.dir||ze||Oe;return(0,r.default)(Ee,Pe,{writingDirection:je})});w.displayName='TextInput',w.State=f.default;var T=v.default.create({textinput$raw:{MozAppearance:'textfield',WebkitAppearance:'none',backgroundColor:'transparent',border:'0 solid black',borderRadius:0,boxSizing:'border-box',font:'14px System',margin:0,padding:0,resize:'none'},placeholder:{placeholderTextColor:'var(--placeholderTextColor)'},caretHidden:{caretColor:'transparent'}});_e.default=w},568,[1,16,132,140,141,142,143,144,146,148,138,29,279]);
+__d(function(g,r,_i,a,m,e,d){var t=r(d[0]);Object.defineProperty(e,"__esModule",{value:!0}),e.default=function({navigation:t}){const c=u.TRACKS.filter(t=>t.downloaded);return(0,j.jsx)(l.default,{style:b.outer,children:(0,j.jsxs)(n.default,{style:b.container,contentContainerStyle:{paddingBottom:24},children:[(0,j.jsxs)(l.default,{style:b.header,children:[(0,j.jsx)(o.default,{onPress:()=>t.navigate("Login"),children:(0,j.jsx)(h.default,{size:32})}),(0,j.jsx)(i.default,{style:b.title,children:"Biblioth\xe8que"}),(0,j.jsx)(l.default,{style:{flex:1}}),(0,j.jsx)(y.default,{})]}),(0,j.jsxs)(l.default,{style:b.subHeader,children:[(0,j.jsx)(f.Ionicons,{name:"search",size:18,color:p.COLORS.subtext}),(0,j.jsx)(i.default,{style:b.sortText,children:"R\xe9cents"})]}),(0,j.jsx)(i.default,{style:b.sectionTitle,children:"Playlists"}),u.PLAYLISTS.map(t=>(0,j.jsxs)(o.default,{style:b.playlistRow,children:[(0,j.jsx)(s.default,{source:{uri:t.cover},style:b.playlistCover}),(0,j.jsxs)(l.default,{style:{flex:1},children:[(0,j.jsx)(i.default,{style:b.playlistName,children:t.name}),(0,j.jsxs)(i.default,{style:b.playlistSub,children:["Playlist \xb7 ",t.count," titres"]})]}),(0,j.jsx)(f.Ionicons,{name:"chevron-forward",size:20,color:"#b3b3b3"})]},t.id)),(0,j.jsxs)(i.default,{style:b.sectionTitle,children:["T\xe9l\xe9charg\xe9s (",c.length,")"]}),c.map(t=>{const l=u.TRACKS.findIndex(l=>l.id===t.id);return(0,j.jsx)(x.default,{track:t,queue:u.TRACKS,index:l},t.id)}),(0,j.jsx)(i.default,{style:b.sectionTitle,children:"Tous les titres"}),u.TRACKS.map((t,l)=>(0,j.jsx)(x.default,{track:t,queue:u.TRACKS,index:l},t.id))]})})};t(r(d[1]));var l=t(r(d[2])),i=t(r(d[3])),n=t(r(d[4])),o=t(r(d[5])),s=t(r(d[6])),c=t(r(d[7])),f=r(d[8]),u=r(d[9]),x=t(r(d[10])),h=t(r(d[11])),y=t(r(d[12])),p=r(d[13]),j=r(d[14]);const b=c.default.create({outer:{flex:1,backgroundColor:"#121212",alignItems:"center"},container:{width:"100%",maxWidth:860,backgroundColor:"#121212"},header:{flexDirection:"row",alignItems:"center",gap:12,paddingHorizontal:16,paddingTop:60,paddingBottom:12},title:{color:p.COLORS.text,fontSize:28,fontWeight:"800"},subHeader:{flexDirection:"row",alignItems:"center",gap:8,paddingHorizontal:16,paddingBottom:8},sortText:{color:p.COLORS.subtext,fontSize:14,fontWeight:"600"},sectionTitle:{color:"#fff",fontSize:18,fontWeight:"700",paddingHorizontal:16,marginTop:20,marginBottom:8},playlistRow:{flexDirection:"row",alignItems:"center",paddingVertical:8,paddingHorizontal:16},playlistCover:{width:56,height:56,borderRadius:6,backgroundColor:"#282828"},playlistName:{color:"#fff",fontSize:16,fontWeight:"600",marginLeft:12},playlistSub:{color:"#b3b3b3",fontSize:13,marginLeft:12,marginTop:2}})},569,[1,16,131,160,277,554,319,29,425,531,563,557,566,556,423]);
+__d(function(g,_r,i,_a,_m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({navigation:e}){const{track:t,isPlaying:f,position:I,duration:k,shuffle:O,repeat:T,liked:v,isLocal:P,togglePlay:S,seekTo:C,next:W,previous:_,toggleShuffle:D,cycleRepeat:R,toggleLike:B}=(0,x.usePlayer)();if(!t)return(0,m.jsx)(n.default,{style:z.empty,children:(0,m.jsx)(r.default,{style:{color:"#b3b3b3"},children:"Aucune musique en cours"})});const L=!!v[t.id],M=Math.min(.82*b,440),E=(0,o.useRef)(new a.default.Value(0)).current;return(0,o.useEffect)(()=>{a.default.spring(E,{toValue:1,useNativeDriver:!0,speed:10,bounciness:5}).start()},[t?.id]),(0,m.jsxs)(n.default,{style:z.container,children:[(0,m.jsx)(u.default,{barStyle:"light-content"}),(0,m.jsx)(s.default,{source:{uri:t.cover},style:z.background}),(0,m.jsx)(h.LinearGradient,{colors:["rgba(0,0,0,0.15)","rgba(0,0,0,0.55)","#121212"],style:c.default.absoluteFill}),(0,m.jsxs)(n.default,{style:z.header,children:[(0,m.jsx)(l.default,{onPress:()=>e.goBack(),style:z.headerBtn,children:(0,m.jsx)(p.Ionicons,{name:"chevron-down",size:30,color:"#fff"})}),(0,m.jsx)(r.default,{style:z.headerTitle,children:"EN COURS DE LECTURE"}),(0,m.jsx)(l.default,{style:z.headerBtn,children:(0,m.jsx)(p.Ionicons,{name:"ellipsis-horizontal",size:24,color:"#fff"})})]}),(0,m.jsx)(n.default,{style:z.artworkWrap,children:(0,m.jsx)(a.default.Image,{source:{uri:t.cover},style:[z.artwork,{width:M,height:M,opacity:E,transform:[{scale:E.interpolate({inputRange:[0,1],outputRange:[.85,1]})}]}]})}),(0,m.jsxs)(n.default,{style:z.lower,children:[(0,m.jsxs)(n.default,{style:z.meta,children:[(0,m.jsxs)(n.default,{style:{flex:1},children:[(0,m.jsx)(r.default,{style:z.title,numberOfLines:1,children:t.title}),(0,m.jsx)(r.default,{style:z.artist,numberOfLines:1,children:t.artist})]}),(0,m.jsx)(l.default,{onPress:()=>B(t.id),children:(0,m.jsx)(p.Ionicons,{name:L?"heart":"heart-outline",size:28,color:L?"#1ed760":"#fff"})})]}),(0,m.jsxs)(n.default,{style:z.progressWrap,children:[(0,m.jsx)(j.default,{value:I,maximum:k||1,onSeek:e=>C(e)}),(0,m.jsxs)(n.default,{style:z.times,children:[(0,m.jsx)(r.default,{style:z.time,children:w(I)}),(0,m.jsx)(r.default,{style:z.time,children:w(k)})]})]}),(0,m.jsxs)(n.default,{style:z.controls,children:[(0,m.jsx)(y.default,{onPress:D,children:(0,m.jsx)(p.Ionicons,{name:"shuffle",size:26,color:O?"#1ed760":"#b3b3b3"})}),(0,m.jsx)(y.default,{onPress:_,children:(0,m.jsx)(p.Ionicons,{name:"play-skip-back",size:36,color:"#fff"})}),(0,m.jsx)(y.default,{style:z.playBtn,onPress:S,children:(0,m.jsx)(p.Ionicons,{name:f?"pause":"play",size:40,color:"#000"})}),(0,m.jsx)(y.default,{onPress:W,children:(0,m.jsx)(p.Ionicons,{name:"play-skip-forward",size:36,color:"#fff"})}),(0,m.jsx)(y.default,{onPress:R,children:(0,m.jsxs)(n.default,{children:[(0,m.jsx)(p.Ionicons,{name:"repeat",size:26,color:"off"!==T?"#1ed760":"#b3b3b3"}),"one"===T&&(0,m.jsx)(r.default,{style:z.repeatOne,children:"1"})]})})]}),(0,m.jsxs)(n.default,{style:z.source,children:[(0,m.jsx)(p.Ionicons,{name:P?"musical-notes":"logo-youtube",size:14,color:"#b3b3b3"}),(0,m.jsx)(r.default,{style:z.sourceText,children:P?"Lecture depuis le t\xe9l\xe9chargement local":"Lecture en streaming via YouTube"})]}),(0,m.jsxs)(n.default,{style:z.bottomIcons,children:[(0,m.jsx)(p.Ionicons,{name:"phone-portrait-outline",size:22,color:"#b3b3b3"}),(0,m.jsx)(p.Ionicons,{name:"share-outline",size:22,color:"#b3b3b3"})]})]})]})};var t,o=(function(e,o){if(!o&&e&&e.__esModule)return e;var n,r,s=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(r in e)"default"!==r&&{}.hasOwnProperty.call(e,r)&&((n=s&&Object.getOwnPropertyDescriptor(e,r))&&(n.get||n.set)?s(l,r,n):l[r]=e[r]);return l})(_r(d[1])),n=e(_r(d[2])),r=e(_r(d[3])),s=e(_r(d[4])),l=e(_r(d[5])),a=e(_r(d[6])),c=e(_r(d[7])),f=e(_r(d[8])),u=e(_r(d[9])),h=_r(d[10]),p=_r(d[11]),x=_r(d[12]),j=e(_r(d[13])),y=e(_r(d[14])),m=_r(d[15]);const{width:b}=f.default.get("window"),w=e=>{const t=Math.floor((e||0)/1e3);return`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`};const z=c.default.create({container:{flex:1,backgroundColor:"#121212"},empty:{flex:1,backgroundColor:"#121212",alignItems:"center",justifyContent:"center"},background:Object.assign({},c.default.absoluteFillObject,{width:b,height:"100%",resizeMode:"cover"}),header:{flexDirection:"row",alignItems:"center",justifyContent:"space-between",paddingHorizontal:12,paddingTop:48,paddingBottom:8},headerBtn:{padding:6},headerTitle:{color:"#fff",fontSize:12,fontWeight:"700",letterSpacing:1},artworkWrap:{alignItems:"center",marginTop:24,marginBottom:28},lower:{width:"100%",maxWidth:560,alignSelf:"center"},artwork:{borderRadius:8,shadowColor:"#000",shadowOpacity:.5,shadowRadius:24,shadowOffset:{width:0,height:12}},meta:{flexDirection:"row",alignItems:"center",paddingHorizontal:24},title:{color:"#fff",fontSize:24,fontWeight:"700"},artist:{color:"#d9d9d9",fontSize:18,marginTop:4},progressWrap:{paddingHorizontal:24,marginTop:24},times:{flexDirection:"row",justifyContent:"space-between",marginTop:-4},time:{color:"#d9d9d9",fontSize:12},controls:{flexDirection:"row",alignItems:"center",justifyContent:"space-around",paddingHorizontal:24,marginTop:16},playBtn:{width:72,height:72,borderRadius:36,backgroundColor:"#fff",alignItems:"center",justifyContent:"center"},repeatOne:{position:"absolute",top:-4,right:-2,color:"#1ed760",fontSize:11,fontWeight:"700"},source:{flexDirection:"row",alignItems:"center",justifyContent:"center",marginTop:20,gap:6},sourceText:{color:"#b3b3b3",fontSize:12},bottomIcons:{flexDirection:"row",justifyContent:"space-between",paddingHorizontal:28,marginTop:18}})},570,[1,16,131,160,319,554,266,29,157,571,420,425,514,561,564,423]);
+__d(function(g,r,i,a,m,e,d){Object.defineProperty(e,"__esModule",{value:!0}),e.default=void 0;var t=()=>{};function n(){return null}n.setBackgroundColor=t,n.setBarStyle=t,n.setHidden=t,n.setNetworkActivityIndicatorVisible=t,n.setTranslucent=t;e.default=n},571,[]);
+__d(function(g,_r,i,_a,m,_e,d){var e=_r(d[0]);Object.defineProperty(_e,"__esModule",{value:!0}),_e.default=function({navigation:e}){const[t,l]=(0,r.useState)(""),[O,C]=(0,r.useState)(""),[j,R]=(0,r.useState)(""),[T,k]=(0,r.useState)(null),[z,L]=(0,r.useState)(""),[P,v]=(0,r.useState)(!1);(0,r.useEffect)(()=>{if(!f.configured||!f.auth)return;return(0,u.onAuthStateChanged)(f.auth,k)},[]);const w=async e=>{L(""),v(!0);try{"signup"===e?await(0,x.createAccount)(t.trim(),O,j.trim()):await(0,x.signIn)(t.trim(),O)}catch(e){L(e.message||"Erreur de connexion")}finally{v(!1)}};return(0,h.jsxs)(s.default,{style:S.container,contentContainerStyle:S.content,children:[(0,h.jsx)(c.default,{onPress:()=>e.goBack(),style:S.back,children:(0,h.jsx)(o.default,{style:S.backText,children:"\u2190 Retour"})}),(0,h.jsxs)(n.default,{style:S.logoRow,children:[(0,h.jsx)(y.default,{size:48}),(0,h.jsx)(o.default,{style:S.title,children:"Ustify"})]}),!f.configured&&(0,h.jsx)(o.default,{style:S.warn,children:"Firebase non configur\xe9 : renseignez firebaseConfig.js avec les cl\xe9s de votre projet Firebase pour activer les comptes."}),T?(0,h.jsxs)(n.default,{style:S.card,children:[(0,h.jsx)(o.default,{style:S.cardTitle,children:"Connect\xe9"}),(0,h.jsx)(o.default,{style:S.cardText,children:T.email}),(0,h.jsx)(b.default,{style:S.btnSecondary,onPress:async()=>{await(0,x.logOut)()},children:(0,h.jsx)(o.default,{style:S.btnSecondaryText,children:"Se d\xe9connecter"})})]}):(0,h.jsxs)(n.default,{style:S.card,children:[(0,h.jsx)(a.default,{style:S.input,placeholder:"Nom (inscription)",placeholderTextColor:p.COLORS.subtext,value:j,onChangeText:R}),(0,h.jsx)(a.default,{style:S.input,placeholder:"E-mail",placeholderTextColor:p.COLORS.subtext,autoCapitalize:"none",keyboardType:"email-address",value:t,onChangeText:l}),(0,h.jsx)(a.default,{style:S.input,placeholder:"Mot de passe",placeholderTextColor:p.COLORS.subtext,secureTextEntry:!0,value:O,onChangeText:C}),z?(0,h.jsx)(o.default,{style:S.error,children:z}):null,(0,h.jsx)(b.default,{style:S.btnPrimary,onPress:()=>w("signin"),children:(0,h.jsx)(o.default,{style:S.btnPrimaryText,children:P?"\u2026":"Se connecter"})}),(0,h.jsx)(b.default,{style:S.btnSecondary,onPress:()=>w("signup"),children:(0,h.jsx)(o.default,{style:S.btnSecondaryText,children:"Cr\xe9er un compte"})})]})]})};var t,r=(function(e,r){if(!r&&e&&e.__esModule)return e;var n,o,a=Object.defineProperty,l={__proto__:null,default:e};if(Object(e)!==e)return l;if(t||"function"!=typeof WeakMap||(t=new WeakMap),t){if(t.has(e))return t.get(e);t.set(e,l)}for(o in e)"default"!==o&&{}.hasOwnProperty.call(e,o)&&((n=a&&Object.getOwnPropertyDescriptor(e,o))&&(n.get||n.set)?a(l,o,n):l[o]=e[o]);return l})(_r(d[1])),n=e(_r(d[2])),o=e(_r(d[3])),a=e(_r(d[4])),l=e(_r(d[5])),s=e(_r(d[6])),c=e(_r(d[7])),u=_r(d[8]),f=_r(d[9]),x=_r(d[10]),y=e(_r(d[11])),b=e(_r(d[12])),p=_r(d[13]),h=_r(d[14]);const S=l.default.create({container:{flex:1,backgroundColor:p.COLORS.bg},content:{padding:24,paddingTop:60},back:{marginBottom:16},backText:{color:p.COLORS.subtext,fontSize:15},logoRow:{flexDirection:"row",alignItems:"center",gap:12,marginBottom:24},title:{color:p.COLORS.text,fontSize:30,fontWeight:"800"},warn:{color:"#e0a030",backgroundColor:"rgba(224,160,48,0.12)",padding:12,borderRadius:8,marginBottom:16,fontSize:13},card:{backgroundColor:p.COLORS.card,borderRadius:12,padding:20,gap:12},cardTitle:{color:p.COLORS.text,fontSize:20,fontWeight:"800"},cardText:{color:p.COLORS.subtext,fontSize:15,marginBottom:8},input:{backgroundColor:"#1f1f1f",borderRadius:8,paddingHorizontal:14,paddingVertical:12,color:p.COLORS.text,fontSize:16},error:{color:"#f87171",fontSize:13},btnPrimary:{backgroundColor:p.COLORS.green,borderRadius:500,paddingVertical:13,alignItems:"center"},btnPrimaryText:{color:"#000",fontWeight:"800",fontSize:15},btnSecondary:{borderWidth:1,borderColor:"#3e3e3e",borderRadius:500,paddingVertical:12,alignItems:"center"},btnSecondaryText:{color:p.COLORS.text,fontWeight:"700",fontSize:15}})},572,[1,16,131,160,568,29,277,554,544,548,532,557,564,556,423]);
 __r(0);
