@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Music App",
+    "slug": "music-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#121212",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "experiments": {
+      "baseUrl": "/Ustify/"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "Ustify",
+      "shortName": "Ustify",
+      "backgroundColor": "#121212",
+      "themeColor": "#1DB954"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.musicapp.stream"
+    },
+    "android": {
+      "package": "com.musicapp.stream",
+      "adaptiveIcon": {
+        "backgroundColor": "#121212"
+      }
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
