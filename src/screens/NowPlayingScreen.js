@@ -94,7 +94,7 @@ export default function NowPlayingScreen({ navigation }) {
           <Ionicons
             name={isLiked ? "heart" : "heart-outline"}
             size={28}
-            color={isLiked ? "#1DB954" : "#fff"}
+            color={isLiked ? "#1ed760" : "#fff"}
           />
         </TouchableOpacity>
       </View>
@@ -116,7 +116,7 @@ export default function NowPlayingScreen({ navigation }) {
           <Ionicons
             name="shuffle"
             size={26}
-            color={shuffle ? "#1DB954" : "#b3b3b3"}
+            color={shuffle ? "#1ed760" : "#b3b3b3"}
           />
         </TouchableOpacity>
         <TouchableOpacity onPress={previous}>
@@ -137,7 +137,7 @@ export default function NowPlayingScreen({ navigation }) {
             <Ionicons
               name="repeat"
               size={26}
-              color={repeat !== "off" ? "#1DB954" : "#b3b3b3"}
+              color={repeat !== "off" ? "#1ed760" : "#b3b3b3"}
             />
             {repeat === "one" && (
               <Text style={styles.repeatOne}>1</Text>
@@ -238,7 +238,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: -4,
     right: -2,
-    color: "#1DB954",
+    color: "#1ed760",
     fontSize: 11,
     fontWeight: "700",
   },

@@ -14,12 +14,15 @@ import { usePlayer } from "../context/PlayerContext";
 
 export default function HomeScreen({ navigation }) {
   const { playTracks } = usePlayer();
+  const hour = new Date().getHours();
+  const greeting =
+    hour < 12 ? "Bonjour" : hour < 18 ? "Bon après-midi" : "Bonsoir";
 
   return (
     <View style={styles.outer}>
       <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
       <View style={styles.header}>
-        <Text style={styles.greeting}>Bonsoir</Text>
+        <Text style={styles.greeting}>{greeting}</Text>
         <View style={styles.headerIcons}>
           <Ionicons name="notifications-outline" size={24} color="#fff" />
           <Ionicons name="time-outline" size={24} color="#fff" />
@@ -50,7 +53,7 @@ export default function HomeScreen({ navigation }) {
           navigation.navigate("NowPlaying");
         }}
       >
-        <Ionicons name="play-circle" size={28} color="#1DB954" />
+        <Ionicons name="play-circle" size={28} color="#1ed760" />
         <Text style={styles.playAllText}>Tout lire</Text>
       </TouchableOpacity>
       </ScrollView>
@@ -81,7 +84,7 @@ const styles = StyleSheet.create({
     width: "47%",
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#242424",
+    backgroundColor: "rgba(255,255,255,0.1)",
     borderRadius: 6,
     overflow: "hidden",
     marginBottom: 8,
@@ -109,9 +112,9 @@ const styles = StyleSheet.create({
     gap: 8,
     marginHorizontal: 16,
     marginTop: 16,
-    backgroundColor: "#1DB95422",
+    backgroundColor: "#1ed76022",
     borderRadius: 24,
     paddingVertical: 12,
   },
-  playAllText: { color: "#1DB954", fontWeight: "700", fontSize: 15 },
+  playAllText: { color: "#1ed760", fontWeight: "700", fontSize: 15 },
 });

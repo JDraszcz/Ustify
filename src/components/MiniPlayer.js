@@ -77,5 +77,5 @@ const styles = StyleSheet.create({
     height: 2,
     backgroundColor: "#333",
   },
-  progressFill: { height: 2, backgroundColor: "#1DB954" },
+  progressFill: { height: 2, backgroundColor: "#1ed760" },
 });

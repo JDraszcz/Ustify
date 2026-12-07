@@ -16,7 +16,7 @@ export default function TrackRow({ track, queue, index }) {
       <Image source={{ uri: track.cover }} style={styles.cover} />
       <View style={styles.info}>
         <Text
-          style={[styles.title, isCurrent && { color: "#1DB954" }]}
+          style={[styles.title, isCurrent && { color: "#1ed760" }]}
           numberOfLines={1}
         >
           {track.title}
@@ -31,7 +31,7 @@ export default function TrackRow({ track, queue, index }) {
         </View>
       </View>
       {isCurrent && isPlaying ? (
-        <Ionicons name="pause" size={22} color="#1DB954" />
+        <Ionicons name="pause" size={22} color="#1ed760" />
       ) : (
         <Ionicons name="play" size={22} color="#fff" />
       )}

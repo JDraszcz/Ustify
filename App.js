@@ -1,5 +1,5 @@
 import React from "react";
-import { View, StyleSheet } from "react-native";
+import { View, StyleSheet, useWindowDimensions } from "react-native";
 import { NavigationContainer } from "@react-navigation/native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
@@ -7,41 +7,70 @@ import { Ionicons } from "@expo/vector-icons";
 import { PlayerProvider } from "./src/context/PlayerContext";
 import YouTubePlayer from "./src/components/YouTubePlayer";
 import MiniPlayer from "./src/components/MiniPlayer";
+import PlayerBar from "./src/components/PlayerBar";
+import Sidebar from "./src/components/Sidebar";
 import HomeScreen from "./src/screens/HomeScreen";
 import SearchScreen from "./src/screens/SearchScreen";
 import LibraryScreen from "./src/screens/LibraryScreen";
 import NowPlayingScreen from "./src/screens/NowPlayingScreen";
+import { COLORS } from "./src/theme";
 
 const Tab = createBottomTabNavigator();
 const Stack = createNativeStackNavigator();
 
+function TabNavigator({ hideTabBar }) {
+  return (
+    <Tab.Navigator
+      screenOptions={({ route }) => ({
+        headerShown: false,
+        tabBarStyle: hideTabBar
+          ? { display: "none" }
+          : {
+              backgroundColor: COLORS.sidebar,
+              borderTopColor: "#282828",
+              height: 64,
+              paddingBottom: 8,
+            },
+        tabBarActiveTintColor: COLORS.text,
+        tabBarInactiveTintColor: COLORS.subtext,
+        tabBarIcon: ({ color, size }) => {
+          const icons = {
+            Accueil: "home",
+            Recherche: "search",
+            Bibliothèque: "library",
+          };
+          return <Ionicons name={icons[route.name]} size={size} color={color} />;
+        },
+      })}
+    >
+      <Tab.Screen name="Accueil" component={HomeScreen} />
+      <Tab.Screen name="Recherche" component={SearchScreen} />
+      <Tab.Screen name="Bibliothèque" component={LibraryScreen} />
+    </Tab.Navigator>
+  );
+}
+
 function Tabs() {
+  const { width } = useWindowDimensions();
+  const wide = width >= 900;
+
+  if (wide) {
+    return (
+      <View style={styles.desktop}>
+        <Sidebar />
+        <View style={styles.desktopMain}>
+          <View style={styles.desktopContent}>
+            <TabNavigator hideTabBar />
+          </View>
+          <PlayerBar />
+        </View>
+      </View>
+    );
+  }
+
   return (
     <View style={styles.tabsContainer}>
-      <View style={styles.centerWrap}>
-        <Tab.Navigator
-        screenOptions={({ route }) => ({
-          headerShown: false,
-          tabBarStyle: styles.tabBar,
-          tabBarActiveTintColor: "#fff",
-          tabBarInactiveTintColor: "#b3b3b3",
-          tabBarIcon: ({ color, size }) => {
-            const icons = {
-              Accueil: "home",
-              Recherche: "search",
-              Bibliothèque: "library",
-            };
-            return (
-              <Ionicons name={icons[route.name]} size={size} color={color} />
-            );
-          },
-        })}
-      >
-        <Tab.Screen name="Accueil" component={HomeScreen} />
-        <Tab.Screen name="Recherche" component={SearchScreen} />
-          <Tab.Screen name="Bibliothèque" component={LibraryScreen} />
-        </Tab.Navigator>
-      </View>
+      <TabNavigator />
       <MiniPlayer />
     </View>
   );
@@ -66,15 +95,13 @@ export default function App() {
 }
 
 const styles = StyleSheet.create({
-  tabsContainer: { flex: 1, backgroundColor: "#121212" },
-  centerWrap: { flex: 1, width: "100%", maxWidth: 860, alignSelf: "center" },
-  tabBar: {
-    backgroundColor: "#000",
-    borderTopColor: "#282828",
-    height: 64,
-    paddingBottom: 8,
-    width: "100%",
-    maxWidth: 860,
-    alignSelf: "center",
+  tabsContainer: { flex: 1, backgroundColor: COLORS.bg },
+  desktop: { flex: 1, flexDirection: "row", backgroundColor: COLORS.sidebar },
+  desktopMain: { flex: 1, padding: 8, paddingBottom: 0, gap: 8 },
+  desktopContent: {
+    flex: 1,
+    backgroundColor: COLORS.bg,
+    borderRadius: 8,
+    overflow: "hidden",
   },
 });

@@ -13,7 +13,7 @@ import TrackRow from "../components/TrackRow";
 
 const CATEGORIES = [
   { name: "Pop", color: "#8d67ab" },
-  { name: "Hip-Hop", color: "#1DB954" },
+  { name: "Hip-Hop", color: "#1ed760" },
   { name: "Rock", color: "#e13300" },
   { name: "Électro", color: "#148aee" },
   { name: "Jazz", color: "#d4a017" },
@@ -33,17 +33,17 @@ export default function SearchScreen({ navigation }) {
       <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 24 }}>
       <Text style={styles.title}>Rechercher</Text>
       <View style={styles.searchBox}>
-        <Ionicons name="search" size={20} color="#000" />
+        <Ionicons name="search" size={20} color="#b3b3b3" />
         <TextInput
           style={styles.input}
           placeholder="Titre, artiste, album..."
-          placeholderTextColor="#666"
+          placeholderTextColor="#b3b3b3"
           value={query}
           onChangeText={setQuery}
         />
         {query.length > 0 && (
           <TouchableOpacity onPress={() => setQuery("")}>
-            <Ionicons name="close-circle" size={20} color="#666" />
+            <Ionicons name="close-circle" size={20} color="#b3b3b3" />
           </TouchableOpacity>
         )}
       </View>
@@ -95,14 +95,14 @@ const styles = StyleSheet.create({
   searchBox: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#fff",
-    borderRadius: 8,
+    backgroundColor: "#1f1f1f",
+    borderRadius: 500,
     marginHorizontal: 16,
-    paddingHorizontal: 12,
+    paddingHorizontal: 14,
     paddingVertical: 10,
     gap: 8,
   },
-  input: { flex: 1, color: "#000", fontSize: 16 },
+  input: { flex: 1, color: "#fff", fontSize: 16 },
   sectionTitle: {
     color: "#fff",
     fontSize: 18,
