@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import {
   View,
   Text,
@@ -6,6 +6,7 @@ import {
   ScrollView,
   TouchableOpacity,
   Image,
+  Platform,
   StyleSheet,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
@@ -13,7 +14,27 @@ import { TRACKS, PLAYLISTS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
 import MenuButton from "../components/MenuButton";
 import Pressable from "../components/Pressable";
+import { usePlayer } from "../context/PlayerContext";
 import { COLORS } from "../theme";
+
+const YT_KEY = "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8";
+
+function collectVideos(node, out, seen) {
+  if (!node || typeof node !== "object") return;
+  if (node.videoId && node.title && node.title.runs && !seen.has(node.videoId)) {
+    seen.add(node.videoId);
+    out.push({
+      id: node.videoId,
+      title: node.title.runs.map((r) => r.text).join(""),
+      channel:
+        (node.longBylineText && node.longBylineText.runs?.[0]?.text) ||
+        (node.ownerText && node.ownerText.runs?.[0]?.text) ||
+        "YouTube",
+      cover: `https://i.ytimg.com/vi/${node.videoId}/hqdefault.jpg`,
+    });
+  }
+  Object.values(node).forEach((v) => collectVideos(v, out, seen));
+}
 
 const CATEGORIES = [
   { name: "Pop", color: "#8d67ab", cover: "https://picsum.photos/seed/pop/200/200" },
@@ -24,10 +45,56 @@ const CATEGORIES = [
   { name: "Français", color: "#e05d9d", cover: "https://picsum.photos/seed/french/200/200" },
 ];
 
-export default function SearchScreen() {
+export default function SearchScreen({ navigation }) {
   const [query, setQuery] = useState("");
   const [recents, setRecents] = useState([]);
+  const [ytResults, setYtResults] = useState([]);
+  const [ytLoading, setYtLoading] = useState(false);
+  const [ytIframe, setYtIframe] = useState(false);
+  const { playYouTubeItem } = usePlayer();
   const q = query.trim().toLowerCase();
+
+  useEffect(() => {
+    if (!q) {
+      setYtResults([]);
+      setYtIframe(false);
+      return;
+    }
+    setYtLoading(true);
+    const t = setTimeout(async () => {
+      try {
+        const res = await fetch(
+          `https://www.youtube.com/youtubei/v1/search?key=${YT_KEY}`,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              context: {
+                client: {
+                  clientName: "WEB",
+                  clientVersion: "2.20241101.00.00",
+                  hl: "fr",
+                  gl: "FR",
+                },
+              },
+              query: query.trim(),
+            }),
+          }
+        );
+        const data = await res.json();
+        const out = [];
+        collectVideos(data, out, new Set());
+        setYtResults(out.slice(0, 12));
+        setYtIframe(false);
+      } catch (e) {
+        setYtResults([]);
+        setYtIframe(true);
+      } finally {
+        setYtLoading(false);
+      }
+    }, 450);
+    return () => clearTimeout(t);
+  }, [q]);
 
   const results = useMemo(() => {
     if (!q) return { tracks: [], playlists: [], artists: [] };
@@ -115,18 +182,14 @@ export default function SearchScreen() {
               ))}
             </View>
           </View>
-        ) : !hasResults ? (
-          <View>
-            <Text style={styles.noResult}>
-              Aucun résultat pour « {query.trim()} »
-            </Text>
-            <Text style={styles.noResultSub}>
-              Les titres non téléchargés sont lus via YouTube : essayez le nom
-              exact du morceau ou de l'artiste.
-            </Text>
-          </View>
         ) : (
           <View>
+            {!hasResults && (
+              <Text style={styles.noResult}>
+                Aucun résultat local pour « {query.trim()} » — voir les résultats
+                YouTube ci-dessous
+              </Text>
+            )}
             {results.tracks.length > 0 && (
               <View>
                 <Text style={styles.sectionTitle}>Titres</Text>
@@ -162,6 +225,53 @@ export default function SearchScreen() {
                     </View>
                   </View>
                 ))}
+              </View>
+            )}
+
+            <Text style={styles.sectionTitle}>Résultats YouTube</Text>
+            {ytLoading && (
+              <Text style={styles.ytState}>Recherche sur YouTube…</Text>
+            )}
+            {!ytLoading &&
+              ytResults.map((v) => (
+                <Pressable
+                  key={v.id}
+                  style={styles.ytRow}
+                  onPress={() => {
+                    playYouTubeItem({
+                      id: `yt-${v.id}`,
+                      title: v.title,
+                      artist: v.channel,
+                      cover: v.cover,
+                      duration: 0,
+                      downloaded: false,
+                      youtubeId: v.id,
+                    });
+                    navigation.navigate("NowPlaying");
+                  }}
+                >
+                  <Image source={{ uri: v.cover }} style={styles.ytThumb} />
+                  <View style={{ flex: 1 }}>
+                    <Text style={styles.ytTitle} numberOfLines={2}>
+                      {v.title}
+                    </Text>
+                    <Text style={styles.ytChannel} numberOfLines={1}>
+                      {v.channel}
+                    </Text>
+                  </View>
+                  <Ionicons name="logo-youtube" size={18} color={COLORS.subtext} />
+                </Pressable>
+              ))}
+            {!ytLoading && ytIframe && Platform.OS === "web" && (
+              <View style={styles.iframeWrap}>
+                {require("react-native-web").unstable_createElement("iframe", {
+                  src: `https://www.youtube.com/results?search_query=${encodeURIComponent(
+                    query.trim()
+                  )}`,
+                  style: { width: "100%", height: 560, border: 0, borderRadius: 8 },
+                  allow: "autoplay; encrypted-media; fullscreen",
+                  title: "resultats-youtube",
+                })}
               </View>
             )}
           </View>
@@ -279,4 +389,21 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.card,
   },
   playlistSub: { color: COLORS.subtext, fontSize: 13, marginTop: 2 },
+  ytState: { color: COLORS.subtext, fontSize: 14, paddingHorizontal: 16 },
+  ytRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    paddingVertical: 8,
+    paddingHorizontal: 16,
+  },
+  ytThumb: {
+    width: 100,
+    height: 56,
+    borderRadius: 6,
+    backgroundColor: COLORS.card,
+  },
+  ytTitle: { color: COLORS.text, fontSize: 15, fontWeight: "600" },
+  ytChannel: { color: COLORS.subtext, fontSize: 13, marginTop: 2 },
+  iframeWrap: { paddingHorizontal: 16, marginTop: 4 },
 });

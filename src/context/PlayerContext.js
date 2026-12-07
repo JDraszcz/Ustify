@@ -186,10 +186,18 @@ export function PlayerProvider({ children }) {
     };
   }, [stopLocal]);
 
+  const playYouTubeItem = useCallback(
+    (item) => {
+      playTrackAt(0, [item]);
+    },
+    [playTrackAt]
+  );
+
   const value = {
     queue,
     index,
     track,
+    playYouTubeItem,
     isPlaying,
     position,
     duration,
