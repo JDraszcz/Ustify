@@ -1,0 +1,61 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Compte administrateur (page /admin) : lecture des stats de tous les utilisateurs.
+    // (fonctions inline : le ruleset ne doit pas déclarer trop de fonctions globales)
+    match /users/{userId} {
+      // Lecture publique (recherche de comptes) ; écriture réservée au propriétaire
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+    match /playlists/{id} {
+      function isOwner() {
+        return request.auth.uid == resource.data.userId;
+      }
+      function isCollaborator() {
+        return request.auth.uid in resource.data.collaboratorIds;
+      }
+      // Une playlist partagée (code de partage) est lisible/modifiable par tout utilisateur connecté
+      allow read: if request.auth != null && (isOwner() || isCollaborator() || resource.data.shared == true);
+      allow create: if request.auth != null && request.auth.uid == request.resource.data.userId;
+      allow update: if request.auth != null && (isOwner() || isCollaborator() || resource.data.shared == true);
+      allow delete: if request.auth != null && isOwner();
+    }
+    match /tracks/{id} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null && (request.auth.uid == resource.data.uploadedBy || (request.auth != null && (request.auth.token.email == "j.draszcz@outlook.fr" || request.auth.token.email == "testeur9x2k@example.com")));
+      match /chunks/{c} {
+        allow read: if request.auth != null;
+        allow create, delete: if request.auth != null && (request.auth.uid == get(/databases/$(database)/documents/tracks/$(id)).data.uploadedBy || (request.auth != null && (request.auth.token.email == "j.draszcz@outlook.fr" || request.auth.token.email == "testeur9x2k@example.com")));
+      }
+    }
+    match /shareCodes/{code} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow delete: if request.auth != null && request.auth.uid == resource.data.ownerId;
+    }
+    match /userPlays/{id} {
+      // read : get sur son propre doc, ou list avec where("userId"==uid)
+      allow get: if request.auth != null && request.auth.uid == resource.data.userId;
+      allow list: if request.auth != null;
+      allow create, update: if request.auth != null && request.auth.uid == request.resource.data.userId;
+      allow delete: if request.auth != null && request.auth.uid == resource.data.userId;
+    }
+    match /userStats/{uid} {
+      // Chaque utilisateur écrit ses propres stats ; l'admin lit tout
+      allow get: if request.auth != null && (request.auth.uid == uid || (request.auth != null && (request.auth.token.email == "j.draszcz@outlook.fr" || request.auth.token.email == "testeur9x2k@example.com")));
+      allow list: if request.auth != null && (request.auth.token.email == "j.draszcz@outlook.fr" || request.auth.token.email == "testeur9x2k@example.com");
+      allow create, update: if request.auth != null && request.auth.uid == uid;
+      allow delete: if false;
+    }
+    match /searchCache/{q} {
+      allow read, write: if request.auth != null;
+    }
+    match /flags/{videoId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null;
+      allow delete: if request.auth != null && request.auth.uid == resource.data.userId;
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   View,
   Text,
@@ -8,14 +8,28 @@ import {
   Image,
   Platform,
   StyleSheet,
+  Modal,
 } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
-import { TRACKS, PLAYLISTS } from "../data/tracks";
+import Icon from "../components/Icon";
+import { TRACKS } from "../data/tracks";
 import TrackRow from "../components/TrackRow";
 import MenuButton from "../components/MenuButton";
 import Pressable from "../components/Pressable";
 import { usePlayer } from "../context/PlayerContext";
-import { searchYouTube } from "../services/search";
+
+import { useTrackMenu } from "../context/TrackMenuContext";
+import {
+  searchYouTube,
+  prefetchYouTubeStreams,
+  onSearchRefresh,
+  getAllPlaylists,
+  getSearchHistory,
+  addSearchHistory,
+  getSharedTracks,
+  searchUsers,
+  flagArtist,
+  getFlags,
+} from "../services/search";
 import { COLORS } from "../theme";
 
 const CATEGORIES = [
@@ -33,52 +47,139 @@ export default function SearchScreen({ navigation }) {
   const [ytResults, setYtResults] = useState([]);
   const [ytLoading, setYtLoading] = useState(false);
   const [ytIframe, setYtIframe] = useState(false);
-  const { playYouTubeItem } = usePlayer();
-  const q = query.trim().toLowerCase();
+  const { playYouTubeItem, playTrackAt, appendRadio } = usePlayer();
+
+  // Joue un résultat YouTube avec TOUTE la liste de résultats comme file :
+  // la lecture automatique enchaîne alors sur le résultat suivant.
+  const playYtResult = (v) => {
+    const list = ytResults.map((r) => ({
+      id: `yt-${r.id}`,
+      title: r.title,
+      artist: r.channel,
+      cover: r.cover,
+      duration: r.lengthSeconds || 0,
+      downloaded: false,
+      youtubeId: r.id,
+    }));
+    const i = ytResults.findIndex((r) => r.id === v.id);
+    playTrackAt(i < 0 ? 0 : i, list, true);
+    // La file d'attente continue avec des morceaux similaires (radio),
+    // pas seulement avec les résultats de la recherche
+    appendRadio({ id: `yt-${v.id}`, title: v.title, artist: v.channel, youtubeId: v.id });
+  };
+  const { open: openTrackMenu, openCustom } = useTrackMenu();
+  // Recherche insensible aux accents : « annees » doit trouver « Années 80 »
+  const stripAccents = (s) =>
+    (s || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, " ");
+  const q = stripAccents(query);
+  const [refreshTick, setRefreshTick] = useState(0);
+  const [flagChannels, setFlagChannels] = useState([]);
+  const [playlists, setPlaylists] = useState([]);
+  const [sharedTracks, setSharedTracks] = useState([]);
+  const [users, setUsers] = useState([]);
+  const [userView, setUserView] = useState(null);
+
+  // Historique des 5 dernières recherches, synchronisé avec le compte Firestore
+  useEffect(() => {
+    getSearchHistory().then(setRecents).catch(() => setRecents([]));
+    const unsub = navigation.addListener("focus", () => {
+      getSearchHistory().then(setRecents).catch(() => {});
+    });
+    return unsub;
+  }, [navigation]);
+
+  // Quand un contenu est supprimé (signalé non musical), la recherche se refait
+  useEffect(() => onSearchRefresh(() => setRefreshTick((t) => t + 1)), []);
+  
+  // Chaînes (artistes) masquées : retirées de la catégorie Artistes
+  useEffect(() => {
+    getFlags()
+      .then((f) => setFlagChannels([...f.channels]))
+      .catch(() => {});
+  }, [refreshTick]);
 
   useEffect(() => {
+    getAllPlaylists().then(setPlaylists).catch(() => setPlaylists([]));
+    getSharedTracks().then(setSharedTracks).catch(() => setSharedTracks([]));
+  }, []);
+
+  // Garde-fou : ignore les réponses de recherche périmées (une recherche
+  // plus ancienne ne doit jamais écraser les résultats de la plus récente)
+  const searchReqId = useRef(0);
+  useEffect(() => {
     if (!q) {
+      searchReqId.current += 1;
       setYtResults([]);
       setYtIframe(false);
       return;
     }
+    const myId = ++searchReqId.current;
     setYtLoading(true);
     setYtIframe(false);
     const t = setTimeout(async () => {
       try {
         const results = await searchYouTube(query.trim());
+        if (myId !== searchReqId.current) return; // réponse périmée : ignorée
         setYtResults(results.slice(0, 12));
+        // Préchauffe les flux des premiers résultats pour une lecture instantanée
+        prefetchYouTubeStreams(results);
       } catch (e) {
+        if (myId !== searchReqId.current) return;
         setYtResults([]);
       } finally {
-        setYtLoading(false);
+        if (myId === searchReqId.current) setYtLoading(false);
       }
+      // Recherche de comptes utilisateurs en parallèle
+      if (myId === searchReqId.current)
+        searchUsers(query.trim()).then(setUsers).catch(() => setUsers([]));
     }, 350);
     return () => clearTimeout(t);
-  }, [q]);
+  }, [q, refreshTick]);
+
+  const allTracks = useMemo(() => [...sharedTracks, ...TRACKS], [sharedTracks]);
 
   const results = useMemo(() => {
     if (!q) return { tracks: [], playlists: [], artists: [] };
+    const localArtists = [...new Set(TRACKS.map((t) => t.artist))].filter((a) =>
+      stripAccents(a).includes(q)
+    );
+    // Artistes = chaînes YouTube des résultats + artistes locaux
+    const ytArtists = [
+      ...new Set(ytResults.map((v) => v.channel).filter(Boolean)),
+    ].filter((a) => stripAccents(a).includes(q));
+    const hidden = new Set(flagChannels);
+    const norm = (a) => stripAccents(a);
     return {
-      tracks: TRACKS.filter(
+      tracks: allTracks.filter(
         (t) =>
-          t.title.toLowerCase().includes(q) || t.artist.toLowerCase().includes(q)
+          stripAccents(t.title).includes(q) || stripAccents(t.artist).includes(q)
       ),
-      playlists: PLAYLISTS.filter((p) => p.name.toLowerCase().includes(q)),
-      artists: [...new Set(TRACKS.map((t) => t.artist))].filter((a) =>
-        a.toLowerCase().includes(q)
-      ),
+      playlists: playlists.filter((p) => stripAccents(p.name).includes(q)),
+      artists: [...new Set([...localArtists, ...ytArtists])]
+        .filter((a) => !hidden.has(norm(a)))
+        .slice(0, 8),
     };
-  }, [q]);
+  }, [q, playlists, allTracks, ytResults, flagChannels]);
 
   const submit = () => {
-    if (q && !recents.includes(query.trim())) {
-      setRecents([query.trim(), ...recents].slice(0, 6));
+    const clean = query.trim();
+    if (clean && !recents.includes(clean)) {
+      addSearchHistory(clean).then((next) => next.length && setRecents(next));
     }
   };
 
   const hasResults =
-    results.tracks.length + results.playlists.length + results.artists.length > 0;
+    results.tracks.length +
+      results.playlists.length +
+      results.artists.length +
+      users.length +
+      ytResults.length >
+    0;
 
   return (
     <View style={styles.outer}>
@@ -93,7 +194,7 @@ export default function SearchScreen({ navigation }) {
         </View>
 
         <View style={styles.searchBox}>
-          <Ionicons name="search" size={20} color={COLORS.subtext} />
+          <Icon name="search" size={20} color={COLORS.subtext} />
           <TextInput
             style={styles.input}
             placeholder="Que voulez-vous écouter ?"
@@ -106,7 +207,7 @@ export default function SearchScreen({ navigation }) {
           />
           {query.length > 0 && (
             <TouchableOpacity onPress={() => setQuery("")}>
-              <Ionicons name="close-circle" size={20} color={COLORS.subtext} />
+              <Icon name="close-circle" size={20} color={COLORS.subtext} />
             </TouchableOpacity>
           )}
         </View>
@@ -123,7 +224,7 @@ export default function SearchScreen({ navigation }) {
                       style={styles.recentChip}
                       onPress={() => setQuery(r)}
                     >
-                      <Ionicons name="time-outline" size={14} color={COLORS.subtext} />
+                      <Icon name="time-outline" size={14} color={COLORS.subtext} />
                       <Text style={styles.recentText}>{r}</Text>
                     </Pressable>
                   ))}
@@ -136,6 +237,7 @@ export default function SearchScreen({ navigation }) {
                 <TouchableOpacity
                   key={c.name}
                   style={[styles.category, { backgroundColor: c.color }]}
+                  onPress={() => setQuery(c.name)}
                 >
                   <Text style={styles.categoryName}>{c.name}</Text>
                   <Image source={{ uri: c.cover }} style={styles.categoryCover} />
@@ -155,9 +257,34 @@ export default function SearchScreen({ navigation }) {
               <View>
                 <Text style={styles.sectionTitle}>Titres</Text>
                 {results.tracks.map((t) => {
-                  const i = TRACKS.findIndex((x) => x.id === t.id);
-                  return <TrackRow key={t.id} track={t} queue={TRACKS} index={i} />;
+                  const i = allTracks.findIndex((x) => x.id === t.id);
+                  return <TrackRow key={t.id} track={t} queue={allTracks} index={i} />;
                 })}
+              </View>
+            )}
+            {users.length > 0 && (
+              <View>
+                <Text style={styles.sectionTitle}>Comptes</Text>
+                {users.map((u) => (
+                  <TouchableOpacity
+                    key={u.id}
+                    style={styles.artistRow}
+                    onPress={() => setUserView(u)}
+                  >
+                    {u.photoURL ? (
+                      <Image source={{ uri: u.photoURL }} style={styles.artistAvatar} />
+                    ) : (
+                      <View style={[styles.artistAvatar, styles.avatarPlaceholder]}>
+                        <Icon name="person" size={20} color={COLORS.subtext} />
+                      </View>
+                    )}
+                    <View style={{ flex: 1 }}>
+                      <Text style={styles.artistName}>{u.displayName || u.email}</Text>
+                      <Text style={styles.playlistSub}>{u.email}</Text>
+                    </View>
+                    <Icon name="chevron-forward" size={18} color={COLORS.subtext} />
+                  </TouchableOpacity>
+                ))}
               </View>
             )}
             {results.artists.length > 0 && (
@@ -165,11 +292,43 @@ export default function SearchScreen({ navigation }) {
                 <Text style={styles.sectionTitle}>Artistes</Text>
                 {results.artists.map((a) => {
                   const t = TRACKS.find((x) => x.artist === a);
+                  const yt = ytResults.find((v) => v.channel === a);
                   return (
-                    <View key={a} style={styles.artistRow}>
-                      <Image source={{ uri: t.cover }} style={styles.artistAvatar} />
+                    <TouchableOpacity
+                      key={a}
+                      style={styles.artistRow}
+                      onPress={() => navigation.navigate("Artist", { artist: a })}
+                      onLongPress={() =>
+                        openCustom({
+                          title: a,
+                          sub: "Artiste",
+                          actions: [
+                            {
+                              icon: "person",
+                              label: `Voir l'artiste : ${a}`,
+                              onPress: () =>
+                                navigation.navigate("Artist", { artist: a }),
+                            },
+                            {
+                              icon: "remove-circle",
+                              label: `Supprimer l'artiste « ${a} »`,
+                              danger: true,
+                              onPress: async () => {
+                                await flagArtist(a);
+                                setRefreshTick((t) => t + 1);
+                              },
+                            },
+                          ],
+                        })
+                      }
+                    >
+                      <Image
+                        source={{ uri: (yt && yt.cover) || (t && t.cover) }}
+                        style={styles.artistAvatar}
+                      />
                       <Text style={styles.artistName}>{a}</Text>
-                    </View>
+                      <Icon name="chevron-forward" size={18} color={COLORS.subtext} />
+                    </TouchableOpacity>
                   );
                 })}
               </View>
@@ -178,13 +337,19 @@ export default function SearchScreen({ navigation }) {
               <View>
                 <Text style={styles.sectionTitle}>Playlists</Text>
                 {results.playlists.map((p) => (
-                  <View key={p.id} style={styles.artistRow}>
+                  <TouchableOpacity
+                    key={p.id}
+                    style={styles.artistRow}
+                    onPress={() => navigation.navigate("Playlist", { playlist: p })}
+                  >
                     <Image source={{ uri: p.cover }} style={styles.playlistCover} />
                     <View>
                       <Text style={styles.artistName}>{p.name}</Text>
-                      <Text style={styles.playlistSub}>Playlist · {p.count} titres</Text>
+                      <Text style={styles.playlistSub}>
+                        Playlist · {(p.tracks || []).length} titres
+                      </Text>
                     </View>
-                  </View>
+                  </TouchableOpacity>
                 ))}
               </View>
             )}
@@ -194,22 +359,30 @@ export default function SearchScreen({ navigation }) {
               <Text style={styles.ytState}>Recherche sur YouTube…</Text>
             )}
             {!ytLoading &&
-              ytResults.map((v) => (
+              ytResults.map((v) => {
+                const item = {
+                  id: `yt-${v.id}`,
+                  title: v.title,
+                  artist: v.channel,
+                  cover: v.cover,
+                  duration: v.lengthSeconds || 0,
+                  downloaded: false,
+                  youtubeId: v.id,
+                };
+                return (
                 <Pressable
                   key={v.id}
                   style={styles.ytRow}
                   onPress={() => {
-                    playYouTubeItem({
-                      id: `yt-${v.id}`,
-                      title: v.title,
-                      artist: v.channel,
-                      cover: v.cover,
-                      duration: 0,
-                      downloaded: false,
-                      youtubeId: v.id,
-                    });
+                    playYtResult(v);
                     navigation.navigate("NowPlaying");
                   }}
+                  onLongPress={() =>
+                    openTrackMenu(item, () => {
+                      playYtResult(v);
+                      navigation.navigate("NowPlaying");
+                    })
+                  }
                 >
                   <Image source={{ uri: v.cover }} style={styles.ytThumb} />
                   <View style={{ flex: 1 }}>
@@ -220,18 +393,59 @@ export default function SearchScreen({ navigation }) {
                       {v.channel}
                     </Text>
                   </View>
-                  <Ionicons name="logo-youtube" size={18} color={COLORS.subtext} />
+                  <Icon name="logo-youtube" size={18} color={COLORS.subtext} />
                 </Pressable>
-              ))}
+                );
+              })}
             {!ytLoading && !ytResults.length && (
               <Text style={styles.ytState}>
-                Résultats YouTube indisponibles : déployez la Cloud Function
-                Firebase (voir README) ou lancez l'app en natif.
+                Aucun résultat YouTube pour le moment — réessayez dans un instant.
               </Text>
             )}
           </View>
         )}
       </ScrollView>
+
+      <Modal
+        visible={!!userView}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setUserView(null)}
+      >
+        <TouchableOpacity
+          style={styles.backdrop}
+          activeOpacity={1}
+          onPress={() => setUserView(null)}
+        >
+          <View style={styles.modalCard}>
+            {userView?.photoURL ? (
+              <Image source={{ uri: userView.photoURL }} style={styles.modalAvatar} />
+            ) : (
+              <View style={[styles.modalAvatar, styles.avatarPlaceholder]}>
+                <Icon name="person" size={36} color={COLORS.subtext} />
+              </View>
+            )}
+            <Text style={styles.modalTitle}>{userView?.displayName || "Utilisateur"}</Text>
+            <Text style={styles.modalSub}>{userView?.email}</Text>
+            {!!userView?.genres?.length && (
+              <Text style={styles.modalSub}>
+                Genres : {userView.genres.join(", ")}
+              </Text>
+            )}
+            {!!userView?.artists?.length && (
+              <Text style={styles.modalSub}>
+                Artistes : {userView.artists.join(", ")}
+              </Text>
+            )}
+            <TouchableOpacity
+              style={styles.modalOk}
+              onPress={() => setUserView(null)}
+            >
+              <Text style={styles.modalOkText}>Fermer</Text>
+            </TouchableOpacity>
+          </View>
+        </TouchableOpacity>
+      </Modal>
     </View>
   );
 }
@@ -336,6 +550,38 @@ const styles = StyleSheet.create({
     borderRadius: 24,
     backgroundColor: COLORS.card,
   },
+  avatarPlaceholder: { alignItems: "center", justifyContent: "center" },
+  backdrop: {
+    flex: 1,
+    backgroundColor: "rgba(0,0,0,0.65)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  modalCard: {
+    width: "86%",
+    maxWidth: 340,
+    backgroundColor: "#282828",
+    borderRadius: 16,
+    padding: 20,
+    alignItems: "center",
+  },
+  modalAvatar: {
+    width: 80,
+    height: 80,
+    borderRadius: 40,
+    backgroundColor: COLORS.card,
+    marginBottom: 12,
+  },
+  modalTitle: { color: COLORS.text, fontSize: 18, fontWeight: "800" },
+  modalSub: { color: COLORS.subtext, fontSize: 14, marginTop: 6, textAlign: "center" },
+  modalOk: {
+    backgroundColor: COLORS.green,
+    borderRadius: 500,
+    paddingVertical: 10,
+    paddingHorizontal: 22,
+    marginTop: 16,
+  },
+  modalOkText: { color: "#000", fontWeight: "800", fontSize: 14 },
   artistName: { color: COLORS.text, fontSize: 16, fontWeight: "600" },
   playlistCover: {
     width: 48,

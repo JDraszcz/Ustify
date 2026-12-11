@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Ustify
+Comment=Lecteur de musique façon Spotify (mises à jour automatiques)
+Exec=sh -c '"$(dirname "%k")"/ustify.sh'
+Type=Application
+Terminal=false
+Categories=Audio;AudioVideo;
+Icon=ustify

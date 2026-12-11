@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import { View, Animated, StyleSheet } from "react-native";
+import { NATIVE_DRIVER } from "../anim";
 import { COLORS } from "../theme";
 
 export default function PlayingIndicator({ size = 16, color = COLORS.green }) {
@@ -16,12 +17,12 @@ export default function PlayingIndicator({ size = 16, color = COLORS.green }) {
           Animated.timing(v, {
             toValue: 1,
             duration: 320 + i * 110,
-            useNativeDriver: true,
+            useNativeDriver: NATIVE_DRIVER,
           }),
           Animated.timing(v, {
             toValue: 0.25,
             duration: 320,
-            useNativeDriver: true,
+            useNativeDriver: NATIVE_DRIVER,
           }),
         ])
       )

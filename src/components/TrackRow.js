@@ -1,22 +1,35 @@
 import React from "react";
-import { View, Text, Image, StyleSheet } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { View, Text, Image, StyleSheet, useWindowDimensions } from "react-native";
+
+import { useNavigation } from "@react-navigation/native";
+import Icon from "./Icon";
 import { usePlayer } from "../context/PlayerContext";
+
+import { useTrackMenu } from "../context/TrackMenuContext";
 import Pressable from "./Pressable";
 import PlayingIndicator from "./PlayingIndicator";
 import { COLORS } from "../theme";
 
-export default function TrackRow({ track, queue, index }) {
+export default function TrackRow({ track, queue, index, extraMenuActions }) {
   const { playTrackAt, track: current, isPlaying } = usePlayer();
+  const { open } = useTrackMenu();
+  const navigation = useNavigation();
+  const { width } = useWindowDimensions();
   const isCurrent = current?.id === track.id;
+  // Sur mobile, un clic sur un titre ouvre directement le lecteur plein écran
+  const openPlayer = () => {
+    playTrackAt(index, queue, true);
+    if (width < 900) navigation.navigate("NowPlaying");
+  };
 
   return (
     <Pressable
       style={styles.row}
-      onPress={() => playTrackAt(index, queue)}
+      onPress={openPlayer}
+      onLongPress={() => open(track, openPlayer, extraMenuActions)}
     >
       <Image source={{ uri: track.cover }} style={styles.cover} />
-      <View style={styles.info}>
+      <View style={[styles.info, { minWidth: 0 }]}>
         <Text
           style={[styles.title, isCurrent && { color: COLORS.green }]}
           numberOfLines={1}
@@ -25,7 +38,7 @@ export default function TrackRow({ track, queue, index }) {
         </Text>
         <View style={styles.subRow}>
           {!track.downloaded && (
-            <Ionicons name="logo-youtube" size={12} color={COLORS.subtext} />
+            <Icon name="logo-youtube" size={12} color={COLORS.subtext} />
           )}
           <Text style={styles.artist} numberOfLines={1}>
             {track.artist}
@@ -36,7 +49,7 @@ export default function TrackRow({ track, queue, index }) {
         (isPlaying ? (
           <PlayingIndicator size={16} />
         ) : (
-          <Ionicons name="pause" size={20} color={COLORS.green} />
+          <Icon name="pause" size={20} color={COLORS.green} />
         ))}
     </Pressable>
   );

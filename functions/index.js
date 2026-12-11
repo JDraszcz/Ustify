@@ -25,9 +25,27 @@ function parseYouTubeI(data) {
   return out.slice(0, 15);
 }
 
-exports.youtubeSearch = onRequest({ cors: true }, async (req, res) => {
+// Limite d'appels : 30 requêtes/minute/IP (anti-abus), en mémoire.
+const hits = new Map();
+const RATE_LIMIT = 30;
+const WINDOW_MS = 60 * 1000;
+function rateLimited(ip) {
+  const now = Date.now();
+  const arr = (hits.get(ip) || []).filter((t) => now - t < WINDOW_MS);
+  hits.set(ip, arr);
+  if (arr.length >= RATE_LIMIT) return true;
+  arr.push(now);
+  return false;
+}
+
+// CORS restreint à l'origine de l'application (plus de « cors: true » ouvert à tous)
+exports.youtubeSearch = onRequest(
+  { cors: { origin: ["https://ustify-a27ea.web.app"] } },
+  async (req, res) => {
   const q = (req.query.q || "").toString().trim();
   if (!q) return res.json([]);
+  if (req.method !== "GET") return res.status(405).json({ error: "method not allowed" });
+  if (rateLimited(req.ip || "unknown")) return res.status(429).json({ error: "trop de requêtes, réessayez dans une minute" });
   try {
     const r = await fetch(
       `https://www.youtube.com/youtubei/v1/search?key=${YT_KEY}`,
@@ -52,4 +70,5 @@ exports.youtubeSearch = onRequest({ cors: true }, async (req, res) => {
   } catch (e) {
     res.status(500).json({ error: String(e) });
   }
-});
+  }
+);

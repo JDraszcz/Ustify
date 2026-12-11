@@ -9,6 +9,7 @@ import { useNavigation } from "@react-navigation/native";
 import { useMenu } from "../context/MenuContext";
 import { SidebarContent } from "./Sidebar";
 import { COLORS } from "../theme";
+import { NATIVE_DRIVER } from "../anim";
 
 export default function Drawer() {
   const { open, closeMenu } = useMenu();
@@ -20,14 +21,14 @@ export default function Drawer() {
     Animated.parallel([
       Animated.spring(x, {
         toValue: open ? 0 : -300,
-        useNativeDriver: true,
+        useNativeDriver: NATIVE_DRIVER,
         speed: 14,
         bounciness: 4,
       }),
       Animated.timing(fade, {
         toValue: open ? 1 : 0,
         duration: 200,
-        useNativeDriver: true,
+        useNativeDriver: NATIVE_DRIVER,
       }),
     ]).start();
   }, [open]);
@@ -52,6 +53,10 @@ export default function Drawer() {
           onNavigate={(name) => {
             closeMenu();
             navigation.navigate(name);
+          }}
+          onOpenPlaylist={(p) => {
+            closeMenu();
+            navigation.navigate("Playlist", { playlist: p });
           }}
         />
       </Animated.View>

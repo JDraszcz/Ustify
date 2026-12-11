@@ -1,6 +1,6 @@
 import React from "react";
 import { View, StyleSheet } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import Icon from "./Icon";
 import { COLORS } from "../theme";
 
 export default function Logo({ size = 32 }) {
@@ -15,7 +15,7 @@ export default function Logo({ size = 32 }) {
         },
       ]}
     >
-      <Ionicons
+      <Icon
         name="play"
         size={size * 0.55}
         color="#000"

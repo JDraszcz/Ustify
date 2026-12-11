@@ -1,13 +1,14 @@
-// Remplacez ces valeurs par celles de VOTRE projet Firebase
-// (console Firebase → Paramètres du projet → Vos applications → Config SDK)
+// Config Firebase du projet ustify-a27ea (app web "Ustify").
+// Auth (email/mot de passe + anonyme) et Firestore sont activés côté projet.
 export default {
-  apiKey: "VOTRE_API_KEY",
-  authDomain: "VOTRE_PROJET.firebaseapp.com",
-  projectId: "VOTRE_PROJET",
-  storageBucket: "VOTRE_PROJET.appspot.com",
-  messagingSenderId: "VOTRE_SENDER_ID",
-  appId: "VOTRE_APP_ID",
-  // URL de la Cloud Function de recherche YouTube (voir dossier functions/)
-  // ex: "https://europe-west1-VOTRE_PROJET.cloudfunctions.net/youtubeSearch"
+  apiKey: "AIzaSyC5PDejKCy9S0UydGHvA2Wq2wHuXxxFyHo",
+  authDomain: "ustify-a27ea.firebaseapp.com",
+  projectId: "ustify-a27ea",
+  storageBucket: "ustify-a27ea.firebasestorage.app",
+  messagingSenderId: "676120419307",
+  appId: "1:676120419307:web:28cb64869f539384d2d7ae",
+  measurementId: "G-N0PHMK7M67",
+  // Cloud Function de recherche YouTube (proxy CORS) — nécessite le plan Blaze.
+  // Laisser vide : la recherche passe par les API Invidious (CORS natif).
   searchFunctionUrl: "",
 };

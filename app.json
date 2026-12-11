@@ -13,7 +13,7 @@
       "**/*"
     ],
     "experiments": {
-      "baseUrl": "/Ustify/"
+      "baseUrl": "/"
     },
     "web": {
       "bundler": "metro",

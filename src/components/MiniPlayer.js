@@ -7,27 +7,45 @@ import {
   Animated,
   StyleSheet,
 } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import Icon from "./Icon";
 import { useNavigation } from "@react-navigation/native";
+import { NATIVE_DRIVER } from "../anim";
 import { usePlayer } from "../context/PlayerContext";
 import PlayingIndicator from "./PlayingIndicator";
 import { COLORS } from "../theme";
 
 export default function MiniPlayer() {
   const navigation = useNavigation();
-  const { track, isPlaying, togglePlay, next, position, duration } = usePlayer();
+  const { track, displayedTrack, isPlaying, togglePlay, next, position, duration } = usePlayer();
+  // Morceau affiché : uniquement celui qui est réellement lancé (animé), pas le futur morceau en chargement
+  const shown = displayedTrack || track;
   const slide = useRef(new Animated.Value(0)).current;
+  // Slide horizontal au changement de morceau
+  const slideX = useRef(new Animated.Value(1)).current;
+  const prevId = useRef(null);
 
   useEffect(() => {
     Animated.spring(slide, {
       toValue: track ? 1 : 0,
-      useNativeDriver: true,
+      useNativeDriver: NATIVE_DRIVER,
       speed: 12,
       bounciness: 6,
     }).start();
-  }, [!!track]);
+  }, [!!shown]);
 
-  if (!track) return null;
+  useEffect(() => {
+    if (shown && prevId.current && prevId.current !== shown.id) {
+      slideX.setValue(0);
+      Animated.timing(slideX, {
+        toValue: 1,
+        duration: 280,
+        useNativeDriver: NATIVE_DRIVER,
+      }).start();
+    }
+    prevId.current = shown?.id;
+  }, [shown?.id]);
+
+  if (!shown) return null;
 
   const progress = duration > 0 ? (position / duration) * 100 : 0;
 
@@ -43,24 +61,37 @@ export default function MiniPlayer() {
         activeOpacity={0.95}
         onPress={() => navigation.navigate("NowPlaying")}
       >
-        <Image source={{ uri: track.cover }} style={styles.cover} />
-        <View style={styles.info}>
-          <Text style={styles.title} numberOfLines={1}>
-            {track.title}
-          </Text>
-          <Text style={styles.artist} numberOfLines={1}>
-            {track.artist}
-          </Text>
-        </View>
+        <Animated.View
+          style={{
+            flexDirection: "row",
+            alignItems: "center",
+            flex: 1,
+            minWidth: 0,
+            opacity: slideX,
+            transform: [
+              { translateX: slideX.interpolate({ inputRange: [0, 1], outputRange: [36, 0] }) },
+            ],
+          }}
+        >
+          <Image source={{ uri: shown.cover }} style={styles.cover} />
+          <View style={styles.info}>
+            <Text style={styles.title} numberOfLines={1}>
+              {shown.title}
+            </Text>
+            <Text style={styles.artist} numberOfLines={1}>
+              {shown.artist}
+            </Text>
+          </View>
+        </Animated.View>
         <TouchableOpacity onPress={togglePlay} style={styles.btn} hitSlop={8}>
           {isPlaying ? (
             <PlayingIndicator size={16} color={COLORS.text} />
           ) : (
-            <Ionicons name="play" size={22} color="#fff" />
+            <Icon name="play" size={22} color="#fff" />
           )}
         </TouchableOpacity>
-        <TouchableOpacity onPress={next} style={styles.btn} hitSlop={8}>
-          <Ionicons name="play-skip-forward" size={20} color="#fff" />
+        <TouchableOpacity onPress={() => next(true)} style={styles.btn} hitSlop={8}>
+          <Icon name="play-skip-forward" size={20} color="#fff" />
         </TouchableOpacity>
         <View style={styles.progress}>
           <View style={[styles.progressFill, { width: `${progress}%` }]} />
@@ -72,6 +103,11 @@ export default function MiniPlayer() {
 
 const styles = StyleSheet.create({
   wrap: {
+    position: "absolute",
+    left: 0,
+    right: 0,
+    bottom: 86,
+    zIndex: 40,
     paddingHorizontal: 8,
     paddingBottom: 4,
     backgroundColor: "transparent",

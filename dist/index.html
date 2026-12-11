@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Ustify</title>
+    <link rel="icon" href="/favicon.ico" />
+    <!-- Préconnexion aux domaines chauds pour accélérer les 1res requêtes -->
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://firestore.googleapis.com" />
+    <link rel="preconnect" href="https://www.youtube.com" />
+    <link rel="dns-prefetch" href="https://i.ytimg.com" />
+    <link rel="dns-prefetch" href="https://googlevideo.com" />
+    <link rel="dns-prefetch" href="https://r.jina.ai" />
+    <link rel="dns-prefetch" href="https://api.allorigins.win" />
+    <link rel="dns-prefetch" href="https://api.codetabs.com" />
+    <link rel="dns-prefetch" href="https://yt.chocolatemoo53.com" />
+    <link rel="dns-prefetch" href="https://inv.nadeko.net" />
+    <link rel="dns-prefetch" href="https://pipedapi.kavin.rocks" />
+    <link rel="dns-prefetch" href="https://api.piped.private.coffee" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+        margin: 0;
+        background: #000;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <style>
+      #expo-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #000;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 22px;
+        transition: opacity 0.35s ease;
+      }
+      #expo-splash.hide {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #expo-splash .logo {
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        background: #1db954;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: ustify-pulse 1.4s ease-in-out infinite;
+      }
+      #expo-splash .logo svg {
+        margin-left: 5px;
+      }
+      #expo-splash .txt {
+        color: #b3b3b3;
+        font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 15px;
+        letter-spacing: 0.4px;
+      }
+      #expo-splash .bar {
+        width: 140px;
+        height: 3px;
+        border-radius: 2px;
+        background: rgba(255, 255, 255, 0.12);
+        overflow: hidden;
+      }
+      #expo-splash .bar > div {
+        height: 100%;
+        width: 40%;
+        border-radius: 2px;
+        background: #1db954;
+        animation: ustify-load 1.1s ease-in-out infinite;
+      }
+      @keyframes ustify-pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.08); }
+      }
+      @keyframes ustify-load {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(350%); }
+      }
+    </style>
+    <meta name="theme-color" content="#1DB954" />
+  <meta name="theme-color" content="#1DB954">
+</head>
+
+  <body>
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <div id="root">
+      <!-- Écran de chargement affiché pendant le chargement de l'app -->
+      <div id="expo-splash">
+        <div class="logo">
+          <svg width="38" height="38" viewBox="0 0 24 24" fill="#000" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 5.5v13l11-6.5-11-6.5z" />
+          </svg>
+        </div>
+        <div class="bar"><div></div></div>
+        <div class="txt">Chargement d'Ustify…</div>
+      </div>
+    </div>
+    <script>
+      // Masque le splash dès que React a rendu l'app dans #root
+      (function () {
+        var splash = document.getElementById("expo-splash");
+        var root = document.getElementById("root");
+        function hide() {
+          if (splash && root && root.children.length > 1) {
+            splash.classList.add("hide");
+            setTimeout(function () { splash.remove(); }, 400);
+            return true;
+          }
+          return false;
+        }
+        var mo = new MutationObserver(function () { if (hide()) mo.disconnect(); });
+        if (root) mo.observe(root, { childList: true });
+        window.addEventListener("load", function () { setTimeout(function () { if (!hide()) mo.disconnect(); }, 2500); });
+      })();
+    </script>
+    <!-- The app bundle is injected here by expo export -->
+  <script src="/_expo/static/js/web/index-3b3773e948bbb56b4d1d64cafea645bd.js" defer></script>
+</body>
+</html>
