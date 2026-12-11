@@ -8,6 +8,7 @@ import {
   StyleSheet,
 } from "react-native";
 import { auth } from "../services/firebase";
+import { downloadFromUrl } from "../services/localLibrary";
 import {
   verifyAdminPassword,
   sendAdminPasswordReset,
@@ -111,6 +112,29 @@ function AdminContent() {
   const [busyId, setBusyId] = useState(null);
   const [notice, setNotice] = useState(null);
 
+  const [dlUrl, setDlUrl] = useState("");
+  const [dlBusy, setDlBusy] = useState(false);
+  const [dlMsg, setDlMsg] = useState(null);
+
+  const doDownload = async () => {
+    if (!dlUrl.trim() || dlBusy) return;
+    setDlBusy(true);
+    setDlMsg("Recherche des sources…");
+    const res = await downloadFromUrl(dlUrl.trim(), (p) => {
+      if (p.phase === "download") setDlMsg("Téléchargement de l'audio…");
+      else if (p.phase === "encode") setDlMsg("Encodage…");
+      else if (p.phase === "store") setDlMsg(`Stockage en base ${p.done}/${p.total}…`);
+      else if (p.phase === "streams") setDlMsg("Recherche des sources…");
+    });
+    setDlBusy(false);
+    if (res.error) setDlMsg("Erreur : " + res.error);
+    else {
+      setDlMsg(res.already ? "Déjà présent dans la bibliothèque." : `Téléchargé : ${res.title || res.id}`);
+      setDlUrl("");
+      load();
+    }
+  };
+
   const load = async () => {
     try {
       const [u, s, t] = await Promise.all([
@@ -183,7 +207,14 @@ function AdminContent() {
     return ta - tb;
   });
 
-  const sortedTracks = [...(tracks || [])].sort((a, b) => {
+  const downloadedTracks = [...(tracks || [])].filter((t) => t.type === "downloaded");
+  const importedTracks = [...(tracks || [])].filter((t) => t.type !== "downloaded");
+  const sortedDownloaded = [...downloadedTracks].sort((a, b) => {
+    const ta = a.createdAt && a.createdAt.toMillis ? a.createdAt.toMillis() : 0;
+    const tb = b.createdAt && b.createdAt.toMillis ? b.createdAt.toMillis() : 0;
+    return tb - ta;
+  });
+  const sortedTracks = [...importedTracks].sort((a, b) => {
     const ta = a.createdAt && a.createdAt.toMillis ? a.createdAt.toMillis() : 0;
     const tb = b.createdAt && b.createdAt.toMillis ? b.createdAt.toMillis() : 0;
     return tb - ta;
@@ -219,8 +250,56 @@ function AdminContent() {
         );
       })}
 
+      <Text style={[styles.section, { marginTop: 32 }]}>Télécharger via URL YouTube</Text>
+      <View style={styles.btnRow}>
+        <TextInput
+          style={[styles.input, { flex: 1, marginTop: 0 }]}
+          placeholder="https://www.youtube.com/watch?v=…"
+          placeholderTextColor="#999999"
+          value={dlUrl}
+          onChangeText={setDlUrl}
+          autoCapitalize="none"
+          autoCorrect={false}
+        />
+        <TouchableOpacity
+          style={[styles.button, styles.smallBtn, { marginTop: 0 }]}
+          onPress={doDownload}
+          disabled={dlBusy || !dlUrl.trim()}
+        >
+          <Text style={styles.buttonText}>{dlBusy ? "…" : "Télécharger"}</Text>
+        </TouchableOpacity>
+      </View>
+      {dlMsg ? <Text style={styles.notice}>{dlMsg}</Text> : null}
+
       <Text style={[styles.section, { marginTop: 32 }]}>
-        Musiques importées{tracks ? ` (${tracks.length})` : "…"}
+        Titres téléchargés (bibliothèque locale){downloadedTracks ? ` (${downloadedTracks.length})` : "…"}
+      </Text>
+      {sortedDownloaded.map((t) => (
+        <View key={t.id} style={styles.row}>
+          <View style={styles.rowMain}>
+            <Text style={styles.rowTitle}>{t.title || "Sans titre"}</Text>
+            <Text style={styles.rowSub}>{t.artist || "Artiste inconnu"}{t.youtubeId ? `  •  ${t.youtubeId}` : ""}</Text>
+            <Text style={styles.rowSub}>
+              {formatSize(t.size)}
+              {typeof t.chunks === "number" ? `  •  ${t.chunks} chunk(s)` : ""}
+              {"  •  "}
+              {formatDate(t.createdAt)}
+            </Text>
+            <View style={styles.btnRow}>
+              <TouchableOpacity
+                style={[styles.button, styles.smallBtn, styles.dangerBtn]}
+                onPress={() => removeTrack(t)}
+                disabled={busyId === t.id}
+              >
+                <Text style={styles.buttonText}>{busyId === t.id ? "…" : "Supprimer"}</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </View>
+      ))}
+
+      <Text style={[styles.section, { marginTop: 32 }]}>
+        Musiques importées{sortedTracks ? ` (${sortedTracks.length})` : "…"}
       </Text>
       {tracks === null && !error ? (
         <Text style={styles.loading}>Chargement…</Text>

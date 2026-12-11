@@ -30,6 +30,17 @@ import {
   loadPlayerState,
 } from "../services/search";
 import { addListenSeconds } from "../services/admin";
+// localLibrary : fonctionnalité ISOLÉE (téléchargement des titres dans la base).
+// Pour la retirer : supprimer cet import + les appels "localLibrary" ci-dessous.
+import {
+  LOCAL_LIBRARY_ENABLED,
+  getLibraryPlayable,
+  autoDownloadTrack,
+  downloadFromUrl,
+  downloadTrackToLibrary,
+  libraryHas,
+  listLibrary,
+} from "../services/localLibrary";
 import {
   setupMediaSession,
   updateMediaSession,
@@ -608,6 +619,7 @@ export function PlayerProvider({ children }) {
         stopPrev(a); // fondu croisé vers le nouveau flux si automix actif
         setIsPlaying(true);
         setDisplayedTrack(t); // le nouveau morceau est réellement lancé
+        autoDownloadTrack(t); // localLibrary : télécharge le titre en base en arrière-plan
       };
       batch.forEach((url) => {
         const a = new window.Audio(url);
@@ -709,9 +721,9 @@ export function PlayerProvider({ children }) {
   }, [startCrossfade, stopAllAudio, showNotice]);
 
   const playTrackAt = useCallback(
-    (i, list, manual) => {
+    async (i, list, manual) => {
       const q = list || queue;
-      const t = q[i];
+      let t = q[i];
       if (!t) return;
       // Incrémente la génération : invalide toute lecture de flux encore en attente
       const myId = ++playIdRef.current;
@@ -736,6 +748,27 @@ export function PlayerProvider({ children }) {
         }
       }
       if (upcoming.length) prefetchYouTubeStreams(upcoming);
+
+      // Bibliothèque locale (localLibrary) : si le titre a déjà été téléchargé
+      // dans la base, on le joue DIRECTEMENT depuis Firestore — instantané,
+      // aucune source externe à résoudre.
+      if (LOCAL_LIBRARY_ENABLED && t.youtubeId) {
+        try {
+          const lib = await getLibraryPlayable(t.youtubeId);
+          if (lib && myId === playIdRef.current) {
+            t = {
+              ...t,
+              id: lib.id,
+              url: lib.url,
+              localUri: lib.url,
+              chunks: 1,
+              downloaded: true,
+              fromLibrary: true,
+            };
+          }
+        } catch (e) { /* non bloquant : on ignore */ }
+      }
+
       if ((t.downloaded && t.localUri) || t.url || t.chunks) {
         youtubeCommand("pause");
         playLocal(t, myId);
@@ -1159,6 +1192,11 @@ export function PlayerProvider({ children }) {
     window.__ustifyDuration = duration;
     window.__ustifyPosition = position;
     window.__ustifyPlayAt = (i, list) => playTrackAt(i, list, true);
+    window.__ustifyDownload = (u, onProgress) => downloadFromUrl(u, onProgress);
+    window.__ustifyDownloadTrack = (t, onProgress) => downloadTrackToLibrary(t, onProgress);
+    window.__ustifyLibraryHas = (id) => libraryHas(id);
+    window.__ustifyLibraryList = () => listLibrary();
+    window.__ustifyCurrentSrc = () => (webAudioRef.current ? webAudioRef.current.src : null);
   }
 
   const value = {

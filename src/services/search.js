@@ -579,7 +579,7 @@ const COBALT_HOSTS = [
   "https://co.wukko.me",
   "https://cobalt.musicavis.ca",
 ];
-async function cobaltUrls(videoId) {
+export async function cobaltUrls(videoId) {
   const body = JSON.stringify({
     url: "https://www.youtube.com/watch?v=" + videoId,
     downloadMode: "audio",
