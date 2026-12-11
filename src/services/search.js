@@ -1669,7 +1669,7 @@ export async function searchYouTube(query) {
     const f = await getFlags();
     if (f.ids.size || f.channels.size) {
       results = results.filter(
-        (r) => !f.ids.has(r.id) && !f.channels.has(normChannelName(r.channel))
+        (r) => !f.ids.has(r.id) && !f.channels.has(normChannel(r.channel))
       );
     }
   } catch (e) { /* non bloquant : on ignore */ }
