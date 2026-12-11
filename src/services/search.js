@@ -1406,6 +1406,160 @@ if (typeof window !== "undefined") {
   window.__ustifyStreams = (id, force) => getYouTubeStreamUrls(id, force);
   window.__ustifyBenchmarkProxies = (n, target, extra) => benchmarkProxies(n, target, extra || []);
   window.__ustifyProxyRank = () => getProxyRank();
+  window.__ustifyArtistTracks = (a, cid) => searchArtistTracks(a, cid);
+  window.__ustifyFindChannel = (a) => findArtistChannel(a);
+}
+
+// --- Page artiste : UNIQUEMENT le contenu de la chaîne officielle de l'artiste ---
+// (pas les autres comptes qui portent le même nom)
+function normChannelName(s) {
+  return (s || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9àâäéèêëîïôöùûüç]+/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Recherche de la chaîne de l'artiste via Innertube (filtre type=channel)
+async function searchChannelViaInnertube(q) {
+  const endpoint = `https://www.youtube.com/youtubei/v1/search?key=${YT_KEY}`;
+  const body = JSON.stringify({
+    context: { client: { clientName: "WEB", clientVersion: "2.20240726.00.00", hl: "fr", gl: "FR" } },
+    query: q,
+    params: "EgIQAg%3D%3D", // filtre chaînes
+  });
+  const attempts = POST_PROXIES.map((p) =>
+    (async () => {
+      const { url, init } = p(endpoint, body);
+      const res = await fetchT(url, init, 10000);
+      if (!res.ok) throw new Error("http " + res.status);
+      const data = await res.json();
+      const out = [];
+      const seen = new Set();
+      const walk = (o) => {
+        if (!o || typeof o !== "object") return;
+        const c = o.channelRenderer || o.gridChannelRenderer;
+        if (c && c.channelId && !seen.has(c.channelId)) {
+          seen.add(c.channelId);
+          const t = c.title || {};
+          out.push({
+            channelId: c.channelId,
+            name: t.simpleText || (t.runs || []).map((r) => r.text).join(""),
+          });
+        }
+        Object.values(o).forEach(walk);
+      };
+      walk(data);
+      return out;
+    })().catch(() => null)
+  );
+  return (await firstNonEmpty(attempts)) || [];
+}
+
+// Recherche de chaînes via Invidious (type=channel)
+async function searchChannelViaInvidious(q) {
+  const hosts = await invidiousHosts();
+  const attempts = hosts.slice(0, 6).map((h) =>
+    (async () => {
+      const res = await fetchT(
+        `${h}/api/v1/search?q=${encodeURIComponent(q)}&type=channel`,
+        null,
+        6000
+      );
+      if (!res.ok) throw new Error("http " + res.status);
+      const arr = await res.json();
+      return (arr || [])
+        .filter((x) => x.type === "channel" && x.authorId)
+        .map((c) => ({ channelId: c.authorId, name: c.author || "" }));
+    })().catch(() => null)
+  );
+  return (await firstNonEmpty(attempts)) || [];
+}
+
+// Trouve la chaîne officielle d'un artiste (correspondance de nom exacte d'abord)
+export async function findArtistChannel(artist) {
+  const target = normChannelName(artist);
+  let channels = [];
+  try { channels = await searchChannelViaInnertube(artist); } catch (e) { /* non bloquant : on ignore */ }
+  if (!channels.length) {
+    try { channels = await searchChannelViaInvidious(artist); } catch (e) { /* non bloquant : on ignore */ }
+  }
+  if (!channels.length) return null;
+  return (
+    channels.find((c) => normChannelName(c.name) === target) ||
+    channels.find(
+      (c) =>
+        normChannelName(c.name).includes(target) ||
+        target.includes(normChannelName(c.name))
+    ) ||
+    channels[0]
+  );
+}
+
+// Vidéos UNIQUEMENT de la chaîne (Invidious /api/v1/channels/{ucid}/videos)
+export async function getChannelTracks(channelId, max = 40) {
+  if (!channelId) return [];
+  const hosts = await invidiousHosts();
+  const attempts = hosts.slice(0, 8).map((h) =>
+    (async () => {
+      const res = await fetchT(
+        `${h}/api/v1/channels/${channelId}/videos?sort_by=newest&page=1`,
+        null,
+        6000
+      );
+      if (!res.ok) throw new Error("http " + res.status);
+      const arr = await res.json();
+      return (arr || [])
+        .filter((v) => v.videoId)
+        .map((v) => ({
+          id: v.videoId,
+          title: v.title,
+          channel: v.author || "",
+          channelId: v.authorId || channelId,
+          cover:
+            (v.videoThumbnails || []).find((t) => t.quality === "medium")?.url ||
+            `https://i.ytimg.com/vi/${v.videoId}/hqdefault.jpg`,
+          lengthSeconds: v.lengthSeconds || 0,
+        }));
+    })().catch(() => null)
+  );
+  const r = await firstNonEmpty(attempts);
+  return (r || []).slice(0, max);
+}
+
+// Contenu de la page artiste : chaîne officielle uniquement.
+// Repli si la chaîne est introuvable : résultats dont le nom de chaîne
+// correspond exactement à l'artiste (les chaînes "… - Topic" officielles
+// sont acceptées), jamais les autres comptes du même nom.
+export async function searchArtistTracks(artist, channelId) {
+  let cid = channelId || null;
+  if (!cid) {
+    try {
+      const ch = await findArtistChannel(artist);
+      if (ch) cid = ch.channelId;
+    } catch (e) { /* non bloquant : on ignore */ }
+  }
+  let vids = [];
+  if (cid) {
+    try {
+      vids = await getChannelTracks(cid, 40);
+    } catch (e) { /* non bloquant : on ignore */ }
+  }
+  // Chaîne trop peu fournie : on complète avec les résultats dont le nom de
+  // chaîne correspond exactement à l'artiste (chaînes "… - Topic" admises)
+  if (vids.length < 10) {
+    try {
+      const r = await searchYouTube(artist);
+      const t = normChannelName(artist);
+      const extra = r.filter((v) => {
+        const c = normChannelName(v.channel).replace(/ topic$/, "");
+        return c === t;
+      });
+      const seen = new Set(vids.map((v) => v.id));
+      for (const v of extra) if (!seen.has(v.id)) vids.push(v);
+    } catch (e) { /* non bloquant : on ignore */ }
+  }
+  return vids;
 }
 
 export async function searchYouTube(query) {
@@ -1515,7 +1669,7 @@ export async function searchYouTube(query) {
     const f = await getFlags();
     if (f.ids.size || f.channels.size) {
       results = results.filter(
-        (r) => !f.ids.has(r.id) && !f.channels.has(normChannel(r.channel))
+        (r) => !f.ids.has(r.id) && !f.channels.has(normChannelName(r.channel))
       );
     }
   } catch (e) { /* non bloquant : on ignore */ }

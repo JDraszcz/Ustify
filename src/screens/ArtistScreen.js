@@ -19,7 +19,7 @@ import { usePlayer } from "../context/PlayerContext";
 
 import { useTrackMenu } from "../context/TrackMenuContext";
 
-import { searchYouTube, getLatestAlbumCover } from "../services/search";
+import { searchArtistTracks, getLatestAlbumCover } from "../services/search";
 
 import { COLORS } from "../theme";
 
@@ -27,6 +27,7 @@ const PAGE = 5;
 
 export default function ArtistScreen({ route, navigation }) {
   const artist = route.params?.artist || "";
+  const channelId = route.params?.channelId || null;
   const [results, setResults] = useState([]);
   const [loading, setLoading] = useState(true);
   const [showAll, setShowAll] = useState(false);
@@ -38,7 +39,9 @@ export default function ArtistScreen({ route, navigation }) {
     let alive = true;
     setLoading(true);
     setAlbumCover(null);
-    searchYouTube(artist)
+    // UNIQUEMENT le contenu de la chaîne officielle de l'artiste
+    // (pas les autres comptes qui portent le même nom)
+    searchArtistTracks(artist, channelId)
       .then((r) => {
         if (alive) setResults(r);
       })
@@ -52,7 +55,7 @@ export default function ArtistScreen({ route, navigation }) {
     return () => {
       alive = false;
     };
-  }, [artist]);
+  }, [artist, channelId]);
 
   const visible = showAll ? results : results.slice(0, PAGE);
 
