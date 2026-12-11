@@ -90,6 +90,17 @@ const docCache = new Map(); // videoId -> true/false
 const urlCache = new Map(); // videoId -> blob URL
 const downloading = new Set(); // videoId en cours de téléchargement
 
+// Log de debug des téléchargements (visible dans la console / via __ustifyDlLog)
+if (typeof window !== "undefined") window.__ustifyDlLog = window.__ustifyDlLog || [];
+function dlLog(entry) {
+  try {
+    if (typeof window !== "undefined") {
+      window.__ustifyDlLog.push({ t: Date.now(), ...entry });
+      if (window.__ustifyDlLog.length > 60) window.__ustifyDlLog.shift();
+    }
+  } catch (e) { /* non bloquant : on ignore */ }
+}
+
 export function libDocId(videoId) {
   return `yt_${videoId}`;
 }
@@ -214,10 +225,12 @@ export async function downloadTrackToLibrary(track, onProgress) {
   if (await libraryHas(videoId)) return libDocId(videoId);
 
   downloading.add(videoId);
+  dlLog({ phase: "start", videoId });
   try {
     if (onProgress) onProgress({ phase: "streams", videoId });
     const urls = await getYouTubeStreamUrls(videoId, false);
-    if (!urls || !urls.length) return null;
+    if (!urls || !urls.length) { dlLog({ phase: "no-streams", videoId }); return null; }
+    dlLog({ phase: "streams-ok", videoId, n: urls.length });
 
     if (onProgress) onProgress({ phase: "download", videoId });
     let buf = await fetchAudioBytes(urls, onProgress);
@@ -228,7 +241,8 @@ export async function downloadTrackToLibrary(track, onProgress) {
         if (cobalt && cobalt.length) buf = await fetchAudioBytes(cobalt, onProgress);
       } catch (e) { /* non bloquant : on ignore */ }
     }
-    if (!buf) return null;
+    if (!buf) { dlLog({ phase: "fetch-failed", videoId, nUrls: urls.length }); return null; }
+    dlLog({ phase: "fetched", videoId, bytes: buf.byteLength });
     const bytes = new Uint8Array(buf);
 
     if (onProgress) onProgress({ phase: "encode", videoId, done: 0, total: bytes.length });
@@ -277,9 +291,11 @@ export async function downloadTrackToLibrary(track, onProgress) {
     }
 
     docCache.set(videoId, true);
+    dlLog({ phase: "done", videoId, id: ref.id });
     if (onProgress) onProgress({ phase: "done", videoId, id: ref.id });
     return ref.id;
   } catch (e) {
+    dlLog({ phase: "error", videoId, err: String(e && e.message || e) });
     return null;
   } finally {
     downloading.delete(videoId);
