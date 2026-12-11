@@ -216,6 +216,41 @@ async function fetchAudioBytes(urls, onProgress) {
   return null;
 }
 
+// Téléchargement CÔTÉ SERVEUR via la Cloud Function downloadTrack (Blaze).
+// Le navigateur ne peut pas lire les octets googlevideo (pas de CORS) : la
+// fonction télécharge l'audio et écrit les chunks dans Firestore.
+const DOWNLOAD_FN_URL =
+  "https://us-central1-ustify-a27ea.cloudfunctions.net/downloadTrack";
+
+async function downloadViaFunction(track) {
+  if (!configured || !auth?.currentUser || !track || !track.youtubeId) return null;
+  try {
+    const token = await auth.currentUser.getIdToken();
+    const res = await fetchT(
+      DOWNLOAD_FN_URL,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: "Bearer " + token },
+        body: JSON.stringify({
+          videoId: track.youtubeId,
+          title: track.title || "",
+          artist: track.artist || track.channel || "",
+          cover: track.cover || "",
+          duration: track.duration || 0,
+        }),
+      },
+      150000
+    );
+    if (!res.ok) return null;
+    const j = await res.json();
+    if (j && j.ok) {
+      docCache.set(track.youtubeId, true);
+      return j.id;
+    }
+  } catch (e) { /* repli sur le téléchargement navigateur */ }
+  return null;
+}
+
 // Télécharge un titre YouTube dans la base (doc "tracks/yt_<videoId>").
 // Retourne l'id du document, ou null si échec. Ne fait rien si déjà présent.
 export async function downloadTrackToLibrary(track, onProgress) {
@@ -224,6 +259,16 @@ export async function downloadTrackToLibrary(track, onProgress) {
   if (!videoId || downloading.has(videoId)) return null;
   if (await libraryHas(videoId)) return libDocId(videoId);
 
+  // 1) tentative côté serveur (Cloud Function) — la voie fiable
+  dlLog({ phase: "try-function", videoId });
+  const fnId = await downloadViaFunction(track);
+  if (fnId) {
+    dlLog({ phase: "done", videoId, id: fnId, via: "function" });
+    if (onProgress) onProgress({ phase: "done", videoId, id: fnId });
+    return fnId;
+  }
+
+  // 2) repli : téléchargement direct depuis le navigateur (relais CORS)
   downloading.add(videoId);
   dlLog({ phase: "start", videoId });
   try {
