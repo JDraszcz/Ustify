@@ -38,6 +38,7 @@ import {
   autoDownloadTrack,
   downloadFromUrl,
   downloadTrackToLibrary,
+  benchmarkAllProxies,
   libraryHas,
   listLibrary,
 } from "../services/localLibrary";
@@ -1194,6 +1195,7 @@ export function PlayerProvider({ children }) {
     window.__ustifyPlayAt = (i, list) => playTrackAt(i, list, true);
     window.__ustifyDownload = (u, onProgress) => downloadFromUrl(u, onProgress);
     window.__ustifyDownloadTrack = (t, onProgress) => downloadTrackToLibrary(t, onProgress);
+    window.__ustifyBenchmarkAll = (n, target) => benchmarkAllProxies(n, target);
     window.__ustifyLibraryHas = (id) => libraryHas(id);
     window.__ustifyLibraryList = () => listLibrary();
     window.__ustifyCurrentSrc = () => (webAudioRef.current ? webAudioRef.current.src : null);

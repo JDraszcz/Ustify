@@ -31,7 +31,7 @@ import {
 } from "firebase/firestore";
 
 import { db, auth, configured } from "./firebase";
-import { getYouTubeStreamUrls, cobaltUrls } from "./search";
+import { getYouTubeStreamUrls, cobaltUrls, rankProxies, benchmarkProxies } from "./search";
 
 // Désactivation d'urgence (ne supprime rien, tout devient no-op)
 export const LOCAL_LIBRARY_ENABLED = (() => {
@@ -73,9 +73,16 @@ function markBadBinProxy(fn) {
 }
 function activeBinProxies() {
   const bad = badBinProxies();
-  return BIN_PROXIES.filter((p) => {
+  // Classés par le benchmark : meilleur taux de succès d'abord, puis latence
+  return rankProxies(BIN_PROXIES.filter((p) => {
     try { return !bad.has(new URL(p("https://x")).host); } catch (e) { return true; }
-  });
+  }));
+}
+
+// Benchmark de TOUS les proxys (GET CORS + binaires) : 25 requêtes identiques
+// chacun, classement persisté (taux de succès d'abord, puis latence).
+export function benchmarkAllProxies(n = 25, target) {
+  return benchmarkProxies(n, target, BIN_PROXIES);
 }
 
 // caches en mémoire (session)

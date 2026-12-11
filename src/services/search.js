@@ -987,11 +987,81 @@ function markBadProxy(proxyFn) {
   } catch (e) { /* ignore */ }
 }
 // Proxys actifs (non blacklistés), les sains d'abord
+// ---- Classement des proxys (benchmark) ----
+// Le benchmark (25 requêtes identiques par proxy) mesure taux de succès et
+// latence ; le résultat est persisté et sert à ordonner les proxys :
+// meilleur taux de succès d'abord, puis latence croissante.
+const PROXY_RANK_KEY = "ustifyProxyRank";
+export function getProxyRank() {
+  try { return JSON.parse(window.localStorage.getItem(PROXY_RANK_KEY) || "{}"); } catch (e) { return {}; }
+}
+export function saveProxyRank(rank) {
+  try { window.localStorage.setItem(PROXY_RANK_KEY, JSON.stringify(rank)); } catch (e) { /* non bloquant : on ignore */ }
+}
+function proxyHost(p) {
+  try { return new URL(p("https://x")).host; } catch (e) { return ""; }
+}
+// Trie une liste de proxys selon le benchmark persisté (les inconnus à la fin)
+export function rankProxies(list) {
+  const rank = getProxyRank();
+  return [...list].sort((a, b) => {
+    const ra = rank[proxyHost(a)];
+    const rb = rank[proxyHost(b)];
+    const sa = ra ? ra.rate : -1;
+    const sb = rb ? rb.rate : -1;
+    if (sa !== sb) return sb - sa;
+    const ma = ra ? ra.ms : Infinity;
+    const mb = rb ? rb.ms : Infinity;
+    return ma - mb;
+  });
+}
+
+// Benchmark : n requêtes IDENTIQUES via chaque proxy (CORS_PROXIES + extra),
+// mesure le taux de succès et la latence moyenne, persiste le classement.
+export async function benchmarkProxies(n = 25, target, extra = []) {
+  const url = target || "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg";
+  const seen = new Set();
+  const proxies = [];
+  for (const p of [...CORS_PROXIES, ...extra]) {
+    const h = proxyHost(p);
+    if (h && !seen.has(h)) { seen.add(h); proxies.push(p); }
+  }
+  const rank = {};
+  await Promise.all(proxies.map(async (p) => {
+    const h = proxyHost(p);
+    let ok = 0;
+    const times = [];
+    for (let i = 0; i < n; i++) {
+      const t0 = Date.now();
+      try {
+        const res = await fetchT(p(url), 8000);
+        const buf = await res.arrayBuffer();
+        if (res.ok && buf.byteLength > 0) { ok++; times.push(Date.now() - t0); }
+      } catch (e) { /* échec comptabilisé via ok/n */ }
+    }
+    rank[h] = {
+      rate: ok / n,
+      ms: times.length ? Math.round(times.reduce((a, b) => a + b, 0) / times.length) : 99999,
+      ok, n, at: Date.now(),
+    };
+  }));
+  // Fusion : on conserve le meilleur score connu par proxy
+  const merged = { ...getProxyRank() };
+  for (const [h, r] of Object.entries(rank)) {
+    if (!merged[h] || r.rate > merged[h].rate || (r.rate === merged[h].rate && r.ms < merged[h].ms))
+      merged[h] = r;
+  }
+  saveProxyRank(merged);
+  return Object.entries(merged)
+    .map(([host, r]) => ({ host, ...r }))
+    .sort((a, b) => b.rate - a.rate || a.ms - b.ms);
+}
+
 function activeProxies() {
   const bad = badProxies();
-  return CORS_PROXIES.filter((p) => {
+  return rankProxies(CORS_PROXIES.filter((p) => {
     try { return !bad.has(new URL(p("https://x")).host); } catch (e) { return false; }
-  });
+  }));
 }
 // fetch via proxy en blacklistant le proxy si 401 ou erreur CORS/réseau
 async function proxyFetch(proxy, url, opts, ms) {
@@ -1334,6 +1404,8 @@ async function prioritizeMusicCategory(results) {
 if (typeof window !== "undefined") {
   window.__ustifySearch = (q) => searchYouTube(q);
   window.__ustifyStreams = (id, force) => getYouTubeStreamUrls(id, force);
+  window.__ustifyBenchmarkProxies = (n, target, extra) => benchmarkProxies(n, target, extra || []);
+  window.__ustifyProxyRank = () => getProxyRank();
 }
 
 export async function searchYouTube(query) {
